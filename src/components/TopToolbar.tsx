@@ -1,5 +1,6 @@
-import { useMemo, useRef, useState } from 'react'
-import { Box, Languages, Moon, Network, Search, Sun, X } from 'lucide-react'
+import { useEffect, useMemo, useRef, useState } from 'react'
+import { Box, Check, Languages, Network, Palette, Search, X } from 'lucide-react'
+import { getThemeConfig, resolveGroupColor, THEME_LIST } from '../constants/themes'
 import type { ThemeMode, VocabGroup, VocabNode } from '../types/vocab'
 
 interface TopToolbarProps {
@@ -12,7 +13,7 @@ interface TopToolbarProps {
   theme: ThemeMode
   onToggleMeaning: () => void
   onToggleGroupBoxes: () => void
-  onToggleTheme: () => void
+  onChangeTheme: (theme: ThemeMode) => void
   onSelectSearchResult: (node: VocabNode) => void
   onResetAll: () => void
 }
@@ -27,14 +28,28 @@ export function TopToolbar({
   theme,
   onToggleMeaning,
   onToggleGroupBoxes,
-  onToggleTheme,
+  onChangeTheme,
   onSelectSearchResult,
   onResetAll,
 }: TopToolbarProps) {
   const [query, setQuery] = useState('')
   const [isFocused, setIsFocused] = useState(false)
+  const [themeMenuOpen, setThemeMenuOpen] = useState(false)
   const inputRef = useRef<HTMLInputElement | null>(null)
-  const isDark = theme === 'dark'
+  const themeMenuRef = useRef<HTMLDivElement | null>(null)
+
+  const tCfg = getThemeConfig(theme)
+
+  useEffect(() => {
+    if (!themeMenuOpen) return
+    const handleOutsideClick = (e: MouseEvent) => {
+      if (themeMenuRef.current && !themeMenuRef.current.contains(e.target as Node)) {
+        setThemeMenuOpen(false)
+      }
+    }
+    document.addEventListener('mousedown', handleOutsideClick)
+    return () => document.removeEventListener('mousedown', handleOutsideClick)
+  }, [themeMenuOpen])
 
   const results = useMemo(() => {
     const q = query.trim().toLowerCase()
@@ -67,34 +82,26 @@ export function TopToolbar({
         <button
           type="button"
           onClick={onResetAll}
-          className={`pointer-events-auto flex items-center gap-2 px-3 py-2 rounded-xl border backdrop-blur-md shadow-lg transition cursor-pointer ${
-            isDark
-              ? 'bg-slate-900/85 border-slate-700/70 text-slate-100 hover:bg-slate-800/90'
-              : 'bg-white/90 border-slate-200 text-slate-900 hover:bg-white'
-          }`}
+          className={`pointer-events-auto flex items-center gap-2 px-3 py-2 rounded-xl border backdrop-blur-md shadow-lg transition cursor-pointer ${tCfg.panelClass} ${tCfg.hoverBgClass}`}
           title="回到全图视角"
         >
-          <span className="flex items-center justify-center w-7 h-7 rounded-lg bg-indigo-500/20 text-indigo-400">
+          <span className={`flex items-center justify-center w-7 h-7 rounded-lg ${tCfg.accentSoftClass}`}>
             <Network className="w-4 h-4" />
           </span>
           <div className="text-left leading-tight">
             <div className="text-sm font-bold tracking-tight">单词知识图谱</div>
-            <div className={`text-[11px] ${isDark ? 'text-slate-400' : 'text-slate-500'}`}>
+            <div className={`text-[11px] ${tCfg.mutedTextClass}`}>
               {totalWords} 词 · {totalGroups} 组
             </div>
           </div>
         </button>
 
         {/* Search Input */}
-        <div className="pointer-events-auto relative flex-1 min-w-[180px] max-w-md">
+        <div className="pointer-events-auto relative flex-1 min-w-[170px] max-w-md">
           <div
-            className={`flex items-center gap-2 px-3 py-2 rounded-xl border backdrop-blur-md shadow-lg transition ${
-              isDark
-                ? 'bg-slate-900/85 border-slate-700/70 focus-within:border-indigo-500/80'
-                : 'bg-white/90 border-slate-200 focus-within:border-indigo-500'
-            }`}
+            className={`flex items-center gap-2 px-3 py-2 rounded-xl border backdrop-blur-md shadow-lg transition ${tCfg.panelClass}`}
           >
-            <Search className={`w-4 h-4 shrink-0 ${isDark ? 'text-slate-400' : 'text-slate-500'}`} />
+            <Search className={`w-4 h-4 shrink-0 ${tCfg.mutedTextClass}`} />
             <input
               ref={inputRef}
               type="text"
@@ -112,17 +119,13 @@ export function TopToolbar({
                 }
               }}
               placeholder="搜英文单词或中文释义..."
-              className={`w-full bg-transparent text-sm outline-none ${
-                isDark ? 'text-slate-100 placeholder:text-slate-500' : 'text-slate-900 placeholder:text-slate-400'
-              }`}
+              className={`w-full bg-transparent text-sm outline-none placeholder:opacity-55`}
             />
             {query && (
               <button
                 type="button"
                 onClick={() => setQuery('')}
-                className={`p-0.5 rounded-md transition cursor-pointer ${
-                  isDark ? 'text-slate-400 hover:text-slate-200' : 'text-slate-400 hover:text-slate-700'
-                }`}
+                className={`p-0.5 rounded-md transition cursor-pointer ${tCfg.mutedTextClass}`}
                 aria-label="清空搜索"
               >
                 <X className="w-3.5 h-3.5" />
@@ -130,20 +133,18 @@ export function TopToolbar({
             )}
           </div>
 
-          {/* Dropdown results */}
           {isFocused && query.trim().length > 0 && (
             <div
-              className={`absolute left-0 right-0 mt-1.5 rounded-xl border backdrop-blur-xl shadow-2xl overflow-hidden max-h-72 overflow-y-auto thin-scrollbar ${
-                isDark ? 'bg-slate-900/95 border-slate-700/80' : 'bg-white/95 border-slate-200'
-              }`}
+              className={`absolute left-0 right-0 mt-1.5 rounded-xl border backdrop-blur-xl shadow-2xl overflow-hidden max-h-72 overflow-y-auto thin-scrollbar ${tCfg.panelSolidClass}`}
             >
               {results.length === 0 ? (
-                <div className={`px-3.5 py-4 text-xs text-center ${isDark ? 'text-slate-400' : 'text-slate-500'}`}>
+                <div className={`px-3.5 py-4 text-xs text-center ${tCfg.mutedTextClass}`}>
                   未找到匹配 “{query.trim()}” 的单词
                 </div>
               ) : (
                 results.map((item) => {
                   const g = groupMap.get(item.groupId)
+                  const gColor = g ? resolveGroupColor(g.id, g.color, theme) : '#6366F1'
                   return (
                     <button
                       key={item.id}
@@ -152,30 +153,24 @@ export function TopToolbar({
                         e.preventDefault()
                         handlePick(item)
                       }}
-                      className={`w-full px-3.5 py-2.5 flex items-center justify-between gap-2 text-left transition cursor-pointer ${
-                        isDark ? 'hover:bg-slate-800/80' : 'hover:bg-slate-100'
-                      }`}
+                      className={`w-full px-3.5 py-2.5 flex items-center justify-between gap-2 text-left transition cursor-pointer ${tCfg.hoverBgClass}`}
                     >
                       <div className="min-w-0">
                         <div className="flex items-center gap-2">
                           <span className="font-semibold text-sm">{item.word}</span>
-                          <span className={`text-[11px] ${isDark ? 'text-slate-400' : 'text-slate-500'}`}>
-                            {item.pos}
-                          </span>
+                          <span className={`text-[11px] ${tCfg.mutedTextClass}`}>{item.pos}</span>
                           {item.isCenter && (
-                            <span className="text-[10px] px-1.5 py-0.5 rounded bg-indigo-500/20 text-indigo-400 font-medium">
+                            <span className={`text-[10px] px-1.5 py-0.5 rounded font-medium ${tCfg.accentSoftClass}`}>
                               中心词
                             </span>
                           )}
                         </div>
-                        <div className={`text-xs truncate ${isDark ? 'text-slate-400' : 'text-slate-600'}`}>
-                          {item.meaning}
-                        </div>
+                        <div className={`text-xs truncate ${tCfg.mutedTextClass}`}>{item.meaning}</div>
                       </div>
                       {g && (
                         <span
                           className="shrink-0 text-[10px] px-2 py-0.5 rounded-full font-medium"
-                          style={{ backgroundColor: `${g.color}22`, color: g.color }}
+                          style={{ backgroundColor: `${gColor}24`, color: gColor }}
                         >
                           {g.name}
                         </span>
@@ -188,21 +183,15 @@ export function TopToolbar({
           )}
         </div>
 
-        {/* Action Toggles */}
+        {/* Action Toggles + Theme Switcher */}
         <div
-          className={`pointer-events-auto flex items-center gap-1 p-1 rounded-xl border backdrop-blur-md shadow-lg ml-auto ${
-            isDark ? 'bg-slate-900/85 border-slate-700/70' : 'bg-white/90 border-slate-200'
-          }`}
+          className={`pointer-events-auto flex items-center gap-1 p-1 rounded-xl border backdrop-blur-md shadow-lg ml-auto ${tCfg.panelClass}`}
         >
           <button
             type="button"
             onClick={onToggleMeaning}
             className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer ${
-              showMeaning
-                ? 'bg-indigo-500 text-white shadow-sm'
-                : isDark
-                  ? 'text-slate-300 hover:bg-slate-800'
-                  : 'text-slate-600 hover:bg-slate-100'
+              showMeaning ? `${tCfg.accentBtnClass} shadow-sm` : tCfg.hoverBgClass
             }`}
             title="切换节点显示英文/中英双语"
           >
@@ -214,11 +203,7 @@ export function TopToolbar({
             type="button"
             onClick={onToggleGroupBoxes}
             className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer ${
-              showGroupBoxes
-                ? 'bg-indigo-500/20 text-indigo-400'
-                : isDark
-                  ? 'text-slate-400 hover:bg-slate-800'
-                  : 'text-slate-500 hover:bg-slate-100'
+              showGroupBoxes ? tCfg.accentSoftClass : `${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`
             }`}
             title="显示或隐藏分组边框"
           >
@@ -226,17 +211,73 @@ export function TopToolbar({
             <span className="hidden sm:inline">分组框</span>
           </button>
 
-          <button
-            type="button"
-            onClick={onToggleTheme}
-            className={`p-1.5 rounded-lg transition cursor-pointer ${
-              isDark ? 'text-slate-300 hover:bg-slate-800' : 'text-slate-600 hover:bg-slate-100'
-            }`}
-            title={isDark ? '切换到浅色模式' : '切换到深色模式'}
-            aria-label="切换明暗主题"
-          >
-            {isDark ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
-          </button>
+          {/* 5-Theme Picker */}
+          <div ref={themeMenuRef} className="relative">
+            <button
+              type="button"
+              onClick={() => setThemeMenuOpen((o) => !o)}
+              className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer ${
+                themeMenuOpen ? tCfg.accentSoftClass : tCfg.hoverBgClass
+              }`}
+              title="切换图谱配色主题"
+              aria-label="切换主题"
+            >
+              <Palette className="w-3.5 h-3.5" />
+              <span
+                className="w-2.5 h-2.5 rounded-full border border-white/40 shrink-0"
+                style={{ backgroundColor: tCfg.swatch }}
+              />
+              <span className="hidden md:inline">{tCfg.name}</span>
+            </button>
+
+            {themeMenuOpen && (
+              <div
+                className={`absolute right-0 mt-2 w-48 rounded-2xl border backdrop-blur-xl shadow-2xl p-1.5 z-50 ${tCfg.panelSolidClass}`}
+              >
+                <div className={`px-2.5 py-1.5 text-[11px] font-semibold ${tCfg.mutedTextClass}`}>
+                  选择图谱主题 ({THEME_LIST.length})
+                </div>
+                <div className="space-y-0.5">
+                  {THEME_LIST.map((item) => {
+                    const active = item.id === theme
+                    return (
+                      <button
+                        key={item.id}
+                        type="button"
+                        onClick={() => {
+                          onChangeTheme(item.id)
+                          setThemeMenuOpen(false)
+                        }}
+                        className={`w-full flex items-center justify-between gap-2 px-2.5 py-2 rounded-xl text-left transition cursor-pointer ${
+                          active ? tCfg.accentSoftClass : tCfg.hoverBgClass
+                        }`}
+                      >
+                        <div className="flex items-center gap-2.5 min-w-0">
+                          <span
+                            className="w-4 h-4 rounded-full shrink-0 flex items-center justify-center ring-2"
+                            style={{
+                              backgroundColor: item.swatchRing,
+                              boxShadow: `0 0 0 1.5px ${item.swatch}`,
+                            }}
+                          >
+                            <span
+                              className="w-2 h-2 rounded-full"
+                              style={{ backgroundColor: item.swatch }}
+                            />
+                          </span>
+                          <div className="min-w-0 leading-tight">
+                            <div className="text-xs font-semibold truncate">{item.name}</div>
+                            <div className={`text-[10px] truncate ${tCfg.mutedTextClass}`}>{item.desc}</div>
+                          </div>
+                        </div>
+                        {active && <Check className="w-3.5 h-3.5 shrink-0" />}
+                      </button>
+                    )
+                  })}
+                </div>
+              </div>
+            )}
+          </div>
         </div>
       </div>
     </header>

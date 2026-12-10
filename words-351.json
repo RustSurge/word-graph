@@ -12,7 +12,7 @@
       "name": "人物与社会",
       "nameEn": "People & Society",
       "centerWordId": "people",
-      "color": "#3B82F6",
+      "color": "#38BDF8",
       "wordCount": 28
     },
     {
@@ -20,7 +20,7 @@
       "name": "教育与科研",
       "nameEn": "Education & Research",
       "centerWordId": "study",
-      "color": "#8B5CF6",
+      "color": "#A78BFA",
       "wordCount": 31
     },
     {
@@ -28,7 +28,7 @@
       "name": "工作与商业",
       "nameEn": "Work & Business",
       "centerWordId": "work",
-      "color": "#F59E0B",
+      "color": "#FBBF24",
       "wordCount": 35
     },
     {
@@ -36,7 +36,7 @@
       "name": "健康与生活",
       "nameEn": "Health & Daily Life",
       "centerWordId": "health",
-      "color": "#10B981",
+      "color": "#34D399",
       "wordCount": 30
     },
     {
@@ -44,7 +44,7 @@
       "name": "时间与数量",
       "nameEn": "Time & Quantity",
       "centerWordId": "time",
-      "color": "#06B6D4",
+      "color": "#2DD4BF",
       "wordCount": 36
     },
     {
@@ -52,7 +52,7 @@
       "name": "动作与变化",
       "nameEn": "Actions & Change",
       "centerWordId": "make",
-      "color": "#EF4444",
+      "color": "#FB7185",
       "wordCount": 42
     },
     {
@@ -60,7 +60,7 @@
       "name": "思维与表达",
       "nameEn": "Mind & Expression",
       "centerWordId": "think",
-      "color": "#EC4899",
+      "color": "#E879F9",
       "wordCount": 30
     },
     {
@@ -68,7 +68,7 @@
       "name": "性质与程度",
       "nameEn": "Quality & Degree",
       "centerWordId": "good",
-      "color": "#F97316",
+      "color": "#FB923C",
       "wordCount": 35
     },
     {
@@ -76,7 +76,7 @@
       "name": "人称与指代",
       "nameEn": "Pronouns & Determiners",
       "centerWordId": "they",
-      "color": "#6366F1",
+      "color": "#818CF8",
       "wordCount": 35
     },
     {
@@ -84,7 +84,7 @@
       "name": "介词与连接",
       "nameEn": "Prepositions & Grammar",
       "centerWordId": "with",
-      "color": "#64748B",
+      "color": "#94A3B8",
       "wordCount": 49
     }
   ],

@@ -14,6 +14,59 @@
   }
 }
 
+/* 1. 星空深蓝 */
+.canvas-midnight {
+  background-color: #0b1020;
+  background-image:
+    radial-gradient(circle at 18% 15%, rgba(99, 102, 241, 0.14), transparent 42%),
+    radial-gradient(circle at 82% 85%, rgba(45, 212, 191, 0.1), transparent 42%),
+    radial-gradient(circle at 52% 48%, rgba(167, 139, 250, 0.06), transparent 55%),
+    radial-gradient(rgba(148, 163, 184, 0.12) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 26px 26px;
+}
+
+/* 2. 极简浅白 */
+.canvas-porcelain {
+  background-color: #f6f8fc;
+  background-image:
+    radial-gradient(circle at 18% 15%, rgba(99, 102, 241, 0.08), transparent 44%),
+    radial-gradient(circle at 82% 85%, rgba(20, 184, 166, 0.07), transparent 44%),
+    radial-gradient(rgba(100, 116, 139, 0.14) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 24px 24px;
+}
+
+/* 3. 暖纸护眼 */
+.canvas-paper {
+  background-color: #f5efe4;
+  background-image:
+    radial-gradient(circle at 16% 18%, rgba(194, 125, 56, 0.1), transparent 46%),
+    radial-gradient(circle at 84% 82%, rgba(58, 135, 103, 0.08), transparent 46%),
+    radial-gradient(rgba(120, 102, 82, 0.16) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 24px 24px;
+}
+
+/* 4. 森系护眼 */
+.canvas-forest {
+  background-color: #0a1612;
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(16, 185, 129, 0.13), transparent 45%),
+    radial-gradient(circle at 80% 78%, rgba(163, 230, 53, 0.08), transparent 45%),
+    radial-gradient(rgba(110, 231, 183, 0.1) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 26px 26px;
+}
+
+/* 5. 赛博霓虹 */
+.canvas-cyber {
+  background-color: #090516;
+  background-image:
+    radial-gradient(circle at 18% 20%, rgba(232, 121, 249, 0.18), transparent 42%),
+    radial-gradient(circle at 84% 80%, rgba(0, 229, 255, 0.14), transparent 44%),
+    radial-gradient(circle at 50% 50%, rgba(124, 58, 237, 0.09), transparent 55%),
+    linear-gradient(rgba(168, 85, 247, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(168, 85, 247, 0.06) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 36px 36px, 36px 36px;
+}
+
 /* Custom subtle scrollbars for filter bar and panels */
 .no-scrollbar::-webkit-scrollbar {
   display: none;

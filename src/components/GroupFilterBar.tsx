@@ -1,3 +1,4 @@
+import { getThemeConfig, resolveGroupColor } from '../constants/themes'
 import type { ThemeMode, VocabGroup } from '../types/vocab'
 
 interface GroupFilterBarProps {
@@ -15,7 +16,7 @@ export function GroupFilterBar({
   theme,
   onSelectGroup,
 }: GroupFilterBarProps) {
-  const isDark = theme === 'dark'
+  const tCfg = getThemeConfig(theme)
 
   return (
     <nav
@@ -29,10 +30,8 @@ export function GroupFilterBar({
             onClick={() => onSelectGroup(null)}
             className={`shrink-0 px-3 py-1.5 rounded-full text-xs font-medium border backdrop-blur-md transition cursor-pointer ${
               activeGroupId === null
-                ? 'bg-indigo-500 text-white border-indigo-400 shadow-md'
-                : isDark
-                  ? 'bg-slate-900/80 border-slate-700/70 text-slate-300 hover:bg-slate-800'
-                  : 'bg-white/85 border-slate-200 text-slate-700 hover:bg-white'
+                ? `${tCfg.accentBtnClass} border-transparent shadow-md`
+                : `${tCfg.panelClass} ${tCfg.hoverBgClass}`
             }`}
           >
             全部 ({totalWords})
@@ -40,6 +39,7 @@ export function GroupFilterBar({
 
           {groups.map((g) => {
             const active = activeGroupId === g.id
+            const accent = resolveGroupColor(g.id, g.color, theme)
             return (
               <button
                 key={g.id}
@@ -47,23 +47,33 @@ export function GroupFilterBar({
                 onClick={() => onSelectGroup(active ? null : g.id)}
                 className={`shrink-0 flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium border backdrop-blur-md transition cursor-pointer ${
                   active
-                    ? 'text-white shadow-md'
-                    : isDark
-                      ? 'bg-slate-900/80 border-slate-700/70 text-slate-300 hover:bg-slate-800'
-                      : 'bg-white/85 border-slate-200 text-slate-700 hover:bg-white'
+                    ? tCfg.isDark
+                      ? 'text-slate-950 font-semibold shadow-md'
+                      : 'text-slate-900 font-semibold shadow-md'
+                    : `${tCfg.panelClass} ${tCfg.hoverBgClass}`
                 }`}
                 style={
                   active
-                    ? { backgroundColor: g.color, borderColor: g.color }
+                    ? tCfg.isDark
+                      ? { backgroundColor: accent, borderColor: accent }
+                      : { backgroundColor: `${accent}2E`, borderColor: accent }
                     : undefined
                 }
               >
                 <span
                   className="w-2 h-2 rounded-full shrink-0"
-                  style={{ backgroundColor: active ? '#FFFFFF' : g.color }}
+                  style={{ backgroundColor: active && tCfg.isDark ? '#0B1020' : accent }}
                 />
                 <span>{g.name}</span>
-                <span className={`text-[10px] ${active ? 'text-white/85' : isDark ? 'text-slate-400' : 'text-slate-500'}`}>
+                <span
+                  className={`text-[10px] ${
+                    active
+                      ? tCfg.isDark
+                        ? 'text-slate-900/75'
+                        : 'text-slate-700'
+                      : tCfg.mutedTextClass
+                  }`}
+                >
                   {g.centerWordId} · {g.wordCount}
                 </span>
               </button>

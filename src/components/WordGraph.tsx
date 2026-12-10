@@ -1,6 +1,7 @@
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react'
 import cytoscape, { type Core, type ElementDefinition, type StylesheetStyle } from 'cytoscape'
 import fcose from 'cytoscape-fcose'
+import { getThemeConfig, resolveGroupColor } from '../constants/themes'
 import type { ThemeMode, VocabDataset, VocabNode } from '../types/vocab'
 import { computeInitialSeedPositions } from '../utils/initialPositions'
 
@@ -30,120 +31,183 @@ interface WordGraphProps {
   onSelectGroup?: (groupId: string) => void
 }
 
-function hexToRgba(hex: string, alpha: number): string {
+function parseHex(hex: string): [number, number, number] {
   const clean = hex.replace('#', '')
   const bigint = parseInt(clean, 16)
-  const r = (bigint >> 16) & 255
-  const g = (bigint >> 8) & 255
-  const b = bigint & 255
+  return [(bigint >> 16) & 255, (bigint >> 8) & 255, bigint & 255]
+}
+
+function hexToRgba(hex: string, alpha: number): string {
+  const [r, g, b] = parseHex(hex)
   return `rgba(${r}, ${g}, ${b}, ${alpha})`
 }
 
+function mixHex(baseHex: string, accentHex: string, ratio: number): string {
+  const [br, bg, bb] = parseHex(baseHex)
+  const [ar, ag, ab] = parseHex(accentHex)
+  const r = Math.round(br + (ar - br) * ratio)
+  const g = Math.round(bg + (ag - bg) * ratio)
+  const b = Math.round(bb + (ab - bb) * ratio)
+  return `#${((1 << 24) + (r << 16) + (g << 8) + b).toString(16).slice(1)}`
+}
+
+function relativeLuminance(hex: string): number {
+  const [r, g, b] = parseHex(hex).map((v) => v / 255)
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b
+}
+
+function computeVisualPalette(groupId: string, baseColor: string, theme: ThemeMode) {
+  const cfg = getThemeConfig(theme)
+  const gCfg = cfg.graph
+  const accent = resolveGroupColor(groupId, baseColor, theme)
+
+  const nodeBg = mixHex(gCfg.baseNodeHex, accent, gCfg.nodeTintRatio)
+  const nodeBorder = mixHex(gCfg.baseBorderHex, accent, gCfg.borderTintRatio)
+
+  let centerBg: string
+  let centerBorder: string
+  let centerText: string
+
+  if (gCfg.centerMode === 'jewel') {
+    centerBg = mixHex('#141824', accent, 0.78)
+    centerBorder = mixHex('#FFFFFF', centerBg, 0.28)
+    centerText = '#FFFFFF'
+  } else if (gCfg.centerMode === 'neon') {
+    centerBg = accent
+    centerBorder = '#FFFFFF'
+    centerText = relativeLuminance(accent) > 0.45 ? '#090516' : '#FFFFFF'
+  } else {
+    centerBg = accent
+    centerBorder = mixHex('#FFFFFF', accent, 0.35)
+    centerText = relativeLuminance(accent) > 0.42 ? '#090E1A' : '#FFFFFF'
+  }
+
+  const groupLabel = cfg.isDark
+    ? mixHex('#E2E8F0', accent, 0.74)
+    : mixHex('#1C1917', accent, 0.68)
+
+  return {
+    accent,
+    nodeBg,
+    nodeBorder,
+    nodeText: gCfg.nodeText,
+    centerBg,
+    centerBorder,
+    centerText,
+    groupBg: hexToRgba(accent, gCfg.groupBgAlpha),
+    groupBorder: hexToRgba(accent, gCfg.groupBorderAlpha),
+    groupLabel,
+    edgeColor: gCfg.centerMode === 'jewel' ? centerBg : accent,
+  }
+}
+
 function buildStyles(theme: ThemeMode, showMeaning: boolean, showGroupBoxes: boolean): StylesheetStyle[] {
-  const isDark = theme === 'dark'
-  const textPrimary = isDark ? '#F1F5F9' : '#0F172A'
-  const textCenter = '#FFFFFF'
-  const nodeBg = isDark ? '#111827' : '#FFFFFF'
-  const groupTextColor = isDark ? '#CBD5E1' : '#334155'
+  const cfg = getThemeConfig(theme)
+  const gCfg = cfg.graph
 
   return [
-    // Compound group container
     {
       selector: 'node[nodeType = "group"]',
       style: {
         shape: 'round-rectangle',
-        'background-color': showGroupBoxes ? 'data(bgTint)' : 'rgba(0,0,0,0)',
+        'background-color': showGroupBoxes ? 'data(groupBg)' : 'rgba(0,0,0,0)',
         'background-opacity': showGroupBoxes ? 1 : 0,
-        'border-width': showGroupBoxes ? 1.5 : 0,
-        'border-color': 'data(borderTint)',
-        'border-style': 'dashed',
-        padding: '28px',
+        'border-width': showGroupBoxes ? 1.25 : 0,
+        'border-color': 'data(groupBorder)',
+        'border-style': 'solid',
+        padding: '30px',
         label: showGroupBoxes ? 'data(groupTitle)' : '',
         'text-valign': 'top',
         'text-halign': 'center',
-        'text-margin-y': -10,
-        color: groupTextColor,
-        'font-size': 13,
+        'text-margin-y': -11,
+        color: 'data(groupLabel)',
+        'font-size': 12.5,
         'font-weight': 700,
-        'text-background-color': isDark ? '#0B1120' : '#F8FAFC',
-        'text-background-opacity': showGroupBoxes ? 0.85 : 0,
-        'text-background-padding': '4px',
+        'text-background-color': gCfg.groupLabelBg,
+        'text-background-opacity': showGroupBoxes ? 0.92 : 0,
+        'text-background-padding': '5px',
         'text-background-shape': 'roundrectangle',
         'min-zoomed-font-size': 4,
       },
     },
-
-    // Regular word nodes
     {
       selector: 'node[nodeType = "word"]',
       style: {
         shape: 'round-rectangle',
         width: 'label',
         height: 'label',
-        padding: showMeaning ? '6px' : '5px',
-        'background-color': nodeBg,
-        'border-width': 1.5,
-        'border-color': 'data(color)',
+        padding: showMeaning ? '7px' : '6px',
+        'background-color': 'data(nodeBg)',
+        'border-width': 1.25,
+        'border-color': 'data(nodeBorder)',
         label: showMeaning ? 'data(bilingualLabel)' : 'data(word)',
-        color: textPrimary,
+        color: 'data(nodeText)',
         'font-size': 11,
         'font-weight': 500,
         'text-valign': 'center',
         'text-halign': 'center',
         'text-wrap': 'wrap',
-        'text-max-width': '110px',
+        'text-max-width': '116px',
         'min-zoomed-font-size': 7,
-        'transition-property': 'opacity, border-width, background-color',
+        'transition-property': 'opacity, border-width, underlay-opacity',
         'transition-duration': 180,
       },
     },
-
-    // Center hub word nodes
     {
       selector: 'node[nodeType = "center"]',
       style: {
         shape: 'round-rectangle',
         width: 'label',
         height: 'label',
-        padding: '10px',
-        'background-color': 'data(color)',
-        'border-width': 3,
-        'border-color': isDark ? '#FFFFFF' : '#0F172A',
-        'border-opacity': 0.85,
+        padding: '11px',
+        'background-color': 'data(centerBg)',
+        'border-width': 2,
+        'border-color': 'data(centerBorder)',
+        'underlay-color': 'data(accent)',
+        'underlay-padding': gCfg.underlayPadding,
+        'underlay-opacity': gCfg.underlayOpacity,
+        'underlay-shape': 'round-rectangle',
         label: showMeaning ? 'data(bilingualLabel)' : 'data(word)',
-        color: textCenter,
-        'font-size': 15,
+        color: 'data(centerText)',
+        'font-size': 14.5,
         'font-weight': 800,
         'text-valign': 'center',
         'text-halign': 'center',
         'text-wrap': 'wrap',
-        'text-max-width': '130px',
+        'text-max-width': '135px',
         'min-zoomed-font-size': 0,
         'z-index': 20,
-        'transition-property': 'opacity, border-width',
+        'transition-property': 'opacity, border-width, underlay-opacity',
         'transition-duration': 180,
       },
     },
-
-    // Edges radiating from center words
     {
       selector: 'edge',
       style: {
-        width: 1.1,
-        'line-color': 'data(color)',
-        'line-opacity': isDark ? 0.28 : 0.32,
+        width: 1.05,
+        'line-color': 'data(edgeColor)',
+        'line-opacity': gCfg.edgeOpacity,
         'curve-style': 'straight',
         'transition-property': 'line-opacity, width',
         'transition-duration': 180,
       },
     },
-
-    // Highlighted state
+    {
+      selector: 'node.hovered',
+      style: {
+        'border-width': 2.2,
+        'underlay-color': 'data(accent)',
+        'underlay-padding': '5px',
+        'underlay-opacity': cfg.isDark ? 0.28 : 0.16,
+        'underlay-shape': 'round-rectangle',
+        'z-index': 35,
+      },
+    },
     {
       selector: 'node.highlighted',
       style: {
         opacity: 1,
-        'border-width': 2.5,
+        'border-width': 2,
         'z-index': 30,
       },
     },
@@ -151,25 +215,27 @@ function buildStyles(theme: ThemeMode, showMeaning: boolean, showGroupBoxes: boo
       selector: 'node.selected-focus',
       style: {
         opacity: 1,
-        'border-width': 3.5,
-        'border-color': isDark ? '#FACC15' : '#D97706',
-        'z-index': 40,
+        'border-width': 3,
+        'border-color': gCfg.focusBorder,
+        'underlay-color': gCfg.focusUnderlay,
+        'underlay-padding': '8px',
+        'underlay-opacity': cfg.isDark ? 0.34 : 0.22,
+        'underlay-shape': 'round-rectangle',
+        'z-index': 45,
       },
     },
     {
       selector: 'edge.highlighted',
       style: {
-        width: 2.2,
-        'line-opacity': 0.9,
+        width: 2,
+        'line-opacity': 0.85,
         'z-index': 25,
       },
     },
-
-    // Dimmed state
     {
       selector: 'node.dimmed',
       style: {
-        opacity: 0.14,
+        opacity: gCfg.dimNodeOpacity,
       },
     },
     {
@@ -181,29 +247,30 @@ function buildStyles(theme: ThemeMode, showMeaning: boolean, showGroupBoxes: boo
     {
       selector: 'node[nodeType = "group"].dimmed',
       style: {
-        opacity: 0.2,
+        opacity: 0.22,
       },
     },
   ]
 }
 
 function buildElements(dataset: VocabDataset, theme: ThemeMode): ElementDefinition[] {
-  const isDark = theme === 'dark'
   const groupColorMap = new Map<string, string>()
   const elements: ElementDefinition[] = []
 
-  // Group compound parent nodes
   for (const g of dataset.groups) {
     groupColorMap.set(g.id, g.color)
+    const p = computeVisualPalette(g.id, g.color, theme)
     elements.push({
       data: {
         id: g.id,
         nodeType: 'group',
         groupId: g.id,
         groupTitle: `${g.name} · ${g.wordCount}`,
-        color: g.color,
-        bgTint: hexToRgba(g.color, isDark ? 0.07 : 0.06),
-        borderTint: hexToRgba(g.color, isDark ? 0.35 : 0.4),
+        baseColor: g.color,
+        accent: p.accent,
+        groupBg: p.groupBg,
+        groupBorder: p.groupBorder,
+        groupLabel: p.groupLabel,
       },
     })
   }
@@ -213,9 +280,9 @@ function buildElements(dataset: VocabDataset, theme: ThemeMode): ElementDefiniti
     dataset.nodes.every((n) => typeof n.x === 'number' && typeof n.y === 'number')
   const seedPositions = hasPresetCoords ? null : computeInitialSeedPositions(dataset)
 
-  // Word nodes
   for (const n of dataset.nodes) {
-    const color = groupColorMap.get(n.groupId) ?? '#6366F1'
+    const baseColor = groupColorMap.get(n.groupId) ?? '#818CF8'
+    const p = computeVisualPalette(n.groupId, baseColor, theme)
     const shortMeaning = n.meaning.split('；')[0]
     const def: ElementDefinition = {
       data: {
@@ -227,7 +294,14 @@ function buildElements(dataset: VocabDataset, theme: ThemeMode): ElementDefiniti
         bilingualLabel: `${n.word}\n${shortMeaning}`,
         groupId: n.groupId,
         isCenter: n.isCenter,
-        color,
+        baseColor,
+        accent: p.accent,
+        nodeBg: p.nodeBg,
+        nodeBorder: p.nodeBorder,
+        nodeText: p.nodeText,
+        centerBg: p.centerBg,
+        centerBorder: p.centerBorder,
+        centerText: p.centerText,
       },
     }
     if (typeof n.x === 'number' && typeof n.y === 'number') {
@@ -239,9 +313,9 @@ function buildElements(dataset: VocabDataset, theme: ThemeMode): ElementDefiniti
     elements.push(def)
   }
 
-  // Edges
   for (const e of dataset.edges) {
-    const color = groupColorMap.get(e.groupId) ?? '#64748B'
+    const baseColor = groupColorMap.get(e.groupId) ?? '#94A3B8'
+    const p = computeVisualPalette(e.groupId, baseColor, theme)
     elements.push({
       data: {
         id: e.id,
@@ -249,7 +323,8 @@ function buildElements(dataset: VocabDataset, theme: ThemeMode): ElementDefiniti
         target: e.target,
         groupId: e.groupId,
         relation: e.relation,
-        color,
+        baseColor,
+        edgeColor: p.edgeColor,
       },
     })
   }
@@ -266,7 +341,7 @@ function getLayoutOptions(dataset: VocabDataset) {
     return {
       name: 'preset',
       fit: true,
-      padding: 40,
+      padding: 44,
     }
   }
 
@@ -276,20 +351,20 @@ function getLayoutOptions(dataset: VocabDataset) {
     randomize: true,
     animate: false,
     fit: true,
-    padding: 48,
+    padding: 52,
     nodeDimensionsIncludeLabels: true,
     packComponents: true,
-    nodeRepulsion: () => 5200,
-    idealEdgeLength: () => 95,
+    nodeRepulsion: () => 5600,
+    idealEdgeLength: () => 98,
     edgeElasticity: () => 0.45,
     nestingFactor: 0.12,
-    gravity: 0.25,
+    gravity: 0.24,
     gravityRangeCompound: 1.5,
     gravityCompound: 1.0,
     numIter: 2200,
     tile: true,
-    tilingPaddingVertical: 32,
-    tilingPaddingHorizontal: 32,
+    tilingPaddingVertical: 36,
+    tilingPaddingHorizontal: 36,
   } as cytoscape.LayoutOptions
 }
 
@@ -312,7 +387,6 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
   const callbacksRef = useRef({ onSelectNode, onSelectGroup })
   callbacksRef.current = { onSelectNode, onSelectGroup }
 
-  // Keep fast lookup map
   useEffect(() => {
     const map = new Map<string, VocabNode>()
     for (const n of dataset.nodes) {
@@ -321,7 +395,6 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
     nodeMapRef.current = map
   }, [dataset])
 
-  // Initialize Cytoscape once per dataset
   useEffect(() => {
     const container = containerRef.current
     if (!container) return
@@ -334,7 +407,6 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
       minZoom: 0.18,
       maxZoom: 3.5,
       wheelSensitivity: 0.25,
-      // Auto-enable texture caching when dataset scales past 800 nodes (for 6000+ words on mobile)
       textureOnViewport: dataset.nodes.length > 800,
       hideEdgesOnViewport: dataset.nodes.length > 2500,
       pixelRatio: 'auto',
@@ -353,6 +425,16 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
       callbacksRef.current.onSelectNode(wordNode)
     })
 
+    cy.on('mouseover', 'node[nodeType != "group"]', (evt) => {
+      evt.target.addClass('hovered')
+      container.style.cursor = 'pointer'
+    })
+
+    cy.on('mouseout', 'node[nodeType != "group"]', (evt) => {
+      evt.target.removeClass('hovered')
+      container.style.cursor = ''
+    })
+
     cy.on('tap', (evt) => {
       if (evt.target === cy) {
         callbacksRef.current.onSelectNode(null)
@@ -365,26 +447,45 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
       cy.destroy()
       cyRef.current = null
     }
-    // Re-init only when dataset itself changes
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [dataset])
 
-  // Update visual styles dynamically when theme/toggles change (no re-layout!)
+  // Seamless live theme & toggle update without re-running layout
   useEffect(() => {
     const cy = cyRef.current
     if (!cy) return
-    const isDark = theme === 'dark'
     cy.batch(() => {
       cy.nodes('node[nodeType = "group"]').forEach((gNode) => {
-        const color = gNode.data('color') as string
-        gNode.data('bgTint', hexToRgba(color, isDark ? 0.07 : 0.06))
-        gNode.data('borderTint', hexToRgba(color, isDark ? 0.35 : 0.4))
+        const gId = gNode.data('groupId') as string
+        const baseColor = gNode.data('baseColor') as string
+        const p = computeVisualPalette(gId, baseColor, theme)
+        gNode.data('accent', p.accent)
+        gNode.data('groupBg', p.groupBg)
+        gNode.data('groupBorder', p.groupBorder)
+        gNode.data('groupLabel', p.groupLabel)
+      })
+      cy.nodes('node[nodeType != "group"]').forEach((wNode) => {
+        const gId = wNode.data('groupId') as string
+        const baseColor = wNode.data('baseColor') as string
+        const p = computeVisualPalette(gId, baseColor, theme)
+        wNode.data('accent', p.accent)
+        wNode.data('nodeBg', p.nodeBg)
+        wNode.data('nodeBorder', p.nodeBorder)
+        wNode.data('nodeText', p.nodeText)
+        wNode.data('centerBg', p.centerBg)
+        wNode.data('centerBorder', p.centerBorder)
+        wNode.data('centerText', p.centerText)
+      })
+      cy.edges().forEach((edge) => {
+        const gId = edge.data('groupId') as string
+        const baseColor = edge.data('baseColor') as string
+        const p = computeVisualPalette(gId, baseColor, theme)
+        edge.data('edgeColor', p.edgeColor)
       })
       cy.style(buildStyles(theme, showMeaning, showGroupBoxes))
     })
   }, [theme, showMeaning, showGroupBoxes])
 
-  // Apply selection & group highlighting
   useEffect(() => {
     const cy = cyRef.current
     if (!cy) return
@@ -395,12 +496,8 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
       if (selectedNodeId) {
         const target = cy.getElementById(selectedNodeId)
         if (target.length > 0) {
-          const isCenter = Boolean(target.data('isCenter'))
           const groupId = target.data('groupId') as string
-          const related = isCenter
-            ? target.closedNeighborhood().union(cy.getElementById(groupId))
-            : target.closedNeighborhood().union(cy.getElementById(groupId))
-
+          const related = target.closedNeighborhood().union(cy.getElementById(groupId))
           cy.elements().addClass('dimmed')
           related.removeClass('dimmed').addClass('highlighted')
           target.addClass('selected-focus')
@@ -466,7 +563,7 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
       fitAll() {
         const cy = cyRef.current
         if (!cy) return
-        cy.animate({ fit: { eles: cy.elements(), padding: 44 } }, { duration: 360, easing: 'ease-out-cubic' })
+        cy.animate({ fit: { eles: cy.elements(), padding: 48 } }, { duration: 360, easing: 'ease-out-cubic' })
       },
       relayout() {
         const cy = cyRef.current

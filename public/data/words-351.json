@@ -96,7 +96,9 @@
       "pos": "n.",
       "meaning": "能力；才能",
       "groupId": "g_mind",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1374.9,
+      "y": -331.6
     },
     {
       "id": "able",
@@ -105,7 +107,9 @@
       "pos": "adj.",
       "meaning": "能够的；有能力的",
       "groupId": "g_mind",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1229,
+      "y": -341.9
     },
     {
       "id": "about",
@@ -114,7 +118,9 @@
       "pos": "prep./adv.",
       "meaning": "关于；大约",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1396.3,
+      "y": 586
     },
     {
       "id": "according",
@@ -123,7 +129,9 @@
       "pos": "adv.",
       "meaning": "根据；按照",
       "groupId": "g_mind",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1513.5,
+      "y": -364
     },
     {
       "id": "activity",
@@ -132,7 +140,9 @@
       "pos": "n.",
       "meaning": "活动；活跃",
       "groupId": "g_work",
-      "isCenter": false
+      "isCenter": false,
+      "x": -369,
+      "y": -921.2
     },
     {
       "id": "actually",
@@ -141,7 +151,9 @@
       "pos": "adv.",
       "meaning": "实际上；事实上",
       "groupId": "g_mind",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1577.2,
+      "y": -437.4
     },
     {
       "id": "adult",
@@ -150,7 +162,9 @@
       "pos": "n./adj.",
       "meaning": "成年人；成年的",
       "groupId": "g_people",
-      "isCenter": false
+      "isCenter": false,
+      "x": -227.6,
+      "y": 109.1
     },
     {
       "id": "affect",
@@ -159,7 +173,9 @@
       "pos": "v.",
       "meaning": "影响；感动",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 728,
+      "y": 1519
     },
     {
       "id": "after",
@@ -168,7 +184,9 @@
       "pos": "prep./conj.",
       "meaning": "在…之后",
       "groupId": "g_time",
-      "isCenter": false
+      "isCenter": false,
+      "x": 801,
+      "y": -173.5
     },
     {
       "id": "age",
@@ -177,7 +195,9 @@
       "pos": "n./v.",
       "meaning": "年龄；时代；变老",
       "groupId": "g_time",
-      "isCenter": false
+      "isCenter": false,
+      "x": 767.7,
+      "y": -223.6
     },
     {
       "id": "all",
@@ -186,7 +206,9 @@
       "pos": "det./pron.",
       "meaning": "全部；所有的",
       "groupId": "g_pronoun",
-      "isCenter": false
+      "isCenter": false,
+      "x": 760.9,
+      "y": -1014.9
     },
     {
       "id": "allow",
@@ -195,7 +217,9 @@
       "pos": "v.",
       "meaning": "允许；使能够",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 688,
+      "y": 1469.3
     },
     {
       "id": "also",
@@ -204,7 +228,9 @@
       "pos": "adv.",
       "meaning": "也；而且",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1286.8,
+      "y": 553.4
     },
     {
       "id": "american",
@@ -213,7 +239,9 @@
       "pos": "adj./n.",
       "meaning": "美国的；美国人",
       "groupId": "g_people",
-      "isCenter": false
+      "isCenter": false,
+      "x": -355.4,
+      "y": 93.3
     },
     {
       "id": "among",
@@ -222,7 +250,9 @@
       "pos": "prep.",
       "meaning": "在…之中",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1584.7,
+      "y": 502.1
     },
     {
       "id": "and",
@@ -231,7 +261,9 @@
       "pos": "conj.",
       "meaning": "和；并且",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1359.5,
+      "y": 502.8
     },
     {
       "id": "animal",
@@ -240,7 +272,9 @@
       "pos": "n.",
       "meaning": "动物",
       "groupId": "g_health",
-      "isCenter": false
+      "isCenter": false,
+      "x": -273.1,
+      "y": 971.2
     },
     {
       "id": "another",
@@ -249,7 +283,9 @@
       "pos": "det./pron.",
       "meaning": "另一个；又一个",
       "groupId": "g_pronoun",
-      "isCenter": false
+      "isCenter": false,
+      "x": 875.8,
+      "y": -1050.1
     },
     {
       "id": "any",
@@ -258,7 +294,9 @@
       "pos": "det./pron.",
       "meaning": "任何；一些",
       "groupId": "g_pronoun",
-      "isCenter": false
+      "isCenter": false,
+      "x": 996.5,
+      "y": -1072.1
     },
     {
       "id": "are",
@@ -267,7 +305,9 @@
       "pos": "v.",
       "meaning": "是（be 的复数/第二人称）",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1404.3,
+      "y": 452.8
     },
     {
       "id": "area",
@@ -276,7 +316,9 @@
       "pos": "n.",
       "meaning": "地区；领域；面积",
       "groupId": "g_people",
-      "isCenter": false
+      "isCenter": false,
+      "x": -335,
+      "y": 169.5
     },
     {
       "id": "around",
@@ -285,7 +327,9 @@
       "pos": "prep./adv.",
       "meaning": "在周围；大约",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1616.6,
+      "y": 553
     },
     {
       "id": "as",
@@ -294,7 +338,9 @@
       "pos": "prep./conj.",
       "meaning": "作为；像；因为；当…时",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1306.6,
+      "y": 420.2
     },
     {
       "id": "ask",
@@ -303,7 +349,9 @@
       "pos": "v.",
       "meaning": "询问；要求",
       "groupId": "g_mind",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1265,
+      "y": -397.1
     },
     {
       "id": "at",
@@ -312,7 +360,9 @@
       "pos": "prep.",
       "meaning": "在（某处/某时刻）",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1479.5,
+      "y": 402.5
     },
     {
       "id": "author",
@@ -321,7 +371,9 @@
       "pos": "n.",
       "meaning": "作者；作家",
       "groupId": "g_people",
-      "isCenter": false
+      "isCenter": false,
+      "x": -441.7,
+      "y": 159.1
     },
     {
       "id": "away",
@@ -330,7 +382,9 @@
       "pos": "adv.",
       "meaning": "离开；远离",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1497.1,
+      "y": 485.9
     },
     {
       "id": "back",
@@ -339,7 +393,9 @@
       "pos": "adv./n.",
       "meaning": "回来；背部；后面",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1650.9,
+      "y": 384.9
     },
     {
       "id": "base",
@@ -348,7 +404,9 @@
       "pos": "n./v.",
       "meaning": "基础；基地；以…为基础",
       "groupId": "g_work",
-      "isCenter": false
+      "isCenter": false,
+      "x": -254,
+      "y": -947.6
     },
     {
       "id": "be",
@@ -357,7 +415,9 @@
       "pos": "v.",
       "meaning": "是；存在；成为",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1466,
+      "y": 536
     },
     {
       "id": "because",
@@ -366,7 +426,9 @@
       "pos": "conj.",
       "meaning": "因为",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1750.9,
+      "y": 528
     },
     {
       "id": "become",
@@ -375,7 +437,9 @@
       "pos": "v.",
       "meaning": "变成；成为",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 570.2,
+      "y": 1504.5
     },
     {
       "id": "before",
@@ -384,7 +448,9 @@
       "pos": "prep./conj.",
       "meaning": "在…之前",
       "groupId": "g_time",
-      "isCenter": false
+      "isCenter": false,
+      "x": 650.1,
+      "y": -179.9
     },
     {
       "id": "begin",
@@ -393,7 +459,9 @@
       "pos": "v.",
       "meaning": "开始；着手",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 461.8,
+      "y": 1475.1
     },
     {
       "id": "being",
@@ -402,7 +470,9 @@
       "pos": "n./v.",
       "meaning": "存在；生物；正在（be 的分词）",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1712.1,
+      "y": 478.1
     },
     {
       "id": "believe",
@@ -411,7 +481,9 @@
       "pos": "v.",
       "meaning": "相信；认为",
       "groupId": "g_mind",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1682.5,
+      "y": -500.2
     },
     {
       "id": "benefit",
@@ -420,7 +492,9 @@
       "pos": "n./v.",
       "meaning": "益处；福利；有益于",
       "groupId": "g_work",
-      "isCenter": false
+      "isCenter": false,
+      "x": -339.8,
+      "y": -1005.9
     },
     {
       "id": "best",
@@ -429,7 +503,9 @@
       "pos": "adj./adv.",
       "meaning": "最好的；最",
       "groupId": "g_quality",
-      "isCenter": false
+      "isCenter": false,
+      "x": 1375.5,
+      "y": -141.5
     },
     {
       "id": "better",
@@ -438,7 +514,9 @@
       "pos": "adj./adv.",
       "meaning": "更好的；更好地",
       "groupId": "g_quality",
-      "isCenter": false
+      "isCenter": false,
+      "x": 1632.1,
+      "y": -151.6
     },
     {
       "id": "between",
@@ -447,7 +525,9 @@
       "pos": "prep.",
       "meaning": "在…之间",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1788.6,
+      "y": 398.6
     },
     {
       "id": "big",
@@ -456,7 +536,9 @@
       "pos": "adj.",
       "meaning": "大的；重大的",
       "groupId": "g_quality",
-      "isCenter": false
+      "isCenter": false,
+      "x": 1510.3,
+      "y": -138.2
     },
     {
       "id": "body",
@@ -465,7 +547,9 @@
       "pos": "n.",
       "meaning": "身体；主体",
       "groupId": "g_health",
-      "isCenter": false
+      "isCenter": false,
+      "x": -366,
+      "y": 925.3
     },
     {
       "id": "book",
@@ -474,7 +558,9 @@
       "pos": "n./v.",
       "meaning": "书；预订",
       "groupId": "g_study",
-      "isCenter": false
+      "isCenter": false,
+      "x": 449.7,
+      "y": 593.9
     },
     {
       "id": "both",
@@ -483,7 +569,9 @@
       "pos": "det./pron.",
       "meaning": "两者都；双方",
       "groupId": "g_pronoun",
-      "isCenter": false
+      "isCenter": false,
+      "x": 937.7,
+      "y": -1122.1
     },
     {
       "id": "brain",
@@ -492,7 +580,9 @@
       "pos": "n.",
       "meaning": "大脑；智力",
       "groupId": "g_health",
-      "isCenter": false
+      "isCenter": false,
+      "x": -401.5,
+      "y": 999.6
     },
     {
       "id": "bring",
@@ -501,7 +591,9 @@
       "pos": "v.",
       "meaning": "带来；引起",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 612.5,
+      "y": 1425.6
     },
     {
       "id": "building",
@@ -510,7 +602,9 @@
       "pos": "n.",
       "meaning": "建筑物；大楼",
       "groupId": "g_health",
-      "isCenter": false
+      "isCenter": false,
+      "x": -156.1,
+      "y": 833.1
     },
     {
       "id": "business",
@@ -519,7 +613,9 @@
       "pos": "n.",
       "meaning": "商业；生意；事务",
       "groupId": "g_work",
-      "isCenter": false
+      "isCenter": false,
+      "x": -93.8,
+      "y": -1180.2
     },
     {
       "id": "but",
@@ -528,7 +624,9 @@
       "pos": "conj./prep.",
       "meaning": "但是；除了",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1368.6,
+      "y": 370.6
     },
     {
       "id": "buy",
@@ -537,7 +635,9 @@
       "pos": "v.",
       "meaning": "购买；买",
       "groupId": "g_work",
-      "isCenter": false
+      "isCenter": false,
+      "x": -165.5,
+      "y": -1006.3
     },
     {
       "id": "by",
@@ -546,7 +646,9 @@
       "pos": "prep.",
       "meaning": "通过；被；在…旁",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1211.9,
+      "y": 396.2
     },
     {
       "id": "call",
@@ -555,7 +657,9 @@
       "pos": "v./n.",
       "meaning": "呼叫；称作；打电话",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 835.2,
+      "y": 1265.3
     },
     {
       "id": "can",
@@ -564,7 +668,9 @@
       "pos": "modal v.",
       "meaning": "能；可以",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1578.9,
+      "y": 335.5
     },
     {
       "id": "car",
@@ -573,7 +679,9 @@
       "pos": "n.",
       "meaning": "汽车；轿车",
       "groupId": "g_health",
-      "isCenter": false
+      "isCenter": false,
+      "x": -414.2,
+      "y": 874.9
     },
     {
       "id": "care",
@@ -582,7 +690,9 @@
       "pos": "n./v.",
       "meaning": "照顾；关心；在乎",
       "groupId": "g_health",
-      "isCenter": false
+      "isCenter": false,
+      "x": -502.1,
+      "y": 943.8
     },
     {
       "id": "cause",
@@ -591,7 +701,9 @@
       "pos": "v./n.",
       "meaning": "导致；原因",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 787.4,
+      "y": 1328.7
     },
     {
       "id": "change",
@@ -600,7 +712,9 @@
       "pos": "v./n.",
       "meaning": "改变；变化",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 678,
+      "y": 1358.9
     },
     {
       "id": "child",
@@ -609,7 +723,9 @@
       "pos": "n.",
       "meaning": "儿童；孩子",
       "groupId": "g_people",
-      "isCenter": false
+      "isCenter": false,
+      "x": -543.4,
+      "y": 129.3
     },
     {
       "id": "city",
@@ -618,7 +734,9 @@
       "pos": "n.",
       "meaning": "城市；都市",
       "groupId": "g_people",
-      "isCenter": false
+      "isCenter": false,
+      "x": -602,
+      "y": 76.3
     },
     {
       "id": "class",
@@ -627,7 +745,9 @@
       "pos": "n.",
       "meaning": "班级；课；等级",
       "groupId": "g_study",
-      "isCenter": false
+      "isCenter": false,
+      "x": 555.8,
+      "y": 646.4
     },
     {
       "id": "college",
@@ -636,7 +756,9 @@
       "pos": "n.",
       "meaning": "大学；学院",
       "groupId": "g_study",
-      "isCenter": false
+      "isCenter": false,
+      "x": 717.8,
+      "y": 645.5
     },
     {
       "id": "come",
@@ -645,7 +767,9 @@
       "pos": "v.",
       "meaning": "来；到达",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 697.9,
+      "y": 1265.8
     },
     {
       "id": "company",
@@ -654,7 +778,9 @@
       "pos": "n.",
       "meaning": "公司；陪伴",
       "groupId": "g_work",
-      "isCenter": false
+      "isCenter": false,
+      "x": -461.7,
+      "y": -981.1
     },
     {
       "id": "consider",
@@ -663,7 +789,9 @@
       "pos": "v.",
       "meaning": "考虑；认为",
       "groupId": "g_mind",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1660.1,
+      "y": -386.6
     },
     {
       "id": "cost",
@@ -672,7 +800,9 @@
       "pos": "n./v.",
       "meaning": "成本；费用；花费",
       "groupId": "g_work",
-      "isCenter": false
+      "isCenter": false,
+      "x": -122.5,
+      "y": -1284.7
     },
     {
       "id": "could",
@@ -681,7 +811,9 @@
       "pos": "modal v.",
       "meaning": "能够；可以（can 的过去式）",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1735.8,
+      "y": 334.2
     },
     {
       "id": "country",
@@ -690,7 +822,9 @@
       "pos": "n.",
       "meaning": "国家；乡村",
       "groupId": "g_people",
-      "isCenter": false
+      "isCenter": false,
+      "x": -141.9,
+      "y": 42.7
     },
     {
       "id": "course",
@@ -699,7 +833,9 @@
       "pos": "n.",
       "meaning": "课程；过程；航线",
       "groupId": "g_study",
-      "isCenter": false
+      "isCenter": false,
+      "x": 512.5,
+      "y": 529.8
     },
     {
       "id": "create",
@@ -708,7 +844,9 @@
       "pos": "v.",
       "meaning": "创造；创建",
       "groupId": "g_work",
-      "isCenter": false
+      "isCenter": false,
+      "x": -564,
+      "y": -1039.4
     },
     {
       "id": "day",
@@ -717,7 +855,9 @@
       "pos": "n.",
       "meaning": "一天；白昼",
       "groupId": "g_time",
-      "isCenter": false
+      "isCenter": false,
+      "x": 729.9,
+      "y": -270.6
     },
     {
       "id": "design",
@@ -726,7 +866,9 @@
       "pos": "n./v.",
       "meaning": "设计；构思",
       "groupId": "g_work",
-      "isCenter": false
+      "isCenter": false,
+      "x": -450.4,
+      "y": -1062.9
     },
     {
       "id": "develop",
@@ -735,7 +877,9 @@
       "pos": "v.",
       "meaning": "发展；开发",
       "groupId": "g_work",
-      "isCenter": false
+      "isCenter": false,
+      "x": -633.2,
+      "y": -978.9
     },
     {
       "id": "diet",
@@ -744,7 +888,9 @@
       "pos": "n./v.",
       "meaning": "饮食；节食",
       "groupId": "g_health",
-      "isCenter": false
+      "isCenter": false,
+      "x": -262.1,
+      "y": 890.8
     },
     {
       "id": "different",
@@ -753,7 +899,9 @@
       "pos": "adj.",
       "meaning": "不同的；各种的",
       "groupId": "g_quality",
-      "isCenter": false
+      "isCenter": false,
+      "x": 1770,
+      "y": -196.2
     },
     {
       "id": "disease",
@@ -762,7 +910,9 @@
       "pos": "n.",
       "meaning": "疾病；病症",
       "groupId": "g_health",
-      "isCenter": false
+      "isCenter": false,
+      "x": -528.8,
+      "y": 857.3
     },
     {
       "id": "do",
@@ -771,7 +921,9 @@
       "pos": "v.",
       "meaning": "做；干；助动词",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 294.7,
+      "y": 1235.5
     },
     {
       "id": "dog",
@@ -780,7 +932,9 @@
       "pos": "n.",
       "meaning": "狗",
       "groupId": "g_health",
-      "isCenter": false
+      "isCenter": false,
+      "x": -197.7,
+      "y": 668.5
     },
     {
       "id": "doing",
@@ -789,7 +943,9 @@
       "pos": "v./n.",
       "meaning": "做（do 的现在分词）；行为",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 408.6,
+      "y": 1423.4
     },
     {
       "id": "down",
@@ -798,7 +954,9 @@
       "pos": "adv./prep.",
       "meaning": "向下；沿着",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1172.1,
+      "y": 519
     },
     {
       "id": "drive",
@@ -807,7 +965,9 @@
       "pos": "v./n.",
       "meaning": "驾驶；驱动；驱使",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 547,
+      "y": 1411.1
     },
     {
       "id": "during",
@@ -816,7 +976,9 @@
       "pos": "prep.",
       "meaning": "在…期间",
       "groupId": "g_time",
-      "isCenter": false
+      "isCenter": false,
+      "x": 607.6,
+      "y": -240
     },
     {
       "id": "each",
@@ -825,7 +987,9 @@
       "pos": "det./pron.",
       "meaning": "每个；各自",
       "groupId": "g_pronoun",
-      "isCenter": false
+      "isCenter": false,
+      "x": 894.2,
+      "y": -1172.2
     },
     {
       "id": "early",
@@ -834,7 +998,9 @@
       "pos": "adj./adv.",
       "meaning": "早期的；早地",
       "groupId": "g_time",
-      "isCenter": false
+      "isCenter": false,
+      "x": 850,
+      "y": -295.9
     },
     {
       "id": "easy",
@@ -843,7 +1009,9 @@
       "pos": "adj.",
       "meaning": "容易的；轻松的",
       "groupId": "g_quality",
-      "isCenter": false
+      "isCenter": false,
+      "x": 1418.8,
+      "y": -201.6
     },
     {
       "id": "eat",
@@ -852,7 +1020,9 @@
       "pos": "v.",
       "meaning": "吃；进食",
       "groupId": "g_health",
-      "isCenter": false
+      "isCenter": false,
+      "x": -182.4,
+      "y": 754
     },
     {
       "id": "education",
@@ -861,7 +1031,9 @@
       "pos": "n.",
       "meaning": "教育；培养",
       "groupId": "g_study",
-      "isCenter": false
+      "isCenter": false,
+      "x": 857.9,
+      "y": 605.9
     },
     {
       "id": "effect",
@@ -870,7 +1042,9 @@
       "pos": "n.",
       "meaning": "影响；效果；结果",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 830.4,
+      "y": 1454
     },
     {
       "id": "employee",
@@ -879,7 +1053,9 @@
       "pos": "n.",
       "meaning": "雇员；员工",
       "groupId": "g_work",
-      "isCenter": false
+      "isCenter": false,
+      "x": -517.9,
+      "y": -919.7
     },
     {
       "id": "end",
@@ -888,7 +1064,9 @@
       "pos": "n./v.",
       "meaning": "结束；末端",
       "groupId": "g_time",
-      "isCenter": false
+      "isCenter": false,
+      "x": 512.8,
+      "y": -263.7
     },
     {
       "id": "enough",
@@ -897,7 +1075,9 @@
       "pos": "adj./adv.",
       "meaning": "足够的；充分地",
       "groupId": "g_quality",
-      "isCenter": false
+      "isCenter": false,
+      "x": 1650.5,
+      "y": -236.5
     },
     {
       "id": "even",
@@ -906,7 +1086,9 @@
       "pos": "adv./adj.",
       "meaning": "甚至；更加；平坦的",
       "groupId": "g_mind",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1348.1,
+      "y": -414.8
     },
     {
       "id": "every",
@@ -915,7 +1097,9 @@
       "pos": "det.",
       "meaning": "每一个；全部",
       "groupId": "g_pronoun",
-      "isCenter": false
+      "isCenter": false,
+      "x": 670,
+      "y": -1065.3
     },
     {
       "id": "example",
@@ -924,7 +1108,9 @@
       "pos": "n.",
       "meaning": "例子；榜样",
       "groupId": "g_study",
-      "isCenter": false
+      "isCenter": false,
+      "x": 633.7,
+      "y": 585.9
     },
     {
       "id": "experience",
@@ -933,7 +1119,9 @@
       "pos": "n./v.",
       "meaning": "经验；经历；体验",
       "groupId": "g_mind",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1719.7,
+      "y": -578
     },
     {
       "id": "face",
@@ -942,7 +1130,9 @@
       "pos": "n./v.",
       "meaning": "脸；面对",
       "groupId": "g_health",
-      "isCenter": false
+      "isCenter": false,
+      "x": -602.1,
+      "y": 914.9
     },
     {
       "id": "fall",
@@ -951,7 +1141,9 @@
       "pos": "v./n.",
       "meaning": "落下；下降；秋天",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 474,
+      "y": 1365
     },
     {
       "id": "family",
@@ -960,7 +1152,9 @@
       "pos": "n.",
       "meaning": "家庭；家人",
       "groupId": "g_people",
-      "isCenter": false
+      "isCenter": false,
+      "x": -208.2,
+      "y": -33.1
     },
     {
       "id": "feel",
@@ -969,7 +1163,9 @@
       "pos": "v.",
       "meaning": "感觉；觉得；触摸",
       "groupId": "g_mind",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1445.4,
+      "y": -430.3
     },
     {
       "id": "few",
@@ -978,7 +1174,9 @@
       "pos": "adj./pron.",
       "meaning": "很少的；几个",
       "groupId": "g_quality",
-      "isCenter": false
+      "isCenter": false,
+      "x": 1331.1,
+      "y": -279.6
     },
     {
       "id": "find",
@@ -987,7 +1185,9 @@
       "pos": "v.",
       "meaning": "找到；发现；认为",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 755,
+      "y": 1403.6
     },
     {
       "id": "finding",
@@ -996,7 +1196,9 @@
       "pos": "n.",
       "meaning": "发现；调查结果",
       "groupId": "g_study",
-      "isCenter": false
+      "isCenter": false,
+      "x": 389,
+      "y": 478.5
     },
     {
       "id": "first",
@@ -1005,7 +1207,9 @@
       "pos": "num./adv.",
       "meaning": "第一；首先",
       "groupId": "g_time",
-      "isCenter": false
+      "isCenter": false,
+      "x": 498.4,
+      "y": -181.8
     },
     {
       "id": "focus",
@@ -1014,7 +1218,9 @@
       "pos": "v./n.",
       "meaning": "专注；聚焦；焦点",
       "groupId": "g_mind",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1233.4,
+      "y": -535
     },
     {
       "id": "food",
@@ -1023,7 +1229,9 @@
       "pos": "n.",
       "meaning": "食物；食品",
       "groupId": "g_health",
-      "isCenter": false
+      "isCenter": false,
+      "x": -615.8,
+      "y": 977.5
     },
     {
       "id": "for",
@@ -1032,7 +1240,9 @@
       "pos": "prep./conj.",
       "meaning": "为了；对于；因为",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1122,
+      "y": 358.1
     },
     {
       "id": "friend",
@@ -1041,7 +1251,9 @@
       "pos": "n.",
       "meaning": "朋友；友人",
       "groupId": "g_people",
-      "isCenter": false
+      "isCenter": false,
+      "x": -705.4,
+      "y": 26.1
     },
     {
       "id": "from",
@@ -1050,7 +1262,9 @@
       "pos": "prep.",
       "meaning": "从；来自",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1627.2,
+      "y": 192.3
     },
     {
       "id": "future",
@@ -1059,7 +1273,9 @@
       "pos": "n./adj.",
       "meaning": "未来；将来的",
       "groupId": "g_time",
-      "isCenter": false
+      "isCenter": false,
+      "x": 686.1,
+      "y": -308.7
     },
     {
       "id": "get",
@@ -1068,7 +1284,9 @@
       "pos": "v.",
       "meaning": "得到；变得；到达",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 392.7,
+      "y": 1329.4
     },
     {
       "id": "give",
@@ -1077,7 +1295,9 @@
       "pos": "v.",
       "meaning": "给；提供",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 717.7,
+      "y": 1151.2
     },
     {
       "id": "go",
@@ -1086,7 +1306,9 @@
       "pos": "v.",
       "meaning": "去；进行；运转",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 345.6,
+      "y": 1280.3
     },
     {
       "id": "goal",
@@ -1095,7 +1317,9 @@
       "pos": "n.",
       "meaning": "目标；目的",
       "groupId": "g_work",
-      "isCenter": false
+      "isCenter": false,
+      "x": -269.1,
+      "y": -1170.6
     },
     {
       "id": "going",
@@ -1104,7 +1328,9 @@
       "pos": "v./adj.",
       "meaning": "去（go 的现在分词）；进行中的",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 242.9,
+      "y": 1328.5
     },
     {
       "id": "good",
@@ -1113,7 +1339,9 @@
       "pos": "adj./n.",
       "meaning": "好的；有益的；好处",
       "groupId": "g_quality",
-      "isCenter": true
+      "isCenter": true,
+      "x": 1501.7,
+      "y": -375.7
     },
     {
       "id": "government",
@@ -1122,7 +1350,9 @@
       "pos": "n.",
       "meaning": "政府；政体",
       "groupId": "g_people",
-      "isCenter": false
+      "isCenter": false,
+      "x": -87.3,
+      "y": -84.2
     },
     {
       "id": "great",
@@ -1131,7 +1361,9 @@
       "pos": "adj.",
       "meaning": "伟大的；极好的；巨大的",
       "groupId": "g_quality",
-      "isCenter": false
+      "isCenter": false,
+      "x": 1530.4,
+      "y": -208.7
     },
     {
       "id": "group",
@@ -1140,7 +1372,9 @@
       "pos": "n./v.",
       "meaning": "组；群体；分组",
       "groupId": "g_people",
-      "isCenter": false
+      "isCenter": false,
+      "x": -260.5,
+      "y": 31.7
     },
     {
       "id": "grow",
@@ -1149,7 +1383,9 @@
       "pos": "v.",
       "meaning": "成长；增长；种植",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 315.7,
+      "y": 1381
     },
     {
       "id": "had",
@@ -1158,7 +1394,9 @@
       "pos": "v.",
       "meaning": "有（have 的过去式/过去分词）",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 488,
+      "y": 1133.2
     },
     {
       "id": "hand",
@@ -1167,7 +1405,9 @@
       "pos": "n./v.",
       "meaning": "手；递给",
       "groupId": "g_health",
-      "isCenter": false
+      "isCenter": false,
+      "x": -283.1,
+      "y": 732
     },
     {
       "id": "happen",
@@ -1176,7 +1416,9 @@
       "pos": "v.",
       "meaning": "发生；碰巧",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 333.8,
+      "y": 1121.1
     },
     {
       "id": "hard",
@@ -1185,7 +1427,9 @@
       "pos": "adj./adv.",
       "meaning": "困难的；坚硬的；努力地",
       "groupId": "g_quality",
-      "isCenter": false
+      "isCenter": false,
+      "x": 1430.8,
+      "y": -266.1
     },
     {
       "id": "have",
@@ -1194,7 +1438,9 @@
       "pos": "v.",
       "meaning": "拥有；吃；必须",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 588.3,
+      "y": 1314.7
     },
     {
       "id": "he",
@@ -1203,7 +1449,9 @@
       "pos": "pron.",
       "meaning": "他",
       "groupId": "g_pronoun",
-      "isCenter": false
+      "isCenter": false,
+      "x": 1008.9,
+      "y": -1193.7
     },
     {
       "id": "health",
@@ -1212,7 +1460,9 @@
       "pos": "n.",
       "meaning": "健康；卫生",
       "groupId": "g_health",
-      "isCenter": true
+      "isCenter": true,
+      "x": -469,
+      "y": 759.5
     },
     {
       "id": "healthy",
@@ -1221,7 +1471,9 @@
       "pos": "adj.",
       "meaning": "健康的；有益健康的",
       "groupId": "g_health",
-      "isCenter": false
+      "isCenter": false,
+      "x": -288.8,
+      "y": 813.6
     },
     {
       "id": "help",
@@ -1230,7 +1482,9 @@
       "pos": "v./n.",
       "meaning": "帮助；有助于",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 778.9,
+      "y": 1203
     },
     {
       "id": "her",
@@ -1239,7 +1493,9 @@
       "pos": "pron.",
       "meaning": "她（宾格）；她的",
       "groupId": "g_pronoun",
-      "isCenter": false
+      "isCenter": false,
+      "x": 840.2,
+      "y": -1222.3
     },
     {
       "id": "high",
@@ -1248,7 +1504,9 @@
       "pos": "adj./adv.",
       "meaning": "高的；高度地",
       "groupId": "g_quality",
-      "isCenter": false
+      "isCenter": false,
+      "x": 1313.4,
+      "y": -210.5
     },
     {
       "id": "him",
@@ -1257,7 +1515,9 @@
       "pos": "pron.",
       "meaning": "他（宾格）",
       "groupId": "g_pronoun",
-      "isCenter": false
+      "isCenter": false,
+      "x": 572.8,
+      "y": -1073.8
     },
     {
       "id": "his",
@@ -1266,7 +1526,9 @@
       "pos": "pron.",
       "meaning": "他的",
       "groupId": "g_pronoun",
-      "isCenter": false
+      "isCenter": false,
+      "x": 937.1,
+      "y": -1255.2
     },
     {
       "id": "home",
@@ -1275,7 +1537,9 @@
       "pos": "n./adv.",
       "meaning": "家；住所；在家",
       "groupId": "g_health",
-      "isCenter": false
+      "isCenter": false,
+      "x": -300.8,
+      "y": 658.1
     },
     {
       "id": "hour",
@@ -1284,7 +1548,9 @@
       "pos": "n.",
       "meaning": "小时；时刻",
       "groupId": "g_time",
-      "isCenter": false
+      "isCenter": false,
+      "x": 618,
+      "y": -358.3
     },
     {
       "id": "house",
@@ -1293,7 +1559,9 @@
       "pos": "n.",
       "meaning": "房子；住宅",
       "groupId": "g_health",
-      "isCenter": false
+      "isCenter": false,
+      "x": -275.2,
+      "y": 588.9
     },
     {
       "id": "how",
@@ -1302,7 +1570,9 @@
       "pos": "adv.",
       "meaning": "如何；怎样；多么",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1674.6,
+      "y": 428.3
     },
     {
       "id": "however",
@@ -1311,7 +1581,9 @@
       "pos": "adv.",
       "meaning": "然而；无论如何",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1827.9,
+      "y": 283.9
     },
     {
       "id": "human",
@@ -1320,7 +1592,9 @@
       "pos": "adj./n.",
       "meaning": "人类的；人",
       "groupId": "g_people",
-      "isCenter": false
+      "isCenter": false,
+      "x": -240.6,
+      "y": -260.3
     },
     {
       "id": "idea",
@@ -1329,7 +1603,9 @@
       "pos": "n.",
       "meaning": "想法；主意；概念",
       "groupId": "g_mind",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1553.4,
+      "y": -492
     },
     {
       "id": "if",
@@ -1338,7 +1614,9 @@
       "pos": "conj.",
       "meaning": "如果；是否",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1550.5,
+      "y": 242.2
     },
     {
       "id": "important",
@@ -1347,7 +1625,9 @@
       "pos": "adj.",
       "meaning": "重要的；重大的",
       "groupId": "g_quality",
-      "isCenter": false
+      "isCenter": false,
+      "x": 1818.4,
+      "y": -342.9
     },
     {
       "id": "improve",
@@ -1356,7 +1636,9 @@
       "pos": "v.",
       "meaning": "改善；提高",
       "groupId": "g_work",
-      "isCenter": false
+      "isCenter": false,
+      "x": -177.8,
+      "y": -1120.2
     },
     {
       "id": "in",
@@ -1365,7 +1647,9 @@
       "pos": "prep./adv.",
       "meaning": "在…里面；在…期间",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1156.7,
+      "y": 242.1
     },
     {
       "id": "include",
@@ -1374,7 +1658,9 @@
       "pos": "v.",
       "meaning": "包括；包含",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 616.4,
+      "y": 1179.9
     },
     {
       "id": "increase",
@@ -1383,7 +1669,9 @@
       "pos": "v./n.",
       "meaning": "增加；增长",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 215.3,
+      "y": 1418.7
     },
     {
       "id": "information",
@@ -1392,7 +1680,9 @@
       "pos": "n.",
       "meaning": "信息；资料",
       "groupId": "g_study",
-      "isCenter": false
+      "isCenter": false,
+      "x": 932.3,
+      "y": 537.7
     },
     {
       "id": "into",
@@ -1401,7 +1691,9 @@
       "pos": "prep.",
       "meaning": "进入；变成",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1192.3,
+      "y": 307.2
     },
     {
       "id": "is",
@@ -1410,7 +1702,9 @@
       "pos": "v.",
       "meaning": "是（be 的第三人称单数）",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1276.5,
+      "y": 328.9
     },
     {
       "id": "it",
@@ -1419,7 +1713,9 @@
       "pos": "pron.",
       "meaning": "它",
       "groupId": "g_pronoun",
-      "isCenter": false
+      "isCenter": false,
+      "x": 802.5,
+      "y": -1100.8
     },
     {
       "id": "its",
@@ -1428,7 +1724,9 @@
       "pos": "pron.",
       "meaning": "它的",
       "groupId": "g_pronoun",
-      "isCenter": false
+      "isCenter": false,
+      "x": 715.4,
+      "y": -1151.2
     },
     {
       "id": "job",
@@ -1437,7 +1735,9 @@
       "pos": "n.",
       "meaning": "工作；职位",
       "groupId": "g_work",
-      "isCenter": false
+      "isCenter": false,
+      "x": -261.1,
+      "y": -1065
     },
     {
       "id": "just",
@@ -1446,7 +1746,9 @@
       "pos": "adv./adj.",
       "meaning": "只是；刚刚；公正的",
       "groupId": "g_mind",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1122.6,
+      "y": -407.8
     },
     {
       "id": "keep",
@@ -1455,7 +1757,9 @@
       "pos": "v.",
       "meaning": "保持；继续；保存",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 336.7,
+      "y": 1473.7
     },
     {
       "id": "kid",
@@ -1464,7 +1768,9 @@
       "pos": "n.",
       "meaning": "小孩；年轻人",
       "groupId": "g_people",
-      "isCenter": false
+      "isCenter": false,
+      "x": -157.1,
+      "y": -188.1
     },
     {
       "id": "kind",
@@ -1473,7 +1779,9 @@
       "pos": "n./adj.",
       "meaning": "种类；友善的",
       "groupId": "g_quality",
-      "isCenter": false
+      "isCenter": false,
+      "x": 1236.8,
+      "y": -334.6
     },
     {
       "id": "know",
@@ -1482,7 +1790,9 @@
       "pos": "v.",
       "meaning": "知道；了解",
       "groupId": "g_study",
-      "isCenter": false
+      "isCenter": false,
+      "x": 346.5,
+      "y": 542
     },
     {
       "id": "lack",
@@ -1491,7 +1801,9 @@
       "pos": "n./v.",
       "meaning": "缺乏；不足",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 720,
+      "y": 1061.4
     },
     {
       "id": "large",
@@ -1500,7 +1812,9 @@
       "pos": "adj.",
       "meaning": "大的；大规模的",
       "groupId": "g_quality",
-      "isCenter": false
+      "isCenter": false,
+      "x": 1767.2,
+      "y": -271
     },
     {
       "id": "last",
@@ -1509,7 +1823,9 @@
       "pos": "adj./v.",
       "meaning": "最后的；上一个；持续",
       "groupId": "g_time",
-      "isCenter": false
+      "isCenter": false,
+      "x": 417.5,
+      "y": -301.4
     },
     {
       "id": "lead",
@@ -1518,7 +1834,9 @@
       "pos": "v./n.",
       "meaning": "领导；导致；领先",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 196.6,
+      "y": 1263.8
     },
     {
       "id": "learn",
@@ -1527,7 +1845,9 @@
       "pos": "v.",
       "meaning": "学习；得知",
       "groupId": "g_study",
-      "isCenter": false
+      "isCenter": false,
+      "x": 466.1,
+      "y": 417.6
     },
     {
       "id": "learning",
@@ -1536,7 +1856,9 @@
       "pos": "n.",
       "meaning": "学习；学问",
       "groupId": "g_study",
-      "isCenter": false
+      "isCenter": false,
+      "x": 811.6,
+      "y": 480.6
     },
     {
       "id": "least",
@@ -1545,7 +1867,9 @@
       "pos": "adj./adv.",
       "meaning": "最少的；至少",
       "groupId": "g_quality",
-      "isCenter": false
+      "isCenter": false,
+      "x": 1670.6,
+      "y": -329.5
     },
     {
       "id": "leave",
@@ -1554,7 +1878,9 @@
       "pos": "v./n.",
       "meaning": "离开；留下；假期",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 377.4,
+      "y": 1172.6
     },
     {
       "id": "less",
@@ -1563,7 +1889,9 @@
       "pos": "adj./adv.",
       "meaning": "更少的；较少地",
       "groupId": "g_quality",
-      "isCenter": false
+      "isCenter": false,
+      "x": 1214.9,
+      "y": -265.6
     },
     {
       "id": "level",
@@ -1572,7 +1900,9 @@
       "pos": "n.",
       "meaning": "水平；层次；等级",
       "groupId": "g_time",
-      "isCenter": false
+      "isCenter": false,
+      "x": 388.9,
+      "y": -232.4
     },
     {
       "id": "life",
@@ -1581,7 +1911,9 @@
       "pos": "n.",
       "meaning": "生活；生命",
       "groupId": "g_health",
-      "isCenter": false
+      "isCenter": false,
+      "x": -648.2,
+      "y": 841.6
     },
     {
       "id": "like",
@@ -1590,7 +1922,9 @@
       "pos": "v./prep.",
       "meaning": "喜欢；像；如同",
       "groupId": "g_mind",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1176.2,
+      "y": -470.5
     },
     {
       "id": "likely",
@@ -1599,7 +1933,9 @@
       "pos": "adj./adv.",
       "meaning": "可能的；很可能",
       "groupId": "g_mind",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1580.6,
+      "y": -563.6
     },
     {
       "id": "little",
@@ -1608,7 +1944,9 @@
       "pos": "adj./adv.",
       "meaning": "小的；一点；几乎不",
       "groupId": "g_quality",
-      "isCenter": false
+      "isCenter": false,
+      "x": 1802,
+      "y": -456.4
     },
     {
       "id": "live",
@@ -1617,7 +1955,9 @@
       "pos": "v./adj.",
       "meaning": "居住；生活；现场的",
       "groupId": "g_health",
-      "isCenter": false
+      "isCenter": false,
+      "x": -645.8,
+      "y": 746.8
     },
     {
       "id": "living",
@@ -1626,7 +1966,9 @@
       "pos": "adj./n.",
       "meaning": "活着的；生计；生活",
       "groupId": "g_health",
-      "isCenter": false
+      "isCenter": false,
+      "x": -394.7,
+      "y": 537.8
     },
     {
       "id": "local",
@@ -1635,7 +1977,9 @@
       "pos": "adj./n.",
       "meaning": "当地的；本地人",
       "groupId": "g_people",
-      "isCenter": false
+      "isCenter": false,
+      "x": -608.9,
+      "y": -34.2
     },
     {
       "id": "long",
@@ -1644,7 +1988,9 @@
       "pos": "adj./adv.",
       "meaning": "长的；长久地",
       "groupId": "g_quality",
-      "isCenter": false
+      "isCenter": false,
+      "x": 1208.3,
+      "y": -400
     },
     {
       "id": "look",
@@ -1653,7 +1999,9 @@
       "pos": "v./n.",
       "meaning": "看；看起来；外貌",
       "groupId": "g_mind",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1123,
+      "y": -545.8
     },
     {
       "id": "lot",
@@ -1662,7 +2010,9 @@
       "pos": "n./adv.",
       "meaning": "大量；许多",
       "groupId": "g_quality",
-      "isCenter": false
+      "isCenter": false,
+      "x": 1334.9,
+      "y": -381.5
     },
     {
       "id": "love",
@@ -1671,7 +2021,9 @@
       "pos": "v./n.",
       "meaning": "爱；热爱",
       "groupId": "g_health",
-      "isCenter": false
+      "isCenter": false,
+      "x": -760.5,
+      "y": 740.4
     },
     {
       "id": "make",
@@ -1680,7 +2032,9 @@
       "pos": "v.",
       "meaning": "制造；使；做",
       "groupId": "g_action",
-      "isCenter": true
+      "isCenter": true,
+      "x": 514.4,
+      "y": 1253.6
     },
     {
       "id": "man",
@@ -1689,7 +2043,9 @@
       "pos": "n.",
       "meaning": "男人；人类",
       "groupId": "g_people",
-      "isCenter": false
+      "isCenter": false,
+      "x": -379.3,
+      "y": -156.6
     },
     {
       "id": "many",
@@ -1698,7 +2054,9 @@
       "pos": "adj./pron.",
       "meaning": "许多的；大量",
       "groupId": "g_quality",
-      "isCenter": false
+      "isCenter": false,
+      "x": 1714.3,
+      "y": -396.5
     },
     {
       "id": "may",
@@ -1707,7 +2065,9 @@
       "pos": "modal v.",
       "meaning": "可能；可以",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1252,
+      "y": 469.4
     },
     {
       "id": "me",
@@ -1716,7 +2076,9 @@
       "pos": "pron.",
       "meaning": "我（宾格）",
       "groupId": "g_pronoun",
-      "isCenter": false
+      "isCenter": false,
+      "x": 614.6,
+      "y": -1142
     },
     {
       "id": "mean",
@@ -1725,7 +2087,9 @@
       "pos": "v./adj.",
       "meaning": "意味着；打算；吝啬的",
       "groupId": "g_mind",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1482.4,
+      "y": -669.3
     },
     {
       "id": "might",
@@ -1734,7 +2098,9 @@
       "pos": "modal v.",
       "meaning": "也许；可能",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1719.1,
+      "y": 232.9
     },
     {
       "id": "million",
@@ -1743,7 +2109,9 @@
       "pos": "num.",
       "meaning": "百万",
       "groupId": "g_time",
-      "isCenter": false
+      "isCenter": false,
+      "x": 819.4,
+      "y": -354.2
     },
     {
       "id": "minute",
@@ -1752,7 +2120,9 @@
       "pos": "n.",
       "meaning": "分钟；片刻",
       "groupId": "g_time",
-      "isCenter": false
+      "isCenter": false,
+      "x": 746.4,
+      "y": -404.5
     },
     {
       "id": "money",
@@ -1761,7 +2131,9 @@
       "pos": "n.",
       "meaning": "钱；货币",
       "groupId": "g_work",
-      "isCenter": false
+      "isCenter": false,
+      "x": -359.5,
+      "y": -1231.8
     },
     {
       "id": "month",
@@ -1770,7 +2142,9 @@
       "pos": "n.",
       "meaning": "月；月份",
       "groupId": "g_time",
-      "isCenter": false
+      "isCenter": false,
+      "x": 856.4,
+      "y": -446
     },
     {
       "id": "more",
@@ -1779,7 +2153,9 @@
       "pos": "adj./adv.",
       "meaning": "更多的；更",
       "groupId": "g_quality",
-      "isCenter": false
+      "isCenter": false,
+      "x": 1691.4,
+      "y": -502.9
     },
     {
       "id": "most",
@@ -1788,7 +2164,9 @@
       "pos": "adj./adv.",
       "meaning": "最多的；大多数；最",
       "groupId": "g_quality",
-      "isCenter": false
+      "isCenter": false,
+      "x": 1618.8,
+      "y": -452
     },
     {
       "id": "move",
@@ -1797,7 +2175,9 @@
       "pos": "v./n.",
       "meaning": "移动；搬家；举措",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 258.1,
+      "y": 1190
     },
     {
       "id": "much",
@@ -1806,7 +2186,9 @@
       "pos": "adj./adv.",
       "meaning": "许多；非常",
       "groupId": "g_quality",
-      "isCenter": false
+      "isCenter": false,
+      "x": 1410,
+      "y": -484.9
     },
     {
       "id": "my",
@@ -1815,7 +2197,9 @@
       "pos": "pron.",
       "meaning": "我的",
       "groupId": "g_pronoun",
-      "isCenter": false
+      "isCenter": false,
+      "x": 933.5,
+      "y": -1367.5
     },
     {
       "id": "name",
@@ -1824,7 +2208,9 @@
       "pos": "n./v.",
       "meaning": "名字；命名",
       "groupId": "g_people",
-      "isCenter": false
+      "isCenter": false,
+      "x": -476.3,
+      "y": 63.7
     },
     {
       "id": "need",
@@ -1833,7 +2219,9 @@
       "pos": "v./n.",
       "meaning": "需要；需求",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 624.3,
+      "y": 1109.1
     },
     {
       "id": "new",
@@ -1842,7 +2230,9 @@
       "pos": "adj.",
       "meaning": "新的；崭新的",
       "groupId": "g_quality",
-      "isCenter": false
+      "isCenter": false,
+      "x": 1556.5,
+      "y": -279.1
     },
     {
       "id": "news",
@@ -1851,7 +2241,9 @@
       "pos": "n.",
       "meaning": "新闻；消息",
       "groupId": "g_health",
-      "isCenter": false
+      "isCenter": false,
+      "x": -720,
+      "y": 905.4
     },
     {
       "id": "no",
@@ -1860,7 +2252,9 @@
       "pos": "adv./det.",
       "meaning": "不；没有",
       "groupId": "g_mind",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1382.8,
+      "y": -662.6
     },
     {
       "id": "not",
@@ -1869,7 +2263,9 @@
       "pos": "adv.",
       "meaning": "不；不是",
       "groupId": "g_mind",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1169.7,
+      "y": -613.8
     },
     {
       "id": "now",
@@ -1878,7 +2274,9 @@
       "pos": "adv.",
       "meaning": "现在；目前",
       "groupId": "g_time",
-      "isCenter": false
+      "isCenter": false,
+      "x": 666.4,
+      "y": -544.9
     },
     {
       "id": "number",
@@ -1887,7 +2285,9 @@
       "pos": "n.",
       "meaning": "数字；数量；编号",
       "groupId": "g_time",
-      "isCenter": false
+      "isCenter": false,
+      "x": 779.2,
+      "y": -510.9
     },
     {
       "id": "of",
@@ -1896,7 +2296,9 @@
       "pos": "prep.",
       "meaning": "…的；属于",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1255.9,
+      "y": 186.9
     },
     {
       "id": "off",
@@ -1905,7 +2307,9 @@
       "pos": "adv./prep.",
       "meaning": "离开；关闭；脱离",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1268.8,
+      "y": 257.3
     },
     {
       "id": "offer",
@@ -1914,7 +2318,9 @@
       "pos": "v./n.",
       "meaning": "提供；出价；提议",
       "groupId": "g_work",
-      "isCenter": false
+      "isCenter": false,
+      "x": -693.4,
+      "y": -1046
     },
     {
       "id": "often",
@@ -1923,7 +2329,9 @@
       "pos": "adv.",
       "meaning": "经常；常常",
       "groupId": "g_time",
-      "isCenter": false
+      "isCenter": false,
+      "x": 435.8,
+      "y": -493.2
     },
     {
       "id": "old",
@@ -1932,7 +2340,9 @@
       "pos": "adj.",
       "meaning": "老的；旧的；…岁的",
       "groupId": "g_time",
-      "isCenter": false
+      "isCenter": false,
+      "x": 406.6,
+      "y": -387.8
     },
     {
       "id": "on",
@@ -1941,7 +2351,9 @@
       "pos": "prep./adv.",
       "meaning": "在…上；关于；继续",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1172.4,
+      "y": 154.2
     },
     {
       "id": "one",
@@ -1950,7 +2362,9 @@
       "pos": "num./pron.",
       "meaning": "一；一个",
       "groupId": "g_time",
-      "isCenter": false
+      "isCenter": false,
+      "x": 688.4,
+      "y": -468.3
     },
     {
       "id": "online",
@@ -1959,7 +2373,9 @@
       "pos": "adj./adv.",
       "meaning": "在线的；联网的",
       "groupId": "g_work",
-      "isCenter": false
+      "isCenter": false,
+      "x": -157.1,
+      "y": -1381.2
     },
     {
       "id": "only",
@@ -1968,7 +2384,9 @@
       "pos": "adv./adj.",
       "meaning": "仅仅；唯一的",
       "groupId": "g_quality",
-      "isCenter": false
+      "isCenter": false,
+      "x": 1308.2,
+      "y": -449.7
     },
     {
       "id": "or",
@@ -1977,7 +2395,9 @@
       "pos": "conj.",
       "meaning": "或者；否则",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1272.2,
+      "y": 112.5
     },
     {
       "id": "other",
@@ -1986,7 +2406,9 @@
       "pos": "adj./pron.",
       "meaning": "其他的；另一个",
       "groupId": "g_quality",
-      "isCenter": false
+      "isCenter": false,
+      "x": 1770.8,
+      "y": -553
     },
     {
       "id": "our",
@@ -1995,7 +2417,9 @@
       "pos": "pron.",
       "meaning": "我们的",
       "groupId": "g_pronoun",
-      "isCenter": false
+      "isCenter": false,
+      "x": 508.3,
+      "y": -1131.4
     },
     {
       "id": "out",
@@ -2004,7 +2428,9 @@
       "pos": "adv./prep.",
       "meaning": "出去；在外",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1351.8,
+      "y": 60.9
     },
     {
       "id": "over",
@@ -2013,7 +2439,9 @@
       "pos": "prep./adv.",
       "meaning": "在…上方；超过；结束",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1350.8,
+      "y": 212.9
     },
     {
       "id": "own",
@@ -2022,7 +2450,9 @@
       "pos": "adj./v.",
       "meaning": "自己的；拥有",
       "groupId": "g_quality",
-      "isCenter": false
+      "isCenter": false,
+      "x": 1506.6,
+      "y": -471.7
     },
     {
       "id": "parent",
@@ -2031,7 +2461,9 @@
       "pos": "n.",
       "meaning": "父亲或母亲；双亲",
       "groupId": "g_people",
-      "isCenter": false
+      "isCenter": false,
+      "x": -282.2,
+      "y": -201.7
     },
     {
       "id": "part",
@@ -2040,7 +2472,9 @@
       "pos": "n.",
       "meaning": "部分；角色",
       "groupId": "g_time",
-      "isCenter": false
+      "isCenter": false,
+      "x": 863.7,
+      "y": -561.1
     },
     {
       "id": "participant",
@@ -2049,7 +2483,9 @@
       "pos": "n.",
       "meaning": "参与者；参加者",
       "groupId": "g_people",
-      "isCenter": false
+      "isCenter": false,
+      "x": -241.2,
+      "y": -128.8
     },
     {
       "id": "passage",
@@ -2058,7 +2494,9 @@
       "pos": "n.",
       "meaning": "文章段落；通道",
       "groupId": "g_study",
-      "isCenter": false
+      "isCenter": false,
+      "x": 646.9,
+      "y": 515.8
     },
     {
       "id": "pay",
@@ -2067,7 +2505,9 @@
       "pos": "v./n.",
       "meaning": "支付；报酬",
       "groupId": "g_work",
-      "isCenter": false
+      "isCenter": false,
+      "x": -204.6,
+      "y": -1231
     },
     {
       "id": "people",
@@ -2076,7 +2516,9 @@
       "pos": "n.",
       "meaning": "人；人们；民族",
       "groupId": "g_people",
-      "isCenter": true
+      "isCenter": true,
+      "x": -429.7,
+      "y": -61.5
     },
     {
       "id": "person",
@@ -2085,7 +2527,9 @@
       "pos": "n.",
       "meaning": "人；个人",
       "groupId": "g_people",
-      "isCenter": false
+      "isCenter": false,
+      "x": -368.2,
+      "y": -263.1
     },
     {
       "id": "phone",
@@ -2094,7 +2538,9 @@
       "pos": "n./v.",
       "meaning": "电话；手机；打电话",
       "groupId": "g_work",
-      "isCenter": false
+      "isCenter": false,
+      "x": -228.3,
+      "y": -1331.3
     },
     {
       "id": "place",
@@ -2103,7 +2549,9 @@
       "pos": "n./v.",
       "meaning": "地方；位置；放置",
       "groupId": "g_health",
-      "isCenter": false
+      "isCenter": false,
+      "x": -557.9,
+      "y": 665.4
     },
     {
       "id": "plan",
@@ -2112,7 +2560,9 @@
       "pos": "n./v.",
       "meaning": "计划；规划",
       "groupId": "g_work",
-      "isCenter": false
+      "isCenter": false,
+      "x": -303.1,
+      "y": -1281.2
     },
     {
       "id": "play",
@@ -2121,7 +2571,9 @@
       "pos": "v./n.",
       "meaning": "玩耍；演奏；戏剧",
       "groupId": "g_health",
-      "isCenter": false
+      "isCenter": false,
+      "x": -744.7,
+      "y": 809.7
     },
     {
       "id": "price",
@@ -2130,7 +2582,9 @@
       "pos": "n.",
       "meaning": "价格；代价",
       "groupId": "g_work",
-      "isCenter": false
+      "isCenter": false,
+      "x": -461.2,
+      "y": -1280.1
     },
     {
       "id": "problem",
@@ -2139,7 +2593,9 @@
       "pos": "n.",
       "meaning": "问题；难题",
       "groupId": "g_work",
-      "isCenter": false
+      "isCenter": false,
+      "x": -600.1,
+      "y": -1106.9
     },
     {
       "id": "process",
@@ -2148,7 +2604,9 @@
       "pos": "n./v.",
       "meaning": "过程；流程；处理",
       "groupId": "g_work",
-      "isCenter": false
+      "isCenter": false,
+      "x": -736.3,
+      "y": -1115.8
     },
     {
       "id": "product",
@@ -2157,7 +2615,9 @@
       "pos": "n.",
       "meaning": "产品；产物",
       "groupId": "g_work",
-      "isCenter": false
+      "isCenter": false,
+      "x": -92.6,
+      "y": -1069
     },
     {
       "id": "program",
@@ -2166,7 +2626,9 @@
       "pos": "n./v.",
       "meaning": "项目；程序；计划",
       "groupId": "g_work",
-      "isCenter": false
+      "isCenter": false,
+      "x": -627.9,
+      "y": -1172.4
     },
     {
       "id": "provide",
@@ -2175,7 +2637,9 @@
       "pos": "v.",
       "meaning": "提供；供应",
       "groupId": "g_work",
-      "isCenter": false
+      "isCenter": false,
+      "x": -589.2,
+      "y": -1238.9
     },
     {
       "id": "public",
@@ -2184,7 +2648,9 @@
       "pos": "adj./n.",
       "meaning": "公共的；公众",
       "groupId": "g_people",
-      "isCenter": false
+      "isCenter": false,
+      "x": -583.4,
+      "y": -122.8
     },
     {
       "id": "put",
@@ -2193,7 +2659,9 @@
       "pos": "v.",
       "meaning": "放；放置；表达",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 198.2,
+      "y": 1090.1
     },
     {
       "id": "quality",
@@ -2202,7 +2670,9 @@
       "pos": "n.",
       "meaning": "质量；品质",
       "groupId": "g_work",
-      "isCenter": false
+      "isCenter": false,
+      "x": -291,
+      "y": -1396.9
     },
     {
       "id": "question",
@@ -2211,7 +2681,9 @@
       "pos": "n./v.",
       "meaning": "问题；质疑",
       "groupId": "g_study",
-      "isCenter": false
+      "isCenter": false,
+      "x": 830.5,
+      "y": 406.9
     },
     {
       "id": "really",
@@ -2220,7 +2692,9 @@
       "pos": "adv.",
       "meaning": "真正地；非常",
       "groupId": "g_mind",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1597.7,
+      "y": -634
     },
     {
       "id": "reason",
@@ -2229,7 +2703,9 @@
       "pos": "n./v.",
       "meaning": "原因；理由；推理",
       "groupId": "g_study",
-      "isCenter": false
+      "isCenter": false,
+      "x": 724.2,
+      "y": 346.7
     },
     {
       "id": "recent",
@@ -2238,7 +2714,9 @@
       "pos": "adj.",
       "meaning": "最近的；近来的",
       "groupId": "g_time",
-      "isCenter": false
+      "isCenter": false,
+      "x": 753.3,
+      "y": -603.3
     },
     {
       "id": "relationship",
@@ -2247,7 +2725,9 @@
       "pos": "n.",
       "meaning": "关系；关联",
       "groupId": "g_people",
-      "isCenter": false
+      "isCenter": false,
+      "x": -499.5,
+      "y": -208
     },
     {
       "id": "report",
@@ -2256,7 +2736,9 @@
       "pos": "n./v.",
       "meaning": "报告；报道",
       "groupId": "g_study",
-      "isCenter": false
+      "isCenter": false,
+      "x": 463.6,
+      "y": 269.6
     },
     {
       "id": "research",
@@ -2265,7 +2747,9 @@
       "pos": "n./v.",
       "meaning": "研究；调查",
       "groupId": "g_study",
-      "isCenter": false
+      "isCenter": false,
+      "x": 770.2,
+      "y": 555.5
     },
     {
       "id": "researcher",
@@ -2274,7 +2758,9 @@
       "pos": "n.",
       "meaning": "研究员；调查者",
       "groupId": "g_study",
-      "isCenter": false
+      "isCenter": false,
+      "x": 962.4,
+      "y": 461.5
     },
     {
       "id": "result",
@@ -2283,7 +2769,9 @@
       "pos": "n./v.",
       "meaning": "结果；导致",
       "groupId": "g_study",
-      "isCenter": false
+      "isCenter": false,
+      "x": 564.2,
+      "y": 319.8
     },
     {
       "id": "right",
@@ -2292,7 +2780,9 @@
       "pos": "adj./n.",
       "meaning": "正确的；右边的；权利",
       "groupId": "g_quality",
-      "isCenter": false
+      "isCenter": false,
+      "x": 1658.1,
+      "y": -590.7
     },
     {
       "id": "risk",
@@ -2301,7 +2791,9 @@
       "pos": "n./v.",
       "meaning": "风险；冒…的危险",
       "groupId": "g_health",
-      "isCenter": false
+      "isCenter": false,
+      "x": -705.8,
+      "y": 674.3
     },
     {
       "id": "same",
@@ -2310,7 +2802,9 @@
       "pos": "adj./pron.",
       "meaning": "相同的；同样",
       "groupId": "g_quality",
-      "isCenter": false
+      "isCenter": false,
+      "x": 1587.6,
+      "y": -531.2
     },
     {
       "id": "say",
@@ -2319,7 +2813,9 @@
       "pos": "v.",
       "meaning": "说；表示",
       "groupId": "g_mind",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1147.6,
+      "y": -687.1
     },
     {
       "id": "school",
@@ -2328,7 +2824,9 @@
       "pos": "n.",
       "meaning": "学校；学派",
       "groupId": "g_study",
-      "isCenter": false
+      "isCenter": false,
+      "x": 431,
+      "y": 349.2
     },
     {
       "id": "science",
@@ -2337,7 +2835,9 @@
       "pos": "n.",
       "meaning": "科学；学科",
       "groupId": "g_study",
-      "isCenter": false
+      "isCenter": false,
+      "x": 827.8,
+      "y": 310
     },
     {
       "id": "scientist",
@@ -2346,7 +2846,9 @@
       "pos": "n.",
       "meaning": "科学家",
       "groupId": "g_study",
-      "isCenter": false
+      "isCenter": false,
+      "x": 962.2,
+      "y": 352
     },
     {
       "id": "see",
@@ -2355,7 +2857,9 @@
       "pos": "v.",
       "meaning": "看见；明白",
       "groupId": "g_mind",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1251.9,
+      "y": -745.9
     },
     {
       "id": "seem",
@@ -2364,7 +2868,9 @@
       "pos": "v.",
       "meaning": "似乎；好像",
       "groupId": "g_mind",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1355.4,
+      "y": -794.4
     },
     {
       "id": "self",
@@ -2373,7 +2879,9 @@
       "pos": "n.",
       "meaning": "自己；自我",
       "groupId": "g_people",
-      "isCenter": false
+      "isCenter": false,
+      "x": -638,
+      "y": -174.1
     },
     {
       "id": "sense",
@@ -2382,7 +2890,9 @@
       "pos": "n./v.",
       "meaning": "感觉；意识；意义",
       "groupId": "g_health",
-      "isCenter": false
+      "isCenter": false,
+      "x": -621.2,
+      "y": 613.9
     },
     {
       "id": "service",
@@ -2391,7 +2901,9 @@
       "pos": "n.",
       "meaning": "服务；公共设施",
       "groupId": "g_work",
-      "isCenter": false
+      "isCenter": false,
+      "x": -379.6,
+      "y": -1341.9
     },
     {
       "id": "set",
@@ -2400,7 +2912,9 @@
       "pos": "v./n.",
       "meaning": "设置；放置；一套",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 811.6,
+      "y": 1122.6
     },
     {
       "id": "she",
@@ -2409,7 +2923,9 @@
       "pos": "pron.",
       "meaning": "她",
       "groupId": "g_pronoun",
-      "isCenter": false
+      "isCenter": false,
+      "x": 497.3,
+      "y": -1206
     },
     {
       "id": "should",
@@ -2418,7 +2934,9 @@
       "pos": "modal v.",
       "meaning": "应该；应当",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1658.3,
+      "y": 283.7
     },
     {
       "id": "show",
@@ -2427,7 +2945,9 @@
       "pos": "v./n.",
       "meaning": "展示；表明；节目",
       "groupId": "g_mind",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1267.4,
+      "y": -675.2
     },
     {
       "id": "since",
@@ -2436,7 +2956,9 @@
       "pos": "prep./conj.",
       "meaning": "自从；既然",
       "groupId": "g_time",
-      "isCenter": false
+      "isCenter": false,
+      "x": 561.9,
+      "y": -522.4
     },
     {
       "id": "skill",
@@ -2445,7 +2967,9 @@
       "pos": "n.",
       "meaning": "技能；技巧",
       "groupId": "g_study",
-      "isCenter": false
+      "isCenter": false,
+      "x": 334.5,
+      "y": 410.1
     },
     {
       "id": "sleep",
@@ -2454,7 +2978,9 @@
       "pos": "v./n.",
       "meaning": "睡觉；睡眠",
       "groupId": "g_health",
-      "isCenter": false
+      "isCenter": false,
+      "x": -721.2,
+      "y": 584.7
     },
     {
       "id": "small",
@@ -2463,7 +2989,9 @@
       "pos": "adj.",
       "meaning": "小的；少量的",
       "groupId": "g_quality",
-      "isCenter": false
+      "isCenter": false,
+      "x": 1543.1,
+      "y": -613.7
     },
     {
       "id": "so",
@@ -2472,7 +3000,9 @@
       "pos": "adv./conj.",
       "meaning": "如此；所以",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1449.6,
+      "y": 27.1
     },
     {
       "id": "social",
@@ -2481,7 +3011,9 @@
       "pos": "adj.",
       "meaning": "社会的；社交的",
       "groupId": "g_people",
-      "isCenter": false
+      "isCenter": false,
+      "x": -717,
+      "y": -224.6
     },
     {
       "id": "some",
@@ -2490,7 +3022,9 @@
       "pos": "det./pron.",
       "meaning": "一些；某些",
       "groupId": "g_quality",
-      "isCenter": false
+      "isCenter": false,
+      "x": 1486.7,
+      "y": -548.7
     },
     {
       "id": "something",
@@ -2499,7 +3033,9 @@
       "pos": "pron.",
       "meaning": "某事；某物",
       "groupId": "g_pronoun",
-      "isCenter": false
+      "isCenter": false,
+      "x": 889.8,
+      "y": -1483.1
     },
     {
       "id": "space",
@@ -2508,7 +3044,9 @@
       "pos": "n.",
       "meaning": "空间；太空",
       "groupId": "g_health",
-      "isCenter": false
+      "isCenter": false,
+      "x": -402.4,
+      "y": 623.5
     },
     {
       "id": "spend",
@@ -2517,7 +3055,9 @@
       "pos": "v.",
       "meaning": "花费；度过",
       "groupId": "g_work",
-      "isCenter": false
+      "isCenter": false,
+      "x": -737.5,
+      "y": -1206
     },
     {
       "id": "start",
@@ -2526,7 +3066,9 @@
       "pos": "v./n.",
       "meaning": "开始；起点",
       "groupId": "g_time",
-      "isCenter": false
+      "isCenter": false,
+      "x": 330.7,
+      "y": -448.6
     },
     {
       "id": "state",
@@ -2535,7 +3077,9 @@
       "pos": "n./v.",
       "meaning": "状态；州；国家；陈述",
       "groupId": "g_people",
-      "isCenter": false
+      "isCenter": false,
+      "x": -731.2,
+      "y": -42.3
     },
     {
       "id": "stay",
@@ -2544,7 +3088,9 @@
       "pos": "v./n.",
       "meaning": "停留；保持",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 215.8,
+      "y": 1140.9
     },
     {
       "id": "still",
@@ -2553,7 +3099,9 @@
       "pos": "adv./adj.",
       "meaning": "仍然；静止的",
       "groupId": "g_time",
-      "isCenter": false
+      "isCenter": false,
+      "x": 276.1,
+      "y": -266.8
     },
     {
       "id": "stress",
@@ -2562,7 +3110,9 @@
       "pos": "n./v.",
       "meaning": "压力；强调",
       "groupId": "g_health",
-      "isCenter": false
+      "isCenter": false,
+      "x": -509.4,
+      "y": 580.2
     },
     {
       "id": "student",
@@ -2571,7 +3121,9 @@
       "pos": "n.",
       "meaning": "学生；学者",
       "groupId": "g_study",
-      "isCenter": false
+      "isCenter": false,
+      "x": 854.5,
+      "y": 259.8
     },
     {
       "id": "study",
@@ -2580,7 +3132,9 @@
       "pos": "n./v.",
       "meaning": "研究；学习",
       "groupId": "g_study",
-      "isCenter": true
+      "isCenter": true,
+      "x": 631.1,
+      "y": 414.1
     },
     {
       "id": "success",
@@ -2589,7 +3143,9 @@
       "pos": "n.",
       "meaning": "成功；成就",
       "groupId": "g_work",
-      "isCenter": false
+      "isCenter": false,
+      "x": -418,
+      "y": -1422.6
     },
     {
       "id": "such",
@@ -2598,7 +3154,9 @@
       "pos": "det./pron.",
       "meaning": "这样的；如此的",
       "groupId": "g_quality",
-      "isCenter": false
+      "isCenter": false,
+      "x": 1406.2,
+      "y": -608.6
     },
     {
       "id": "suggest",
@@ -2607,7 +3165,9 @@
       "pos": "v.",
       "meaning": "建议；表明；暗示",
       "groupId": "g_mind",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1691,
+      "y": -692.6
     },
     {
       "id": "support",
@@ -2616,7 +3176,9 @@
       "pos": "v./n.",
       "meaning": "支持；支撑",
       "groupId": "g_work",
-      "isCenter": false
+      "isCenter": false,
+      "x": -710.8,
+      "y": -1272.8
     },
     {
       "id": "survey",
@@ -2625,7 +3187,9 @@
       "pos": "n./v.",
       "meaning": "调查；勘测",
       "groupId": "g_study",
-      "isCenter": false
+      "isCenter": false,
+      "x": 585.9,
+      "y": 235.3
     },
     {
       "id": "system",
@@ -2634,7 +3198,9 @@
       "pos": "n.",
       "meaning": "系统；制度",
       "groupId": "g_work",
-      "isCenter": false
+      "isCenter": false,
+      "x": -501,
+      "y": -1370.2
     },
     {
       "id": "take",
@@ -2643,7 +3209,9 @@
       "pos": "v.",
       "meaning": "拿；采取；花费",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 302.6,
+      "y": 1065.8
     },
     {
       "id": "teacher",
@@ -2652,7 +3220,9 @@
       "pos": "n.",
       "meaning": "教师；老师",
       "groupId": "g_study",
-      "isCenter": false
+      "isCenter": false,
+      "x": 702.8,
+      "y": 267.1
     },
     {
       "id": "team",
@@ -2661,7 +3231,9 @@
       "pos": "n.",
       "meaning": "团队；小组",
       "groupId": "g_people",
-      "isCenter": false
+      "isCenter": false,
+      "x": -693.9,
+      "y": -106.7
     },
     {
       "id": "technology",
@@ -2670,7 +3242,9 @@
       "pos": "n.",
       "meaning": "技术；科技",
       "groupId": "g_work",
-      "isCenter": false
+      "isCenter": false,
+      "x": -575.3,
+      "y": -1319.7
     },
     {
       "id": "tell",
@@ -2679,7 +3253,9 @@
       "pos": "v.",
       "meaning": "告诉；讲述；分辨",
       "groupId": "g_mind",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1369,
+      "y": -728.6
     },
     {
       "id": "tend",
@@ -2688,7 +3264,9 @@
       "pos": "v.",
       "meaning": "倾向于；照料",
       "groupId": "g_mind",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1565,
+      "y": -714.9
     },
     {
       "id": "term",
@@ -2697,7 +3275,9 @@
       "pos": "n.",
       "meaning": "术语；学期；条款",
       "groupId": "g_study",
-      "isCenter": false
+      "isCenter": false,
+      "x": 341.9,
+      "y": 291.2
     },
     {
       "id": "than",
@@ -2706,7 +3286,9 @@
       "pos": "conj./prep.",
       "meaning": "比；超过",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1447,
+      "y": 112.1
     },
     {
       "id": "that",
@@ -2715,7 +3297,9 @@
       "pos": "pron./conj.",
       "meaning": "那个；引导从句",
       "groupId": "g_pronoun",
-      "isCenter": false
+      "isCenter": false,
+      "x": 1028.6,
+      "y": -1309.8
     },
     {
       "id": "the",
@@ -2724,7 +3308,9 @@
       "pos": "art.",
       "meaning": "这；那（定冠词）",
       "groupId": "g_pronoun",
-      "isCenter": false
+      "isCenter": false,
+      "x": 608.5,
+      "y": -1348.1
     },
     {
       "id": "their",
@@ -2733,7 +3319,9 @@
       "pos": "pron.",
       "meaning": "他们的；它们的",
       "groupId": "g_pronoun",
-      "isCenter": false
+      "isCenter": false,
+      "x": 858.1,
+      "y": -1316.9
     },
     {
       "id": "them",
@@ -2742,7 +3330,9 @@
       "pos": "pron.",
       "meaning": "他们（宾格）",
       "groupId": "g_pronoun",
-      "isCenter": false
+      "isCenter": false,
+      "x": 572.3,
+      "y": -1257
     },
     {
       "id": "themselves",
@@ -2751,7 +3341,9 @@
       "pos": "pron.",
       "meaning": "他们自己",
       "groupId": "g_pronoun",
-      "isCenter": false
+      "isCenter": false,
+      "x": 390.8,
+      "y": -1263.5
     },
     {
       "id": "then",
@@ -2760,7 +3352,9 @@
       "pos": "adv.",
       "meaning": "然后；那时；那么",
       "groupId": "g_time",
-      "isCenter": false
+      "isCenter": false,
+      "x": 643.8,
+      "y": -652.7
     },
     {
       "id": "there",
@@ -2769,7 +3363,9 @@
       "pos": "adv.",
       "meaning": "那里；存在",
       "groupId": "g_pronoun",
-      "isCenter": false
+      "isCenter": false,
+      "x": 845,
+      "y": -1416.8
     },
     {
       "id": "these",
@@ -2778,7 +3374,9 @@
       "pos": "det./pron.",
       "meaning": "这些",
       "groupId": "g_pronoun",
-      "isCenter": false
+      "isCenter": false,
+      "x": 999.7,
+      "y": -1420.5
     },
     {
       "id": "they",
@@ -2787,7 +3385,9 @@
       "pos": "pron.",
       "meaning": "他们；她们；它们",
       "groupId": "g_pronoun",
-      "isCenter": true
+      "isCenter": true,
+      "x": 715.6,
+      "y": -1267.4
     },
     {
       "id": "thing",
@@ -2796,7 +3396,9 @@
       "pos": "n.",
       "meaning": "事情；东西；事物",
       "groupId": "g_pronoun",
-      "isCenter": false
+      "isCenter": false,
+      "x": 406.8,
+      "y": -1157.9
     },
     {
       "id": "think",
@@ -2805,7 +3407,9 @@
       "pos": "v.",
       "meaning": "思考；认为；想",
       "groupId": "g_mind",
-      "isCenter": true
+      "isCenter": true,
+      "x": -1398.7,
+      "y": -556.7
     },
     {
       "id": "this",
@@ -2814,7 +3418,9 @@
       "pos": "det./pron.",
       "meaning": "这；这个",
       "groupId": "g_pronoun",
-      "isCenter": false
+      "isCenter": false,
+      "x": 499.9,
+      "y": -1318
     },
     {
       "id": "those",
@@ -2823,7 +3429,9 @@
       "pos": "det./pron.",
       "meaning": "那些",
       "groupId": "g_pronoun",
-      "isCenter": false
+      "isCenter": false,
+      "x": 758,
+      "y": -1468
     },
     {
       "id": "three",
@@ -2832,7 +3440,9 @@
       "pos": "num.",
       "meaning": "三",
       "groupId": "g_time",
-      "isCenter": false
+      "isCenter": false,
+      "x": 563.5,
+      "y": -593.5
     },
     {
       "id": "through",
@@ -2841,7 +3451,9 @@
       "pos": "prep./adv.",
       "meaning": "穿过；通过；一直",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1715.3,
+      "y": 143.8
     },
     {
       "id": "time",
@@ -2850,7 +3462,9 @@
       "pos": "n.",
       "meaning": "时间；次数；时代",
       "groupId": "g_time",
-      "isCenter": true
+      "isCenter": true,
+      "x": 553.6,
+      "y": -415
     },
     {
       "id": "to",
@@ -2859,7 +3473,9 @@
       "pos": "prep.",
       "meaning": "向；到；给",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1527.6,
+      "y": 163.2
     },
     {
       "id": "today",
@@ -2868,7 +3484,9 @@
       "pos": "adv./n.",
       "meaning": "今天；当今",
       "groupId": "g_time",
-      "isCenter": false
+      "isCenter": false,
+      "x": 317.6,
+      "y": -330.4
     },
     {
       "id": "too",
@@ -2877,7 +3495,9 @@
       "pos": "adv.",
       "meaning": "也；太；非常",
       "groupId": "g_quality",
-      "isCenter": false
+      "isCenter": false,
+      "x": 1343.6,
+      "y": -535.7
     },
     {
       "id": "try",
@@ -2886,7 +3506,9 @@
       "pos": "v./n.",
       "meaning": "尝试；努力",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 620.5,
+      "y": 1010.1
     },
     {
       "id": "turn",
@@ -2895,7 +3517,9 @@
       "pos": "v./n.",
       "meaning": "转动；变成；轮流",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 541.8,
+      "y": 1065.6
     },
     {
       "id": "two",
@@ -2904,7 +3528,9 @@
       "pos": "num.",
       "meaning": "二；两个",
       "groupId": "g_time",
-      "isCenter": false
+      "isCenter": false,
+      "x": 249.8,
+      "y": -506.7
     },
     {
       "id": "understand",
@@ -2913,7 +3539,9 @@
       "pos": "v.",
       "meaning": "理解；明白",
       "groupId": "g_study",
-      "isCenter": false
+      "isCenter": false,
+      "x": 891.6,
+      "y": 210.1
     },
     {
       "id": "university",
@@ -2922,7 +3550,9 @@
       "pos": "n.",
       "meaning": "大学",
       "groupId": "g_study",
-      "isCenter": false
+      "isCenter": false,
+      "x": 721.9,
+      "y": 191.8
     },
     {
       "id": "up",
@@ -2931,7 +3561,9 @@
       "pos": "adv./prep.",
       "meaning": "向上；起来",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1576.7,
+      "y": 435.9
     },
     {
       "id": "us",
@@ -2940,7 +3572,9 @@
       "pos": "pron.",
       "meaning": "我们（宾格）",
       "groupId": "g_pronoun",
-      "isCenter": false
+      "isCenter": false,
+      "x": 649.7,
+      "y": -1430.5
     },
     {
       "id": "use",
@@ -2949,7 +3583,9 @@
       "pos": "v./n.",
       "meaning": "使用；用途",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 503.6,
+      "y": 1001
     },
     {
       "id": "used",
@@ -2958,7 +3594,9 @@
       "pos": "adj./v.",
       "meaning": "习惯的；旧的；过去常",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 441.8,
+      "y": 1079.3
     },
     {
       "id": "very",
@@ -2967,7 +3605,9 @@
       "pos": "adv.",
       "meaning": "非常；很",
       "groupId": "g_quality",
-      "isCenter": false
+      "isCenter": false,
+      "x": 1224.7,
+      "y": -509.3
     },
     {
       "id": "want",
@@ -2976,7 +3616,9 @@
       "pos": "v./n.",
       "meaning": "想要；需要",
       "groupId": "g_action",
-      "isCenter": false
+      "isCenter": false,
+      "x": 400.2,
+      "y": 1017.8
     },
     {
       "id": "was",
@@ -2985,7 +3627,9 @@
       "pos": "v.",
       "meaning": "是（am/is 的过去式）",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1362,
+      "y": 147
     },
     {
       "id": "water",
@@ -2994,7 +3638,9 @@
       "pos": "n./v.",
       "meaning": "水；浇水",
       "groupId": "g_health",
-      "isCenter": false
+      "isCenter": false,
+      "x": -599.5,
+      "y": 527
     },
     {
       "id": "way",
@@ -3003,7 +3649,9 @@
       "pos": "n.",
       "meaning": "方式；方法；道路",
       "groupId": "g_mind",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1468.5,
+      "y": -777.8
     },
     {
       "id": "we",
@@ -3012,7 +3660,9 @@
       "pos": "pron.",
       "meaning": "我们",
       "groupId": "g_pronoun",
-      "isCenter": false
+      "isCenter": false,
+      "x": 744.3,
+      "y": -1372.8
     },
     {
       "id": "week",
@@ -3021,7 +3671,9 @@
       "pos": "n.",
       "meaning": "周；星期",
       "groupId": "g_time",
-      "isCenter": false
+      "isCenter": false,
+      "x": 461,
+      "y": -570
     },
     {
       "id": "well",
@@ -3030,7 +3682,9 @@
       "pos": "adv./adj.",
       "meaning": "很好地；健康的；好吧",
       "groupId": "g_quality",
-      "isCenter": false
+      "isCenter": false,
+      "x": 1291.8,
+      "y": -586.3
     },
     {
       "id": "were",
@@ -3039,7 +3693,9 @@
       "pos": "v.",
       "meaning": "是（are 的过去式）",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1445.7,
+      "y": 195.1
     },
     {
       "id": "what",
@@ -3048,7 +3704,9 @@
       "pos": "pron.",
       "meaning": "什么；所…的事物",
       "groupId": "g_pronoun",
-      "isCenter": false
+      "isCenter": false,
+      "x": 669,
+      "y": -1519
     },
     {
       "id": "when",
@@ -3057,7 +3715,9 @@
       "pos": "adv./conj.",
       "meaning": "什么时候；当…时",
       "groupId": "g_time",
-      "isCenter": false
+      "isCenter": false,
+      "x": 237.2,
+      "y": -390.8
     },
     {
       "id": "where",
@@ -3066,7 +3726,9 @@
       "pos": "adv./conj.",
       "meaning": "在哪里；在…的地方",
       "groupId": "g_time",
-      "isCenter": false
+      "isCenter": false,
+      "x": 515.3,
+      "y": -658.6
     },
     {
       "id": "whether",
@@ -3075,7 +3737,9 @@
       "pos": "conj.",
       "meaning": "是否；不管",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1819.5,
+      "y": 201.3
     },
     {
       "id": "which",
@@ -3084,7 +3748,9 @@
       "pos": "pron.",
       "meaning": "哪一个；那个（关系代词）",
       "groupId": "g_pronoun",
-      "isCenter": false
+      "isCenter": false,
+      "x": 537.6,
+      "y": -1398.6
     },
     {
       "id": "while",
@@ -3093,7 +3759,9 @@
       "pos": "conj./n.",
       "meaning": "当…时；然而；一会儿",
       "groupId": "g_time",
-      "isCenter": false
+      "isCenter": false,
+      "x": 355.3,
+      "y": -544
     },
     {
       "id": "who",
@@ -3102,7 +3770,9 @@
       "pos": "pron.",
       "meaning": "谁；…的人",
       "groupId": "g_pronoun",
-      "isCenter": false
+      "isCenter": false,
+      "x": 465.7,
+      "y": -1450
     },
     {
       "id": "why",
@@ -3111,7 +3781,9 @@
       "pos": "adv.",
       "meaning": "为什么",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1532,
+      "y": 69.4
     },
     {
       "id": "will",
@@ -3120,7 +3792,9 @@
       "pos": "modal v.",
       "meaning": "将；愿意",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1610.3,
+      "y": 119.1
     },
     {
       "id": "with",
@@ -3129,7 +3803,9 @@
       "pos": "prep.",
       "meaning": "和；带有；用",
       "groupId": "g_grammar",
-      "isCenter": true
+      "isCenter": true,
+      "x": -1469.3,
+      "y": 306
     },
     {
       "id": "without",
@@ -3138,7 +3814,9 @@
       "pos": "prep.",
       "meaning": "没有；无",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1766.8,
+      "y": 94.1
     },
     {
       "id": "woman",
@@ -3147,7 +3825,9 @@
       "pos": "n.",
       "meaning": "女人；女性",
       "groupId": "g_people",
-      "isCenter": false
+      "isCenter": false,
+      "x": -479.7,
+      "y": -284.8
     },
     {
       "id": "word",
@@ -3156,7 +3836,9 @@
       "pos": "n.",
       "meaning": "单词；话语",
       "groupId": "g_study",
-      "isCenter": false
+      "isCenter": false,
+      "x": 412.5,
+      "y": 217.5
     },
     {
       "id": "work",
@@ -3165,7 +3847,9 @@
       "pos": "n./v.",
       "meaning": "工作；起作用；作品",
       "groupId": "g_work",
-      "isCenter": true
+      "isCenter": true,
+      "x": -417.6,
+      "y": -1163.4
     },
     {
       "id": "working",
@@ -3174,7 +3858,9 @@
       "pos": "adj./n.",
       "meaning": "工作的；运行中的",
       "groupId": "g_work",
-      "isCenter": false
+      "isCenter": false,
+      "x": -646.3,
+      "y": -1369.5
     },
     {
       "id": "world",
@@ -3183,7 +3869,9 @@
       "pos": "n.",
       "meaning": "世界；领域",
       "groupId": "g_people",
-      "isCenter": false
+      "isCenter": false,
+      "x": -597.7,
+      "y": -264.9
     },
     {
       "id": "would",
@@ -3192,7 +3880,9 @@
       "pos": "modal v.",
       "meaning": "将会；愿意（will 的过去式）",
       "groupId": "g_grammar",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1639.1,
+      "y": 66.1
     },
     {
       "id": "write",
@@ -3201,7 +3891,9 @@
       "pos": "v.",
       "meaning": "写；撰写",
       "groupId": "g_study",
-      "isCenter": false
+      "isCenter": false,
+      "x": 525,
+      "y": 181.7
     },
     {
       "id": "year",
@@ -3210,7 +3902,9 @@
       "pos": "n.",
       "meaning": "年；年度",
       "groupId": "g_time",
-      "isCenter": false
+      "isCenter": false,
+      "x": 405.4,
+      "y": -631.9
     },
     {
       "id": "yes",
@@ -3219,7 +3913,9 @@
       "pos": "adv.",
       "meaning": "是；好的",
       "groupId": "g_mind",
-      "isCenter": false
+      "isCenter": false,
+      "x": -1591.4,
+      "y": -766.4
     },
     {
       "id": "you",
@@ -3228,7 +3924,9 @@
       "pos": "pron.",
       "meaning": "你；你们",
       "groupId": "g_pronoun",
-      "isCenter": false
+      "isCenter": false,
+      "x": 567,
+      "y": -1485.6
     },
     {
       "id": "young",
@@ -3237,7 +3935,9 @@
       "pos": "adj.",
       "meaning": "年轻的；幼小的",
       "groupId": "g_time",
-      "isCenter": false
+      "isCenter": false,
+      "x": 297.7,
+      "y": -594.1
     },
     {
       "id": "your",
@@ -3246,7 +3946,9 @@
       "pos": "pron.",
       "meaning": "你的；你们的",
       "groupId": "g_pronoun",
-      "isCenter": false
+      "isCenter": false,
+      "x": 420.9,
+      "y": -1374.8
     }
   ],
   "edges": [

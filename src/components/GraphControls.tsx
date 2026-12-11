@@ -38,7 +38,7 @@ export function GraphControls({
       <button type="button" onClick={onFitAll} className={btnClass} title="全屏适配全部单词" aria-label="适配全图">
         <Maximize2 className="w-4 h-4" />
       </button>
-      <button type="button" onClick={onRelayout} className={btnClass} title="重新计算分组布局" aria-label="重新布局">
+      <button type="button" onClick={onRelayout} className={btnClass} title="恢复固定坐标布局" aria-label="恢复固定布局">
         <RefreshCw className="w-4 h-4" />
       </button>
     </div>

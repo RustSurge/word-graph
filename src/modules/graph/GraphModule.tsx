@@ -14,6 +14,7 @@ interface GraphModuleProps {
   nodeMap: Map<string, VocabNode>
   groupWordsMap: Map<string, VocabNode[]>
   activeModule: AppModule
+  isVisible: boolean
   theme: ThemeMode
   pendingFocusWordId: string | null
   onClearPendingFocus: () => void
@@ -27,6 +28,7 @@ export function GraphModule({
   nodeMap,
   groupWordsMap,
   activeModule,
+  isVisible,
   theme,
   pendingFocusWordId,
   onClearPendingFocus,
@@ -41,21 +43,31 @@ export function GraphModule({
 
   const tCfg = getThemeConfig(theme)
 
-  // Handle cross-module jump from Essay -> Graph
+  // Ensure Cytoscape refreshes viewport bounds whenever tab returns to visible
   useEffect(() => {
-    if (!pendingFocusWordId) return
+    if (!isVisible) return
+    const raf = requestAnimationFrame(() => {
+      graphRef.current?.resize()
+    })
+    return () => cancelAnimationFrame(raf)
+  }, [isVisible])
+
+  // Handle cross-module jump from Essay -> Graph without random relayout
+  useEffect(() => {
+    if (!isVisible || !pendingFocusWordId) return
     const target = nodeMap.get(pendingFocusWordId)
     if (target) {
       setSelectedNode(target)
       setActiveGroupId(target.groupId)
-      const timer = setTimeout(() => {
+      const raf = requestAnimationFrame(() => {
+        graphRef.current?.resize()
         graphRef.current?.focusNode(target.id)
-      }, 120)
+      })
       onClearPendingFocus()
-      return () => clearTimeout(timer)
+      return () => cancelAnimationFrame(raf)
     }
     onClearPendingFocus()
-  }, [pendingFocusWordId, nodeMap, onClearPendingFocus])
+  }, [isVisible, pendingFocusWordId, nodeMap, onClearPendingFocus])
 
   const handleSelectNode = useCallback((node: VocabNode | null) => {
     setSelectedNode(node)

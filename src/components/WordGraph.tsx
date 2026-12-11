@@ -12,6 +12,7 @@ if (!fcoseRegistered) {
 }
 
 export interface WordGraphHandle {
+  resize: () => void
   focusNode: (nodeId: string) => void
   focusGroup: (groupId: string | null) => void
   zoomIn: () => void
@@ -518,11 +519,17 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
   useImperativeHandle(
     ref,
     () => ({
+      resize() {
+        const cy = cyRef.current
+        if (!cy) return
+        cy.resize()
+      },
       focusNode(nodeId: string) {
         const cy = cyRef.current
         if (!cy) return
         const node = cy.getElementById(nodeId)
         if (node.length === 0) return
+        cy.resize()
         cy.stop(true)
         cy.animate(
           {
@@ -568,6 +575,27 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
       relayout() {
         const cy = cyRef.current
         if (!cy) return
+        const hasPresetCoords =
+          dataset.nodes.length > 0 &&
+          dataset.nodes.every((n) => typeof n.x === 'number' && typeof n.y === 'number')
+
+        if (hasPresetCoords) {
+          const posMap = new Map<string, { x: number; y: number }>()
+          for (const n of dataset.nodes) {
+            posMap.set(n.id, { x: n.x!, y: n.y! })
+          }
+          const layout = cy.layout({
+            name: 'preset',
+            positions: (node: cytoscape.NodeSingular) => posMap.get(node.id()) ?? node.position(),
+            fit: true,
+            padding: 48,
+            animate: true,
+            animationDuration: 420,
+          } as cytoscape.LayoutOptions)
+          layout.run()
+          return
+        }
+
         const layout = cy.layout({
           ...getLayoutOptions(dataset),
           animate: true,

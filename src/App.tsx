@@ -63,20 +63,24 @@ export function App() {
 
   return (
     <main className={`relative w-full h-full overflow-hidden transition-colors duration-300 ${tCfg.canvasClass} ${tCfg.pageTextClass}`}>
-      {activeModule === 'graph' ? (
+      {/* Keep GraphModule mounted so Cytoscape never rebuilds or loses viewport state */}
+      <div className={activeModule === 'graph' ? 'w-full h-full' : 'hidden'}>
         <GraphModule
           dataset={dataset}
           groupMap={groupMap}
           nodeMap={nodeMap}
           groupWordsMap={groupWordsMap}
           activeModule={activeModule}
+          isVisible={activeModule === 'graph'}
           theme={theme}
           pendingFocusWordId={pendingFocusWordId}
           onClearPendingFocus={handleClearPendingFocus}
           onChangeModule={setActiveModule}
           onChangeTheme={setTheme}
         />
-      ) : (
+      </div>
+
+      {activeModule === 'essay' && (
         <EssayModule
           activeModule={activeModule}
           theme={theme}

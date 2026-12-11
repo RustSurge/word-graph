@@ -153,10 +153,10 @@ export function EssayModule({
             {error ?? '未找到作文数据'}
           </div>
         ) : (
-          <div className="mx-auto max-w-7xl h-full grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_420px] xl:grid-cols-[minmax(0,1fr)_450px] gap-4">
+          <div className="mx-auto max-w-7xl h-full min-h-0 grid grid-cols-1 grid-rows-[minmax(0,1fr)] lg:grid-cols-[minmax(0,1fr)_420px] xl:grid-cols-[minmax(0,1fr)_450px] gap-4">
             {/* Left: Scrollable Essay Reader */}
             <section
-              className={`rounded-2xl border backdrop-blur-xl overflow-y-auto thin-scrollbar p-4 sm:p-6 md:p-7 ${tCfg.panelClass}`}
+              className={`min-h-0 rounded-2xl border backdrop-blur-xl overflow-y-auto thin-scrollbar p-4 sm:p-6 md:p-7 ${tCfg.panelClass}`}
             >
               {/* Essay Title */}
               <div className={`pb-4 mb-5 border-b ${tCfg.borderClass}`}>

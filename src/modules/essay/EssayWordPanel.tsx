@@ -1,3 +1,4 @@
+import { useEffect, useRef } from 'react'
 import {
   Blocks,
   BookMarked,
@@ -63,6 +64,13 @@ export function EssayWordPanel({
 }: EssayWordPanelProps) {
   const tCfg = getThemeConfig(theme)
   const accent = group ? resolveGroupColor(group.id, group.color, theme) : tCfg.swatch
+  const bodyScrollRef = useRef<HTMLDivElement | null>(null)
+
+  useEffect(() => {
+    if (bodyScrollRef.current) {
+      bodyScrollRef.current.scrollTop = 0
+    }
+  }, [selectedWord, sentence?.id])
 
   if (!selectedWord) {
     return (
@@ -101,7 +109,7 @@ export function EssayWordPanel({
     <aside
       aria-label="单词精析卡片"
       className={`
-        fixed inset-x-0 bottom-0 z-40 rounded-t-2xl max-h-[78vh] flex flex-col border shadow-2xl backdrop-blur-xl
+        fixed inset-x-0 bottom-0 z-40 rounded-t-2xl max-h-[80vh] flex flex-col min-h-0 overflow-hidden border shadow-2xl backdrop-blur-xl
         lg:static lg:z-auto lg:rounded-2xl lg:max-h-full lg:h-full lg:shadow-xl
         ${tCfg.panelSolidClass}
       `}
@@ -183,7 +191,10 @@ export function EssayWordPanel({
       </div>
 
       {/* Scrollable Body */}
-      <div className="flex-1 overflow-y-auto thin-scrollbar px-4 sm:px-5 py-4 space-y-4">
+      <div
+        ref={bodyScrollRef}
+        className="flex-1 min-h-0 overflow-y-auto overscroll-contain thin-scrollbar px-4 sm:px-5 py-4 space-y-4"
+      >
         {detail ? (
           <>
             {/* 2. 记忆口诀 */}

@@ -2,9 +2,9 @@
  * Offline layout precomputation script (for Bun).
  * Usage: bun run scripts/precompute-layout.ts [inputJson] [outputJson]
  *
- * Precomputes deterministic (x, y) coordinates via headless Cytoscape + fcose
- * so that 351 or 6000+ words open instantaneously on both PC and mobile web
- * using the `preset` layout with zero browser layout lag.
+ * Precomputes clean, non-overlapping (x, y) coordinates via headless Cytoscape + fcose
+ * using word-length-aware node dimensions so the graph opens instantaneously with
+ * stable spatial memory (preset layout) on both PC and mobile web.
  */
 import { readFileSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
@@ -20,15 +20,26 @@ const outputPath = resolve(process.argv[3] ?? inputPath)
 
 const raw = readFileSync(inputPath, 'utf-8')
 const dataset = JSON.parse(raw) as VocabDataset
-
 const seedPositions = computeInitialSeedPositions(dataset)
 
 const elements: cytoscape.ElementDefinition[] = [
   ...dataset.groups.map((g) => ({ data: { id: g.id, isGroup: true } })),
-  ...dataset.nodes.map((n) => ({
-    data: { id: n.id, parent: n.groupId, isCenter: n.isCenter },
-    position: seedPositions.get(n.id) ?? { x: 0, y: 0 },
-  })),
+  ...dataset.nodes.map((n) => {
+    const estWidth = n.isCenter
+      ? Math.max(108, Math.round(n.word.length * 12 + 36))
+      : Math.max(66, Math.round(n.word.length * 9.5 + 26))
+    const estHeight = n.isCenter ? 46 : 34
+    return {
+      data: {
+        id: n.id,
+        parent: n.groupId,
+        isCenter: n.isCenter,
+        estWidth,
+        estHeight,
+      },
+      position: seedPositions.get(n.id) ?? { x: 0, y: 0 },
+    }
+  }),
   ...dataset.edges.map((e) => ({ data: { id: e.id, source: e.source, target: e.target } })),
 ]
 
@@ -37,9 +48,20 @@ const cy = cytoscape({
   styleEnabled: true,
   elements,
   style: [
-    { selector: 'node', style: { width: 72, height: 32, padding: '8px' } },
-    { selector: 'node[?isCenter]', style: { width: 100, height: 42, padding: '12px' } },
-    { selector: 'node[?isGroup]', style: { padding: '28px' } },
+    {
+      selector: 'node[estWidth]',
+      style: {
+        width: 'data(estWidth)',
+        height: 'data(estHeight)',
+        padding: '8px',
+      },
+    },
+    {
+      selector: 'node[?isGroup]',
+      style: {
+        padding: '34px',
+      },
+    },
   ],
 })
 
@@ -49,14 +71,17 @@ const layout = cy.layout({
   randomize: true,
   animate: false,
   packComponents: true,
-  nodeRepulsion: () => 5200,
-  idealEdgeLength: () => 95,
+  nodeRepulsion: () => 8200,
+  idealEdgeLength: () => 118,
+  edgeElasticity: () => 0.45,
   nestingFactor: 0.12,
-  gravity: 0.25,
-  numIter: 2500,
+  gravity: 0.22,
+  gravityRangeCompound: 1.5,
+  gravityCompound: 1.0,
+  numIter: 2800,
   tile: true,
-  tilingPaddingVertical: 36,
-  tilingPaddingHorizontal: 36,
+  tilingPaddingVertical: 52,
+  tilingPaddingHorizontal: 52,
 } as cytoscape.LayoutOptions)
 
 layout.run()
@@ -72,4 +97,4 @@ for (const node of dataset.nodes) {
 
 cy.destroy()
 writeFileSync(outputPath, `${JSON.stringify(dataset, null, 2)}\n`, 'utf-8')
-console.log(`Precomputed coordinates for ${dataset.nodes.length} words -> ${outputPath}`)
+console.log(`Precomputed frozen coordinates for ${dataset.nodes.length} words -> ${outputPath}`)

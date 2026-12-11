@@ -11,13 +11,14 @@ import {
 } from 'lucide-react'
 import { getThemeConfig, resolveGroupColor } from '../../constants/themes'
 import { speakWord } from '../../services/vocabService'
-import type { EssaySentence, EssayWordDetail } from '../../types/essay'
+import type { EssaySentence, EssayWordDetail, WordSentenceRole } from '../../types/essay'
 import type { ThemeMode, VocabGroup, VocabNode } from '../../types/vocab'
 
 interface EssayWordPanelProps {
   selectedWord: string | null
   sentence: EssaySentence | null
   detail: EssayWordDetail | null
+  sentenceRole: WordSentenceRole | null
   vocabNode: VocabNode | null
   group: VocabGroup | undefined
   detailedWords: string[]
@@ -54,6 +55,7 @@ export function EssayWordPanel({
   selectedWord,
   sentence,
   detail,
+  sentenceRole,
   vocabNode,
   group,
   detailedWords,
@@ -82,7 +84,7 @@ export function EssayWordPanel({
         </div>
         <h3 className="text-base font-bold">点击左侧单词查看解析</h3>
         <p className={`mt-1.5 text-xs leading-relaxed max-w-xs ${tCfg.mutedTextClass}`}>
-          点击短文中的任意单词即可查看释义与用法，第 1 句全部 {detailedWords.length} 词已支持完整精析。
+          点击短文中的任意单词即可查看释义与用法，带下划线的单词已支持完整 5 板块精析。
         </p>
         <div className="mt-4 flex flex-wrap justify-center gap-1.5 max-w-xs">
           {detailedWords.slice(0, 8).map((w) => (
@@ -212,47 +214,56 @@ export function EssayWordPanel({
               <p className="text-sm font-semibold leading-relaxed">{detail.mnemonic}</p>
             </section>
 
-            {/* 3. 在该句的状态 */}
-            <section className={`rounded-xl p-3.5 border ${tCfg.subtleBgClass} ${tCfg.borderClass}`}>
-              <div className="flex items-center gap-1.5 text-xs font-bold mb-2">
-                <BookMarked className="w-3.5 h-3.5" style={{ color: accent }} />
-                <span>句中状态</span>
-              </div>
+            {/* 3. 句中状态 */}
+            {(sentenceRole ?? detail.sentenceRole) && (
+              <section className={`rounded-xl p-3.5 border ${tCfg.subtleBgClass} ${tCfg.borderClass}`}>
+                <div className="flex items-center gap-1.5 text-xs font-bold mb-2">
+                  <BookMarked className="w-3.5 h-3.5" style={{ color: accent }} />
+                  <span>句中状态</span>
+                </div>
 
-              {sentence && (
-                <p className={`text-xs leading-relaxed mb-2.5 pb-2.5 border-b ${tCfg.borderClass}`}>
-                  {renderHighlightedSentence(sentence.en, displayWord, accent, tCfg.isDark)}
-                </p>
-              )}
+                {sentence && (
+                  <p className={`text-xs leading-relaxed mb-2.5 pb-2.5 border-b ${tCfg.borderClass}`}>
+                    {renderHighlightedSentence(sentence.en, displayWord, accent, tCfg.isDark)}
+                  </p>
+                )}
 
-              <div className="grid grid-cols-2 gap-2 text-xs mb-2.5">
-                <div className={`rounded-lg px-2.5 py-1.5 border ${tCfg.borderClass}`}>
-                  <div className={`text-[10px] ${tCfg.mutedTextClass}`}>本句词性</div>
-                  <div className="font-semibold mt-0.5">{detail.sentenceRole.posInSentence}</div>
-                </div>
-                <div className={`rounded-lg px-2.5 py-1.5 border ${tCfg.borderClass}`}>
-                  <div className={`text-[10px] ${tCfg.mutedTextClass}`}>本句释义</div>
-                  <div className="font-semibold mt-0.5">{detail.sentenceRole.meaningInSentence}</div>
-                </div>
-              </div>
+                {(() => {
+                  const role = (sentenceRole ?? detail.sentenceRole)!
+                  return (
+                    <>
+                      <div className="grid grid-cols-2 gap-2 text-xs mb-2.5">
+                        <div className={`rounded-lg px-2.5 py-1.5 border ${tCfg.borderClass}`}>
+                          <div className={`text-[10px] ${tCfg.mutedTextClass}`}>本句词性</div>
+                          <div className="font-semibold mt-0.5">{role.posInSentence}</div>
+                        </div>
+                        <div className={`rounded-lg px-2.5 py-1.5 border ${tCfg.borderClass}`}>
+                          <div className={`text-[10px] ${tCfg.mutedTextClass}`}>本句释义</div>
+                          <div className="font-semibold mt-0.5">{role.meaningInSentence}</div>
+                        </div>
+                      </div>
 
-              <div className="space-y-1.5 text-xs leading-relaxed">
-                <div>
-                  <span className={`font-semibold ${tCfg.mutedTextClass}`}>形态与成分：</span>
-                  <span>{detail.sentenceRole.formStatus}</span>
-                </div>
-                <div>
-                  <span className={`font-semibold ${tCfg.mutedTextClass}`}>句中搭配：</span>
-                  <code
-                    className="px-1.5 py-0.5 rounded font-mono text-[11px] font-semibold"
-                    style={{ backgroundColor: `${accent}20`, color: accent }}
-                  >
-                    {detail.sentenceRole.collocation}
-                  </code>
-                </div>
-                <p className={`pt-1 ${tCfg.mutedTextClass}`}>{detail.sentenceRole.grammarNote}</p>
-              </div>
-            </section>
+                      <div className="space-y-1.5 text-xs leading-relaxed">
+                        <div>
+                          <span className={`font-semibold ${tCfg.mutedTextClass}`}>形态与成分：</span>
+                          <span>{role.formStatus}</span>
+                        </div>
+                        <div>
+                          <span className={`font-semibold ${tCfg.mutedTextClass}`}>句中搭配：</span>
+                          <code
+                            className="px-1.5 py-0.5 rounded font-mono text-[11px] font-semibold"
+                            style={{ backgroundColor: `${accent}20`, color: accent }}
+                          >
+                            {role.collocation}
+                          </code>
+                        </div>
+                        <p className={`pt-1 ${tCfg.mutedTextClass}`}>{role.grammarNote}</p>
+                      </div>
+                    </>
+                  )
+                })()}
+              </section>
+            )}
 
             {/* 4. 常见场景 */}
             <section>
@@ -327,7 +338,7 @@ export function EssayWordPanel({
             <section className={`rounded-xl p-3.5 border border-dashed ${tCfg.borderClass}`}>
               <div className="text-xs font-semibold mb-1">精析内容待补充</div>
               <p className={`text-xs leading-relaxed ${tCfg.mutedTextClass}`}>
-                当前已完成<strong>第 1 句</strong>全部 {detailedWords.length} 个单词的完整精析，可先点击下方词语查看示例：
+                当前已完成<strong>第 1 段</strong>全部单词的完整精析，可先点击下方示例词语或第 1 段任意词查看：
               </p>
               <div className="mt-2.5 flex flex-wrap gap-1.5">
                 {detailedWords.map((w) => (

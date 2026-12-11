@@ -4,8 +4,9 @@
     "titleZh": "现代人的健康、学习与工作之旅（351词全覆盖精读）",
     "coveredWords": 351,
     "totalTargetWords": 351,
-    "detailedSentences": 1,
-    "detailedWords": 14
+    "detailedSentences": 5,
+    "detailedWords": 103,
+    "totalSentences": 35
   },
   "paragraphs": [
     {
@@ -22,22 +23,26 @@
         {
           "id": "s2",
           "en": "In every city and country around the world, both a young adult and an old parent want to find the best way to live well at any age.",
-          "zh": "在世界各地的每一座城市与国家里，无论年轻人还是年长的父母，都想在任何年龄找到好好生活的最佳方式。"
+          "zh": "在世界各地的每一座城市与国家里，无论年轻人还是年长的父母，都想在任何年龄找到好好生活的最佳方式。",
+          "detailed": true
         },
         {
           "id": "s3",
           "en": "However, real change does not happen in one minute or one hour; it takes time, clear focus, and enough patience for this effort to show its true effect.",
-          "zh": "然而，真正的改变不会在一分钟或一小时内发生；它需要时间、清晰的专注力以及足够的耐心，才能让这份努力展现出真正的效果。"
+          "zh": "然而，真正的改变不会在一分钟或一小时内发生；它需要时间、清晰的专注力以及足够的耐心，才能让这份努力展现出真正的效果。",
+          "detailed": true
         },
         {
           "id": "s4",
           "en": "As we look back on each recent year, we can see that almost every person has faced some hard problem or stress.",
-          "zh": "当我们回顾近来的每一年时，可以看到几乎每个人都曾面对过某些棘手的问题或压力。"
+          "zh": "当我们回顾近来的每一年时，可以看到几乎每个人都曾面对过某些棘手的问题或压力。",
+          "detailed": true
         },
         {
           "id": "s5",
           "en": "Even so, if you believe in your own ability, try your best, and keep moving forward, you will be able to become stronger and make a lot of progress day by day.",
-          "zh": "即便如此，如果你相信自己的能力、竭尽全力并不断前行，你就能变得更强大，日复一日地取得很大进步。"
+          "zh": "即便如此，如果你相信自己的能力、竭尽全力并不断前行，你就能变得更强大，日复一日地取得很大进步。",
+          "detailed": true
         }
       ]
     },
@@ -228,236 +233,125 @@
     }
   ],
   "wordDetails": {
-    "today": {
-      "word": "today",
-      "phonetic": "/təˈdeɪ/",
-      "meaning": "今天；当今；如今",
-      "pos": "副词 / 名词",
-      "mnemonic": "today：to（到）+ day（这一天）→ 今天 / 如今",
-      "sentenceRole": {
-        "posInSentence": "副词 (adv.)",
-        "meaningInSentence": "如今；在当今时代",
-        "formStatus": "原形，放在句首作时间状语（修饰整个句子）",
-        "grammarNote": "这里不是指具体的“今天星期几”，而是广义的“当今、现在”，引出整篇作文的时代背景。",
-        "collocation": "Today, ...（句首引出当下现象）"
-      },
+    "a": {
+      "word": "a",
+      "phonetic": "/ə/",
+      "meaning": "一（个）；任一（不定冠词）",
+      "pos": "不定冠词",
+      "mnemonic": "a：放在辅音音素开头的单数名词前，表示“一个/某一个”",
       "scenarios": [
         {
-          "phrase": "today（具体某一天）",
-          "meaning": "今天",
-          "en": "What is the weather like today?",
-          "zh": "今天天气怎么样？"
+          "phrase": "a + 单数名词",
+          "meaning": "一个……",
+          "en": "She bought a new book today.",
+          "zh": "她今天买了一本新书。"
         },
         {
-          "phrase": "today（广义时代）",
-          "meaning": "如今，当今",
-          "en": "People rely on phones a lot today.",
-          "zh": "如今人们非常依赖手机。"
+          "phrase": "a lot of",
+          "meaning": "许多，大量",
+          "en": "We have a lot of work to do.",
+          "zh": "我们有很多工作要做。"
         },
         {
-          "phrase": "today's + 名词",
-          "meaning": "今天的 / 当今的……",
-          "en": "Today's news is very important.",
-          "zh": "今天的新闻非常重要。"
-        },
-        {
-          "phrase": "from today on",
-          "meaning": "从今天起",
-          "en": "From today on, I will sleep early.",
-          "zh": "从今天起，我要早睡。"
+          "phrase": "a day / a week",
+          "meaning": "每一天 / 每一周",
+          "en": "Drink water eight times a day.",
+          "zh": "每天喝八次水。"
         }
       ],
       "structures": [
         {
-          "pattern": "Today, + 完整句子",
-          "example": "Today, many people work online.",
-          "zh": "如今，许多人在网上工作。"
+          "pattern": "a + 辅音音素开头单数名词",
+          "example": "a young adult / a university",
+          "zh": "一位年轻人 / 一所大学"
         },
         {
-          "pattern": "动词 + ... + today",
-          "example": "I feel great today.",
-          "zh": "我今天感觉很棒。"
+          "pattern": "a + 形容词 + 单数名词",
+          "example": "a good idea",
+          "zh": "一个好主意"
         },
         {
-          "pattern": "today's + 名词",
-          "example": "today's world",
-          "zh": "当今世界"
+          "pattern": "数量 + a + 时间单位",
+          "example": "twice a week",
+          "zh": "每周两次"
         }
       ]
     },
-    "many": {
-      "word": "many",
-      "phonetic": "/ˈmeni/",
-      "meaning": "许多的；大量的",
-      "pos": "限定词 / 代词",
-      "mnemonic": "many：只修饰「数得清的复数」（many people / many books）",
-      "sentenceRole": {
-        "posInSentence": "限定词 (det.)",
-        "meaningInSentence": "许多的",
-        "formStatus": "原级，修饰可数复数名词 people",
-        "grammarNote": "英语里“许多”分可数和不可数：people 是复数概念，所以用 many，不能用 much。",
-        "collocation": "many people（许多人）"
-      },
-      "scenarios": [
-        {
-          "phrase": "many + 可数名词复数",
-          "meaning": "许多……",
-          "en": "Many students like this course.",
-          "zh": "许多学生喜欢这门课。"
-        },
-        {
-          "phrase": "how many ...?",
-          "meaning": "多少个……？（问数量）",
-          "en": "How many words did you learn?",
-          "zh": "你学了多少个单词？"
-        },
-        {
-          "phrase": "too many",
-          "meaning": "太多（常带负面感觉）",
-          "en": "There are too many cars on the road.",
-          "zh": "路上的车太多了。"
-        },
-        {
-          "phrase": "many of + 复数",
-          "meaning": "……中的许多人/物",
-          "en": "Many of my friends live nearby.",
-          "zh": "我的许多朋友住在附近。"
-        }
-      ],
-      "structures": [
-        {
-          "pattern": "many + 复数名词",
-          "example": "many people / many books",
-          "zh": "许多人 / 许多书"
-        },
-        {
-          "pattern": "how many + 复数名词",
-          "example": "How many hours?",
-          "zh": "多少小时？"
-        },
-        {
-          "pattern": "so / too / very + many",
-          "example": "so many ideas",
-          "zh": "这么多想法"
-        },
-        {
-          "pattern": "many of + the/my/them",
-          "example": "many of them",
-          "zh": "他们中的许多人"
-        }
-      ]
-    },
-    "people": {
-      "word": "people",
-      "phonetic": "/ˈpiːpl/",
-      "meaning": "人；人们；民族",
+    "ability": {
+      "word": "ability",
+      "phonetic": "/əˈbɪləti/",
+      "meaning": "能力；才能；本领",
       "pos": "名词",
-      "mnemonic": "people：天生就是复数，后面动词直接用原形（people think）",
-      "sentenceRole": {
-        "posInSentence": "名词 (n. 复数)",
-        "meaningInSentence": "人们",
-        "formStatus": "集合复数名词，作本句主语（many people）",
-        "grammarNote": "people 本身就表示“人们（复数）”，所以不加 s，后面的谓语动词 think 也用原形而不是 thinks。",
-        "collocation": "many people think（许多人思考）"
-      },
+      "mnemonic": "ability：able（能够的）变名词 → 能力",
       "scenarios": [
         {
-          "phrase": "many / most people",
-          "meaning": "许多 / 大多数人",
-          "en": "Most people want a happy life.",
-          "zh": "大多数人想要幸福的生活。"
+          "phrase": "the ability to do",
+          "meaning": "做某事的能力",
+          "en": "Everyone has the ability to learn.",
+          "zh": "每个人都有学习的能力。"
         },
         {
-          "phrase": "young / old people",
-          "meaning": "年轻人 / 老年人",
-          "en": "Young people learn new tech fast.",
-          "zh": "年轻人学新技术很快。"
+          "phrase": "language / reading ability",
+          "meaning": "语言 / 阅读能力",
+          "en": "Practice improves your speaking ability.",
+          "zh": "练习能提升你的口语能力。"
         },
         {
-          "phrase": "people around the world",
-          "meaning": "世界各地的人们",
-          "en": "People around the world love music.",
-          "zh": "世界各地的人们都喜爱音乐。"
-        },
-        {
-          "phrase": "the people",
-          "meaning": "人民；民众",
-          "en": "The government should serve the people.",
-          "zh": "政府应当服务人民。"
+          "phrase": "to the best of one's ability",
+          "meaning": "尽自己最大能力",
+          "en": "Do it to the best of your ability.",
+          "zh": "尽你最大努力去做吧。"
         }
       ],
       "structures": [
         {
-          "pattern": "形容词 + people",
-          "example": "local people",
-          "zh": "当地人"
+          "pattern": "ability to + 动词原形",
+          "example": "ability to solve problems",
+          "zh": "解决问题的能力"
         },
         {
-          "pattern": "people + 动词原形",
-          "example": "People need water.",
-          "zh": "人们需要水。"
-        },
-        {
-          "pattern": "people who + 从句",
-          "example": "people who work hard",
-          "zh": "努力工作的人"
+          "pattern": "one's own ability",
+          "example": "trust your own ability",
+          "zh": "相信你自己的能力"
         }
       ]
     },
-    "think": {
-      "word": "think",
-      "phonetic": "/θɪŋk/",
-      "meaning": "思考；认为；想",
-      "pos": "动词",
-      "mnemonic": "think：动脑「想 / 思考」+ 表达观点「我认为」",
-      "sentenceRole": {
-        "posInSentence": "动词 (v.)",
-        "meaningInSentence": "思考；考虑",
-        "formStatus": "一般现在时原形（配合复数主语 many people）",
-        "grammarNote": "在这里和后面的 about 组成固定动词短语 think about（思考某事），表示当今普遍存在的状态。",
-        "collocation": "think about + 宾语（思考……）"
-      },
+    "able": {
+      "word": "able",
+      "phonetic": "/ˈeɪbl/",
+      "meaning": "能够的；有能力的",
+      "pos": "形容词",
+      "mnemonic": "able：最常用搭档 be able to = can（能够），且能接在 will 后面（will be able to）",
       "scenarios": [
         {
-          "phrase": "think about",
-          "meaning": "考虑；思考",
-          "en": "I need to think about this plan.",
-          "zh": "我需要考虑一下这个计划。"
+          "phrase": "be able to do",
+          "meaning": "能够做某事",
+          "en": "I am able to finish it tonight.",
+          "zh": "我今晚能完成它。"
         },
         {
-          "phrase": "I think (that)...",
-          "meaning": "我认为……",
-          "en": "I think it is a great idea.",
-          "zh": "我认为这是个很棒的主意。"
+          "phrase": "will be able to",
+          "meaning": "将来能够（can 不能跟 will）",
+          "en": "You will be able to speak smoothly.",
+          "zh": "你将来能流利开口说。"
         },
         {
-          "phrase": "think of",
-          "meaning": "想起；觉得……怎么样",
-          "en": "What do you think of this book?",
-          "zh": "你觉得这本书怎么样？"
-        },
-        {
-          "phrase": "think twice",
-          "meaning": "三思而后行",
-          "en": "Think twice before you buy it.",
-          "zh": "买之前请三思。"
+          "phrase": "be unable to",
+          "meaning": "无法做某事",
+          "en": "He was unable to come on time.",
+          "zh": "他没能按时赶来。"
         }
       ],
       "structures": [
         {
-          "pattern": "think about + 名词/动名词/疑问词",
-          "example": "think about how to start",
-          "zh": "思考如何开始"
+          "pattern": "be able to + 动词原形",
+          "example": "be able to become stronger",
+          "zh": "能够变得更强"
         },
         {
-          "pattern": "think + (that) 从句",
-          "example": "I think she is right.",
-          "zh": "我觉得她是对的。"
-        },
-        {
-          "pattern": "think of + 名词",
-          "example": "think of a good name",
-          "zh": "想出一个好名字"
+          "pattern": "will / might + be able to do",
+          "example": "will be able to help",
+          "zh": "将能够帮忙"
         }
       ]
     },
@@ -467,13 +361,6 @@
       "meaning": "关于；大约",
       "pos": "介词 / 副词",
       "mnemonic": "about：关于 + 大约 + ……怎么样",
-      "sentenceRole": {
-        "posInSentence": "介词 (prep.)",
-        "meaningInSentence": "关于",
-        "formStatus": "固定介词，紧跟 think 构成短语 think about",
-        "grammarNote": "它把动词 think 和后面的目标（how to improve...）连接起来，明确“思考的内容是关于什么”。",
-        "collocation": "think about + how to do"
-      },
       "scenarios": [
         {
           "phrase": "think about",
@@ -545,334 +432,159 @@
         }
       ]
     },
-    "how": {
-      "word": "how",
-      "phonetic": "/haʊ/",
-      "meaning": "如何；怎样；多么",
-      "pos": "副词 / 连词",
-      "mnemonic": "how：问「方法（如何）」+ 问「程度（多么）」",
-      "sentenceRole": {
-        "posInSentence": "疑问副词 (adv.)",
-        "meaningInSentence": "如何；怎样",
-        "formStatus": "与 to improve 构成「疑问词 + 不定式」结构，整体作 about 的宾语",
-        "grammarNote": "how to do 是英语里超级高频的实用结构，意思是“如何做某事”，比写一整句从句更简洁。",
-        "collocation": "how to improve（如何改善）"
-      },
+    "adult": {
+      "word": "adult",
+      "phonetic": "/ˈædʌlt/",
+      "meaning": "成年人；成年的",
+      "pos": "名词 / 形容词",
+      "mnemonic": "adult：反义词 child（儿童），young adult 指“青年/年轻成年人”",
       "scenarios": [
         {
-          "phrase": "how to do",
-          "meaning": "如何做某事",
-          "en": "I know how to solve this problem.",
-          "zh": "我知道如何解决这个问题。"
+          "phrase": "young adult",
+          "meaning": "年轻成年人，青年",
+          "en": "Many young adults work in big cities.",
+          "zh": "许多年轻人在大城市工作。"
         },
         {
-          "phrase": "How are you?",
-          "meaning": "你好吗？（问状态）",
-          "en": "How are you feeling today?",
-          "zh": "你今天感觉怎么样？"
+          "phrase": "adult life",
+          "meaning": "成年生活",
+          "en": "Adult life brings more choices.",
+          "zh": "成年生活带来更多选择。"
         },
         {
-          "phrase": "how much / how many",
-          "meaning": "多少钱 / 多少个",
-          "en": "How much does this phone cost?",
-          "zh": "这部手机多少钱？"
-        },
-        {
-          "phrase": "how + 形容词",
-          "meaning": "多么……（感叹/程度）",
-          "en": "How easy it is!",
-          "zh": "这多么简单啊！"
+          "phrase": "adults and children",
+          "meaning": "大人和小孩",
+          "en": "This park is fun for adults and children.",
+          "zh": "这个公园大人小孩都爱玩。"
         }
       ],
       "structures": [
         {
-          "pattern": "how to + 动词原形",
-          "example": "how to learn English",
-          "zh": "如何学英语"
+          "pattern": "a / an + (形容词) + adult",
+          "example": "a young adult",
+          "zh": "一位年轻成年人"
         },
         {
-          "pattern": "how + 形容词/副词",
-          "example": "how long / how often",
-          "zh": "多久 / 多经常"
-        },
-        {
-          "pattern": "how + 完整句子",
-          "example": "Tell me how it works.",
-          "zh": "告诉我它是怎么运转的。"
+          "pattern": "adult + 名词",
+          "example": "adult education",
+          "zh": "成人教育"
         }
       ]
     },
-    "to": {
-      "word": "to",
-      "phonetic": "/tuː/",
-      "meaning": "去；向；构成动词不定式",
-      "pos": "不定式符号 / 介词",
-      "mnemonic": "to：指向方向「去/给」+ 动词前的小桥梁「to + 动词原形」",
-      "sentenceRole": {
-        "posInSentence": "不定式符号 (infinitive marker)",
-        "meaningInSentence": "无单独实义，引出动作“去改善”",
-        "formStatus": "跟在 how 后面，引导动词原形 improve（how to improve）",
-        "grammarNote": "注意区分：这里 to 后面跟动词原形 improve，是不定式符号，不是“去某地”的介词。",
-        "collocation": "how to + 动词原形"
-      },
-      "scenarios": [
-        {
-          "phrase": "want / need / try to do",
-          "meaning": "想要 / 需要 / 尝试做……",
-          "en": "I want to learn more words.",
-          "zh": "我想学更多单词。"
-        },
-        {
-          "phrase": "go to + 地点",
-          "meaning": "去某地（介词用法）",
-          "en": "She goes to school early.",
-          "zh": "她很早去上学。"
-        },
-        {
-          "phrase": "from ... to ...",
-          "meaning": "从……到……",
-          "en": "We work from nine to five.",
-          "zh": "我们朝九晚五工作。"
-        },
-        {
-          "phrase": "give / talk to + 人",
-          "meaning": "给某人 / 和某人说话",
-          "en": "Please give the book to him.",
-          "zh": "请把这本书给他。"
-        }
-      ],
-      "structures": [
-        {
-          "pattern": "to + 动词原形",
-          "example": "to improve / to study",
-          "zh": "去改善 / 去学习"
-        },
-        {
-          "pattern": "to + 地点/人",
-          "example": "go to work / talk to me",
-          "zh": "去上班 / 和我说话"
-        },
-        {
-          "pattern": "from A to B",
-          "example": "from morning to night",
-          "zh": "从早到晚"
-        }
-      ]
-    },
-    "improve": {
-      "word": "improve",
-      "phonetic": "/ɪmˈpruːv/",
-      "meaning": "改善；提高；进步",
-      "pos": "动词",
-      "mnemonic": "improve：im（进入）+ prove（变好/证明）→ 让事情变得更好",
-      "sentenceRole": {
-        "posInSentence": "及物动词 (vt.)",
-        "meaningInSentence": "改善；提升",
-        "formStatus": "动词原形（在不定式符号 to 后面必须用原形）",
-        "grammarNote": "后面一口气接了三个并列宾语：their health, work, and future life（他们的健康、工作和未来生活）。",
-        "collocation": "improve health / work / life"
-      },
-      "scenarios": [
-        {
-          "phrase": "improve + 技能/水平",
-          "meaning": "提高某项能力",
-          "en": "Reading helps improve your English.",
-          "zh": "阅读有助于提高你的英语。"
-        },
-        {
-          "phrase": "improve + 健康/生活",
-          "meaning": "改善健康/生活质量",
-          "en": "Good sleep can improve your health.",
-          "zh": "好睡眠能改善你的健康。"
-        },
-        {
-          "phrase": "improve（不及物）",
-          "meaning": "自行好转，进步",
-          "en": "The weather is starting to improve.",
-          "zh": "天气开始好转了。"
-        },
-        {
-          "phrase": "room to improve",
-          "meaning": "提升空间",
-          "en": "There is still room to improve.",
-          "zh": "还有提升的空间。"
-        }
-      ],
-      "structures": [
-        {
-          "pattern": "improve + 名词",
-          "example": "improve quality / improve skills",
-          "zh": "提升质量 / 提高技能"
-        },
-        {
-          "pattern": "主语 + improve",
-          "example": "My memory improved.",
-          "zh": "我的记忆力变好了。"
-        },
-        {
-          "pattern": "improve on + 名词",
-          "example": "improve on the old design",
-          "zh": "在旧设计上改进"
-        }
-      ]
-    },
-    "their": {
-      "word": "their",
-      "phonetic": "/ðer/",
-      "meaning": "他们的；她们的；它们的",
-      "pos": "形容词性物主代词",
-      "mnemonic": "their：they（他们）变成「他们的」，后面必须跟名词",
-      "sentenceRole": {
-        "posInSentence": "物主代词 (pron.)",
-        "meaningInSentence": "他们的；自己的",
-        "formStatus": "回指本句主语 many people，同时修饰 health, work, and future life",
-        "grammarNote": "英语很讲究物主归属，中文说“改善健康”，英语习惯加上 their 表示“改善他们自己的健康”。",
-        "collocation": "their health, work, and future life"
-      },
-      "scenarios": [
-        {
-          "phrase": "their + 家庭/朋友",
-          "meaning": "他们的家人/朋友",
-          "en": "They love their family very much.",
-          "zh": "他们非常爱自己的家人。"
-        },
-        {
-          "phrase": "their own + 名词",
-          "meaning": "他们自己的……",
-          "en": "Kids need their own space.",
-          "zh": "孩子需要他们自己的空间。"
-        },
-        {
-          "phrase": "do their best",
-          "meaning": "尽他们最大的努力",
-          "en": "The team will do their best.",
-          "zh": "团队会竭尽全力。"
-        }
-      ],
-      "structures": [
-        {
-          "pattern": "their + 名词",
-          "example": "their house / their work",
-          "zh": "他们的房子 / 他们的工作"
-        },
-        {
-          "pattern": "their own + 名词",
-          "example": "their own way",
-          "zh": "他们自己的方式"
-        }
-      ]
-    },
-    "health": {
-      "word": "health",
-      "phonetic": "/helθ/",
-      "meaning": "健康；卫生；健康状况",
-      "pos": "名词",
-      "mnemonic": "health（名词：健康）vs healthy（加 y 变形容词：健康的）",
-      "sentenceRole": {
-        "posInSentence": "不可数名词 (n.)",
-        "meaningInSentence": "健康",
-        "formStatus": "不可数名词（不加 s），与 work、future life 并列作 improve 的宾语",
-        "grammarNote": "这是本句第 1 个核心主题词，同时也是知识图谱里「健康与生活」分组的中心词！",
-        "collocation": "improve their health（改善健康）"
-      },
-      "scenarios": [
-        {
-          "phrase": "good / poor health",
-          "meaning": "身体健康 / 状况不佳",
-          "en": "He is in very good health.",
-          "zh": "他身体非常健康。"
-        },
-        {
-          "phrase": "mental / physical health",
-          "meaning": "心理健康 / 身体健康",
-          "en": "Sleep is key to mental health.",
-          "zh": "睡眠是心理健康的关键。"
-        },
-        {
-          "phrase": "health care",
-          "meaning": "医疗保健",
-          "en": "Public health care helps everyone.",
-          "zh": "公共医疗保健惠及每个人。"
-        },
-        {
-          "phrase": "be good for your health",
-          "meaning": "对你的健康有益",
-          "en": "Walking is good for your health.",
-          "zh": "散步对你的健康有益。"
-        }
-      ],
-      "structures": [
-        {
-          "pattern": "in good/bad health",
-          "example": "stay in good health",
-          "zh": "保持健康"
-        },
-        {
-          "pattern": "health + 名词",
-          "example": "health problem / health risk",
-          "zh": "健康问题 / 健康风险"
-        },
-        {
-          "pattern": "动词 + one's health",
-          "example": "protect your health",
-          "zh": "保护你的健康"
-        }
-      ]
-    },
-    "work": {
-      "word": "work",
-      "phonetic": "/wɜːrk/",
-      "meaning": "工作；起作用；作品",
+    "age": {
+      "word": "age",
+      "phonetic": "/eɪdʒ/",
+      "meaning": "年龄；时代；变老",
       "pos": "名词 / 动词",
-      "mnemonic": "work：名词是「工作（不可数）」；动词是「干活 / 机器运转 / 办法管用」",
-      "sentenceRole": {
-        "posInSentence": "不可数名词 (n.)",
-        "meaningInSentence": "工作；事业",
-        "formStatus": "不可数名词，与 health、future life 并列，共享前面的 their",
-        "grammarNote": "表“工作”时 work 不可数（不能说 a work），想说“一份工作”要用 a job。它也是图谱「工作与商业」的中心词。",
-        "collocation": "improve their ... work（改善工作）"
-      },
+      "mnemonic": "age：人的年岁叫「年龄」，历史的大段时期叫「时代」",
       "scenarios": [
         {
-          "phrase": "at work / go to work",
-          "meaning": "在上班 / 去上班",
-          "en": "She is at work right now.",
-          "zh": "她现在正在上班。"
+          "phrase": "at any age",
+          "meaning": "在任何年龄",
+          "en": "You can learn a skill at any age.",
+          "zh": "任何年龄都能学一门技能。"
         },
         {
-          "phrase": "work hard",
-          "meaning": "努力工作",
-          "en": "They work hard every day.",
-          "zh": "他们每天都很努力工作。"
+          "phrase": "at the age of + 数字",
+          "meaning": "在……岁时",
+          "en": "He started school at the age of six.",
+          "zh": "他六岁开始上学。"
         },
         {
-          "phrase": "It works!",
-          "meaning": "管用！生效了！",
-          "en": "This new plan really works.",
-          "zh": "这个新计划真的很管用。"
-        },
-        {
-          "phrase": "work on + 事物",
-          "meaning": "从事 / 致力于……",
-          "en": "We are working on a new product.",
-          "zh": "我们正在开发一款新产品。"
+          "phrase": "digital / modern age",
+          "meaning": "数字时代 / 现代",
+          "en": "We live in the information age.",
+          "zh": "我们生活在信息时代。"
         }
       ],
       "structures": [
         {
-          "pattern": "at / after / before work",
-          "example": "meet after work",
-          "zh": "下班后见面"
+          "pattern": "at + any / the + age (of ...)",
+          "example": "at the age of twenty",
+          "zh": "在二十岁时"
         },
         {
-          "pattern": "work as + 职业",
-          "example": "work as a teacher",
-          "zh": "当老师"
+          "pattern": "in the + 形容词 + age",
+          "example": "in the modern age",
+          "zh": "在现代"
+        }
+      ]
+    },
+    "almost": {
+      "word": "almost",
+      "phonetic": "/ˈɔːlmoʊst/",
+      "meaning": "几乎；差不多",
+      "pos": "副词",
+      "mnemonic": "almost：all（全部）+ most（最）→ 差一点就全部了 → 几乎",
+      "scenarios": [
+        {
+          "phrase": "almost every / all",
+          "meaning": "几乎每一个 / 几乎全部",
+          "en": "Almost every person uses a phone.",
+          "zh": "几乎每个人都用手机。"
         },
         {
-          "pattern": "work on + 项目",
-          "example": "work on the report",
-          "zh": "写报告"
+          "phrase": "almost ready / done",
+          "meaning": "差不多好了 / 快完成了",
+          "en": "Dinner is almost ready.",
+          "zh": "晚饭差不多好了。"
+        },
+        {
+          "phrase": "almost never",
+          "meaning": "几乎从不",
+          "en": "She almost never misses class.",
+          "zh": "她几乎从不缺课。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "almost + every / all / always",
+          "example": "almost every day",
+          "zh": "几乎每天"
+        },
+        {
+          "pattern": "almost + 形容词 / 数字",
+          "example": "almost ten years",
+          "zh": "将近十年"
+        }
+      ]
+    },
+    "an": {
+      "word": "an",
+      "phonetic": "/æn/",
+      "meaning": "一（个）（用于元音音素前）",
+      "pos": "不定冠词",
+      "mnemonic": "an：和 a 意思完全一样，但专门配元音音素（a/e/i/o/u 发音）开头的词，读起来不打结",
+      "scenarios": [
+        {
+          "phrase": "an + 元音开头词",
+          "meaning": "一个……",
+          "en": "An apple a day keeps the doctor away.",
+          "zh": "一天一苹果，医生远离我。"
+        },
+        {
+          "phrase": "an hour",
+          "meaning": "一小时（h 不发音，按元音算）",
+          "en": "Wait for an hour, please.",
+          "zh": "请等一个小时。"
+        },
+        {
+          "phrase": "an old + 名词",
+          "meaning": "一位年长的 / 一个旧的……",
+          "en": "I met an old friend yesterday.",
+          "zh": "我昨天遇到了一位老朋友。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "an + 元音音素开头单数名词",
+          "example": "an idea / an hour",
+          "zh": "一个主意 / 一小时"
+        },
+        {
+          "pattern": "an + 元音开头形容词 + 名词",
+          "example": "an old parent",
+          "zh": "一位年长的父母"
         }
       ]
     },
@@ -882,13 +594,6 @@
       "meaning": "和；并且；然后",
       "pos": "连词",
       "mnemonic": "and：英语最常用的「胶水词」，把同地位的词或句子粘在一起",
-      "sentenceRole": {
-        "posInSentence": "并列连词 (conj.)",
-        "meaningInSentence": "和；以及",
-        "formStatus": "连接三个并列名词：A, B, and C（health, work, and future life）",
-        "grammarNote": "英语列举三个以上事物时，通常只在最后两项之间加 and（A, B, and C），前面的逗号叫牛津逗号。",
-        "collocation": "health, work, and future life"
-      },
       "scenarios": [
         {
           "phrase": "A and B（连接词）",
@@ -933,19 +638,1148 @@
         }
       ]
     },
+    "any": {
+      "word": "any",
+      "phonetic": "/ˈeni/",
+      "meaning": "任何；一些（多用于疑问/否定）",
+      "pos": "限定词 / 代词",
+      "mnemonic": "any：疑问否定表「一些」，肯定句表「任何（一个）」",
+      "scenarios": [
+        {
+          "phrase": "at any age / time",
+          "meaning": "在任何年龄 / 随时",
+          "en": "You can call me at any time.",
+          "zh": "你随时可以给我打电话。"
+        },
+        {
+          "phrase": "Do you have any ...?",
+          "meaning": "你有一些……吗？",
+          "en": "Do you have any questions?",
+          "zh": "你有什么问题吗？"
+        },
+        {
+          "phrase": "not ... any",
+          "meaning": "一点也没有",
+          "en": "I don't have any money left.",
+          "zh": "我一点钱也没剩了。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "any + 单数名词（肯定句）",
+          "example": "any day / any person",
+          "zh": "任何一天 / 任何人"
+        },
+        {
+          "pattern": "疑问/否定 + any + 复数/不可数",
+          "example": "not any time",
+          "zh": "没有任何时间"
+        }
+      ]
+    },
+    "around": {
+      "word": "around",
+      "phonetic": "/əˈraʊnd/",
+      "meaning": "在周围；世界各地；大约",
+      "pos": "介词 / 副词",
+      "mnemonic": "around：a + round（圆）→ 绕一圈 → 在周围 / 遍布各地 / 大约",
+      "scenarios": [
+        {
+          "phrase": "around the world",
+          "meaning": "世界各地，全世界",
+          "en": "People around the world love coffee.",
+          "zh": "世界各地的人都爱喝咖啡。"
+        },
+        {
+          "phrase": "look around",
+          "meaning": "环顾四周，四处逛逛",
+          "en": "Let's look around the city.",
+          "zh": "我们在城里逛逛吧。"
+        },
+        {
+          "phrase": "around + 数字/时间",
+          "meaning": "大约（≈ about）",
+          "en": "Let's meet around seven.",
+          "zh": "我们七点左右见吧。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "around + the world / corner",
+          "example": "around the world",
+          "zh": "遍布全世界"
+        },
+        {
+          "pattern": "动词 + around",
+          "example": "walk around / turn around",
+          "zh": "四处走走 / 转身"
+        }
+      ]
+    },
+    "as": {
+      "word": "as",
+      "phonetic": "/æz/",
+      "meaning": "当……时；作为；因为；像……一样",
+      "pos": "连词 / 介词",
+      "mnemonic": "as：四大金刚义——「当……时 + 作为 + 因为 + 像」",
+      "scenarios": [
+        {
+          "phrase": "as + 完整句子",
+          "meaning": "当……时候，随着……",
+          "en": "As time goes by, we grow wiser.",
+          "zh": "随着时间推移，我们更明智了。"
+        },
+        {
+          "phrase": "work as + 职业",
+          "meaning": "作为……工作",
+          "en": "She works as a teacher.",
+          "zh": "她的职业是老师。"
+        },
+        {
+          "phrase": "as ... as",
+          "meaning": "和……一样……",
+          "en": "Try to be as calm as you can.",
+          "zh": "尽量保持冷静。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "As + 从句, 主句",
+          "example": "As we look back, we learn.",
+          "zh": "回顾过去时，我们有所领悟。"
+        },
+        {
+          "pattern": "as + 名词（身份）",
+          "example": "as a student",
+          "zh": "作为一名学生"
+        },
+        {
+          "pattern": "as + 形容词/副词 + as",
+          "example": "as soon as possible",
+          "zh": "尽快"
+        }
+      ]
+    },
+    "at": {
+      "word": "at",
+      "phonetic": "/æt/",
+      "meaning": "在（某点/某时刻/某年龄）",
+      "pos": "介词",
+      "mnemonic": "at：精准戳中「一个小点」——小地点（at home）、精确时刻（at 8:00）、年龄点（at any age）",
+      "scenarios": [
+        {
+          "phrase": "at + 时间点/年龄",
+          "meaning": "在……点 / 在……岁",
+          "en": "The class starts at nine.",
+          "zh": "课程九点开始。"
+        },
+        {
+          "phrase": "at home / school / work",
+          "meaning": "在家 / 在校 / 在上班",
+          "en": "I stay at home on Sundays.",
+          "zh": "我周日待在家里。"
+        },
+        {
+          "phrase": "look at / good at",
+          "meaning": "看…… / 擅长……",
+          "en": "She is really good at writing.",
+          "zh": "她非常擅长写作。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "at + 具体时刻/年龄",
+          "example": "at any age / at noon",
+          "zh": "在任何年龄 / 在中午"
+        },
+        {
+          "pattern": "at + 小地点",
+          "example": "at the door / at work",
+          "zh": "在门口 / 在上班"
+        }
+      ]
+    },
+    "back": {
+      "word": "back",
+      "phonetic": "/bæk/",
+      "meaning": "向后；回来；背部",
+      "pos": "副词 / 名词",
+      "mnemonic": "back：方向往回叫「回来/向后」，身体部位叫「后背」",
+      "scenarios": [
+        {
+          "phrase": "look back on / at",
+          "meaning": "回顾，回首往事",
+          "en": "Look back on your progress this year.",
+          "zh": "回顾一下你今年的进步。"
+        },
+        {
+          "phrase": "come / go back",
+          "meaning": "回来 / 回去",
+          "en": "I will come back next week.",
+          "zh": "我下周回来。"
+        },
+        {
+          "phrase": "call back",
+          "meaning": "回电话",
+          "en": "Please call me back later.",
+          "zh": "请稍后给我回电话。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "动词 + back",
+          "example": "look back / give back",
+          "zh": "回顾 / 归还"
+        },
+        {
+          "pattern": "back to + 地点/状态",
+          "example": "back to work",
+          "zh": "回到工作岗位"
+        }
+      ]
+    },
+    "be": {
+      "word": "be",
+      "phonetic": "/biː/",
+      "meaning": "是；成为；处于（某种状态）",
+      "pos": "动词（系动词）",
+      "mnemonic": "be：am / is / are / was / were 的「老祖宗原形」，跟在 will / can / to 后面必须变回 be",
+      "scenarios": [
+        {
+          "phrase": "will be + 形容词/名词",
+          "meaning": "将会是……",
+          "en": "Tomorrow will be a sunny day.",
+          "zh": "明天会是个晴天。"
+        },
+        {
+          "phrase": "be able to",
+          "meaning": "能够",
+          "en": "We will be able to win.",
+          "zh": "我们将会赢。"
+        },
+        {
+          "phrase": "Be careful / happy",
+          "meaning": "小心点 / 开心点（祈使句）",
+          "en": "Be patient with yourself.",
+          "zh": "对自己要有耐心。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "情态动词 + be + 形容词",
+          "example": "will be able / can be easy",
+          "zh": "将会能够 / 可能很简单"
+        },
+        {
+          "pattern": "to + be + 名词/形容词",
+          "example": "want to be healthy",
+          "zh": "想要保持健康"
+        }
+      ]
+    },
+    "become": {
+      "word": "become",
+      "phonetic": "/bɪˈkʌm/",
+      "meaning": "变成；成为",
+      "pos": "连系动词",
+      "mnemonic": "become：be（是）+ come（来）→ 逐渐来到新状态 → 变成",
+      "scenarios": [
+        {
+          "phrase": "become + 形容词/比较级",
+          "meaning": "变得越来越……",
+          "en": "You will become stronger over time.",
+          "zh": "假以时日你会变得更强。"
+        },
+        {
+          "phrase": "become + 职业/身份",
+          "meaning": "成为一名……",
+          "en": "She wants to become a scientist.",
+          "zh": "她想成为一名科学家。"
+        },
+        {
+          "phrase": "become popular / clear",
+          "meaning": "变得流行 / 变得清晰",
+          "en": "The answer became clear soon.",
+          "zh": "答案很快就清晰了。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "become + 形容词",
+          "example": "become stronger / become easy",
+          "zh": "变得更强 / 变容易"
+        },
+        {
+          "pattern": "become + a/an + 身份名词",
+          "example": "become a teacher",
+          "zh": "成为一名老师"
+        }
+      ]
+    },
+    "believe": {
+      "word": "believe",
+      "phonetic": "/bɪˈliːv/",
+      "meaning": "相信；信任；认为",
+      "pos": "动词",
+      "mnemonic": "believe：believe sb = 信他的话；believe in sb = 信任这个人/相信它的价值",
+      "scenarios": [
+        {
+          "phrase": "believe in",
+          "meaning": "信任；相信……的能力/存在",
+          "en": "Always believe in yourself.",
+          "zh": "永远相信自己。"
+        },
+        {
+          "phrase": "believe (that) ...",
+          "meaning": "相信/认为某事是真的",
+          "en": "I believe hard work pays off.",
+          "zh": "我相信努力会有回报。"
+        },
+        {
+          "phrase": "believe it or not",
+          "meaning": "信不信由你",
+          "en": "Believe it or not, I finished early.",
+          "zh": "信不信由你，我提前完成了。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "believe in + 人/抽象名词",
+          "example": "believe in your own ability",
+          "zh": "相信你自己的能力"
+        },
+        {
+          "pattern": "believe + (that) 从句",
+          "example": "We believe we can do it.",
+          "zh": "我们相信我们能做到。"
+        }
+      ]
+    },
+    "best": {
+      "word": "best",
+      "phonetic": "/best/",
+      "meaning": "最好的；最（good/well 的最高级）",
+      "pos": "形容词 / 副词 / 名词",
+      "mnemonic": "best：good → better → best，记住两大王牌短语 the best way 和 try your best",
+      "scenarios": [
+        {
+          "phrase": "the best way to do",
+          "meaning": "做某事的最佳方式",
+          "en": "Practice is the best way to learn.",
+          "zh": "练习是学习的最好方式。"
+        },
+        {
+          "phrase": "try / do one's best",
+          "meaning": "竭尽全力",
+          "en": "Just try your best every day.",
+          "zh": "每天尽力而为就好。"
+        },
+        {
+          "phrase": "best friend",
+          "meaning": "最好的朋友",
+          "en": "He has been my best friend for years.",
+          "zh": "他是我多年的挚友。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "the best + 名词",
+          "example": "the best way / the best time",
+          "zh": "最好的方法 / 最佳时机"
+        },
+        {
+          "pattern": "try / do + one's + best",
+          "example": "try your best",
+          "zh": "竭尽全力"
+        }
+      ]
+    },
+    "both": {
+      "word": "both",
+      "phonetic": "/boʊθ/",
+      "meaning": "两者都；双方",
+      "pos": "限定词 / 代词 / 连词",
+      "mnemonic": "both：专管「两个都」（三个及以上要用 all）",
+      "scenarios": [
+        {
+          "phrase": "both A and B",
+          "meaning": "A 和 B 两者都",
+          "en": "Both health and work are important.",
+          "zh": "健康和工作都很重要。"
+        },
+        {
+          "phrase": "both of + 复数",
+          "meaning": "两者都",
+          "en": "Both of my parents like walking.",
+          "zh": "我父母俩都喜欢散步。"
+        },
+        {
+          "phrase": "both + 复数名词",
+          "meaning": "两个……都",
+          "en": "Keep both hands on the wheel.",
+          "zh": "双手握好方向盘。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "both A and B",
+          "example": "both a young adult and an old parent",
+          "zh": "年轻人和年长父母都"
+        },
+        {
+          "pattern": "both of + them/us/the...",
+          "example": "both of us",
+          "zh": "我们俩"
+        }
+      ]
+    },
+    "by": {
+      "word": "by",
+      "phonetic": "/baɪ/",
+      "meaning": "通过；在……旁；逐一；被",
+      "pos": "介词",
+      "mnemonic": "by：方式「通过（by doing）」+ 重复叠词「一天天（day by day）」+ 被动「被」",
+      "scenarios": [
+        {
+          "phrase": "day by day / step by step",
+          "meaning": "日复一日 / 一步步地",
+          "en": "Your English grows day by day.",
+          "zh": "你的英语日复一日在进步。"
+        },
+        {
+          "phrase": "by + 动词-ing",
+          "meaning": "通过做某事",
+          "en": "You learn words by reading.",
+          "zh": "你通过阅读学单词。"
+        },
+        {
+          "phrase": "by + 交通工具",
+          "meaning": "乘坐……",
+          "en": "He goes to work by car.",
+          "zh": "他开车去上班。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "名词 + by + 同一名词",
+          "example": "day by day / one by one",
+          "zh": "日复一日 / 一个接一个"
+        },
+        {
+          "pattern": "by + 动词-ing / 名词",
+          "example": "by phone / by practicing",
+          "zh": "通过电话 / 通过练习"
+        }
+      ]
+    },
+    "can": {
+      "word": "can",
+      "phonetic": "/kæn/",
+      "meaning": "能；可以；可能",
+      "pos": "情态动词",
+      "mnemonic": "can：万能情态动词，后面直接接「动词原形」，表能力「能」或请求「可以」",
+      "scenarios": [
+        {
+          "phrase": "can + 动词原形（能力）",
+          "meaning": "能够做某事",
+          "en": "We can see clear changes now.",
+          "zh": "我们现在能看到明显的变化。"
+        },
+        {
+          "phrase": "Can I / you ...?",
+          "meaning": "我可以 / 你能……吗？",
+          "en": "Can you help me with this word?",
+          "zh": "你能帮我看看这个词吗？"
+        },
+        {
+          "phrase": "can't wait to do",
+          "meaning": "迫不及待做某事",
+          "en": "I can't wait to start.",
+          "zh": "我迫不及待想开始了。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "主语 + can + 动词原形",
+          "example": "we can see / you can try",
+          "zh": "我们能看见 / 你可以试试"
+        },
+        {
+          "pattern": "Can + 主语 + 动词原形?",
+          "example": "Can we talk?",
+          "zh": "我们能聊聊吗？"
+        }
+      ]
+    },
+    "change": {
+      "word": "change",
+      "phonetic": "/tʃeɪndʒ/",
+      "meaning": "改变；变化；零钱",
+      "pos": "名词 / 动词",
+      "mnemonic": "change：动词是「改变」，名词是「变化」（也可指找回的「零钱」）",
+      "scenarios": [
+        {
+          "phrase": "real / big change",
+          "meaning": "真正的 / 巨大的变化",
+          "en": "Real change takes patience.",
+          "zh": "真正的改变需要耐心。"
+        },
+        {
+          "phrase": "change one's mind",
+          "meaning": "改变主意",
+          "en": "She changed her mind at the last minute.",
+          "zh": "她在最后一刻改变了主意。"
+        },
+        {
+          "phrase": "change into",
+          "meaning": "变成……",
+          "en": "Small habits can change into big results.",
+          "zh": "小习惯能变成大成果。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "形容词 + change",
+          "example": "real change / positive change",
+          "zh": "真正的变化 / 积极的改变"
+        },
+        {
+          "pattern": "change + 名词",
+          "example": "change your life",
+          "zh": "改变你的生活"
+        }
+      ]
+    },
+    "city": {
+      "word": "city",
+      "phonetic": "/ˈsɪti/",
+      "meaning": "城市；都市",
+      "pos": "名词",
+      "mnemonic": "city：大城叫 city，小镇叫 town，乡村/国家叫 country；复数变 y 为 ies → cities",
+      "scenarios": [
+        {
+          "phrase": "in the city / big city",
+          "meaning": "在城里 / 大城市",
+          "en": "Life in a big city moves fast.",
+          "zh": "大城市的生活节奏很快。"
+        },
+        {
+          "phrase": "city center",
+          "meaning": "市中心",
+          "en": "The office is in the city center.",
+          "zh": "办公室在市中心。"
+        },
+        {
+          "phrase": "every city and country",
+          "meaning": "每座城市与每个国家",
+          "en": "This app is used in every city.",
+          "zh": "每座城市都有人用这款应用。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "in + a/the/every + city",
+          "example": "in every city",
+          "zh": "在每一座城市"
+        },
+        {
+          "pattern": "city + 名词",
+          "example": "city life / city map",
+          "zh": "城市生活 / 城市地图"
+        }
+      ]
+    },
+    "clear": {
+      "word": "clear",
+      "phonetic": "/klɪr/",
+      "meaning": "清晰的；明确的；晴朗的；清理",
+      "pos": "形容词 / 动词",
+      "mnemonic": "clear：思路明白叫「清晰」，天气无云叫「晴朗」，把桌收干净叫「清理」",
+      "scenarios": [
+        {
+          "phrase": "clear focus / goal",
+          "meaning": "清晰的专注力 / 明确的目标",
+          "en": "Set a clear goal before you start.",
+          "zh": "开始前设定一个明确的目标。"
+        },
+        {
+          "phrase": "make it clear",
+          "meaning": "把话说清楚",
+          "en": "Let me make one thing clear.",
+          "zh": "让我把一件事说清楚。"
+        },
+        {
+          "phrase": "a clear day",
+          "meaning": "晴朗的一天",
+          "en": "It is a bright and clear morning.",
+          "zh": "这是一个明朗的清晨。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "clear + 名词",
+          "example": "clear focus / clear plan",
+          "zh": "清晰的专注 / 明确的计划"
+        },
+        {
+          "pattern": "It is clear that ...",
+          "example": "It is clear that sleep matters.",
+          "zh": "很明显睡眠很重要。"
+        }
+      ]
+    },
+    "country": {
+      "word": "country",
+      "phonetic": "/ˈkʌntri/",
+      "meaning": "国家；乡村",
+      "pos": "名词",
+      "mnemonic": "country：常见义是「国家」，加 the 表示乡下（in the country）",
+      "scenarios": [
+        {
+          "phrase": "around the country",
+          "meaning": "全国各地",
+          "en": "Students around the country took the test.",
+          "zh": "全国各地的学生参加了考试。"
+        },
+        {
+          "phrase": "different countries",
+          "meaning": "不同的国家",
+          "en": "I want to visit different countries.",
+          "zh": "我想去不同国家旅行。"
+        },
+        {
+          "phrase": "in the country",
+          "meaning": "在乡下，在农村",
+          "en": "They have a quiet house in the country.",
+          "zh": "他们在乡下有一栋安静的房子。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "every / a / our + country",
+          "example": "every city and country",
+          "zh": "每座城市与每个国家"
+        },
+        {
+          "pattern": "country + 名词",
+          "example": "country music",
+          "zh": "乡村音乐"
+        }
+      ]
+    },
+    "day": {
+      "word": "day",
+      "phonetic": "/deɪ/",
+      "meaning": "一天；白天；日子",
+      "pos": "名词",
+      "mnemonic": "day：每天叫 every day，日复一日叫 day by day，总有一天叫 one day",
+      "scenarios": [
+        {
+          "phrase": "day by day",
+          "meaning": "日复一日，一天天",
+          "en": "You get better day by day.",
+          "zh": "你一天天在变好。"
+        },
+        {
+          "phrase": "every day",
+          "meaning": "每天",
+          "en": "Read ten minutes every day.",
+          "zh": "每天阅读十分钟。"
+        },
+        {
+          "phrase": "all day",
+          "meaning": "一整天",
+          "en": "Don't sit inside all day.",
+          "zh": "别整天坐在屋里。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "day by day",
+          "example": "make progress day by day",
+          "zh": "日复一日取得进步"
+        },
+        {
+          "pattern": "every / one / all + day",
+          "example": "one day / all day",
+          "zh": "有一天 / 整天"
+        }
+      ]
+    },
+    "does": {
+      "word": "does",
+      "phonetic": "/dʌz/",
+      "meaning": "做；助动词（do 的第三人称单数）",
+      "pos": "助动词 / 动词",
+      "mnemonic": "does：主语是单数（he/she/it/real change）时，帮实义动词变否定（does not + 原形）或提问",
+      "scenarios": [
+        {
+          "phrase": "does not + 动词原形",
+          "meaning": "不……（单数主语否定）",
+          "en": "Change does not happen overnight.",
+          "zh": "改变不会一夜之间发生。"
+        },
+        {
+          "phrase": "Does + 单数主语 + 原形?",
+          "meaning": "……吗？（单数一般疑问）",
+          "en": "Does this plan work well?",
+          "zh": "这个计划管用吗？"
+        },
+        {
+          "phrase": "does + 名词（实义动词）",
+          "meaning": "做……",
+          "en": "She does her work carefully.",
+          "zh": "她做事很认真。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "单数主语 + does not + 动词原形",
+          "example": "change does not happen",
+          "zh": "改变不会发生"
+        },
+        {
+          "pattern": "Does + 单数主语 + 动词原形?",
+          "example": "Does it matter?",
+          "zh": "这要紧吗？"
+        }
+      ]
+    },
+    "each": {
+      "word": "each",
+      "phonetic": "/iːtʃ/",
+      "meaning": "每个；各自",
+      "pos": "限定词 / 代词",
+      "mnemonic": "each：强调「一个个单独看」（each year = 每一年）；every 强调「全部总览」",
+      "scenarios": [
+        {
+          "phrase": "each + 单数名词",
+          "meaning": "每一个……",
+          "en": "Each year brings new chances.",
+          "zh": "每一年都带来新机会。"
+        },
+        {
+          "phrase": "each other",
+          "meaning": "互相，彼此",
+          "en": "Good friends support each other.",
+          "zh": "好朋友互相支持。"
+        },
+        {
+          "phrase": "each of + 复数",
+          "meaning": "……中的每一个",
+          "en": "Each of us has a clear role.",
+          "zh": "我们每个人都有明确角色。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "each + 单数名词",
+          "example": "each recent year / each day",
+          "zh": "近来的每一年 / 每一天"
+        },
+        {
+          "pattern": "each other",
+          "example": "help each other",
+          "zh": "互相帮助"
+        }
+      ]
+    },
+    "effect": {
+      "word": "effect",
+      "phonetic": "/ɪˈfekt/",
+      "meaning": "效果；影响；结果",
+      "pos": "名词",
+      "mnemonic": "effect（名词：效果/影响）vs affect（动词：影响）——记住「a 动词，e 名词」",
+      "scenarios": [
+        {
+          "phrase": "have an effect on",
+          "meaning": "对……产生影响",
+          "en": "Sleep has a big effect on mood.",
+          "zh": "睡眠对情绪影响很大。"
+        },
+        {
+          "phrase": "true / real effect",
+          "meaning": "真正的效果",
+          "en": "Good habits show their true effect over time.",
+          "zh": "好习惯会随时间显现真正的效果。"
+        },
+        {
+          "phrase": "side effect",
+          "meaning": "副作用",
+          "en": "Check the medicine for side effects.",
+          "zh": "看看这药有没有副作用。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "have an effect on + 名词",
+          "example": "have an effect on health",
+          "zh": "对健康有影响"
+        },
+        {
+          "pattern": "形容词 + effect",
+          "example": "true effect / positive effect",
+          "zh": "真正效果 / 积极影响"
+        }
+      ]
+    },
+    "effort": {
+      "word": "effort",
+      "phonetic": "/ˈefərt/",
+      "meaning": "努力；精力；尝试",
+      "pos": "名词",
+      "mnemonic": "effort：ef（向外）+ fort（力量）→ 把力量使出来 → 努力",
+      "scenarios": [
+        {
+          "phrase": "make an effort to do",
+          "meaning": "努力做某事",
+          "en": "Make an effort to read every day.",
+          "zh": "努力做到每天阅读。"
+        },
+        {
+          "phrase": "worth the effort",
+          "meaning": "值得这份努力",
+          "en": "Learning English is worth the effort.",
+          "zh": "学英语值得付出努力。"
+        },
+        {
+          "phrase": "team effort",
+          "meaning": "团队共同努力",
+          "en": "This success was a team effort.",
+          "zh": "这次成功是团队协作的成果。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "make an effort to + 动词",
+          "example": "make an effort to improve",
+          "zh": "努力提升"
+        },
+        {
+          "pattern": "this / great + effort",
+          "example": "show the result of this effort",
+          "zh": "展现这份努力的成果"
+        }
+      ]
+    },
+    "enough": {
+      "word": "enough",
+      "phonetic": "/ɪˈnʌf/",
+      "meaning": "足够的；充分地",
+      "pos": "限定词 / 副词",
+      "mnemonic": "enough：名后形前？反过来记！「enough 放名词前（enough time），放形容词后（good enough）」",
+      "scenarios": [
+        {
+          "phrase": "enough + 名词",
+          "meaning": "足够的……",
+          "en": "We need enough patience and time.",
+          "zh": "我们需要足够的耐心和时间。"
+        },
+        {
+          "phrase": "形容词 + enough",
+          "meaning": "足够……（注意在后面！）",
+          "en": "This room is big enough for us.",
+          "zh": "这间房对我们来说够大了。"
+        },
+        {
+          "phrase": "enough to do",
+          "meaning": "足够做某事",
+          "en": "He is old enough to drive.",
+          "zh": "他年纪够大可以开车了。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "enough + 名词",
+          "example": "enough patience / enough sleep",
+          "zh": "足够耐心 / 充足睡眠"
+        },
+        {
+          "pattern": "形容词/副词 + enough",
+          "example": "good enough / fast enough",
+          "zh": "足够好 / 足够快"
+        }
+      ]
+    },
+    "even": {
+      "word": "even",
+      "phonetic": "/ˈiːvn/",
+      "meaning": "甚至；即使；更加",
+      "pos": "副词",
+      "mnemonic": "even：语气加强器——「甚至（even a child）」+「即便如此（even so）」+「更加（even better）」",
+      "scenarios": [
+        {
+          "phrase": "even so",
+          "meaning": "即便如此，尽管那样",
+          "en": "It rained hard; even so, we went out.",
+          "zh": "雨下得很大，即便如此我们还是出门了。"
+        },
+        {
+          "phrase": "even + 比较级",
+          "meaning": "甚至更……",
+          "en": "Today feels even better than yesterday.",
+          "zh": "今天感觉比昨天更好。"
+        },
+        {
+          "phrase": "even if",
+          "meaning": "即使，哪怕",
+          "en": "Keep going even if it seems hard.",
+          "zh": "哪怕看起来很难也要坚持。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "Even so, + 句子",
+          "example": "Even so, you can still win.",
+          "zh": "即便如此，你依然能赢。"
+        },
+        {
+          "pattern": "even + 比较级",
+          "example": "even stronger / even more",
+          "zh": "更强 / 甚至更多"
+        }
+      ]
+    },
+    "every": {
+      "word": "every",
+      "phonetic": "/ˈevri/",
+      "meaning": "每一个；全部的",
+      "pos": "限定词",
+      "mnemonic": "every：后面永远跟「单数名词」（every person / every city），表示无一例外",
+      "scenarios": [
+        {
+          "phrase": "every + 单数名词",
+          "meaning": "每一个……",
+          "en": "Every person has their own dream.",
+          "zh": "每个人都有自己的梦想。"
+        },
+        {
+          "phrase": "every day / year",
+          "meaning": "每天 / 每年",
+          "en": "Walk for twenty minutes every day.",
+          "zh": "每天散步二十分钟。"
+        },
+        {
+          "phrase": "almost every",
+          "meaning": "几乎每一个",
+          "en": "Almost every city has a subway now.",
+          "zh": "现在几乎每座城市都有地铁了。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "every + 单数名词",
+          "example": "every city / every person",
+          "zh": "每座城市 / 每个人"
+        },
+        {
+          "pattern": "almost + every + 单数名词",
+          "example": "almost every year",
+          "zh": "几乎每年"
+        }
+      ]
+    },
+    "faced": {
+      "word": "faced",
+      "phonetic": "/feɪst/",
+      "meaning": "面对（face 的过去式/过去分词）",
+      "pos": "动词（过去分词/过去式）",
+      "mnemonic": "faced：face（脸 / 面对）加 d → 面对过（has faced = 曾经面对过）",
+      "scenarios": [
+        {
+          "phrase": "has / have faced",
+          "meaning": "曾经面对过",
+          "en": "Everyone has faced a hard problem.",
+          "zh": "每个人都面对过棘手的问题。"
+        },
+        {
+          "phrase": "be faced with",
+          "meaning": "面临着……",
+          "en": "We are faced with a new choice.",
+          "zh": "我们面临着新的选择。"
+        },
+        {
+          "phrase": "face + 困难/事实",
+          "meaning": "直面困难/现实",
+          "en": "Be brave and face the stress.",
+          "zh": "勇敢面对压力。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "have / has + faced + 名词",
+          "example": "has faced some hard problem",
+          "zh": "面对过某些难题"
+        },
+        {
+          "pattern": "be faced with + 名词",
+          "example": "be faced with risk",
+          "zh": "面临风险"
+        }
+      ]
+    },
+    "find": {
+      "word": "find",
+      "phonetic": "/faɪnd/",
+      "meaning": "找到；发现；觉得",
+      "pos": "动词",
+      "mnemonic": "find：look for 是「找的过程」，find 是「找到的结果」（过去式 found）",
+      "scenarios": [
+        {
+          "phrase": "find a way to do",
+          "meaning": "找到做某事的方法",
+          "en": "We will find the best way to solve it.",
+          "zh": "我们会找到解决它的最佳方法。"
+        },
+        {
+          "phrase": "find out",
+          "meaning": "查明，弄清楚",
+          "en": "Let's find out the real reason.",
+          "zh": "我们来查明真正的原因。"
+        },
+        {
+          "phrase": "find it + 形容词",
+          "meaning": "觉得某事……",
+          "en": "I find it easy to remember this word.",
+          "zh": "我觉得这个词很好记。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "find + 名词",
+          "example": "find the best way",
+          "zh": "找到最佳方法"
+        },
+        {
+          "pattern": "find out + 疑问词/事实",
+          "example": "find out how it works",
+          "zh": "弄清它是怎么运转的"
+        }
+      ]
+    },
+    "focus": {
+      "word": "focus",
+      "phonetic": "/ˈfoʊkəs/",
+      "meaning": "专注；聚焦；焦点",
+      "pos": "名词 / 动词",
+      "mnemonic": "focus：相机对焦叫 focus，大脑集中注意力也叫 focus（常搭 on）",
+      "scenarios": [
+        {
+          "phrase": "focus on",
+          "meaning": "专注于……",
+          "en": "Focus on one goal at a time.",
+          "zh": "一次专注于一个目标。"
+        },
+        {
+          "phrase": "clear focus",
+          "meaning": "清晰的专注力",
+          "en": "Success needs clear focus.",
+          "zh": "成功需要清晰的专注力。"
+        },
+        {
+          "phrase": "stay focused",
+          "meaning": "保持专注",
+          "en": "Turn off your phone to stay focused.",
+          "zh": "关掉手机来保持专注。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "focus on + 名词/动名词",
+          "example": "focus on learning",
+          "zh": "专注于学习"
+        },
+        {
+          "pattern": "clear / main + focus",
+          "example": "the main focus of the report",
+          "zh": "报告的核心焦点"
+        }
+      ]
+    },
+    "for": {
+      "word": "for",
+      "phonetic": "/fɔːr/",
+      "meaning": "为了；对于；持续（一段时间）",
+      "pos": "介词",
+      "mnemonic": "for：三大用法——「为了谁（for you）」+「持续多久（for two hours）」+「引导不定式主语（for sb to do）」",
+      "scenarios": [
+        {
+          "phrase": "for + 名词 + to do",
+          "meaning": "让某人/某事去做……",
+          "en": "It takes time for effort to show results.",
+          "zh": "努力需要时间才能显出成果。"
+        },
+        {
+          "phrase": "good / bad for",
+          "meaning": "对……有益 / 有害",
+          "en": "Clean water is good for your health.",
+          "zh": "干净的水对健康有益。"
+        },
+        {
+          "phrase": "for + 一段时间",
+          "meaning": "持续了……",
+          "en": "I studied English for an hour.",
+          "zh": "我学了一小时英语。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "for + 名词/代词 + to do",
+          "example": "for this effort to show",
+          "zh": "让这份努力展现出"
+        },
+        {
+          "pattern": "for + 对象 / 时间段",
+          "example": "for example / for three days",
+          "zh": "例如 / 持续三天"
+        }
+      ]
+    },
+    "forward": {
+      "word": "forward",
+      "phonetic": "/ˈfɔːrwərd/",
+      "meaning": "向前；前进；期待",
+      "pos": "副词 / 形容词",
+      "mnemonic": "forward：for（向前）+ ward（方向）→ 朝前走（反义词 backward）",
+      "scenarios": [
+        {
+          "phrase": "move forward",
+          "meaning": "向前迈进，继续前行",
+          "en": "Keep moving forward every day.",
+          "zh": "每天坚持向前迈进。"
+        },
+        {
+          "phrase": "look forward to",
+          "meaning": "期待，盼望（to 后接名词/ing）",
+          "en": "I look forward to seeing you.",
+          "zh": "我期待见到你。"
+        },
+        {
+          "phrase": "step forward",
+          "meaning": "向前迈出一步",
+          "en": "Take one small step forward.",
+          "zh": "向前迈出一小步。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "move / go / step + forward",
+          "example": "keep moving forward",
+          "zh": "不断前行"
+        },
+        {
+          "pattern": "look forward to + 名词/ing",
+          "example": "look forward to the future",
+          "zh": "期待未来"
+        }
+      ]
+    },
     "future": {
       "word": "future",
       "phonetic": "/ˈfjuːtʃər/",
       "meaning": "未来；将来的",
       "pos": "形容词 / 名词",
       "mnemonic": "future：前面加 in the 是名词「在未来」，直接放名词前是形容词「未来的……」",
-      "sentenceRole": {
-        "posInSentence": "形容词 (adj.)",
-        "meaningInSentence": "未来的；将来的",
-        "formStatus": "作定语，直接修饰后面的名词 life",
-        "grammarNote": "这里 future 不是名词“未来”，而是当形容词修饰 life，合起来就是“未来的生活”。",
-        "collocation": "future life（未来生活）"
-      },
       "scenarios": [
         {
           "phrase": "in the future",
@@ -990,19 +1824,535 @@
         }
       ]
     },
+    "happen": {
+      "word": "happen",
+      "phonetic": "/ˈhæpən/",
+      "meaning": "发生；碰巧",
+      "pos": "动词",
+      "mnemonic": "happen：不及物动词，绝不用被动语态（只说 it happens，不说 it is happened）",
+      "scenarios": [
+        {
+          "phrase": "What happened?",
+          "meaning": "发生什么事了？",
+          "en": "What happened to your phone?",
+          "zh": "你的手机怎么了？"
+        },
+        {
+          "phrase": "happen to + 人/事",
+          "meaning": "发生在……身上",
+          "en": "Good things happen to patient people.",
+          "zh": "好事会降临在有耐心的人身上。"
+        },
+        {
+          "phrase": "happen to do",
+          "meaning": "碰巧做某事",
+          "en": "I happened to meet him on the street.",
+          "zh": "我碰巧在街上遇见了他。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "事情 + happen (in/at ...)",
+          "example": "change does not happen in one minute",
+          "zh": "改变不会在一分钟内发生"
+        },
+        {
+          "pattern": "happen to + 人 / 动词原形",
+          "example": "happen to know",
+          "zh": "碰巧知道"
+        }
+      ]
+    },
+    "hard": {
+      "word": "hard",
+      "phonetic": "/hɑːrd/",
+      "meaning": "困难的；坚硬的；努力地",
+      "pos": "形容词 / 副词",
+      "mnemonic": "hard：作形容词是「难 / 硬」，作副词是「努力地（work hard）」（注意 hardly 才是“几乎不”）",
+      "scenarios": [
+        {
+          "phrase": "hard problem / time",
+          "meaning": "棘手的问题 / 艰难时刻",
+          "en": "She solved a very hard problem.",
+          "zh": "她解决了一个非常难的问题。"
+        },
+        {
+          "phrase": "work / study hard",
+          "meaning": "努力工作 / 刻苦学习",
+          "en": "They study hard for the exam.",
+          "zh": "他们为考试刻苦学习。"
+        },
+        {
+          "phrase": "It is hard to do",
+          "meaning": "做某事很难",
+          "en": "It is hard to start a new habit.",
+          "zh": "养成一个新习惯很难。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "hard + 名词",
+          "example": "hard problem / hard work",
+          "zh": "难题 / 辛勤工作"
+        },
+        {
+          "pattern": "动词 + hard",
+          "example": "try hard / work hard",
+          "zh": "努力尝试 / 努力工作"
+        }
+      ]
+    },
+    "has": {
+      "word": "has",
+      "phonetic": "/hæz/",
+      "meaning": "有；已经（have 的第三人称单数）",
+      "pos": "动词 / 助动词",
+      "mnemonic": "has：单数主语专用的 have——单独用表「拥有」，加过去分词（has faced）表「已经……过」",
+      "scenarios": [
+        {
+          "phrase": "has + 过去分词（现在完成时）",
+          "meaning": "已经 / 曾经……",
+          "en": "Every person has faced stress before.",
+          "zh": "每个人都曾经面对过压力。"
+        },
+        {
+          "phrase": "has + 名词（拥有）",
+          "meaning": "有……",
+          "en": "This city has a long history.",
+          "zh": "这座城市有着悠久的历史。"
+        },
+        {
+          "phrase": "has to do",
+          "meaning": "不得不做某事",
+          "en": "He has to leave early today.",
+          "zh": "他今天不得不早点离开。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "单数主语 + has + 过去分词",
+          "example": "every person has faced",
+          "zh": "每个人都面对过"
+        },
+        {
+          "pattern": "单数主语 + has + 名词",
+          "example": "she has an idea",
+          "zh": "她有个主意"
+        }
+      ]
+    },
+    "health": {
+      "word": "health",
+      "phonetic": "/helθ/",
+      "meaning": "健康；卫生；健康状况",
+      "pos": "名词",
+      "mnemonic": "health（名词：健康）vs healthy（加 y 变形容词：健康的）",
+      "scenarios": [
+        {
+          "phrase": "good / poor health",
+          "meaning": "身体健康 / 状况不佳",
+          "en": "He is in very good health.",
+          "zh": "他身体非常健康。"
+        },
+        {
+          "phrase": "mental / physical health",
+          "meaning": "心理健康 / 身体健康",
+          "en": "Sleep is key to mental health.",
+          "zh": "睡眠是心理健康的关键。"
+        },
+        {
+          "phrase": "health care",
+          "meaning": "医疗保健",
+          "en": "Public health care helps everyone.",
+          "zh": "公共医疗保健惠及每个人。"
+        },
+        {
+          "phrase": "be good for your health",
+          "meaning": "对你的健康有益",
+          "en": "Walking is good for your health.",
+          "zh": "散步对你的健康有益。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "in good/bad health",
+          "example": "stay in good health",
+          "zh": "保持健康"
+        },
+        {
+          "pattern": "health + 名词",
+          "example": "health problem / health risk",
+          "zh": "健康问题 / 健康风险"
+        },
+        {
+          "pattern": "动词 + one's health",
+          "example": "protect your health",
+          "zh": "保护你的健康"
+        }
+      ]
+    },
+    "hour": {
+      "word": "hour",
+      "phonetic": "/ˈaʊər/",
+      "meaning": "小时；时刻",
+      "pos": "名词",
+      "mnemonic": "hour：h 不发音，读音和 our（我们的）完全一样，一小时说 an hour",
+      "scenarios": [
+        {
+          "phrase": "one hour / an hour",
+          "meaning": "一小时",
+          "en": "The trip takes about one hour.",
+          "zh": "这趟行程大约需要一小时。"
+        },
+        {
+          "phrase": "half an hour",
+          "meaning": "半小时",
+          "en": "I walk for half an hour after dinner.",
+          "zh": "我晚饭后散步半小时。"
+        },
+        {
+          "phrase": "working hours",
+          "meaning": "工作时间",
+          "en": "Call us during working hours.",
+          "zh": "请在工作时间致电我们。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "one / an / 数字 + hour(s)",
+          "example": "in one hour / two hours",
+          "zh": "在一小时内 / 两小时"
+        },
+        {
+          "pattern": "half an hour",
+          "example": "wait half an hour",
+          "zh": "等半小时"
+        }
+      ]
+    },
+    "how": {
+      "word": "how",
+      "phonetic": "/haʊ/",
+      "meaning": "如何；怎样；多么",
+      "pos": "副词 / 连词",
+      "mnemonic": "how：问「方法（如何）」+ 问「程度（多么）」",
+      "scenarios": [
+        {
+          "phrase": "how to do",
+          "meaning": "如何做某事",
+          "en": "I know how to solve this problem.",
+          "zh": "我知道如何解决这个问题。"
+        },
+        {
+          "phrase": "How are you?",
+          "meaning": "你好吗？（问状态）",
+          "en": "How are you feeling today?",
+          "zh": "你今天感觉怎么样？"
+        },
+        {
+          "phrase": "how much / how many",
+          "meaning": "多少钱 / 多少个",
+          "en": "How much does this phone cost?",
+          "zh": "这部手机多少钱？"
+        },
+        {
+          "phrase": "how + 形容词",
+          "meaning": "多么……（感叹/程度）",
+          "en": "How easy it is!",
+          "zh": "这多么简单啊！"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "how to + 动词原形",
+          "example": "how to learn English",
+          "zh": "如何学英语"
+        },
+        {
+          "pattern": "how + 形容词/副词",
+          "example": "how long / how often",
+          "zh": "多久 / 多经常"
+        },
+        {
+          "pattern": "how + 完整句子",
+          "example": "Tell me how it works.",
+          "zh": "告诉我它是怎么运转的。"
+        }
+      ]
+    },
+    "however": {
+      "word": "however",
+      "phonetic": "/haʊˈevər/",
+      "meaning": "然而；但是；无论如何",
+      "pos": "副词",
+      "mnemonic": "however：比 but 更正式高级的转折词，放句首时后面通常紧跟一个逗号（However, ...）",
+      "scenarios": [
+        {
+          "phrase": "However, + 句子",
+          "meaning": "然而……（转折）",
+          "en": "The plan looks easy. However, it takes time.",
+          "zh": "计划看似简单，然而需要时间。"
+        },
+        {
+          "phrase": "however + 形容词",
+          "meaning": "无论多么……",
+          "en": "However hard it is, keep trying.",
+          "zh": "无论多难，都要继续尝试。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "However, + 完整句子",
+          "example": "However, real change takes time.",
+          "zh": "然而，真正的改变需要时间。"
+        },
+        {
+          "pattern": "however + 形容词/副词",
+          "example": "however late it is",
+          "zh": "无论多晚"
+        }
+      ]
+    },
+    "if": {
+      "word": "if",
+      "phonetic": "/ɪf/",
+      "meaning": "如果；是否",
+      "pos": "连词",
+      "mnemonic": "if：放句首最常表条件「如果……」，放动词后常表「是否」（≈ whether）",
+      "scenarios": [
+        {
+          "phrase": "if + 现在时, 主语 + will",
+          "meaning": "如果……，就会……（主将从现）",
+          "en": "If you try hard, you will succeed.",
+          "zh": "如果你努力尝试，就会成功。"
+        },
+        {
+          "phrase": "even if",
+          "meaning": "即使，哪怕",
+          "en": "I will go even if it rains.",
+          "zh": "即使下雨我也会去。"
+        },
+        {
+          "phrase": "ask / know + if",
+          "meaning": "问/知道是否……",
+          "en": "Let me know if you need help.",
+          "zh": "如果你需要帮忙请告诉我。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "If + 一般现在时, 主语 + will + 原形",
+          "example": "If you believe, you will win.",
+          "zh": "只要相信，你就会赢。"
+        },
+        {
+          "pattern": "even if + 从句",
+          "example": "even if it is hard",
+          "zh": "即使很难"
+        }
+      ]
+    },
+    "improve": {
+      "word": "improve",
+      "phonetic": "/ɪmˈpruːv/",
+      "meaning": "改善；提高；进步",
+      "pos": "动词",
+      "mnemonic": "improve：im（进入）+ prove（变好/证明）→ 让事情变得更好",
+      "scenarios": [
+        {
+          "phrase": "improve + 技能/水平",
+          "meaning": "提高某项能力",
+          "en": "Reading helps improve your English.",
+          "zh": "阅读有助于提高你的英语。"
+        },
+        {
+          "phrase": "improve + 健康/生活",
+          "meaning": "改善健康/生活质量",
+          "en": "Good sleep can improve your health.",
+          "zh": "好睡眠能改善你的健康。"
+        },
+        {
+          "phrase": "improve（不及物）",
+          "meaning": "自行好转，进步",
+          "en": "The weather is starting to improve.",
+          "zh": "天气开始好转了。"
+        },
+        {
+          "phrase": "room to improve",
+          "meaning": "提升空间",
+          "en": "There is still room to improve.",
+          "zh": "还有提升的空间。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "improve + 名词",
+          "example": "improve quality / improve skills",
+          "zh": "提升质量 / 提高技能"
+        },
+        {
+          "pattern": "主语 + improve",
+          "example": "My memory improved.",
+          "zh": "我的记忆力变好了。"
+        },
+        {
+          "pattern": "improve on + 名词",
+          "example": "improve on the old design",
+          "zh": "在旧设计上改进"
+        }
+      ]
+    },
+    "in": {
+      "word": "in",
+      "phonetic": "/ɪn/",
+      "meaning": "在……里面；在（某时间段）内；在……方面",
+      "pos": "介词",
+      "mnemonic": "in：包在「大空间 / 大时间」里面——城市国家（in every city）、年月季节、一段时间之内（in one minute）",
+      "scenarios": [
+        {
+          "phrase": "in + 城市/国家/大地点",
+          "meaning": "在某地",
+          "en": "She lives in a small city.",
+          "zh": "她住在一座小城里。"
+        },
+        {
+          "phrase": "in + 一段时间",
+          "meaning": "在……时间之内 / 之后",
+          "en": "Nothing changes in one minute.",
+          "zh": "没有什么能在一分钟内改变。"
+        },
+        {
+          "phrase": "believe in",
+          "meaning": "信任，相信",
+          "en": "Believe in your own ability.",
+          "zh": "相信你自己的能力。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "in + 地点 / 年月 / 时间段",
+          "example": "in every city / in one hour",
+          "zh": "在每座城市 / 在一小时内"
+        },
+        {
+          "pattern": "动词 + in + 名词",
+          "example": "believe in / live in",
+          "zh": "相信 / 居住在"
+        }
+      ]
+    },
+    "it": {
+      "word": "it",
+      "phonetic": "/ɪt/",
+      "meaning": "它；这（形式主语）",
+      "pos": "代词",
+      "mnemonic": "it：既能指代前面的「物/事」，更常用来当替身主语（It takes time to ...）",
+      "scenarios": [
+        {
+          "phrase": "It takes + 时间/精力 + to do",
+          "meaning": "做某事需要花费……",
+          "en": "It takes time to build a habit.",
+          "zh": "养成一个习惯需要时间。"
+        },
+        {
+          "phrase": "It is + 形容词 + to do",
+          "meaning": "做某事是……的",
+          "en": "It is easy to use this app.",
+          "zh": "这个应用很好用。"
+        },
+        {
+          "phrase": "指代前文事物",
+          "meaning": "它",
+          "en": "I read this book and loved it.",
+          "zh": "我读了这本书并且很喜欢它。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "It takes + 名词 + (for sb/sth) + to do",
+          "example": "It takes time for effort to show",
+          "zh": "努力需要时间才会显效"
+        },
+        {
+          "pattern": "It is + 形容词 + to do",
+          "example": "It is important to sleep well.",
+          "zh": "睡好觉很重要。"
+        }
+      ]
+    },
+    "its": {
+      "word": "its",
+      "phonetic": "/ɪts/",
+      "meaning": "它的（无撇号！）",
+      "pos": "形容词性物主代词",
+      "mnemonic": "its vs it's：没撇号 its =「它的」；有撇号 it's = it is（它是）",
+      "scenarios": [
+        {
+          "phrase": "its + 名词",
+          "meaning": "它的……",
+          "en": "Every plan has its own risk.",
+          "zh": "每个计划都有它自己的风险。"
+        },
+        {
+          "phrase": "show its true effect",
+          "meaning": "展现它真正的效果",
+          "en": "The medicine soon showed its effect.",
+          "zh": "药很快显现了效果。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "its + (形容词) + 名词",
+          "example": "its true effect / its own value",
+          "zh": "它真正的效果 / 它自身的价值"
+        }
+      ]
+    },
+    "keep": {
+      "word": "keep",
+      "phonetic": "/kiːp/",
+      "meaning": "保持；继续；保存",
+      "pos": "动词",
+      "mnemonic": "keep：两大黄金用法——keep doing（坚持一直做）+ keep + 形容词（保持某种状态）",
+      "scenarios": [
+        {
+          "phrase": "keep + 动词-ing",
+          "meaning": "坚持/不断做某事",
+          "en": "Keep moving forward and never quit.",
+          "zh": "继续向前，永不放弃。"
+        },
+        {
+          "phrase": "keep + 形容词",
+          "meaning": "保持……状态",
+          "en": "Take a deep breath and keep calm.",
+          "zh": "深呼吸，保持冷静。"
+        },
+        {
+          "phrase": "keep in touch",
+          "meaning": "保持联系",
+          "en": "Let's keep in touch by phone.",
+          "zh": "我们用电话保持联系吧。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "keep + 动词-ing",
+          "example": "keep moving / keep learning",
+          "zh": "继续前行 / 坚持学习"
+        },
+        {
+          "pattern": "keep + 名词 + 形容词",
+          "example": "keep the mind calm",
+          "zh": "保持头脑平静"
+        }
+      ]
+    },
     "life": {
       "word": "life",
       "phonetic": "/laɪf/",
       "meaning": "生活；生命；一生",
       "pos": "名词",
       "mnemonic": "life：过日子叫「生活」，活着叫「生命」，复数是把 fe 变 ves → lives",
-      "sentenceRole": {
-        "posInSentence": "名词 (n.)",
-        "meaningInSentence": "生活",
-        "formStatus": "单数名词，作本句最后一个并列宾语，收束全句",
-        "grammarNote": "表示泛指的“生活”时通常用单数 life；如果要说“许多人的生命”，复数要变成 lives。",
-        "collocation": "future life（未来生活）"
-      },
       "scenarios": [
         {
           "phrase": "daily life",
@@ -1046,6 +2396,2794 @@
           "zh": "过幸福的生活"
         }
       ]
+    },
+    "live": {
+      "word": "live",
+      "phonetic": "/lɪv/",
+      "meaning": "生活；居住；活着",
+      "pos": "动词 / 形容词",
+      "mnemonic": "live：作动词读 /lɪv/「居住/生活」；作形容词表“直播/现场”读 /laɪv/",
+      "scenarios": [
+        {
+          "phrase": "live well / happily",
+          "meaning": "好好生活 / 幸福地生活",
+          "en": "Everyone wants to live well.",
+          "zh": "每个人都想过得好。"
+        },
+        {
+          "phrase": "live in + 地点",
+          "meaning": "居住在某地",
+          "en": "They live in a quiet town.",
+          "zh": "他们住在一个安静的小镇。"
+        },
+        {
+          "phrase": "live a + 形容词 + life",
+          "meaning": "过着……的生活",
+          "en": "She lives a healthy life.",
+          "zh": "她过着健康的生活。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "live + 副词",
+          "example": "live well / live alone",
+          "zh": "生活得好 / 独居"
+        },
+        {
+          "pattern": "live in + 地点",
+          "example": "live in the city",
+          "zh": "住在城里"
+        }
+      ]
+    },
+    "look": {
+      "word": "look",
+      "phonetic": "/lʊk/",
+      "meaning": "看；看起来；寻找",
+      "pos": "动词 / 名词",
+      "mnemonic": "look：加不同介词变不同意思——look at（看）、look for（找）、look back（回顾）",
+      "scenarios": [
+        {
+          "phrase": "look back on",
+          "meaning": "回顾，回首",
+          "en": "Look back on each recent year.",
+          "zh": "回顾近来的每一年。"
+        },
+        {
+          "phrase": "look for",
+          "meaning": "寻找",
+          "en": "He is looking for a better job.",
+          "zh": "他正在找一份更好的工作。"
+        },
+        {
+          "phrase": "look + 形容词",
+          "meaning": "看起来……",
+          "en": "You look very healthy today.",
+          "zh": "你今天看起来气色很好。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "look + 介词/副词",
+          "example": "look back on / look at / look for",
+          "zh": "回顾 / 看 / 寻找"
+        },
+        {
+          "pattern": "look + 形容词",
+          "example": "look great / look tired",
+          "zh": "看起来很棒 / 看起来很累"
+        }
+      ]
+    },
+    "lot": {
+      "word": "lot",
+      "phonetic": "/lɑːt/",
+      "meaning": "大量；许多",
+      "pos": "名词 / 副词",
+      "mnemonic": "lot：几乎总和 a 绑在一起——a lot of + 名词（许多……）；动词 + a lot（非常/经常）",
+      "scenarios": [
+        {
+          "phrase": "a lot of + 名词",
+          "meaning": "许多（可数不可数通吃！）",
+          "en": "You will make a lot of progress.",
+          "zh": "你会取得很大的进步。"
+        },
+        {
+          "phrase": "thanks a lot",
+          "meaning": "非常感谢",
+          "en": "Thanks a lot for your support!",
+          "zh": "非常感谢你的支持！"
+        },
+        {
+          "phrase": "a lot + 比较级",
+          "meaning": "……得多",
+          "en": "This way is a lot easier.",
+          "zh": "这个方法简单得多。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "a lot of + 可数复数/不可数名词",
+          "example": "a lot of progress / a lot of friends",
+          "zh": "很大进步 / 很多朋友"
+        },
+        {
+          "pattern": "动词 + a lot",
+          "example": "learn a lot / sleep a lot",
+          "zh": "学到很多 / 睡很多"
+        }
+      ]
+    },
+    "make": {
+      "word": "make",
+      "phonetic": "/meɪk/",
+      "meaning": "制造；取得；使成为",
+      "pos": "动词",
+      "mnemonic": "make：百搭高频动词——「做/造（make food）+ 取得（make progress）+ 让某人（make you happy）」",
+      "scenarios": [
+        {
+          "phrase": "make progress",
+          "meaning": "取得进步",
+          "en": "She makes progress every week.",
+          "zh": "她每周都在进步。"
+        },
+        {
+          "phrase": "make a plan / decision",
+          "meaning": "制定计划 / 做决定",
+          "en": "Let's make a clear study plan.",
+          "zh": "我们来制定一个清晰的学习计划。"
+        },
+        {
+          "phrase": "make + 人 + 形容词",
+          "meaning": "让某人感到……",
+          "en": "Good news makes everyone happy.",
+          "zh": "好消息让每个人都开心。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "make + 抽象名词",
+          "example": "make progress / make a mistake",
+          "zh": "取得进步 / 犯错"
+        },
+        {
+          "pattern": "make + 宾语 + 形容词/原形动词",
+          "example": "make life better",
+          "zh": "让生活更美好"
+        }
+      ]
+    },
+    "many": {
+      "word": "many",
+      "phonetic": "/ˈmeni/",
+      "meaning": "许多的；大量的",
+      "pos": "限定词 / 代词",
+      "mnemonic": "many：只修饰「数得清的复数」（many people / many books）",
+      "scenarios": [
+        {
+          "phrase": "many + 可数名词复数",
+          "meaning": "许多……",
+          "en": "Many students like this course.",
+          "zh": "许多学生喜欢这门课。"
+        },
+        {
+          "phrase": "how many ...?",
+          "meaning": "多少个……？（问数量）",
+          "en": "How many words did you learn?",
+          "zh": "你学了多少个单词？"
+        },
+        {
+          "phrase": "too many",
+          "meaning": "太多（常带负面感觉）",
+          "en": "There are too many cars on the road.",
+          "zh": "路上的车太多了。"
+        },
+        {
+          "phrase": "many of + 复数",
+          "meaning": "……中的许多人/物",
+          "en": "Many of my friends live nearby.",
+          "zh": "我的许多朋友住在附近。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "many + 复数名词",
+          "example": "many people / many books",
+          "zh": "许多人 / 许多书"
+        },
+        {
+          "pattern": "how many + 复数名词",
+          "example": "How many hours?",
+          "zh": "多少小时？"
+        },
+        {
+          "pattern": "so / too / very + many",
+          "example": "so many ideas",
+          "zh": "这么多想法"
+        },
+        {
+          "pattern": "many of + the/my/them",
+          "example": "many of them",
+          "zh": "他们中的许多人"
+        }
+      ]
+    },
+    "minute": {
+      "word": "minute",
+      "phonetic": "/ˈmɪnɪt/",
+      "meaning": "分钟；一会儿；片刻",
+      "pos": "名词",
+      "mnemonic": "minute：60 秒是 1 minute，口语里“等一下”常说 Wait a minute",
+      "scenarios": [
+        {
+          "phrase": "in one minute",
+          "meaning": "在一分钟内，瞬间",
+          "en": "Change does not happen in one minute.",
+          "zh": "改变不会在一分钟内发生。"
+        },
+        {
+          "phrase": "Wait a minute",
+          "meaning": "等一下，稍等",
+          "en": "Wait a minute, I'll check it now.",
+          "zh": "等一下，我马上查。"
+        },
+        {
+          "phrase": "at the last minute",
+          "meaning": "在最后一刻",
+          "en": "We caught the bus at the last minute.",
+          "zh": "我们在最后一刻赶上了公交。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "数字 + minute(s)",
+          "example": "one minute / ten minutes",
+          "zh": "一分钟 / 十分钟"
+        },
+        {
+          "pattern": "in a minute",
+          "example": "I'll be right back in a minute.",
+          "zh": "我马上就回来。"
+        }
+      ]
+    },
+    "moving": {
+      "word": "moving",
+      "phonetic": "/ˈmuːvɪŋ/",
+      "meaning": "移动；前进（move 的动名词/分词）；动人的",
+      "pos": "动名词 / 形容词",
+      "mnemonic": "moving：move 去 e 加 ing，跟在 keep 后表示「一直往前走（keep moving）」",
+      "scenarios": [
+        {
+          "phrase": "keep moving forward",
+          "meaning": "不断向前迈进",
+          "en": "Keep moving forward step by step.",
+          "zh": "一步步不断前行。"
+        },
+        {
+          "phrase": "a moving story",
+          "meaning": "一个感人的故事（形容词义）",
+          "en": "It was a very moving movie.",
+          "zh": "那是一部非常感人的电影。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "keep + moving (forward)",
+          "example": "keep moving forward",
+          "zh": "坚持前行"
+        },
+        {
+          "pattern": "be + moving + 方向",
+          "example": "things are moving fast",
+          "zh": "事情进展很快"
+        }
+      ]
+    },
+    "not": {
+      "word": "not",
+      "phonetic": "/nɑːt/",
+      "meaning": "不；没有（否定副词）",
+      "pos": "副词",
+      "mnemonic": "not：专门放在 be / do / does / can / will 后面，把句子翻成否定",
+      "scenarios": [
+        {
+          "phrase": "do / does + not + 动词原形",
+          "meaning": "不……",
+          "en": "Real change does not happen fast.",
+          "zh": "真正的改变不会很快发生。"
+        },
+        {
+          "phrase": "not only ... but also",
+          "meaning": "不仅……而且……",
+          "en": "It is not only useful, but also fun.",
+          "zh": "它不仅有用，而且有趣。"
+        },
+        {
+          "phrase": "why not + 动词原形",
+          "meaning": "为什么不……呢？（提建议）",
+          "en": "Why not take a short walk?",
+          "zh": "为什么不去散个小步呢？"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "助动词 + not + 动词原形",
+          "example": "does not happen / will not stop",
+          "zh": "不会发生 / 不会停止"
+        },
+        {
+          "pattern": "be + not + 形容词/名词",
+          "example": "it is not easy",
+          "zh": "这不容易"
+        }
+      ]
+    },
+    "of": {
+      "word": "of",
+      "phonetic": "/ʌv/",
+      "meaning": "……的；属于；表示数量（a lot of）",
+      "pos": "介词",
+      "mnemonic": "of：倒着翻成中文的「……的」（A of B = B 的 A），也是量词短语必备胶水（a lot of）",
+      "scenarios": [
+        {
+          "phrase": "a lot of / plenty of",
+          "meaning": "许多，大量",
+          "en": "We made a lot of progress.",
+          "zh": "我们取得了很大进步。"
+        },
+        {
+          "phrase": "A of B（所属关系）",
+          "meaning": "B 的 A",
+          "en": "Health is the base of a good life.",
+          "zh": "健康是美好生活的基础。"
+        },
+        {
+          "phrase": "one of + 复数",
+          "meaning": "……之一",
+          "en": "This is one of my favorite books.",
+          "zh": "这是我最喜欢的书之一。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "a lot of + 名词",
+          "example": "a lot of progress / a lot of time",
+          "zh": "很大进步 / 很多时间"
+        },
+        {
+          "pattern": "名词 A + of + 名词 B",
+          "example": "the quality of life",
+          "zh": "生活质量"
+        }
+      ]
+    },
+    "old": {
+      "word": "old",
+      "phonetic": "/oʊld/",
+      "meaning": "年长的；老的；旧的；……岁的",
+      "pos": "形容词",
+      "mnemonic": "old：形容人叫「年老的/几岁」，形容物叫「旧的」（反义词 young / new）",
+      "scenarios": [
+        {
+          "phrase": "old + 人（年长）",
+          "meaning": "年老的，年长的",
+          "en": "An old parent needs care and love.",
+          "zh": "年长的父母需要关爱与照顾。"
+        },
+        {
+          "phrase": "数字 + years old",
+          "meaning": "……岁",
+          "en": "My brother is twenty years old.",
+          "zh": "我弟弟二十岁了。"
+        },
+        {
+          "phrase": "old friend / habit",
+          "meaning": "老朋友 / 旧习惯",
+          "en": "Old habits are hard to change.",
+          "zh": "旧习惯很难改掉。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "an old + 单数名词",
+          "example": "an old parent / an old house",
+          "zh": "一位年长父母 / 一栋老房子"
+        },
+        {
+          "pattern": "How old ...?",
+          "example": "How old is your dog?",
+          "zh": "你的狗几岁了？"
+        }
+      ]
+    },
+    "on": {
+      "word": "on",
+      "phonetic": "/ɑːn/",
+      "meaning": "在……上；关于；在（具体某天）",
+      "pos": "介词 / 副词",
+      "mnemonic": "on：紧贴表面「在上面」+ 具体某天（on Monday）+ 固定搭档（look back on / focus on）",
+      "scenarios": [
+        {
+          "phrase": "look back on",
+          "meaning": "回顾，回想",
+          "en": "We look back on each recent year.",
+          "zh": "我们回顾近来的每一年。"
+        },
+        {
+          "phrase": "focus / work on",
+          "meaning": "专注于 / 致力于",
+          "en": "Focus on one task at a time.",
+          "zh": "一次专注一件事。"
+        },
+        {
+          "phrase": "on time",
+          "meaning": "准时",
+          "en": "Please arrive on time tomorrow.",
+          "zh": "明天请准时到达。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "动词 + on + 名词",
+          "example": "look back on / depend on",
+          "zh": "回顾 / 取决于"
+        },
+        {
+          "pattern": "on + 星期/具体日期",
+          "example": "on Monday / on May 1st",
+          "zh": "在周一 / 在五月一日"
+        }
+      ]
+    },
+    "one": {
+      "word": "one",
+      "phonetic": "/wʌn/",
+      "meaning": "一；一个；某人",
+      "pos": "数词 / 代词",
+      "mnemonic": "one：数字「1」，也常用来代替前面提过的单数名词（avoid 重复）",
+      "scenarios": [
+        {
+          "phrase": "one minute / hour / day",
+          "meaning": "一分钟 / 一小时 / 有一天",
+          "en": "It doesn't happen in one minute.",
+          "zh": "它不会在一分钟内发生。"
+        },
+        {
+          "phrase": "one by one",
+          "meaning": "一个接一个地",
+          "en": "Solve the problems one by one.",
+          "zh": "把问题一个接一个解决。"
+        },
+        {
+          "phrase": "one of + 复数",
+          "meaning": "……之一",
+          "en": "Reading is one of the best habits.",
+          "zh": "阅读是最好的习惯之一。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "one + 单数名词",
+          "example": "one minute or one hour",
+          "zh": "一分钟或一小时"
+        },
+        {
+          "pattern": "one of the + 最高级 + 复数",
+          "example": "one of the best ways",
+          "zh": "最好的方法之一"
+        }
+      ]
+    },
+    "or": {
+      "word": "or",
+      "phonetic": "/ɔːr/",
+      "meaning": "或者；还是；否则",
+      "pos": "连词",
+      "mnemonic": "or：选择关系「A 或者 B」，放在祈使句后还能表警告「否则」",
+      "scenarios": [
+        {
+          "phrase": "A or B（二选一/并列）",
+          "meaning": "A 或 B",
+          "en": "Do you prefer tea or water?",
+          "zh": "你更喜欢茶还是水？"
+        },
+        {
+          "phrase": "否定句中的 or",
+          "meaning": "也不（否定句用 or 代替 and）",
+          "en": "It doesn't happen in a minute or an hour.",
+          "zh": "它不会在一分钟或一小时内发生。"
+        },
+        {
+          "phrase": "祈使句, or ...",
+          "meaning": "快做……，否则……",
+          "en": "Hurry up, or we will be late.",
+          "zh": "快点，不然我们要迟到了。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "A or B",
+          "example": "one minute or one hour / problem or stress",
+          "zh": "一分钟或一小时 / 问题或压力"
+        },
+        {
+          "pattern": "either A or B",
+          "example": "either today or tomorrow",
+          "zh": "不是今天就是明天"
+        }
+      ]
+    },
+    "own": {
+      "word": "own",
+      "phonetic": "/oʊn/",
+      "meaning": "自己的；拥有",
+      "pos": "形容词 / 动词",
+      "mnemonic": "own：紧跟在 my / your / their 后面强调「亲手/自己的（your own ability）」",
+      "scenarios": [
+        {
+          "phrase": "one's own + 名词",
+          "meaning": "某人自己的……",
+          "en": "Believe in your own ability.",
+          "zh": "相信你自己的能力。"
+        },
+        {
+          "phrase": "on one's own",
+          "meaning": "靠自己，独自",
+          "en": "She finished the project on her own.",
+          "zh": "她独自完成了这个项目。"
+        },
+        {
+          "phrase": "own + 物品（动词）",
+          "meaning": "拥有",
+          "en": "They own a small coffee shop.",
+          "zh": "他们拥有一家小咖啡馆。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "物主代词 + own + 名词",
+          "example": "your own ability / my own way",
+          "zh": "你自己的能力 / 我自己的方式"
+        },
+        {
+          "pattern": "on + 物主代词 + own",
+          "example": "on your own",
+          "zh": "靠你自己"
+        }
+      ]
+    },
+    "parent": {
+      "word": "parent",
+      "phonetic": "/ˈperənt/",
+      "meaning": "父亲或母亲；双亲（复数 parents）",
+      "pos": "名词",
+      "mnemonic": "parent：单数指「父或母其中一位」，加 s（parents）指「父母双亲」",
+      "scenarios": [
+        {
+          "phrase": "an old parent",
+          "meaning": "一位年长的父母",
+          "en": "Spend more time with an old parent.",
+          "zh": "多陪陪年长的父母。"
+        },
+        {
+          "phrase": "parents（复数）",
+          "meaning": "父母双方",
+          "en": "My parents live in the same city.",
+          "zh": "我父母住在同一座城市。"
+        },
+        {
+          "phrase": "single parent",
+          "meaning": "单亲家长",
+          "en": "Being a single parent takes great courage.",
+          "zh": "做单亲家长需要很大勇气。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "a / an + 形容词 + parent",
+          "example": "an old parent",
+          "zh": "一位年长的父母"
+        },
+        {
+          "pattern": "my / their + parents",
+          "example": "call your parents",
+          "zh": "给父母打电话"
+        }
+      ]
+    },
+    "patience": {
+      "word": "patience",
+      "phonetic": "/ˈpeɪʃns/",
+      "meaning": "耐心；忍耐力",
+      "pos": "名词（不可数）",
+      "mnemonic": "patience（名词：耐心）vs patient（形容词：有耐心的；名词：病人）",
+      "scenarios": [
+        {
+          "phrase": "take / need patience",
+          "meaning": "需要耐心",
+          "en": "Learning a language takes patience.",
+          "zh": "学一门语言需要耐心。"
+        },
+        {
+          "phrase": "lose one's patience",
+          "meaning": "失去耐心",
+          "en": "Try not to lose your patience.",
+          "zh": "尽量别失去耐心。"
+        },
+        {
+          "phrase": "with patience",
+          "meaning": "耐心地",
+          "en": "She explained every word with patience.",
+          "zh": "她耐心地讲解了每个词。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "enough / great + patience",
+          "example": "enough patience",
+          "zh": "足够的耐心"
+        },
+        {
+          "pattern": "have patience with + 人/事",
+          "example": "have patience with yourself",
+          "zh": "对自己有耐心"
+        }
+      ]
+    },
+    "people": {
+      "word": "people",
+      "phonetic": "/ˈpiːpl/",
+      "meaning": "人；人们；民族",
+      "pos": "名词",
+      "mnemonic": "people：天生就是复数，后面动词直接用原形（people think）",
+      "scenarios": [
+        {
+          "phrase": "many / most people",
+          "meaning": "许多 / 大多数人",
+          "en": "Most people want a happy life.",
+          "zh": "大多数人想要幸福的生活。"
+        },
+        {
+          "phrase": "young / old people",
+          "meaning": "年轻人 / 老年人",
+          "en": "Young people learn new tech fast.",
+          "zh": "年轻人学新技术很快。"
+        },
+        {
+          "phrase": "people around the world",
+          "meaning": "世界各地的人们",
+          "en": "People around the world love music.",
+          "zh": "世界各地的人们都喜爱音乐。"
+        },
+        {
+          "phrase": "the people",
+          "meaning": "人民；民众",
+          "en": "The government should serve the people.",
+          "zh": "政府应当服务人民。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "形容词 + people",
+          "example": "local people",
+          "zh": "当地人"
+        },
+        {
+          "pattern": "people + 动词原形",
+          "example": "People need water.",
+          "zh": "人们需要水。"
+        },
+        {
+          "pattern": "people who + 从句",
+          "example": "people who work hard",
+          "zh": "努力工作的人"
+        }
+      ]
+    },
+    "person": {
+      "word": "person",
+      "phonetic": "/ˈpɜːrsn/",
+      "meaning": "人；个人",
+      "pos": "名词",
+      "mnemonic": "person：单数「一个人」（a person / every person），复数通常用 people",
+      "scenarios": [
+        {
+          "phrase": "every person",
+          "meaning": "每一个人",
+          "en": "Almost every person faces stress.",
+          "zh": "几乎每个人都面对压力。"
+        },
+        {
+          "phrase": "in person",
+          "meaning": "亲自，当面",
+          "en": "Let's meet and talk in person.",
+          "zh": "我们当面聊聊吧。"
+        },
+        {
+          "phrase": "a kind / smart person",
+          "meaning": "善良的 / 聪明的人",
+          "en": "He is a very kind person.",
+          "zh": "他是一个非常善良的人。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "every / a / each + person",
+          "example": "almost every person",
+          "zh": "几乎每个人"
+        },
+        {
+          "pattern": "in person",
+          "example": "thank her in person",
+          "zh": "当面感谢她"
+        }
+      ]
+    },
+    "problem": {
+      "word": "problem",
+      "phonetic": "/ˈprɑːbləm/",
+      "meaning": "问题；难题",
+      "pos": "名词",
+      "mnemonic": "problem：待解决的「麻烦/难题」（solve a problem）；question 是要回答的「提问」（answer a question）",
+      "scenarios": [
+        {
+          "phrase": "face / solve a problem",
+          "meaning": "面对 / 解决问题",
+          "en": "We can solve this hard problem together.",
+          "zh": "我们可以一起解决这个难题。"
+        },
+        {
+          "phrase": "No problem!",
+          "meaning": "没问题！不客气！",
+          "en": "Can you help? — Sure, no problem!",
+          "zh": "能帮个忙吗？——当然，没问题！"
+        },
+        {
+          "phrase": "health problem",
+          "meaning": "健康问题",
+          "en": "Lack of sleep causes health problems.",
+          "zh": "缺觉会引发健康问题。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "face / solve / have + a problem",
+          "example": "face some hard problem",
+          "zh": "面对某些难题"
+        },
+        {
+          "pattern": "have a problem with + 名词",
+          "example": "have a problem with sleep",
+          "zh": "有睡眠问题"
+        }
+      ]
+    },
+    "progress": {
+      "word": "progress",
+      "phonetic": "/ˈprɑːɡres/",
+      "meaning": "进步；进展",
+      "pos": "名词（不可数）",
+      "mnemonic": "progress：pro（向前）+ gress（走）→ 往前走 → 进步（不可数，不能加 s）",
+      "scenarios": [
+        {
+          "phrase": "make progress",
+          "meaning": "取得进步（最经典搭配）",
+          "en": "You will make a lot of progress.",
+          "zh": "你会取得很大进步。"
+        },
+        {
+          "phrase": "in progress",
+          "meaning": "正在进行中",
+          "en": "The new design is still in progress.",
+          "zh": "新设计仍在进行中。"
+        },
+        {
+          "phrase": "slow / steady progress",
+          "meaning": "缓慢 / 稳步的进展",
+          "en": "Steady progress beats quick luck.",
+          "zh": "稳步进步胜过一时运气。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "make + (a lot of / great) + progress",
+          "example": "make a lot of progress",
+          "zh": "取得很大进步"
+        },
+        {
+          "pattern": "in progress",
+          "example": "work in progress",
+          "zh": "进行中的工作"
+        }
+      ]
+    },
+    "real": {
+      "word": "real",
+      "phonetic": "/riːəl/",
+      "meaning": "真正的；真实的",
+      "pos": "形容词",
+      "mnemonic": "real（形容词：真实的）→ 加 ly 变成 really（副词：真正地/非常）",
+      "scenarios": [
+        {
+          "phrase": "real change / life",
+          "meaning": "真正的改变 / 现实生活",
+          "en": "Real change begins with small steps.",
+          "zh": "真正的改变始于小步。"
+        },
+        {
+          "phrase": "in real life",
+          "meaning": "在现实生活中",
+          "en": "Use these words in real life.",
+          "zh": "在现实生活中使用这些词。"
+        },
+        {
+          "phrase": "for real",
+          "meaning": "真的，认真的（口语）",
+          "en": "Are you serious for real?",
+          "zh": "你是认真的吗？"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "real + 名词",
+          "example": "real change / real reason",
+          "zh": "真正的改变 / 真正原因"
+        },
+        {
+          "pattern": "in real life",
+          "example": "useful in real life",
+          "zh": "在现实中有用"
+        }
+      ]
+    },
+    "recent": {
+      "word": "recent",
+      "phonetic": "/ˈriːsnt/",
+      "meaning": "最近的；近来的",
+      "pos": "形容词",
+      "mnemonic": "recent（形容词：最近的）→ 加 ly 变成 recently（副词：最近）",
+      "scenarios": [
+        {
+          "phrase": "in recent years",
+          "meaning": "近年来（作文超高频！）",
+          "en": "Technology has grown fast in recent years.",
+          "zh": "近年来科技发展迅猛。"
+        },
+        {
+          "phrase": "a recent report / study",
+          "meaning": "近期的一份报告/研究",
+          "en": "A recent study shows sleep is vital.",
+          "zh": "近期一项研究表明睡眠至关重要。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "recent + 时间/名词",
+          "example": "each recent year / recent news",
+          "zh": "近来的每一年 / 近期新闻"
+        },
+        {
+          "pattern": "in recent years / months",
+          "example": "in recent months",
+          "zh": "近几个月来"
+        }
+      ]
+    },
+    "see": {
+      "word": "see",
+      "phonetic": "/siː/",
+      "meaning": "看见；明白；会面",
+      "pos": "动词",
+      "mnemonic": "see：肉眼「看见」+ 大脑「明白（I see）」+ 社交「见面（See you）」",
+      "scenarios": [
+        {
+          "phrase": "see that + 从句",
+          "meaning": "看到/明白某事实",
+          "en": "We can see that habits shape our life.",
+          "zh": "我们可以看到习惯塑造生活。"
+        },
+        {
+          "phrase": "I see.",
+          "meaning": "我明白了。",
+          "en": "Oh, I see what you mean!",
+          "zh": "哦，我明白你的意思了！"
+        },
+        {
+          "phrase": "See you later!",
+          "meaning": "待会儿见！",
+          "en": "Have a nice day, see you tomorrow!",
+          "zh": "祝你今天愉快，明天见！"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "see + (that) 从句",
+          "example": "we can see that ...",
+          "zh": "我们可以看到……"
+        },
+        {
+          "pattern": "see + 人/物",
+          "example": "see a friend / see the result",
+          "zh": "见朋友 / 看到结果"
+        }
+      ]
+    },
+    "show": {
+      "word": "show",
+      "phonetic": "/ʃoʊ/",
+      "meaning": "展示；显现；表明；节目",
+      "pos": "动词 / 名词",
+      "mnemonic": "show：动词是「给别人看 / 显现出来」，名词是「演出/节目（TV show）」",
+      "scenarios": [
+        {
+          "phrase": "show its effect / result",
+          "meaning": "显现效果 / 结果",
+          "en": "Patience helps effort show its true effect.",
+          "zh": "耐心让努力显现真正的效果。"
+        },
+        {
+          "phrase": "show sb + 某物",
+          "meaning": "给某人看……",
+          "en": "Let me show you the new map.",
+          "zh": "我给你看看这张新地图。"
+        },
+        {
+          "phrase": "show up",
+          "meaning": "出现，露面",
+          "en": "He showed up ten minutes early.",
+          "zh": "他提前十分钟到了。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "show + 名词",
+          "example": "show its true effect",
+          "zh": "展现它真正的效果"
+        },
+        {
+          "pattern": "show + 人 + 物",
+          "example": "show him the way",
+          "zh": "给他指路"
+        }
+      ]
+    },
+    "so": {
+      "word": "so",
+      "phonetic": "/soʊ/",
+      "meaning": "如此；这样；所以",
+      "pos": "副词 / 连词",
+      "mnemonic": "so：放句中连原因结果叫「所以」，配 even so 叫「即便如此」，放形容词前叫「如此」",
+      "scenarios": [
+        {
+          "phrase": "even so",
+          "meaning": "即便如此",
+          "en": "It is hard; even so, don't give up.",
+          "zh": "这很难，即便如此也别放弃。"
+        },
+        {
+          "phrase": "so + 形容词",
+          "meaning": "如此……，太……了",
+          "en": "This theme looks so clean!",
+          "zh": "这个主题看起来太干净了！"
+        },
+        {
+          "phrase": "so（连词）",
+          "meaning": "所以，因此",
+          "en": "I was tired, so I slept early.",
+          "zh": "我累了，所以早睡了。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "Even so, + 句子",
+          "example": "Even so, keep trying.",
+          "zh": "即便如此，继续尝试。"
+        },
+        {
+          "pattern": "so + 形容词 + that",
+          "example": "so clear that everyone knows",
+          "zh": "清晰到人人都懂"
+        }
+      ]
+    },
+    "some": {
+      "word": "some",
+      "phonetic": "/sʌm/",
+      "meaning": "一些；某些",
+      "pos": "限定词 / 代词",
+      "mnemonic": "some：肯定句常用「一些（接复数/不可数）」，接单数名词时表「某个/某些」",
+      "scenarios": [
+        {
+          "phrase": "some + 复数/不可数名词",
+          "meaning": "一些……",
+          "en": "Drink some warm water first.",
+          "zh": "先喝点温水吧。"
+        },
+        {
+          "phrase": "some + 单数名词",
+          "meaning": "某个/某种……",
+          "en": "Everyone faces some hard problem.",
+          "zh": "每个人都会面对某种难题。"
+        },
+        {
+          "phrase": "some day",
+          "meaning": "将来的某一天",
+          "en": "Some day you will speak freely.",
+          "zh": "总有一天你会畅所欲言。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "some + 名词",
+          "example": "some hard problem / some time",
+          "zh": "某些难题 / 一些时间"
+        },
+        {
+          "pattern": "some of + 复数",
+          "example": "some of these words",
+          "zh": "这些词中的一些"
+        }
+      ]
+    },
+    "stress": {
+      "word": "stress",
+      "phonetic": "/stres/",
+      "meaning": "压力；紧张；强调",
+      "pos": "名词 / 动词",
+      "mnemonic": "stress：心理上的紧绷叫「压力（under stress）」，说话时加重语气叫「强调」",
+      "scenarios": [
+        {
+          "phrase": "under stress",
+          "meaning": "处于压力之下",
+          "en": "People make mistakes under stress.",
+          "zh": "人在压力下容易犯错。"
+        },
+        {
+          "phrase": "reduce / manage stress",
+          "meaning": "减轻 / 管理压力",
+          "en": "Walking helps reduce daily stress.",
+          "zh": "散步有助于减轻日常压力。"
+        },
+        {
+          "phrase": "stress + 观点（动词）",
+          "meaning": "强调……",
+          "en": "The teacher stressed the main point.",
+          "zh": "老师强调了这个重点。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "face / reduce / feel + stress",
+          "example": "face problem or stress",
+          "zh": "面对问题或压力"
+        },
+        {
+          "pattern": "under + (a lot of) + stress",
+          "example": "under heavy stress",
+          "zh": "承受巨大压力"
+        }
+      ]
+    },
+    "stronger": {
+      "word": "stronger",
+      "phonetic": "/ˈstrɔːŋɡər/",
+      "meaning": "更强壮的；更坚强的（strong 的比较级）",
+      "pos": "形容词（比较级）",
+      "mnemonic": "stronger：strong（强壮）+ er → 更强（记住励志金句：become stronger）",
+      "scenarios": [
+        {
+          "phrase": "become / grow stronger",
+          "meaning": "变得更强大 / 更坚强",
+          "en": "Challenges help you become stronger.",
+          "zh": "挑战让你变得更强大。"
+        },
+        {
+          "phrase": "stronger than before",
+          "meaning": "比以前更强",
+          "en": "Our team is stronger than before.",
+          "zh": "我们团队比以前更强了。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "become / get + stronger",
+          "example": "become stronger day by day",
+          "zh": "一天天变得更强"
+        },
+        {
+          "pattern": "stronger + than + 对象",
+          "example": "stronger than yesterday",
+          "zh": "比昨天更强"
+        }
+      ]
+    },
+    "takes": {
+      "word": "takes",
+      "phonetic": "/teɪks/",
+      "meaning": "需要；花费；拿（take 的第三人称单数）",
+      "pos": "动词（第三人称单数）",
+      "mnemonic": "takes：最实用句型 It takes + 时间/耐心 =「这需要花费……」",
+      "scenarios": [
+        {
+          "phrase": "it takes + 时间/耐心",
+          "meaning": "需要花费（时间/精力）",
+          "en": "It takes time and patience to grow.",
+          "zh": "成长需要时间和耐心。"
+        },
+        {
+          "phrase": "take a break / walk",
+          "meaning": "休息一下 / 散步",
+          "en": "She takes a walk every evening.",
+          "zh": "她每天傍晚散步。"
+        },
+        {
+          "phrase": "take care of",
+          "meaning": "照顾，照料",
+          "en": "He takes good care of his dog.",
+          "zh": "他把狗狗照顾得很好。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "It takes + 时间/抽象名词",
+          "example": "it takes time and patience",
+          "zh": "这需要时间和耐心"
+        },
+        {
+          "pattern": "单数主语 + takes + 名词",
+          "example": "she takes notes",
+          "zh": "她记笔记"
+        }
+      ]
+    },
+    "that": {
+      "word": "that",
+      "phonetic": "/ðæt/",
+      "meaning": "那个；引导从句（无实义）",
+      "pos": "连词 / 代词",
+      "mnemonic": "that：指远处的物叫「那个」，放动词（see/think/believe）后则是「连接后面整句话的小桥」",
+      "scenarios": [
+        {
+          "phrase": "动词 + that + 完整句子",
+          "meaning": "引导宾语从句（常可省略）",
+          "en": "We can see that effort really works.",
+          "zh": "我们可以看到努力真的管用。"
+        },
+        {
+          "phrase": "that + 单数名词",
+          "meaning": "那个……",
+          "en": "I like that quiet coffee shop.",
+          "zh": "我喜欢那家安静的咖啡馆。"
+        },
+        {
+          "phrase": "That's right / great!",
+          "meaning": "没错 / 太棒了！",
+          "en": "That's a very clear example.",
+          "zh": "那是个非常清晰的例子。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "see / think / know + that + 从句",
+          "example": "see that almost every person...",
+          "zh": "看到几乎每个人……"
+        },
+        {
+          "pattern": "that + 单数名词",
+          "example": "that day / that book",
+          "zh": "那天 / 那本书"
+        }
+      ]
+    },
+    "the": {
+      "word": "the",
+      "phonetic": "/ðə/",
+      "meaning": "这；那（定冠词，表特指或独一无二）",
+      "pos": "定冠词",
+      "mnemonic": "the：英语出场率第一词！用在「双方都知道的特定事物」「独一无二（the world）」「最高级（the best）」前",
+      "scenarios": [
+        {
+          "phrase": "the + 独一无二事物",
+          "meaning": "特指唯一（世界/太阳）",
+          "en": "People around the world learn English.",
+          "zh": "全世界的人都在学英语。"
+        },
+        {
+          "phrase": "the + 最高级",
+          "meaning": "最……的（最高级必带 the）",
+          "en": "This is the best way to review.",
+          "zh": "这是复习的最佳方式。"
+        },
+        {
+          "phrase": "the + 上文提过的词",
+          "meaning": "那个（特指）",
+          "en": "I bought a book; the book is great.",
+          "zh": "我买了本书，那本书很棒。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "the + 最高级 + 名词",
+          "example": "the best way / the first day",
+          "zh": "最佳方式 / 第一天"
+        },
+        {
+          "pattern": "the + 唯一/特指名词",
+          "example": "the world / the future",
+          "zh": "世界 / 未来"
+        }
+      ]
+    },
+    "their": {
+      "word": "their",
+      "phonetic": "/ðer/",
+      "meaning": "他们的；她们的；它们的",
+      "pos": "形容词性物主代词",
+      "mnemonic": "their：they（他们）变成「他们的」，后面必须跟名词",
+      "scenarios": [
+        {
+          "phrase": "their + 家庭/朋友",
+          "meaning": "他们的家人/朋友",
+          "en": "They love their family very much.",
+          "zh": "他们非常爱自己的家人。"
+        },
+        {
+          "phrase": "their own + 名词",
+          "meaning": "他们自己的……",
+          "en": "Kids need their own space.",
+          "zh": "孩子需要他们自己的空间。"
+        },
+        {
+          "phrase": "do their best",
+          "meaning": "尽他们最大的努力",
+          "en": "The team will do their best.",
+          "zh": "团队会竭尽全力。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "their + 名词",
+          "example": "their house / their work",
+          "zh": "他们的房子 / 他们的工作"
+        },
+        {
+          "pattern": "their own + 名词",
+          "example": "their own way",
+          "zh": "他们自己的方式"
+        }
+      ]
+    },
+    "think": {
+      "word": "think",
+      "phonetic": "/θɪŋk/",
+      "meaning": "思考；认为；想",
+      "pos": "动词",
+      "mnemonic": "think：动脑「想 / 思考」+ 表达观点「我认为」",
+      "scenarios": [
+        {
+          "phrase": "think about",
+          "meaning": "考虑；思考",
+          "en": "I need to think about this plan.",
+          "zh": "我需要考虑一下这个计划。"
+        },
+        {
+          "phrase": "I think (that)...",
+          "meaning": "我认为……",
+          "en": "I think it is a great idea.",
+          "zh": "我认为这是个很棒的主意。"
+        },
+        {
+          "phrase": "think of",
+          "meaning": "想起；觉得……怎么样",
+          "en": "What do you think of this book?",
+          "zh": "你觉得这本书怎么样？"
+        },
+        {
+          "phrase": "think twice",
+          "meaning": "三思而后行",
+          "en": "Think twice before you buy it.",
+          "zh": "买之前请三思。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "think about + 名词/动名词/疑问词",
+          "example": "think about how to start",
+          "zh": "思考如何开始"
+        },
+        {
+          "pattern": "think + (that) 从句",
+          "example": "I think she is right.",
+          "zh": "我觉得她是对的。"
+        },
+        {
+          "pattern": "think of + 名词",
+          "example": "think of a good name",
+          "zh": "想出一个好名字"
+        }
+      ]
+    },
+    "this": {
+      "word": "this",
+      "phonetic": "/ðɪs/",
+      "meaning": "这；这个（近指单数）",
+      "pos": "限定词 / 代词",
+      "mnemonic": "this：离得近的单数用 this，复数是 these；离得远用 that / those",
+      "scenarios": [
+        {
+          "phrase": "this + 单数名词",
+          "meaning": "这个……",
+          "en": "This effort will bring good results.",
+          "zh": "这份努力会带来好结果。"
+        },
+        {
+          "phrase": "this year / week / morning",
+          "meaning": "今年 / 这周 / 今天早上",
+          "en": "I learned a lot this year.",
+          "zh": "我今年学到了很多。"
+        },
+        {
+          "phrase": "This is ...",
+          "meaning": "这是……",
+          "en": "This is a great start.",
+          "zh": "这是一个很棒的开始。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "this + 单数名词",
+          "example": "this effort / this word",
+          "zh": "这份努力 / 这个词"
+        },
+        {
+          "pattern": "this + 时间",
+          "example": "this month / this year",
+          "zh": "这个月 / 今年"
+        }
+      ]
+    },
+    "time": {
+      "word": "time",
+      "phonetic": "/taɪm/",
+      "meaning": "时间；次数；时代",
+      "pos": "名词",
+      "mnemonic": "time：表「时间」不可数（take time）；加 s（times）表「次数/倍/时代」",
+      "scenarios": [
+        {
+          "phrase": "take time",
+          "meaning": "需要时间，急不得",
+          "en": "Good things always take time.",
+          "zh": "美好的事物总需要时间。"
+        },
+        {
+          "phrase": "on time / in time",
+          "meaning": "准时 / 及时",
+          "en": "We arrived just in time.",
+          "zh": "我们刚好及时赶到。"
+        },
+        {
+          "phrase": "have a good time",
+          "meaning": "玩得开心",
+          "en": "Have a good time this weekend!",
+          "zh": "祝你周末愉快！"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "take / spend / save + time",
+          "example": "it takes time",
+          "zh": "这需要时间"
+        },
+        {
+          "pattern": "at the same time / all the time",
+          "example": "learn all the time",
+          "zh": "一直在学习"
+        }
+      ]
+    },
+    "to": {
+      "word": "to",
+      "phonetic": "/tuː/",
+      "meaning": "去；向；构成动词不定式",
+      "pos": "不定式符号 / 介词",
+      "mnemonic": "to：指向方向「去/给」+ 动词前的小桥梁「to + 动词原形」",
+      "scenarios": [
+        {
+          "phrase": "want / need / try to do",
+          "meaning": "想要 / 需要 / 尝试做……",
+          "en": "I want to learn more words.",
+          "zh": "我想学更多单词。"
+        },
+        {
+          "phrase": "go to + 地点",
+          "meaning": "去某地（介词用法）",
+          "en": "She goes to school early.",
+          "zh": "她很早去上学。"
+        },
+        {
+          "phrase": "from ... to ...",
+          "meaning": "从……到……",
+          "en": "We work from nine to five.",
+          "zh": "我们朝九晚五工作。"
+        },
+        {
+          "phrase": "give / talk to + 人",
+          "meaning": "给某人 / 和某人说话",
+          "en": "Please give the book to him.",
+          "zh": "请把这本书给他。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "to + 动词原形",
+          "example": "to improve / to study",
+          "zh": "去改善 / 去学习"
+        },
+        {
+          "pattern": "to + 地点/人",
+          "example": "go to work / talk to me",
+          "zh": "去上班 / 和我说话"
+        },
+        {
+          "pattern": "from A to B",
+          "example": "from morning to night",
+          "zh": "从早到晚"
+        }
+      ]
+    },
+    "today": {
+      "word": "today",
+      "phonetic": "/təˈdeɪ/",
+      "meaning": "今天；当今；如今",
+      "pos": "副词 / 名词",
+      "mnemonic": "today：to（到）+ day（这一天）→ 今天 / 如今",
+      "scenarios": [
+        {
+          "phrase": "today（具体某一天）",
+          "meaning": "今天",
+          "en": "What is the weather like today?",
+          "zh": "今天天气怎么样？"
+        },
+        {
+          "phrase": "today（广义时代）",
+          "meaning": "如今，当今",
+          "en": "People rely on phones a lot today.",
+          "zh": "如今人们非常依赖手机。"
+        },
+        {
+          "phrase": "today's + 名词",
+          "meaning": "今天的 / 当今的……",
+          "en": "Today's news is very important.",
+          "zh": "今天的新闻非常重要。"
+        },
+        {
+          "phrase": "from today on",
+          "meaning": "从今天起",
+          "en": "From today on, I will sleep early.",
+          "zh": "从今天起，我要早睡。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "Today, + 完整句子",
+          "example": "Today, many people work online.",
+          "zh": "如今，许多人在网上工作。"
+        },
+        {
+          "pattern": "动词 + ... + today",
+          "example": "I feel great today.",
+          "zh": "我今天感觉很棒。"
+        },
+        {
+          "pattern": "today's + 名词",
+          "example": "today's world",
+          "zh": "当今世界"
+        }
+      ]
+    },
+    "true": {
+      "word": "true",
+      "phonetic": "/truː/",
+      "meaning": "真正的；真实的；正确的",
+      "pos": "形容词",
+      "mnemonic": "true：真实的（反义词 false）；名言 come true = 梦想成真",
+      "scenarios": [
+        {
+          "phrase": "true effect / reason",
+          "meaning": "真正的效果 / 原因",
+          "en": "Patience reveals the true effect.",
+          "zh": "耐心会显现真正的效果。"
+        },
+        {
+          "phrase": "come true",
+          "meaning": "实现，成真",
+          "en": "Keep working and your dream will come true.",
+          "zh": "坚持努力，梦想就会成真。"
+        },
+        {
+          "phrase": "true friend",
+          "meaning": "真正的朋友",
+          "en": "A true friend supports you in hard times.",
+          "zh": "真正的朋友会在困境中支持你。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "true + 名词",
+          "example": "true effect / true meaning",
+          "zh": "真正效果 / 真实含义"
+        },
+        {
+          "pattern": "come true",
+          "example": "dreams come true",
+          "zh": "梦想成真"
+        }
+      ]
+    },
+    "try": {
+      "word": "try",
+      "phonetic": "/traɪ/",
+      "meaning": "尝试；努力",
+      "pos": "动词 / 名词",
+      "mnemonic": "try：try to do = 努力去做；try doing = 试着做做看；try your best = 竭尽全力",
+      "scenarios": [
+        {
+          "phrase": "try one's best",
+          "meaning": "竭尽全力",
+          "en": "Try your best and enjoy the process.",
+          "zh": "尽力而为，享受过程。"
+        },
+        {
+          "phrase": "try to do",
+          "meaning": "努力尝试做某事",
+          "en": "Try to read one passage every day.",
+          "zh": "试着每天读一篇短文。"
+        },
+        {
+          "phrase": "give it a try",
+          "meaning": "试一试",
+          "en": "Don't be afraid—give it a try!",
+          "zh": "别害怕，试一试！"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "try + one's best",
+          "example": "try your best",
+          "zh": "竭尽全力"
+        },
+        {
+          "pattern": "try to + 动词原形",
+          "example": "try to understand",
+          "zh": "努力理解"
+        }
+      ]
+    },
+    "want": {
+      "word": "want",
+      "phonetic": "/wɑːnt/",
+      "meaning": "想要；希望；需要",
+      "pos": "动词",
+      "mnemonic": "want：最常用搭配 want to do（想做某事），比 would like 更直接口语",
+      "scenarios": [
+        {
+          "phrase": "want to do",
+          "meaning": "想要做某事",
+          "en": "People want to find the best way to live.",
+          "zh": "人们想找到最好的生活方式。"
+        },
+        {
+          "phrase": "want + 名词",
+          "meaning": "想要某物",
+          "en": "Do you want some water?",
+          "zh": "你想喝点水吗？"
+        },
+        {
+          "phrase": "want sb to do",
+          "meaning": "想要某人做某事",
+          "en": "Parents want their kids to be happy.",
+          "zh": "父母希望孩子快乐。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "want to + 动词原形",
+          "example": "want to find / want to learn",
+          "zh": "想要找到 / 想要学习"
+        },
+        {
+          "pattern": "want + 人 + to do",
+          "example": "want you to succeed",
+          "zh": "希望你成功"
+        }
+      ]
+    },
+    "way": {
+      "word": "way",
+      "phonetic": "/weɪ/",
+      "meaning": "方式；方法；道路",
+      "pos": "名词",
+      "mnemonic": "way：抽象上是「方法（the best way to do）」，具体上是「路（on the way）」",
+      "scenarios": [
+        {
+          "phrase": "the best way to do",
+          "meaning": "做某事的最佳方法",
+          "en": "This is the best way to remember words.",
+          "zh": "这是记单词最好的方法。"
+        },
+        {
+          "phrase": "on the way",
+          "meaning": "在路上",
+          "en": "I'm on the way home now.",
+          "zh": "我现在在回家的路上。"
+        },
+        {
+          "phrase": "by the way",
+          "meaning": "顺便说一下",
+          "en": "By the way, how is your work going?",
+          "zh": "顺便问一下，你工作进展如何？"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "the + (best) + way + to do",
+          "example": "the best way to live well",
+          "zh": "好好生活的最佳方式"
+        },
+        {
+          "pattern": "in this way / by the way",
+          "example": "learn in this way",
+          "zh": "用这种方式学习"
+        }
+      ]
+    },
+    "we": {
+      "word": "we",
+      "phonetic": "/wiː/",
+      "meaning": "我们（主格）",
+      "pos": "人称代词",
+      "mnemonic": "we：一家四口记住——we（主格）→ us（宾格）→ our（我们的）→ ourselves（我们自己）",
+      "scenarios": [
+        {
+          "phrase": "we + 动词原形",
+          "meaning": "我们……（主语）",
+          "en": "We learn faster when we practice together.",
+          "zh": "一起练习时我们学得更快。"
+        },
+        {
+          "phrase": "we can / should",
+          "meaning": "我们能 / 我们应该",
+          "en": "We can see clear progress now.",
+          "zh": "我们现在能看到明显的进步。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "we + 动词原形/情态动词",
+          "example": "we look back / we can see",
+          "zh": "我们回顾 / 我们能看到"
+        }
+      ]
+    },
+    "well": {
+      "word": "well",
+      "phonetic": "/wel/",
+      "meaning": "很好地；充分地；健康的",
+      "pos": "副词 / 形容词",
+      "mnemonic": "well：修饰动词用 well（live well / sleep well），修饰名词才用 good（good life）",
+      "scenarios": [
+        {
+          "phrase": "live / sleep / eat well",
+          "meaning": "生活得好 / 睡得好 / 吃得好",
+          "en": "Eat well and sleep well every day.",
+          "zh": "每天吃好睡好。"
+        },
+        {
+          "phrase": "as well",
+          "meaning": "也，同样",
+          "en": "She speaks English and French as well.",
+          "zh": "她会说英语，也会说法语。"
+        },
+        {
+          "phrase": "Well done!",
+          "meaning": "干得好！",
+          "en": "You finished the whole paragraph—well done!",
+          "zh": "你完成了整段，干得好！"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "动词 + well",
+          "example": "live well / work well",
+          "zh": "好好生活 / 运转良好"
+        },
+        {
+          "pattern": "very / really + well",
+          "example": "know it very well",
+          "zh": "非常熟悉它"
+        }
+      ]
+    },
+    "will": {
+      "word": "will",
+      "phonetic": "/wɪl/",
+      "meaning": "将会；愿意；意志",
+      "pos": "助动词 / 情态动词",
+      "mnemonic": "will：一般将来时的头号标志，后面直接跟「动词原形（will be / will make）」",
+      "scenarios": [
+        {
+          "phrase": "will + 动词原形",
+          "meaning": "将会……（将来时）",
+          "en": "You will be able to speak with ease.",
+          "zh": "你将来能轻松开口说。"
+        },
+        {
+          "phrase": "will not (won't)",
+          "meaning": "不会 / 不愿意",
+          "en": "I won't give up easily.",
+          "zh": "我不会轻易放弃。"
+        },
+        {
+          "phrase": "Will you ...?",
+          "meaning": "你愿意……吗？",
+          "en": "Will you join us for dinner?",
+          "zh": "你愿意和我们一起吃晚饭吗？"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "主语 + will + 动词原形",
+          "example": "you will be able to become stronger",
+          "zh": "你将能够变得更强"
+        }
+      ]
+    },
+    "work": {
+      "word": "work",
+      "phonetic": "/wɜːrk/",
+      "meaning": "工作；起作用；作品",
+      "pos": "名词 / 动词",
+      "mnemonic": "work：名词是「工作（不可数）」；动词是「干活 / 机器运转 / 办法管用」",
+      "scenarios": [
+        {
+          "phrase": "at work / go to work",
+          "meaning": "在上班 / 去上班",
+          "en": "She is at work right now.",
+          "zh": "她现在正在上班。"
+        },
+        {
+          "phrase": "work hard",
+          "meaning": "努力工作",
+          "en": "They work hard every day.",
+          "zh": "他们每天都很努力工作。"
+        },
+        {
+          "phrase": "It works!",
+          "meaning": "管用！生效了！",
+          "en": "This new plan really works.",
+          "zh": "这个新计划真的很管用。"
+        },
+        {
+          "phrase": "work on + 事物",
+          "meaning": "从事 / 致力于……",
+          "en": "We are working on a new product.",
+          "zh": "我们正在开发一款新产品。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "at / after / before work",
+          "example": "meet after work",
+          "zh": "下班后见面"
+        },
+        {
+          "pattern": "work as + 职业",
+          "example": "work as a teacher",
+          "zh": "当老师"
+        },
+        {
+          "pattern": "work on + 项目",
+          "example": "work on the report",
+          "zh": "写报告"
+        }
+      ]
+    },
+    "world": {
+      "word": "world",
+      "phonetic": "/wɜːrld/",
+      "meaning": "世界；地球；领域",
+      "pos": "名词",
+      "mnemonic": "world：世界（注意和 word「单词」只差一个字母 l！）",
+      "scenarios": [
+        {
+          "phrase": "around the world",
+          "meaning": "世界各地，全世界",
+          "en": "People around the world want peace.",
+          "zh": "世界各地的人都渴望和平。"
+        },
+        {
+          "phrase": "in the world",
+          "meaning": "在世界上",
+          "en": "This is the best feeling in the world.",
+          "zh": "这是世界上最棒的感觉。"
+        },
+        {
+          "phrase": "real world",
+          "meaning": "现实世界",
+          "en": "Test your idea in the real world.",
+          "zh": "在现实世界中检验你的想法。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "around / all over + the world",
+          "example": "around the world",
+          "zh": "遍布全球"
+        },
+        {
+          "pattern": "in the world",
+          "example": "every country in the world",
+          "zh": "世界上的每个国家"
+        }
+      ]
+    },
+    "year": {
+      "word": "year",
+      "phonetic": "/jɪr/",
+      "meaning": "年；年度",
+      "pos": "名词",
+      "mnemonic": "year：一年 365 天，常见搭档 last year（去年）、this year（今年）、next year（明年）",
+      "scenarios": [
+        {
+          "phrase": "each / every year",
+          "meaning": "每一年",
+          "en": "We learn new skills each year.",
+          "zh": "我们每年都学新技能。"
+        },
+        {
+          "phrase": "in recent years",
+          "meaning": "近年来",
+          "en": "Online study has grown in recent years.",
+          "zh": "近年来在线学习发展很快。"
+        },
+        {
+          "phrase": "year by year",
+          "meaning": "逐年",
+          "en": "The city gets greener year by year.",
+          "zh": "这座城市逐年变得更绿。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "each / every / last / next + year",
+          "example": "each recent year",
+          "zh": "近来的每一年"
+        },
+        {
+          "pattern": "数字 + years old / ago",
+          "example": "three years ago",
+          "zh": "三年前"
+        }
+      ]
+    },
+    "you": {
+      "word": "you",
+      "phonetic": "/juː/",
+      "meaning": "你；你们（主格/宾格同形）",
+      "pos": "人称代词",
+      "mnemonic": "you：最省心的人称代词，单复数、主格宾格全都长得一模一样，永远配动词原形/are",
+      "scenarios": [
+        {
+          "phrase": "you + 动词原形",
+          "meaning": "你 / 你们（主语）",
+          "en": "If you keep trying, you will win.",
+          "zh": "如果你坚持尝试，就会赢。"
+        },
+        {
+          "phrase": "Thank you!",
+          "meaning": "谢谢你！",
+          "en": "Thank you for your help.",
+          "zh": "谢谢你的帮助。"
+        },
+        {
+          "phrase": "泛指“人们/任何人”",
+          "meaning": "一个人，任何人",
+          "en": "You never know until you try.",
+          "zh": "不试试你永远不知道。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "you + 动词原形 / will / can",
+          "example": "if you believe / you will be able",
+          "zh": "如果你相信 / 你将能够"
+        }
+      ]
+    },
+    "young": {
+      "word": "young",
+      "phonetic": "/jʌŋ/",
+      "meaning": "年轻的；幼小的",
+      "pos": "形容词",
+      "mnemonic": "young：年轻的（反义词 old），young people / young adult 是阅读高频词组",
+      "scenarios": [
+        {
+          "phrase": "young adult / people",
+          "meaning": "年轻人，青年",
+          "en": "A young adult faces many choices.",
+          "zh": "年轻人面临许多选择。"
+        },
+        {
+          "phrase": "young at heart",
+          "meaning": "心态年轻",
+          "en": "My grandpa is still young at heart.",
+          "zh": "我爷爷心态依然很年轻。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "young + 人",
+          "example": "a young adult / young kids",
+          "zh": "一位年轻人 / 小孩子"
+        },
+        {
+          "pattern": "both young and old",
+          "example": "loved by both young and old",
+          "zh": "老少皆爱"
+        }
+      ]
+    },
+    "your": {
+      "word": "your",
+      "phonetic": "/jʊr/",
+      "meaning": "你的；你们的",
+      "pos": "形容词性物主代词",
+      "mnemonic": "your vs you're：没撇号 your =「你的」（后跟名词）；有撇号 you're = you are（你是）",
+      "scenarios": [
+        {
+          "phrase": "your own + 名词",
+          "meaning": "你自己的……",
+          "en": "Believe in your own ability.",
+          "zh": "相信你自己的能力。"
+        },
+        {
+          "phrase": "try your best",
+          "meaning": "尽你最大的努力",
+          "en": "Just try your best every day.",
+          "zh": "每天尽力而为就好。"
+        },
+        {
+          "phrase": "take your time",
+          "meaning": "慢慢来，别着急",
+          "en": "No rush, take your time.",
+          "zh": "不急，慢慢来。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "your + (own) + 名词",
+          "example": "your own ability / your best",
+          "zh": "你自己的能力 / 你最大的努力"
+        }
+      ]
+    }
+  },
+  "sentenceRoles": {
+    "s1": {
+      "today": {
+        "posInSentence": "副词 (adv.)",
+        "meaningInSentence": "如今；在当今时代",
+        "formStatus": "原形，放在句首作时间状语（修饰整个句子）",
+        "grammarNote": "这里不是指具体的“今天星期几”，而是广义的“当今、现在”，引出整篇作文的时代背景。",
+        "collocation": "Today, ...（句首引出当下现象）"
+      },
+      "many": {
+        "posInSentence": "限定词 (det.)",
+        "meaningInSentence": "许多的",
+        "formStatus": "原级，修饰可数复数名词 people",
+        "grammarNote": "英语里“许多”分可数和不可数：people 是复数概念，所以用 many，不能用 much。",
+        "collocation": "many people（许多人）"
+      },
+      "people": {
+        "posInSentence": "名词 (n. 复数)",
+        "meaningInSentence": "人们",
+        "formStatus": "集合复数名词，作本句主语（many people）",
+        "grammarNote": "people 本身就表示“人们（复数）”，所以不加 s，后面的谓语动词 think 也用原形而不是 thinks。",
+        "collocation": "many people think（许多人思考）"
+      },
+      "think": {
+        "posInSentence": "动词 (v.)",
+        "meaningInSentence": "思考；考虑",
+        "formStatus": "一般现在时原形（配合复数主语 many people）",
+        "grammarNote": "在这里和后面的 about 组成固定动词短语 think about（思考某事），表示当今普遍存在的状态。",
+        "collocation": "think about + 宾语（思考……）"
+      },
+      "about": {
+        "posInSentence": "介词 (prep.)",
+        "meaningInSentence": "关于",
+        "formStatus": "固定介词，紧跟 think 构成短语 think about",
+        "grammarNote": "它把动词 think 和后面的目标（how to improve...）连接起来，明确“思考的内容是关于什么”。",
+        "collocation": "think about + how to do"
+      },
+      "how": {
+        "posInSentence": "疑问副词 (adv.)",
+        "meaningInSentence": "如何；怎样",
+        "formStatus": "与 to improve 构成「疑问词 + 不定式」结构，整体作 about 的宾语",
+        "grammarNote": "how to do 是英语里超级高频的实用结构，意思是“如何做某事”，比写一整句从句更简洁。",
+        "collocation": "how to improve（如何改善）"
+      },
+      "to": {
+        "posInSentence": "不定式符号 (infinitive marker)",
+        "meaningInSentence": "无单独实义，引出动作“去改善”",
+        "formStatus": "跟在 how 后面，引导动词原形 improve（how to improve）",
+        "grammarNote": "注意区分：这里 to 后面跟动词原形 improve，是不定式符号，不是“去某地”的介词。",
+        "collocation": "how to + 动词原形"
+      },
+      "improve": {
+        "posInSentence": "及物动词 (vt.)",
+        "meaningInSentence": "改善；提升",
+        "formStatus": "动词原形（在不定式符号 to 后面必须用原形）",
+        "grammarNote": "后面一口气接了三个并列宾语：their health, work, and future life（他们的健康、工作和未来生活）。",
+        "collocation": "improve health / work / life"
+      },
+      "their": {
+        "posInSentence": "物主代词 (pron.)",
+        "meaningInSentence": "他们的；自己的",
+        "formStatus": "回指本句主语 many people，同时修饰 health, work, and future life",
+        "grammarNote": "英语很讲究物主归属，中文说“改善健康”，英语习惯加上 their 表示“改善他们自己的健康”。",
+        "collocation": "their health, work, and future life"
+      },
+      "health": {
+        "posInSentence": "不可数名词 (n.)",
+        "meaningInSentence": "健康",
+        "formStatus": "不可数名词（不加 s），与 work、future life 并列作 improve 的宾语",
+        "grammarNote": "这是本句第 1 个核心主题词，同时也是知识图谱里「健康与生活」分组的中心词！",
+        "collocation": "improve their health（改善健康）"
+      },
+      "work": {
+        "posInSentence": "不可数名词 (n.)",
+        "meaningInSentence": "工作；事业",
+        "formStatus": "不可数名词，与 health、future life 并列，共享前面的 their",
+        "grammarNote": "表“工作”时 work 不可数（不能说 a work），想说“一份工作”要用 a job。它也是图谱「工作与商业」的中心词。",
+        "collocation": "improve their ... work（改善工作）"
+      },
+      "and": {
+        "posInSentence": "并列连词 (conj.)",
+        "meaningInSentence": "和；以及",
+        "formStatus": "连接三个并列名词：A, B, and C（health, work, and future life）",
+        "grammarNote": "英语列举三个以上事物时，通常只在最后两项之间加 and（A, B, and C），前面的逗号叫牛津逗号。",
+        "collocation": "health, work, and future life"
+      },
+      "future": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "未来的；将来的",
+        "formStatus": "作定语，直接修饰后面的名词 life",
+        "grammarNote": "这里 future 不是名词“未来”，而是当形容词修饰 life，合起来就是“未来的生活”。",
+        "collocation": "future life（未来生活）"
+      },
+      "life": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "生活",
+        "formStatus": "单数名词，作本句最后一个并列宾语，收束全句",
+        "grammarNote": "表示泛指的“生活”时通常用单数 life；如果要说“许多人的生命”，复数要变成 lives。",
+        "collocation": "future life（未来生活）"
+      }
+    },
+    "s2": {
+      "in": {
+        "posInSentence": "介词 (prep.)",
+        "meaningInSentence": "在……里",
+        "formStatus": "句首引出大范围地点状语（In every city and country...）",
+        "grammarNote": "城市和国家都属于大空间范围，英语里一律用介词 in 引导。",
+        "collocation": "In every city and country"
+      },
+      "every": {
+        "posInSentence": "限定词 (det.)",
+        "meaningInSentence": "每一个",
+        "formStatus": "修饰后面的单数名词 city（并共享修饰 country）",
+        "grammarNote": "every 后必须接单数名词，所以这里用 city 和 country 的单数形式。",
+        "collocation": "every city and country"
+      },
+      "city": {
+        "posInSentence": "名词 (n. 单数)",
+        "meaningInSentence": "城市",
+        "formStatus": "单数名词，与 country 并列作介词 in 的宾语",
+        "grammarNote": "因为前面有 every，所以用单数 city，合起来表达“每一座城市”。",
+        "collocation": "every city and country"
+      },
+      "and": {
+        "posInSentence": "并列连词 (conj.)",
+        "meaningInSentence": "和；以及",
+        "formStatus": "本句出现两次：分别连接 city 和 country，以及配合 both 连接两个主语",
+        "grammarNote": "后面 both A and B（年轻人和年长父母都）构成复数主语，决定后面谓语动词用原形 want。",
+        "collocation": "both a young adult and an old parent"
+      },
+      "country": {
+        "posInSentence": "名词 (n. 单数)",
+        "meaningInSentence": "国家",
+        "formStatus": "单数名词，与 city 并列",
+        "grammarNote": "这里指“国家”而不是“乡下”，和后面的 around the world 一起描绘全球范围。",
+        "collocation": "every city and country around the world"
+      },
+      "around": {
+        "posInSentence": "介词 (prep.)",
+        "meaningInSentence": "遍布；在世界各地",
+        "formStatus": "与 the world 构成后置定语，修饰前面的 city and country",
+        "grammarNote": "around the world 是地道固定短语，意思是“世界各地、全世界”。",
+        "collocation": "around the world"
+      },
+      "the": {
+        "posInSentence": "定冠词 (art.)",
+        "meaningInSentence": "这（特指）",
+        "formStatus": "本句出现两次：the world（独一无二）与 the best way（最高级必带 the）",
+        "grammarNote": "记住两个铁律：世界上独一无二的事物加 the，形容词最高级前也必须加 the。",
+        "collocation": "the world / the best way"
+      },
+      "world": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "世界",
+        "formStatus": "单数名词，作介词 around 的宾语",
+        "grammarNote": "和前面的 the 组成 the world，再配 around 构成“世界各地”。",
+        "collocation": "around the world"
+      },
+      "both": {
+        "posInSentence": "连词 (conj.)",
+        "meaningInSentence": "两者都；无论……还是……",
+        "formStatus": "与 and 呼应构成 both A and B 并列主语",
+        "grammarNote": "both A and B 作主语时永远按复数算，所以后面的动词是 want 而不是 wants。",
+        "collocation": "both a young adult and an old parent"
+      },
+      "a": {
+        "posInSentence": "不定冠词 (art.)",
+        "meaningInSentence": "一位（泛指）",
+        "formStatus": "用在辅音音素开头的 young 前（/j/ 为辅音）",
+        "grammarNote": "虽然 y 有时像元音，但 young 开头读 /j/（辅音音素），所以用 a 不用 an。",
+        "collocation": "a young adult"
+      },
+      "young": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "年轻的",
+        "formStatus": "作定语修饰 adult，与后面的 old 形成对比",
+        "grammarNote": "句中把 young adult 和 old parent 对照，突出“跨越年龄段的共同追求”。",
+        "collocation": "a young adult"
+      },
+      "adult": {
+        "posInSentence": "名词 (n. 单数)",
+        "meaningInSentence": "成年人",
+        "formStatus": "单数名词，与 an old parent 并列作主语",
+        "grammarNote": "a young adult 泛指“任何一位年轻成年人”。",
+        "collocation": "a young adult"
+      },
+      "an": {
+        "posInSentence": "不定冠词 (art.)",
+        "meaningInSentence": "一位（泛指）",
+        "formStatus": "用在元音音素开头的 old（/oʊ/）前",
+        "grammarNote": "因为紧跟在后面的词 old 以元音 /oʊ/ 开头，所以这里必须用 an。",
+        "collocation": "an old parent"
+      },
+      "old": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "年长的",
+        "formStatus": "作定语修饰 parent，与 young 呼应",
+        "grammarNote": "修饰人时可温和译作“年长的”，比直译“老的”更自然。",
+        "collocation": "an old parent"
+      },
+      "parent": {
+        "posInSentence": "名词 (n. 单数)",
+        "meaningInSentence": "父母（之一）；长辈",
+        "formStatus": "单数名词，与 a young adult 构成并列主语",
+        "grammarNote": "前面有不定冠词 an，用单数泛指“每一位年长的父母”。",
+        "collocation": "an old parent"
+      },
+      "want": {
+        "posInSentence": "动词 (vt.)",
+        "meaningInSentence": "想要",
+        "formStatus": "一般现在时原形（配合 both ... and ... 复数主语）",
+        "grammarNote": "后接不定式 to find 作宾语，构成最经典的 want to do 结构。",
+        "collocation": "want to find"
+      },
+      "to": {
+        "posInSentence": "不定式符号",
+        "meaningInSentence": "引出动作（去找到 / 去生活）",
+        "formStatus": "出现两次：want to find（作宾语）与 way to live（作定语）",
+        "grammarNote": "两次都是 to + 动词原形：第一次接在 want 后，第二次修饰 way 表示“去……的方式”。",
+        "collocation": "want to find / way to live"
+      },
+      "find": {
+        "posInSentence": "动词 (vt.)",
+        "meaningInSentence": "找到",
+        "formStatus": "动词原形（在不定式符号 to 后）",
+        "grammarNote": "宾语是 the best way to live well（好好生活的最佳方式）。",
+        "collocation": "find the best way"
+      },
+      "best": {
+        "posInSentence": "形容词最高级 (adj.)",
+        "meaningInSentence": "最好的；最佳的",
+        "formStatus": "good 的最高级，前面配 the 修饰 way",
+        "grammarNote": "the best way to do 是英语写作万金油短语：“做某事的最佳方法”。",
+        "collocation": "the best way to live well"
+      },
+      "way": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "方式；方法",
+        "formStatus": "单数名词，作 find 的宾语，后面带 to live well 定语",
+        "grammarNote": "way 后面常跟 to do（……的方式），整块译为“好好生活的最佳方式”。",
+        "collocation": "the best way to live well"
+      },
+      "live": {
+        "posInSentence": "动词 (vi.)",
+        "meaningInSentence": "生活；过日子",
+        "formStatus": "动词原形（在 to 后构成不定式定语）",
+        "grammarNote": "不及物动词，后面用副词 well 修饰，表示“把生活过好”。",
+        "collocation": "live well"
+      },
+      "well": {
+        "posInSentence": "副词 (adv.)",
+        "meaningInSentence": "很好地",
+        "formStatus": "副词原级，修饰前面的动词 live",
+        "grammarNote": "修饰动词“生活”必须用副词 well，不能说 live good。",
+        "collocation": "live well"
+      },
+      "at": {
+        "posInSentence": "介词 (prep.)",
+        "meaningInSentence": "在（某年龄）",
+        "formStatus": "与 any age 组成时间/年龄状语放在句末",
+        "grammarNote": "表示“在某个年龄段/岁数”习惯用介词 at（如 at any age / at 20）。",
+        "collocation": "at any age"
+      },
+      "any": {
+        "posInSentence": "限定词 (det.)",
+        "meaningInSentence": "任何",
+        "formStatus": "肯定句中修饰单数名词 age，强调“无论多大年纪”",
+        "grammarNote": "肯定句里的 any + 单数名词 = “任意一个/任何”，语气比 every 更自由。",
+        "collocation": "at any age"
+      },
+      "age": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "年龄",
+        "formStatus": "单数名词，作介词 at 的宾语",
+        "grammarNote": "at any age 收尾，和前面“年轻人与年长父母”首尾呼应。",
+        "collocation": "at any age"
+      }
+    },
+    "s3": {
+      "however": {
+        "posInSentence": "副词 (adv.)",
+        "meaningInSentence": "然而；但是",
+        "formStatus": "位于句首，后加逗号引出转折语气",
+        "grammarNote": "承接上一句“大家都想过好”，话锋一转点出“真正改变并不容易”。",
+        "collocation": "However, ..."
+      },
+      "real": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "真正的",
+        "formStatus": "作定语修饰不可数名词 change",
+        "grammarNote": "强调“不是表面上的、而是发自根本的真正改变”。",
+        "collocation": "real change"
+      },
+      "change": {
+        "posInSentence": "名词 (n. 不可数)",
+        "meaningInSentence": "改变；变化",
+        "formStatus": "不可数名词，作前半句主语（单数概念）",
+        "grammarNote": "因为 real change 是单数概念，后面的否定助动词要用 does 而不是 do。",
+        "collocation": "real change does not happen"
+      },
+      "does": {
+        "posInSentence": "助动词 (aux.)",
+        "meaningInSentence": "无实义，帮单数主语构成一般现在时否定",
+        "formStatus": "do 的第三人称单数，与 not happen 构成否定谓语",
+        "grammarNote": "一旦用了 does 承担三单变化，后面的实义动词 happen 就变回原形。",
+        "collocation": "does not happen"
+      },
+      "not": {
+        "posInSentence": "副词 (adv.)",
+        "meaningInSentence": "不",
+        "formStatus": "放在助动词 does 和原形动词 happen 之间表否定",
+        "grammarNote": "书面语里写全称 does not 比缩写 doesn't 更有强调和正式感。",
+        "collocation": "does not happen"
+      },
+      "happen": {
+        "posInSentence": "动词 (vi.)",
+        "meaningInSentence": "发生",
+        "formStatus": "动词原形（在助动词 does not 后）",
+        "grammarNote": "不及物动词，主语直接是“改变”，意思是“改变不会凭空瞬间发生”。",
+        "collocation": "happen in one minute"
+      },
+      "in": {
+        "posInSentence": "介词 (prep.)",
+        "meaningInSentence": "在……之内",
+        "formStatus": "后接时间段 one minute or one hour，作时间状语",
+        "grammarNote": "in + 短时间段常表示“在这么短的时间内就完成”。",
+        "collocation": "in one minute or one hour"
+      },
+      "one": {
+        "posInSentence": "数词 (num.)",
+        "meaningInSentence": "一",
+        "formStatus": "重复修饰 minute 和 hour，强调时间极短",
+        "grammarNote": "连用两个 one（one minute or one hour）形成节奏对比，突出“急不得”。",
+        "collocation": "one minute or one hour"
+      },
+      "minute": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "分钟",
+        "formStatus": "单数名词，与 one hour 并列作 in 的宾语",
+        "grammarNote": "用“一分钟”夸张比喻“一瞬间”。",
+        "collocation": "in one minute"
+      },
+      "or": {
+        "posInSentence": "连词 (conj.)",
+        "meaningInSentence": "或；或者",
+        "formStatus": "在否定句中连接两个并列时间（one minute / one hour）",
+        "grammarNote": "否定句里列举“既不是 A 也不是 B”通常用 or 而不是 and。",
+        "collocation": "one minute or one hour"
+      },
+      "hour": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "小时",
+        "formStatus": "单数名词，与 one minute 并列",
+        "grammarNote": "与 minute 递进，强调真正的变化不是几分钟或一小时能搞定的。",
+        "collocation": "one minute or one hour"
+      },
+      "it": {
+        "posInSentence": "代词 (pron.)",
+        "meaningInSentence": "它（指代前面的 real change）",
+        "formStatus": "作分号后分句的主语（第三人称单数）",
+        "grammarNote": "回指前文的 real change，避免了重复写两遍 real change，同时构成 It takes ... 经典句型。",
+        "collocation": "it takes time"
+      },
+      "takes": {
+        "posInSentence": "动词 (vt.)",
+        "meaningInSentence": "需要；花费",
+        "formStatus": "take 的第三人称单数（配合主语 it）",
+        "grammarNote": "后接三个并列宾语：time、clear focus、enough patience。",
+        "collocation": "it takes time, clear focus, and enough patience"
+      },
+      "time": {
+        "posInSentence": "名词 (n. 不可数)",
+        "meaningInSentence": "时间",
+        "formStatus": "不可数名词，作 takes 的第一个宾语",
+        "grammarNote": "it takes time 是高频地道表达，意思是“这需要时间沉淀”。",
+        "collocation": "it takes time"
+      },
+      "clear": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "清晰的；明确的",
+        "formStatus": "作定语修饰 focus",
+        "grammarNote": "说明不是盲目花时间，而是带着清晰方向去专注。",
+        "collocation": "clear focus"
+      },
+      "focus": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "专注力；专注",
+        "formStatus": "名词，作 takes 的第二个并列宾语",
+        "grammarNote": "这里作名词用（前有形容词 clear 修饰），译作“专注力”。",
+        "collocation": "clear focus"
+      },
+      "and": {
+        "posInSentence": "并列连词 (conj.)",
+        "meaningInSentence": "和；以及",
+        "formStatus": "连接三个并列宾语的最后一项（A, B, and C）",
+        "grammarNote": "把 time、clear focus、enough patience 顺畅收拢成一组条件。",
+        "collocation": "time, clear focus, and enough patience"
+      },
+      "enough": {
+        "posInSentence": "限定词 (det.)",
+        "meaningInSentence": "足够的",
+        "formStatus": "放在不可数名词 patience 前作定语",
+        "grammarNote": "记住口诀：enough 在名词前（enough patience），在形容词后。",
+        "collocation": "enough patience"
+      },
+      "patience": {
+        "posInSentence": "名词 (n. 不可数)",
+        "meaningInSentence": "耐心",
+        "formStatus": "不可数名词，作 takes 的第三个并列宾语",
+        "grammarNote": "不可数名词不加 s，前面直接配 enough 表示“足够的耐心”。",
+        "collocation": "enough patience"
+      },
+      "for": {
+        "posInSentence": "介词 (prep.)",
+        "meaningInSentence": "让……（引出不定式逻辑主语）",
+        "formStatus": "构成「for + 名词 + to do」结构（for this effort to show...）",
+        "grammarNote": "超实用进阶结构：for A to do B 表示“让 A 去做 B”，这里指“让这份努力展现出效果”。",
+        "collocation": "for this effort to show"
+      },
+      "this": {
+        "posInSentence": "限定词 (det.)",
+        "meaningInSentence": "这份；这种",
+        "formStatus": "修饰单数名词 effort，指代前面投入的时间、专注和耐心",
+        "grammarNote": "用 this effort 紧凑回指前面提到的全部付出。",
+        "collocation": "this effort"
+      },
+      "effort": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "努力；付出",
+        "formStatus": "作介词 for 的宾语，同时是后面不定式 to show 的逻辑主语",
+        "grammarNote": "理解成“由这份努力来展现出真正的效果”。",
+        "collocation": "for this effort to show its true effect"
+      },
+      "to": {
+        "posInSentence": "不定式符号",
+        "meaningInSentence": "引出结果动作（去展现）",
+        "formStatus": "接动词原形 show，与 for this effort 构成完整不定式短语",
+        "grammarNote": "It takes ... for sb/sth to do 是英语里极优雅的因果表达句型。",
+        "collocation": "for this effort to show"
+      },
+      "show": {
+        "posInSentence": "动词 (vt.)",
+        "meaningInSentence": "展现；显现出",
+        "formStatus": "动词原形（在不定式符号 to 后）",
+        "grammarNote": "宾语是 its true effect（它真正的效果）。",
+        "collocation": "show its true effect"
+      },
+      "its": {
+        "posInSentence": "物主代词 (pron.)",
+        "meaningInSentence": "它的（指代 this effort 的）",
+        "formStatus": "修饰 true effect，注意没有撇号",
+        "grammarNote": "指代前面的“这份努力”，即“这份努力本身真正的效果”。",
+        "collocation": "its true effect"
+      },
+      "true": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "真正的",
+        "formStatus": "作定语修饰名词 effect",
+        "grammarNote": "与句首的 real change 形成前后语义呼应。",
+        "collocation": "its true effect"
+      },
+      "effect": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "效果；作用",
+        "formStatus": "单数名词，作动词 show 的宾语",
+        "grammarNote": "注意区分：这里作名词用 effect（e 开头），不是动词 affect。",
+        "collocation": "show its true effect"
+      }
+    },
+    "s4": {
+      "as": {
+        "posInSentence": "连词 (conj.)",
+        "meaningInSentence": "当……时候；随着",
+        "formStatus": "放句首引导时间状语从句（As we look back...）",
+        "grammarNote": "as 引导时间从句常带“一边……一边……”的画面感：一边回顾，一边看清。",
+        "collocation": "As we look back on ..."
+      },
+      "we": {
+        "posInSentence": "人称代词 (pron. 主格)",
+        "meaningInSentence": "我们",
+        "formStatus": "出现两次，分别作时间从句与主句的主语",
+        "grammarNote": "用第一人称复数 we 拉近读者距离，泛指“我们每一个人”。",
+        "collocation": "we look back / we can see"
+      },
+      "look": {
+        "posInSentence": "动词 (vi.)",
+        "meaningInSentence": "回看；回顾",
+        "formStatus": "一般现在时原形，与 back on 构成固定短语",
+        "grammarNote": "look back on 是非常地道的高频词组，意思是“回顾、回首（往事/岁月）”。",
+        "collocation": "look back on"
+      },
+      "back": {
+        "posInSentence": "副词 (adv.)",
+        "meaningInSentence": "向后；回首",
+        "formStatus": "与 look、on 共同组成动词短语 look back on",
+        "grammarNote": "画面感就是“把视线往回看”，引申为“回顾过去”。",
+        "collocation": "look back on"
+      },
+      "on": {
+        "posInSentence": "介词 (prep.)",
+        "meaningInSentence": "关于；对（回顾的对象）",
+        "formStatus": "连接 look back 与宾语 each recent year",
+        "grammarNote": "“回顾某段时光”常用 look back on + 时间/经历（也可用 at）。",
+        "collocation": "look back on each recent year"
+      },
+      "each": {
+        "posInSentence": "限定词 (det.)",
+        "meaningInSentence": "每（一年）",
+        "formStatus": "修饰单数名词 year，强调一年一年地逐一回顾",
+        "grammarNote": "each 后接单数名词，所以后面是 year 而不是 years。",
+        "collocation": "each recent year"
+      },
+      "recent": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "近来的；最近的",
+        "formStatus": "作定语修饰名词 year",
+        "grammarNote": "each recent year 译作“近来的每一年”，自然带出当下背景。",
+        "collocation": "each recent year"
+      },
+      "year": {
+        "posInSentence": "名词 (n. 单数)",
+        "meaningInSentence": "年",
+        "formStatus": "单数名词，作介词 on 的宾语",
+        "grammarNote": "配合前面的 each 用单数形式。",
+        "collocation": "each recent year"
+      },
+      "can": {
+        "posInSentence": "情态动词 (modal v.)",
+        "meaningInSentence": "能够；可以",
+        "formStatus": "后接动词原形 see，构成主句谓语",
+        "grammarNote": "we can see that... 是议论文里极自然的过渡表达：“我们可以看到……”。",
+        "collocation": "we can see that ..."
+      },
+      "see": {
+        "posInSentence": "动词 (vt.)",
+        "meaningInSentence": "看到；明白",
+        "formStatus": "动词原形（跟在情态动词 can 后）",
+        "grammarNote": "这里不是单纯肉眼看见，而是“看出、认识到某种现象”，后接 that 宾语从句。",
+        "collocation": "see that + 从句"
+      },
+      "that": {
+        "posInSentence": "连词 (conj.)",
+        "meaningInSentence": "无实义（引导宾语从句）",
+        "formStatus": "连接动词 see 和后面完整的宾语从句",
+        "grammarNote": "起到分界线作用，告诉读者后面整句话都是“我们看到的内容”。",
+        "collocation": "see that almost every person..."
+      },
+      "almost": {
+        "posInSentence": "副词 (adv.)",
+        "meaningInSentence": "几乎",
+        "formStatus": "修饰限定词 every，使语气更客观严谨",
+        "grammarNote": "写英文观点句时加 almost（几乎每个）比直接说“绝对每个”更地道严谨。",
+        "collocation": "almost every person"
+      },
+      "every": {
+        "posInSentence": "限定词 (det.)",
+        "meaningInSentence": "每一个",
+        "formStatus": "修饰单数名词 person，构成宾语从句主语",
+        "grammarNote": "every + 单数名词作主语时按单数算，所以后面助动词用 has 而不是 have！",
+        "collocation": "almost every person has faced"
+      },
+      "person": {
+        "posInSentence": "名词 (n. 单数)",
+        "meaningInSentence": "人；个人",
+        "formStatus": "单数名词，作宾语从句主语",
+        "grammarNote": "因为前有 every，所以用单数 person，并触发后面的 has。",
+        "collocation": "almost every person"
+      },
+      "has": {
+        "posInSentence": "助动词 (aux.)",
+        "meaningInSentence": "已经；曾经（完成时标志）",
+        "formStatus": "have 的第三人称单数，与 faced 构成现在完成时",
+        "grammarNote": "现在完成时 has faced 表示“从过去到现在曾经面对过（至今仍有体会）”。",
+        "collocation": "has faced"
+      },
+      "faced": {
+        "posInSentence": "动词过去分词 (v-ed)",
+        "meaningInSentence": "面对过",
+        "formStatus": "face 的过去分词，与 has 组成现在完成时谓语",
+        "grammarNote": "宾语是 some hard problem or stress（某些棘手问题或压力）。",
+        "collocation": "has faced some hard problem or stress"
+      },
+      "some": {
+        "posInSentence": "限定词 (det.)",
+        "meaningInSentence": "某些；某种",
+        "formStatus": "修饰单数名词 problem（并共享修饰不可数名词 stress）",
+        "grammarNote": "some + 单数可数名词常表示“某一个不特定的 / 某种”，语气很柔和。",
+        "collocation": "some hard problem or stress"
+      },
+      "hard": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "困难的；棘手的",
+        "formStatus": "作定语修饰 problem",
+        "grammarNote": "修饰 problem 时译作“棘手的、困难的”。",
+        "collocation": "some hard problem"
+      },
+      "problem": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "问题；难题",
+        "formStatus": "单数名词，与 stress 并列作 faced 的宾语",
+        "grammarNote": "指现实生活中需要解决的困难和麻烦。",
+        "collocation": "hard problem or stress"
+      },
+      "or": {
+        "posInSentence": "连词 (conj.)",
+        "meaningInSentence": "或；或者",
+        "formStatus": "连接两个并列宾语 problem 和 stress",
+        "grammarNote": "表示“要么遇到难题，要么承受压力”，覆盖面更全。",
+        "collocation": "problem or stress"
+      },
+      "stress": {
+        "posInSentence": "名词 (n. 不可数)",
+        "meaningInSentence": "压力",
+        "formStatus": "不可数名词，与 problem 并列作 faced 的宾语",
+        "grammarNote": "心理压力不可数，直接用原形 stress 收束全句。",
+        "collocation": "face ... stress"
+      }
+    },
+    "s5": {
+      "even": {
+        "posInSentence": "副词 (adv.)",
+        "meaningInSentence": "即使（与 so 连用表“即便如此”）",
+        "formStatus": "与 so 组成固定过渡短语 Even so 放句首",
+        "grammarNote": "承接上一句“人人都遇过压力”，用 Even so 引出积极向上的转折。",
+        "collocation": "Even so, ..."
+      },
+      "so": {
+        "posInSentence": "副词 (adv.)",
+        "meaningInSentence": "如此；那样（指代前一句情况）",
+        "formStatus": "与 even 搭配组成 Even so（即便如此）",
+        "grammarNote": "这里的 so 打包指代上一句“面对难题和压力”的整个事实。",
+        "collocation": "Even so, ..."
+      },
+      "if": {
+        "posInSentence": "连词 (conj.)",
+        "meaningInSentence": "如果",
+        "formStatus": "引导条件状语从句，遵循「主将从现」规则",
+        "grammarNote": "经典“主将从现”：if 从句用一般现在时（believe / try / keep），后面主句用将来时（will be able）。",
+        "collocation": "if you believe ..., you will ..."
+      },
+      "you": {
+        "posInSentence": "人称代词 (pron. 主格)",
+        "meaningInSentence": "你（泛指每一个人）",
+        "formStatus": "出现两次，分别作 if 条件从句和主句的主语",
+        "grammarNote": "第二人称 you 在励志/说理文中能直接和读者对话，更有代入感。",
+        "collocation": "if you believe ... / you will be able"
+      },
+      "believe": {
+        "posInSentence": "动词 (vi.)",
+        "meaningInSentence": "相信；信任",
+        "formStatus": "一般现在时原形（if 从句并列谓语第 1 项）",
+        "grammarNote": "后接 in 构成 believe in（信任、相信自身能力）。",
+        "collocation": "believe in your own ability"
+      },
+      "in": {
+        "posInSentence": "介词 (prep.)",
+        "meaningInSentence": "（信任）……的价值/力量",
+        "formStatus": "与 believe 组成固定短语 believe in",
+        "grammarNote": "believe in + 某事/某人，强调深层次的“信赖与认可”。",
+        "collocation": "believe in your own ability"
+      },
+      "your": {
+        "posInSentence": "物主代词 (pron.)",
+        "meaningInSentence": "你的",
+        "formStatus": "出现两次：your own ability 与 try your best",
+        "grammarNote": "和主语 you 前后人称保持一致。",
+        "collocation": "your own ability / try your best"
+      },
+      "own": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "自己的",
+        "formStatus": "紧跟 your 后加强语气（你自己的能力）",
+        "grammarNote": "your own + 名词强调“属于你自身、别人拿不走的”。",
+        "collocation": "your own ability"
+      },
+      "ability": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "能力",
+        "formStatus": "单数名词，作 believe in 的宾语",
+        "grammarNote": "这里泛指个人的学习与成长能力。",
+        "collocation": "believe in your own ability"
+      },
+      "try": {
+        "posInSentence": "动词 (vt.)",
+        "meaningInSentence": "努力；竭尽",
+        "formStatus": "一般现在时原形（if 从句并列谓语第 2 项）",
+        "grammarNote": "与 believe、keep 三个动词并列，构成极具节奏感的排比动作。",
+        "collocation": "try your best"
+      },
+      "best": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "最大努力",
+        "formStatus": "与 try your 组成固定短语 try your best",
+        "grammarNote": "这里的 best 当名词用，意思是“竭尽你最大的努力”。",
+        "collocation": "try your best"
+      },
+      "and": {
+        "posInSentence": "并列连词 (conj.)",
+        "meaningInSentence": "并且；和",
+        "formStatus": "出现两次：连接从句第 3 个动作 keep，以及主句并列动作 become 和 make",
+        "grammarNote": "让长句结构对称工整：从句 3 个并列动词，主句 2 个并列动词。",
+        "collocation": "become stronger and make a lot of progress"
+      },
+      "keep": {
+        "posInSentence": "动词 (vt.)",
+        "meaningInSentence": "坚持；继续",
+        "formStatus": "一般现在时原形（if 从句并列谓语第 3 项）",
+        "grammarNote": "后接动名词 moving，构成 keep doing（持续不断地做）。",
+        "collocation": "keep moving forward"
+      },
+      "moving": {
+        "posInSentence": "动名词 (v-ing)",
+        "meaningInSentence": "前进；移动",
+        "formStatus": "move 的 -ing 形式，作 keep 的宾语",
+        "grammarNote": "keep 后接动词必须用 -ing 形式（不能说 keep to move）。",
+        "collocation": "keep moving forward"
+      },
+      "forward": {
+        "posInSentence": "副词 (adv.)",
+        "meaningInSentence": "向前",
+        "formStatus": "副词修饰动名词 moving，指明方向",
+        "grammarNote": "keep moving forward 是英文经典励志表达：“不断向前迈进”。",
+        "collocation": "keep moving forward"
+      },
+      "will": {
+        "posInSentence": "助动词 (aux.)",
+        "meaningInSentence": "将会",
+        "formStatus": "与 be able to 构成一般将来时（呼应前面 if 从句）",
+        "grammarNote": "英语里不能说 will can，表达“将来能够”必须用 will be able to。",
+        "collocation": "will be able to"
+      },
+      "be": {
+        "posInSentence": "系动词原形 (v.)",
+        "meaningInSentence": "（构成 be able to 短语）",
+        "formStatus": "跟在助动词 will 后用原形 be",
+        "grammarNote": "与 able to 固定组合，意为“能够”。",
+        "collocation": "will be able to"
+      },
+      "able": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "能够的",
+        "formStatus": "构成 will be able to do 结构",
+        "grammarNote": "后面同时管着两个并列动作：to become stronger 和 (to) make progress。",
+        "collocation": "be able to become stronger"
+      },
+      "to": {
+        "posInSentence": "不定式符号",
+        "meaningInSentence": "引出能够做到的动作",
+        "formStatus": "跟在 able 后接原形动词 become（and 后的 make 省略了重复的 to）",
+        "grammarNote": "两个并列不定式 to become ... and make ... 习惯省略第二个 to，更简洁流畅。",
+        "collocation": "be able to become stronger and make ..."
+      },
+      "become": {
+        "posInSentence": "连系动词 (v.)",
+        "meaningInSentence": "变得",
+        "formStatus": "动词原形，后接形容词比较级 stronger 作表语",
+        "grammarNote": "强调由弱变强、由生疏变熟练的成长过程。",
+        "collocation": "become stronger"
+      },
+      "stronger": {
+        "posInSentence": "形容词比较级 (adj.)",
+        "meaningInSentence": "更强大的；更坚强的",
+        "formStatus": "strong 的比较级，作 become 的表语",
+        "grammarNote": "暗含“比过去的自己更强”，充满正向激励感。",
+        "collocation": "become stronger"
+      },
+      "make": {
+        "posInSentence": "动词 (vt.)",
+        "meaningInSentence": "取得（进步）",
+        "formStatus": "动词原形，与 become 并列共用前面的 to",
+        "grammarNote": "中文说“取得进步”，英文固定搭配动词 make（make progress）。",
+        "collocation": "make a lot of progress"
+      },
+      "a": {
+        "posInSentence": "不定冠词 (art.)",
+        "meaningInSentence": "（构成固定量词 a lot of）",
+        "formStatus": "与 lot of 共同修饰不可数名词 progress",
+        "grammarNote": "a lot of 是整体短语，修饰可数复数和不可数名词都行。",
+        "collocation": "a lot of progress"
+      },
+      "lot": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "大量；许多",
+        "formStatus": "在 a lot of 中表“大量/很大程度”",
+        "grammarNote": "比直接说 much progress 更自然口语、更有画面感。",
+        "collocation": "a lot of progress"
+      },
+      "of": {
+        "posInSentence": "介词 (prep.)",
+        "meaningInSentence": "（连接量词与名词）",
+        "formStatus": "构成 a lot of progress，连接数量短语与 progress",
+        "grammarNote": "记住 a lot 后要加名词时，中间必须有 of。",
+        "collocation": "a lot of progress"
+      },
+      "progress": {
+        "posInSentence": "名词 (n. 不可数)",
+        "meaningInSentence": "进步；进展",
+        "formStatus": "不可数名词（不加 s），作 make 的宾语",
+        "grammarNote": "常见易错点：progress 不可数，永远不要写成 progresses 或 a progress。",
+        "collocation": "make a lot of progress"
+      },
+      "day": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "天；一天",
+        "formStatus": "构成固定状语 day by day（日复一日）",
+        "grammarNote": "两个单数 day 用 by 连接，放句末作时间方式状语。",
+        "collocation": "day by day"
+      },
+      "by": {
+        "posInSentence": "介词 (prep.)",
+        "meaningInSentence": "一天接一天；逐日",
+        "formStatus": "连接两个相同名词构成递进副词短语 day by day",
+        "grammarNote": "同类高分表达还有 step by step（一步步）、year by year（逐年）。",
+        "collocation": "day by day"
+      }
     }
   }
 }

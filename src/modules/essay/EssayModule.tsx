@@ -70,12 +70,16 @@ export function EssayModule({
 
   const tCfg = getThemeConfig(theme)
 
-  // Only once on very first open (desktop): pre-select "about" in Sentence 1
+  // Only once on very first open (desktop): pre-select the very first word of Sentence 1
   useEffect(() => {
     if (!essay || !isVisible || initialized || pendingFocusWordId) return
     setInitialized(true)
     if (typeof window !== 'undefined' && window.innerWidth >= 1024) {
-      setSelection({ word: 'about', sentenceId: 's1' })
+      const firstSentence = essay.paragraphs[0]?.sentences[0]
+      const firstWord = firstSentence?.en.match(/[A-Za-z]+/)?.[0]?.toLowerCase()
+      if (firstSentence && firstWord) {
+        setSelection({ word: firstWord, sentenceId: firstSentence.id, wordIndex: 0 })
+      }
     }
   }, [essay, isVisible, initialized, pendingFocusWordId])
 
@@ -146,12 +150,13 @@ export function EssayModule({
 
   const selectedSentence = selection ? (sentenceMap.get(selection.sentenceId) ?? null) : null
   const lowerSelected = selection?.word.toLowerCase() ?? null
-  const selectedDetail =
-    essay && lowerSelected && selection?.sentenceId === 's1'
-      ? (essay.wordDetails[lowerSelected] ?? null)
-      : essay && lowerSelected && essay.wordDetails[lowerSelected] && selectedSentence?.detailed
-        ? essay.wordDetails[lowerSelected]
-        : null
+  // Layer 1: reusable dictionary word card (available whenever the word has been authored)
+  const selectedDetail = essay && lowerSelected ? (essay.wordDetails[lowerSelected] ?? null) : null
+  // Layer 2: sentence-specific role for the exact clicked sentence
+  const selectedSentenceRole =
+    essay && lowerSelected && selection
+      ? (essay.sentenceRoles?.[selection.sentenceId]?.[lowerSelected] ?? null)
+      : null
   const selectedVocabNode = lowerSelected ? (nodeMap.get(lowerSelected) ?? null) : null
   const selectedGroup = selectedVocabNode ? groupMap.get(selectedVocabNode.groupId) : undefined
 
@@ -225,7 +230,7 @@ export function EssayModule({
               >
                 <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />
                 <span>
-                  已收录 {essay.meta.coveredWords}/{essay.meta.totalTargetWords} 词 · 第 1 句已精析
+                  已收录 {essay.meta.coveredWords}/{essay.meta.totalTargetWords} 词 · 已精析 {essay.meta.detailedSentences}/{essay.meta.totalSentences ?? sentenceMap.size} 句（{essay.meta.detailedWords} 词）
                 </span>
               </span>
             )}
@@ -320,7 +325,6 @@ export function EssayModule({
 
                     <div className="space-y-3">
                       {para.sentences.map((sentence) => {
-                        const isSentenceActive = selection?.sentenceId === sentence.id
                         const isDetailedSentence = Boolean(sentence.detailed)
                         const tokens = sentence.en.split(/([A-Za-z]+)/g)
 
@@ -329,31 +333,26 @@ export function EssayModule({
                           <div
                             key={sentence.id}
                             id={`essay-sentence-${sentence.id}`}
-                            className={`rounded-xl p-3.5 transition border ${
-                              isSentenceActive
-                                ? `${tCfg.subtleBgClass} ${tCfg.borderClass} shadow-sm border-l-[3px]`
-                                : isDetailedSentence
-                                  ? `${tCfg.subtleBgClass} ${tCfg.borderClass}`
-                                  : 'border-transparent hover:border-slate-500/20'
+                            className={`rounded-xl p-3.5 transition-colors border ${
+                              isDetailedSentence
+                                ? `${tCfg.subtleBgClass} ${tCfg.borderClass}`
+                                : 'border-transparent hover:border-slate-500/20'
                             }`}
-                            style={
-                              isSentenceActive
-                                ? { borderLeftColor: tCfg.swatch }
-                                : undefined
-                            }
                           >
                             {isDetailedSentence && (
                               <div className="flex items-center justify-between gap-2 mb-2">
                                 <div className="flex items-center gap-2 flex-wrap">
                                   <span className={`inline-flex items-center gap-1 text-[11px] px-2 py-0.5 rounded-full font-semibold ${tCfg.accentSoftClass}`}>
                                     <Sparkles className="w-3 h-3" />
-                                    第 1 句 · 全部 {detailedWordList.length} 词已精析
+                                    {sentence.id.toUpperCase()} · 已精析
                                   </span>
-                                  <span className={`hidden md:inline-flex items-center gap-1 text-[11px] font-mono ${tCfg.mutedTextClass}`}>
-                                    <kbd className={`px-1 py-0.2 rounded border text-[10px] ${tCfg.borderClass}`}>←</kbd>
-                                    <kbd className={`px-1 py-0.2 rounded border text-[10px] ${tCfg.borderClass}`}>→</kbd>
-                                    <span>逐词切换</span>
-                                  </span>
+                                  {sentence.id === 's1' && (
+                                    <span className={`hidden md:inline-flex items-center gap-1 text-[11px] font-mono ${tCfg.mutedTextClass}`}>
+                                      <kbd className={`px-1 py-0.2 rounded border text-[10px] ${tCfg.borderClass}`}>←</kbd>
+                                      <kbd className={`px-1 py-0.2 rounded border text-[10px] ${tCfg.borderClass}`}>→</kbd>
+                                      <span>逐词切换</span>
+                                    </span>
+                                  )}
                                 </div>
                                 <button
                                   type="button"
@@ -383,7 +382,8 @@ export function EssayModule({
                                     ? selection.wordIndex === currentWordIdx
                                     : selection.word.toLowerCase() === lower)
                                 const hasDeepDetail =
-                                  isDetailedSentence && lower in essay.wordDetails
+                                  lower in essay.wordDetails &&
+                                  (isDetailedSentence || Boolean(essay.sentenceRoles?.[sentence.id]?.[lower]))
                                 const vocab = nodeMap.get(lower)
                                 const group = vocab ? groupMap.get(vocab.groupId) : undefined
                                 const wordAccent = group
@@ -401,12 +401,10 @@ export function EssayModule({
                                         wordIndex: currentWordIdx,
                                       })
                                     }
-                                    className={`inline rounded-md px-0.5 -mx-0.5 transition cursor-pointer align-baseline ${
-                                      isSelected
-                                        ? 'font-bold shadow-sm'
-                                        : hasDeepDetail && highlightVocab
-                                          ? 'font-medium hover:opacity-100'
-                                          : 'hover:underline decoration-dotted underline-offset-4'
+                                    className={`inline rounded-md px-0.5 -mx-0.5 transition-colors cursor-pointer align-baseline font-medium ${
+                                      !isSelected && !(hasDeepDetail && highlightVocab)
+                                        ? 'hover:underline decoration-dotted underline-offset-4'
+                                        : ''
                                     }`}
                                     style={
                                       isSelected
@@ -416,8 +414,7 @@ export function EssayModule({
                                           }
                                         : hasDeepDetail && highlightVocab
                                           ? {
-                                              borderBottom: `2px solid ${wordAccent}99`,
-                                              paddingBottom: '1px',
+                                              boxShadow: `inset 0 -2px 0 ${wordAccent}99`,
                                             }
                                           : undefined
                                     }
@@ -458,6 +455,7 @@ export function EssayModule({
               selectedWord={selection?.word ?? null}
               sentence={selectedSentence}
               detail={selectedDetail}
+              sentenceRole={selectedSentenceRole}
               vocabNode={selectedVocabNode}
               group={selectedGroup}
               detailedWords={detailedWordList}

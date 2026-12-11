@@ -35,13 +35,15 @@ export interface WordStructure {
   zh: string
 }
 
+/** Reusable dictionary-level word card shared across all sentences */
 export interface EssayWordDetail {
   word: string
   phonetic: string
   meaning: string
   pos: string
   mnemonic: string
-  sentenceRole: WordSentenceRole
+  /** Optional legacy fallback role if sentenceRoles doesn't have an override */
+  sentenceRole?: WordSentenceRole
   scenarios: WordScenario[]
   structures: WordStructure[]
 }
@@ -52,11 +54,15 @@ export interface EssayMeta {
   coveredWords: number
   totalTargetWords: number
   detailedSentences: number
+  totalSentences?: number
   detailedWords: number
 }
 
 export interface EssayDataset {
   meta: EssayMeta
   paragraphs: EssayParagraph[]
+  /** Layer 1: reusable word cards keyed by lowercase word */
   wordDetails: Record<string, EssayWordDetail>
+  /** Layer 2: context-specific role keyed by sentenceId -> lowercase word */
+  sentenceRoles?: Record<string, Record<string, WordSentenceRole>>
 }

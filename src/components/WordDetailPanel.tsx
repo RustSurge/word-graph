@@ -1,4 +1,4 @@
-import { Compass, Sparkles, Volume2, X } from 'lucide-react'
+import { BookOpenText, Compass, Sparkles, Volume2, X } from 'lucide-react'
 import { getThemeConfig, resolveGroupColor } from '../constants/themes'
 import { speakWord } from '../services/vocabService'
 import type { ThemeMode, VocabGroup, VocabNode } from '../types/vocab'
@@ -11,6 +11,7 @@ interface WordDetailPanelProps {
   onClose: () => void
   onSelectWord: (node: VocabNode) => void
   onFocusGroup: (groupId: string) => void
+  onJumpToEssay?: (wordId: string) => void
 }
 
 export function WordDetailPanel({
@@ -21,6 +22,7 @@ export function WordDetailPanel({
   onClose,
   onSelectWord,
   onFocusGroup,
+  onJumpToEssay,
 }: WordDetailPanelProps) {
   if (!node) return null
 
@@ -69,6 +71,17 @@ export function WordDetailPanel({
                 <Volume2 className="w-3.5 h-3.5" />
                 发音
               </button>
+              {onJumpToEssay && (
+                <button
+                  type="button"
+                  onClick={() => onJumpToEssay(node.id)}
+                  className={`inline-flex items-center gap-1 text-xs px-2 py-0.5 rounded-full border transition cursor-pointer ${tCfg.borderClass} ${tCfg.hoverBgClass}`}
+                  title="在语境作文中查看该词用法"
+                >
+                  <BookOpenText className="w-3 h-3" />
+                  看作文
+                </button>
+              )}
             </div>
           </div>
 

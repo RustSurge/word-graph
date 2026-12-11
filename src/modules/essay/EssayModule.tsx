@@ -11,9 +11,12 @@ import { EssayWordPanel } from './EssayWordPanel'
 
 interface EssayModuleProps {
   activeModule: AppModule
+  isVisible: boolean
   theme: ThemeMode
   nodeMap: Map<string, VocabNode>
   groupMap: Map<string, VocabGroup>
+  pendingFocusWordId: string | null
+  onClearPendingFocus: () => void
   onChangeModule: (module: AppModule) => void
   onChangeTheme: (theme: ThemeMode) => void
   onJumpToGraph: (nodeId: string) => void
@@ -26,27 +29,91 @@ interface ActiveSelection {
 
 export function EssayModule({
   activeModule,
+  isVisible,
   theme,
   nodeMap,
   groupMap,
+  pendingFocusWordId,
+  onClearPendingFocus,
   onChangeModule,
   onChangeTheme,
   onJumpToGraph,
 }: EssayModuleProps) {
   const { essay, loading, error } = useEssayData()
   const [selection, setSelection] = useState<ActiveSelection | null>(null)
+  const [initialized, setInitialized] = useState(false)
   const [showTranslation, setShowTranslation] = useState(true)
+  const [revealedIds, setRevealedIds] = useState<Set<string>>(() => new Set())
   const [highlightVocab, setHighlightVocab] = useState(true)
+
+  const handleToggleTranslation = () => {
+    setShowTranslation((prev) => {
+      if (prev) setRevealedIds(new Set())
+      return !prev
+    })
+  }
+
+  const handleToggleRevealSentence = (sentenceId: string) => {
+    if (showTranslation) return
+    setRevealedIds((prev) => {
+      const next = new Set(prev)
+      if (next.has(sentenceId)) {
+        next.delete(sentenceId)
+      } else {
+        next.add(sentenceId)
+      }
+      return next
+    })
+  }
 
   const tCfg = getThemeConfig(theme)
 
-  // On desktop, pre-select "about" from Sentence 1 so the user sees the complete 5-section card immediately
+  // Only once on very first open (desktop): pre-select "about" in Sentence 1
   useEffect(() => {
-    if (!essay || selection) return
+    if (!essay || !isVisible || initialized || pendingFocusWordId) return
+    setInitialized(true)
     if (typeof window !== 'undefined' && window.innerWidth >= 1024) {
       setSelection({ word: 'about', sentenceId: 's1' })
     }
-  }, [essay, selection])
+  }, [essay, isVisible, initialized, pendingFocusWordId])
+
+  // Handle cross-module jump from Graph -> Essay: locate sentence containing the word & scroll smoothly
+  useEffect(() => {
+    if (!essay || !isVisible || !pendingFocusWordId) return
+    const targetLower = pendingFocusWordId.toLowerCase()
+    const regex = new RegExp(`\\b${targetLower.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i')
+
+    let matchedSentenceId: string | null = null
+    for (const para of essay.paragraphs) {
+      for (const s of para.sentences) {
+        if (regex.test(s.en)) {
+          matchedSentenceId = s.id
+          break
+        }
+      }
+      if (matchedSentenceId) break
+    }
+
+    if (!matchedSentenceId) {
+      onClearPendingFocus()
+      return
+    }
+
+    setInitialized(true)
+    setSelection({ word: targetLower, sentenceId: matchedSentenceId })
+    const elId = `essay-sentence-${matchedSentenceId}`
+    let raf2 = 0
+    const raf1 = requestAnimationFrame(() => {
+      raf2 = requestAnimationFrame(() => {
+        document.getElementById(elId)?.scrollIntoView({ behavior: 'smooth', block: 'center' })
+        onClearPendingFocus()
+      })
+    })
+    return () => {
+      cancelAnimationFrame(raf1)
+      cancelAnimationFrame(raf2)
+    }
+  }, [essay, isVisible, pendingFocusWordId, onClearPendingFocus])
 
   const sentenceMap = useMemo(() => {
     const map = new Map<string, EssaySentence>()
@@ -114,11 +181,11 @@ export function EssayModule({
           >
             <button
               type="button"
-              onClick={() => setShowTranslation((v) => !v)}
+              onClick={handleToggleTranslation}
               className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer ${
                 showTranslation ? tCfg.accentSoftClass : `${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`
               }`}
-              title="显示或隐藏中文译文"
+              title="显示或隐藏中文译文（隐藏后悬停/点击单句可偷看）"
             >
               {showTranslation ? <Eye className="w-3.5 h-3.5" /> : <EyeOff className="w-3.5 h-3.5" />}
               <span className="hidden sm:inline">译文</span>
@@ -205,6 +272,7 @@ export function EssayModule({
                         return (
                           <div
                             key={sentence.id}
+                            id={`essay-sentence-${sentence.id}`}
                             className={`rounded-xl p-3.5 transition border ${
                               isDetailedSentence
                                 ? isSentenceActive
@@ -289,11 +357,23 @@ export function EssayModule({
                               })}
                             </p>
 
-                            {showTranslation && (
-                              <p className={`mt-2 text-xs sm:text-[13px] leading-relaxed ${tCfg.mutedTextClass}`}>
-                                {sentence.zh}
-                              </p>
-                            )}
+                            <p
+                              onClick={() => handleToggleRevealSentence(sentence.id)}
+                              className={`mt-2 text-xs sm:text-[13px] leading-relaxed transition-all duration-200 ${tCfg.mutedTextClass} ${
+                                showTranslation || revealedIds.has(sentence.id)
+                                  ? 'blur-0 opacity-100'
+                                  : 'blur-[5px] opacity-35 hover:blur-0 hover:opacity-100 select-none cursor-pointer'
+                              } ${!showTranslation && revealedIds.has(sentence.id) ? 'cursor-pointer' : ''}`}
+                              title={
+                                showTranslation
+                                  ? undefined
+                                  : revealedIds.has(sentence.id)
+                                    ? '点击重新遮盖本句译文'
+                                    : '悬停或点击偷看本句译文'
+                              }
+                            >
+                              {sentence.zh}
+                            </p>
                           </div>
                         )
                       })}

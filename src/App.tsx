@@ -22,7 +22,10 @@ export function App() {
   const { dataset, loading, error, groupMap, nodeMap, groupWordsMap } = useVocabData()
   const [activeModule, setActiveModule] = useState<AppModule>('graph')
   const [theme, setTheme] = useState<ThemeMode>(getInitialTheme)
-  const [pendingFocusWordId, setPendingFocusWordId] = useState<string | null>(null)
+  const [pendingGraphWordId, setPendingGraphWordId] = useState<string | null>(null)
+  const [pendingEssayWordId, setPendingEssayWordId] = useState<string | null>(null)
+  // Lazy-mount EssayModule on first visit, then keep it mounted to preserve scroll & selection state
+  const [essayMounted, setEssayMounted] = useState(false)
 
   useEffect(() => {
     try {
@@ -32,13 +35,28 @@ export function App() {
     }
   }, [theme])
 
+  const handleChangeModule = useCallback((mod: AppModule) => {
+    if (mod === 'essay') setEssayMounted(true)
+    setActiveModule(mod)
+  }, [])
+
   const handleJumpToGraph = useCallback((nodeId: string) => {
-    setPendingFocusWordId(nodeId)
+    setPendingGraphWordId(nodeId)
     setActiveModule('graph')
   }, [])
 
-  const handleClearPendingFocus = useCallback(() => {
-    setPendingFocusWordId(null)
+  const handleJumpToEssay = useCallback((nodeId: string) => {
+    setEssayMounted(true)
+    setPendingEssayWordId(nodeId)
+    setActiveModule('essay')
+  }, [])
+
+  const handleClearPendingGraphFocus = useCallback(() => {
+    setPendingGraphWordId(null)
+  }, [])
+
+  const handleClearPendingEssayFocus = useCallback(() => {
+    setPendingEssayWordId(null)
   }, [])
 
   const tCfg = getThemeConfig(theme)
@@ -73,23 +91,30 @@ export function App() {
           activeModule={activeModule}
           isVisible={activeModule === 'graph'}
           theme={theme}
-          pendingFocusWordId={pendingFocusWordId}
-          onClearPendingFocus={handleClearPendingFocus}
-          onChangeModule={setActiveModule}
+          pendingFocusWordId={pendingGraphWordId}
+          onClearPendingFocus={handleClearPendingGraphFocus}
+          onChangeModule={handleChangeModule}
           onChangeTheme={setTheme}
+          onJumpToEssay={handleJumpToEssay}
         />
       </div>
 
-      {activeModule === 'essay' && (
-        <EssayModule
-          activeModule={activeModule}
-          theme={theme}
-          nodeMap={nodeMap}
-          groupMap={groupMap}
-          onChangeModule={setActiveModule}
-          onChangeTheme={setTheme}
-          onJumpToGraph={handleJumpToGraph}
-        />
+      {/* Keep EssayModule mounted after first visit so reading position & selected word persist */}
+      {essayMounted && (
+        <div className={activeModule === 'essay' ? 'w-full h-full' : 'hidden'}>
+          <EssayModule
+            activeModule={activeModule}
+            isVisible={activeModule === 'essay'}
+            theme={theme}
+            nodeMap={nodeMap}
+            groupMap={groupMap}
+            pendingFocusWordId={pendingEssayWordId}
+            onClearPendingFocus={handleClearPendingEssayFocus}
+            onChangeModule={handleChangeModule}
+            onChangeTheme={setTheme}
+            onJumpToGraph={handleJumpToGraph}
+          />
+        </div>
       )}
     </main>
   )

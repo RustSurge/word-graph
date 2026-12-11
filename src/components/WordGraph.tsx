@@ -531,12 +531,44 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
         if (node.length === 0) return
         cy.resize()
         cy.stop(true)
+
+        const w = cy.width()
+        const h = cy.height()
+        const isDesktop = w >= 768
+        // True unobstructed canvas area (excluding top bars & detail card / bottom sheet)
+        const topInset = 122
+        const rightInset = isDesktop ? 348 : 16
+        const leftInset = isDesktop ? 76 : 16
+        const bottomInset = isDesktop ? 28 : Math.round(h * 0.52)
+
+        const availW = Math.max(w - leftInset - rightInset, 180)
+        const availH = Math.max(h - topInset - bottomInset, 160)
+        const viewCenterX = leftInset + availW / 2
+        const viewCenterY = topInset + availH / 2
+
+        // Frame the selected word together with its connected center word (when it's a leaf word)
+        const isCenter = Boolean(node.data('isCenter'))
+        const frameEles = isCenter ? node : node.closedNeighborhood('node')
+        const bb = frameEles.boundingBox({ includeLabels: true })
+
+        const padW = bb.w + 140
+        const padH = bb.h + 140
+        const fitZoom = Math.min(availW / Math.max(padW, 1), availH / Math.max(padH, 1))
+        const targetZoom = Math.min(Math.max(fitZoom, 0.72), 1.25)
+
+        const centerX = (bb.x1 + bb.x2) / 2
+        const centerY = (bb.y1 + bb.y2) / 2
+        const targetPan = {
+          x: viewCenterX - centerX * targetZoom,
+          y: viewCenterY - centerY * targetZoom,
+        }
+
         cy.animate(
           {
-            center: { eles: node },
-            zoom: Math.max(cy.zoom(), 1.25),
+            zoom: targetZoom,
+            pan: targetPan,
           },
-          { duration: 360, easing: 'ease-out-cubic' }
+          { duration: 420, easing: 'ease-out-cubic' }
         )
       },
       focusGroup(groupId: string | null) {

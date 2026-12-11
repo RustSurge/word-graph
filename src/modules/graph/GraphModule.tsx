@@ -20,6 +20,7 @@ interface GraphModuleProps {
   onClearPendingFocus: () => void
   onChangeModule: (module: AppModule) => void
   onChangeTheme: (theme: ThemeMode) => void
+  onJumpToEssay: (wordId: string) => void
 }
 
 export function GraphModule({
@@ -34,6 +35,7 @@ export function GraphModule({
   onClearPendingFocus,
   onChangeModule,
   onChangeTheme,
+  onJumpToEssay,
 }: GraphModuleProps) {
   const graphRef = useRef<WordGraphHandle | null>(null)
   const [selectedNode, setSelectedNode] = useState<VocabNode | null>(null)
@@ -43,30 +45,43 @@ export function GraphModule({
 
   const tCfg = getThemeConfig(theme)
 
-  // Ensure Cytoscape refreshes viewport bounds whenever tab returns to visible
+  // Ensure Cytoscape refreshes viewport bounds after display:none -> block reflow
   useEffect(() => {
     if (!isVisible) return
-    const raf = requestAnimationFrame(() => {
-      graphRef.current?.resize()
+    let raf2 = 0
+    const raf1 = requestAnimationFrame(() => {
+      raf2 = requestAnimationFrame(() => {
+        graphRef.current?.resize()
+      })
     })
-    return () => cancelAnimationFrame(raf)
+    return () => {
+      cancelAnimationFrame(raf1)
+      cancelAnimationFrame(raf2)
+    }
   }, [isVisible])
 
-  // Handle cross-module jump from Essay -> Graph without random relayout
+  // Handle cross-module jump from Essay -> Graph with exact unobstructed centering
   useEffect(() => {
     if (!isVisible || !pendingFocusWordId) return
     const target = nodeMap.get(pendingFocusWordId)
-    if (target) {
-      setSelectedNode(target)
-      setActiveGroupId(target.groupId)
-      const raf = requestAnimationFrame(() => {
+    if (!target) {
+      onClearPendingFocus()
+      return
+    }
+    setSelectedNode(target)
+    setActiveGroupId(target.groupId)
+    let raf2 = 0
+    const raf1 = requestAnimationFrame(() => {
+      raf2 = requestAnimationFrame(() => {
         graphRef.current?.resize()
         graphRef.current?.focusNode(target.id)
+        onClearPendingFocus()
       })
-      onClearPendingFocus()
-      return () => cancelAnimationFrame(raf)
+    })
+    return () => {
+      cancelAnimationFrame(raf1)
+      cancelAnimationFrame(raf2)
     }
-    onClearPendingFocus()
   }, [isVisible, pendingFocusWordId, nodeMap, onClearPendingFocus])
 
   const handleSelectNode = useCallback((node: VocabNode | null) => {
@@ -163,6 +178,7 @@ export function GraphModule({
         onClose={() => setSelectedNode(null)}
         onSelectWord={handleJumpToWord}
         onFocusGroup={handleSelectGroup}
+        onJumpToEssay={onJumpToEssay}
       />
     </div>
   )

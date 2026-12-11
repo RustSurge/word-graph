@@ -166,7 +166,7 @@ export function GraphModule({
         <div
           className={`pointer-events-none hidden md:flex fixed bottom-5 right-4 z-20 items-center gap-2 px-3 py-1.5 rounded-full text-xs border backdrop-blur-md ${tCfg.panelClass} ${tCfg.mutedTextClass}`}
         >
-          <span>滚轮缩放 · 拖拽画布 · 点击任意单词查看释义与发音</span>
+          <span>滚轮缩放 · 拖拽平移 · 点击单词查看释义</span>
         </div>
       )}
 

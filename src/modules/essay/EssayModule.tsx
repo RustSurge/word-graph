@@ -170,7 +170,7 @@ export function EssayModule({
               >
                 <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />
                 <span>
-                  全覆盖 {essay.meta.coveredWords}/{essay.meta.totalTargetWords} 词 · 第 1 句已全词精析
+                  已收录 {essay.meta.coveredWords}/{essay.meta.totalTargetWords} 词 · 第 1 句已精析
                 </span>
               </span>
             )}
@@ -185,7 +185,7 @@ export function EssayModule({
               className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer ${
                 showTranslation ? tCfg.accentSoftClass : `${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`
               }`}
-              title="显示或隐藏中文译文（隐藏后悬停/点击单句可偷看）"
+              title="点击显示或隐藏译文"
             >
               {showTranslation ? <Eye className="w-3.5 h-3.5" /> : <EyeOff className="w-3.5 h-3.5" />}
               <span className="hidden sm:inline">译文</span>
@@ -197,10 +197,10 @@ export function EssayModule({
               className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer ${
                 highlightVocab ? tCfg.accentSoftClass : `${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`
               }`}
-              title="标出第 1 句精析词"
+              title="高亮已精析的单词"
             >
               <Sparkles className="w-3.5 h-3.5" />
-              <span className="hidden sm:inline">精析标记</span>
+              <span className="hidden sm:inline">精析高亮</span>
             </button>
 
             <ThemePicker theme={theme} onChangeTheme={onChangeTheme} />
@@ -229,10 +229,10 @@ export function EssayModule({
               <div className={`pb-4 mb-5 border-b ${tCfg.borderClass}`}>
                 <div className="flex items-center gap-2 flex-wrap mb-1.5">
                   <span className={`text-[11px] px-2.5 py-0.5 rounded-full font-semibold ${tCfg.accentSoftClass}`}>
-                    351 高频词全景语境作文
+                    351 高频词精读短文
                   </span>
                   <span className={`text-[11px] ${tCfg.mutedTextClass}`}>
-                    点击任意单词查看详解 · 标有彩色下划线的第 1 句含完整 5 板块精析
+                    点击单词查看解析，带下划线的词语包含完整精析
                   </span>
                 </div>
                 <h1 className="text-xl sm:text-2xl font-extrabold tracking-tight leading-snug">
@@ -287,16 +287,16 @@ export function EssayModule({
                               <div className="flex items-center justify-between gap-2 mb-2">
                                 <span className={`inline-flex items-center gap-1 text-[11px] px-2 py-0.5 rounded-full font-semibold ${tCfg.accentSoftClass}`}>
                                   <Sparkles className="w-3 h-3" />
-                                  第 1 句 · 全部 {detailedWordList.length} 词已完成精析（点词体验）
+                                  第 1 句 · 全部 {detailedWordList.length} 词已精析
                                 </span>
                                 <button
                                   type="button"
                                   onClick={() => speakWord(sentence.en)}
                                   className={`inline-flex items-center gap-1 text-[11px] px-2 py-0.5 rounded-md transition cursor-pointer ${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`}
-                                  title="朗读第 1 句"
+                                  title="朗读本句"
                                 >
                                   <Volume2 className="w-3.5 h-3.5" />
-                                  听整句
+                                  朗读本句
                                 </button>
                               </div>
                             )}
@@ -362,15 +362,9 @@ export function EssayModule({
                               className={`mt-2 text-xs sm:text-[13px] leading-relaxed transition-all duration-200 ${tCfg.mutedTextClass} ${
                                 showTranslation || revealedIds.has(sentence.id)
                                   ? 'blur-0 opacity-100'
-                                  : 'blur-[5px] opacity-35 hover:blur-0 hover:opacity-100 select-none cursor-pointer'
+                                  : 'blur-[5px] opacity-35 hover:opacity-55 select-none cursor-pointer'
                               } ${!showTranslation && revealedIds.has(sentence.id) ? 'cursor-pointer' : ''}`}
-                              title={
-                                showTranslation
-                                  ? undefined
-                                  : revealedIds.has(sentence.id)
-                                    ? '点击重新遮盖本句译文'
-                                    : '悬停或点击偷看本句译文'
-                              }
+                              title={showTranslation ? undefined : '点击显示或隐藏译文'}
                             >
                               {sentence.zh}
                             </p>

@@ -80,9 +80,9 @@ export function EssayWordPanel({
         <div className={`w-12 h-12 rounded-2xl flex items-center justify-center mb-3 ${tCfg.accentSoftClass}`}>
           <Sparkles className="w-6 h-6" />
         </div>
-        <h3 className="text-base font-bold">点击左侧任意单词查看精析</h3>
+        <h3 className="text-base font-bold">点击左侧单词查看解析</h3>
         <p className={`mt-1.5 text-xs leading-relaxed max-w-xs ${tCfg.mutedTextClass}`}>
-          第 1 句的全部 {detailedWords.length} 个单词已完成完整 5 板块精析（单词信息、记忆口诀、本句状态、常见场景、常见结构）。
+          点击短文中的任意单词即可查看释义与用法，第 1 句全部 {detailedWords.length} 词已支持完整精析。
         </p>
         <div className="mt-4 flex flex-wrap justify-center gap-1.5 max-w-xs">
           {detailedWords.slice(0, 8).map((w) => (
@@ -103,7 +103,7 @@ export function EssayWordPanel({
   const displayWord = detail?.word ?? vocabNode?.word ?? selectedWord
   const phonetic = detail?.phonetic ?? vocabNode?.phonetic ?? ''
   const pos = detail?.pos ?? vocabNode?.pos ?? ''
-  const meaning = detail?.meaning ?? vocabNode?.meaning ?? '（未收录在 351 词表中的辅助词）'
+  const meaning = detail?.meaning ?? vocabNode?.meaning ?? '语境辅助词'
 
   return (
     <aside
@@ -131,7 +131,7 @@ export function EssayWordPanel({
                   style={{ backgroundColor: `${accent}24`, color: accent }}
                 >
                   <Sparkles className="w-2.5 h-2.5" />
-                  深度精析
+                  已精析
                 </span>
               )}
               {group && (
@@ -168,10 +168,10 @@ export function EssayWordPanel({
                   type="button"
                   onClick={() => onJumpToGraph(vocabNode.id)}
                   className={`inline-flex items-center gap-1 text-xs px-2.5 py-0.5 rounded-full border transition cursor-pointer ${tCfg.borderClass} ${tCfg.hoverBgClass}`}
-                  title="跳转到知识图谱定位该词"
+                  title="在知识图谱中定位该词"
                 >
                   <Network className="w-3 h-3" />
-                  看图谱
+                  图谱定位
                 </button>
               )}
             </div>
@@ -216,7 +216,7 @@ export function EssayWordPanel({
             <section className={`rounded-xl p-3.5 border ${tCfg.subtleBgClass} ${tCfg.borderClass}`}>
               <div className="flex items-center gap-1.5 text-xs font-bold mb-2">
                 <BookMarked className="w-3.5 h-3.5" style={{ color: accent }} />
-                <span>在本句中的状态</span>
+                <span>句中状态</span>
               </div>
 
               {sentence && (
@@ -231,7 +231,7 @@ export function EssayWordPanel({
                   <div className="font-semibold mt-0.5">{detail.sentenceRole.posInSentence}</div>
                 </div>
                 <div className={`rounded-lg px-2.5 py-1.5 border ${tCfg.borderClass}`}>
-                  <div className={`text-[10px] ${tCfg.mutedTextClass}`}>本句意思</div>
+                  <div className={`text-[10px] ${tCfg.mutedTextClass}`}>本句释义</div>
                   <div className="font-semibold mt-0.5">{detail.sentenceRole.meaningInSentence}</div>
                 </div>
               </div>
@@ -258,7 +258,7 @@ export function EssayWordPanel({
             <section>
               <div className="flex items-center gap-1.5 text-xs font-bold mb-2">
                 <MessageSquareQuote className="w-3.5 h-3.5" style={{ color: accent }} />
-                <span>常见场景（点喇叭可听例句）</span>
+                <span>常见场景</span>
               </div>
               <div className="space-y-2">
                 {detail.scenarios.map((sc, i) => (
@@ -294,7 +294,7 @@ export function EssayWordPanel({
             <section>
               <div className="flex items-center gap-1.5 text-xs font-bold mb-2">
                 <Blocks className="w-3.5 h-3.5" style={{ color: accent }} />
-                <span>常见结构速查</span>
+                <span>常见结构</span>
               </div>
               <div className={`rounded-xl border divide-y overflow-hidden ${tCfg.borderClass}`}>
                 {detail.structures.map((st, i) => (
@@ -325,9 +325,9 @@ export function EssayWordPanel({
             )}
 
             <section className={`rounded-xl p-3.5 border border-dashed ${tCfg.borderClass}`}>
-              <div className="text-xs font-semibold mb-1">深度精析待补充</div>
+              <div className="text-xs font-semibold mb-1">精析内容待补充</div>
               <p className={`text-xs leading-relaxed ${tCfg.mutedTextClass}`}>
-                当前已优先完成<strong>第 1 句</strong>全部 {detailedWords.length} 个单词的 5 板块精析（记忆口诀、本句状态、常见场景、常见结构）。你可以先点击下面任意词预览完整卡片效果：
+                当前已完成<strong>第 1 句</strong>全部 {detailedWords.length} 个单词的完整精析，可先点击下方词语查看示例：
               </p>
               <div className="mt-2.5 flex flex-wrap gap-1.5">
                 {detailedWords.map((w) => (

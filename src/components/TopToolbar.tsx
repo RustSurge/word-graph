@@ -108,7 +108,7 @@ export function TopToolbar({
                   inputRef.current?.blur()
                 }
               }}
-              placeholder="搜英文单词或中文释义..."
+              placeholder="搜索英文单词或中文释义..."
               className="w-full bg-transparent text-sm outline-none placeholder:opacity-55"
             />
             {query && (

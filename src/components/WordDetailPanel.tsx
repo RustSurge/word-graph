@@ -76,10 +76,10 @@ export function WordDetailPanel({
                   type="button"
                   onClick={() => onJumpToEssay(node.id)}
                   className={`inline-flex items-center gap-1 text-xs px-2 py-0.5 rounded-full border transition cursor-pointer ${tCfg.borderClass} ${tCfg.hoverBgClass}`}
-                  title="在语境作文中查看该词用法"
+                  title="在语境作文中定位该词"
                 >
                   <BookOpenText className="w-3 h-3" />
-                  看作文
+                  作文定位
                 </button>
               )}
             </div>

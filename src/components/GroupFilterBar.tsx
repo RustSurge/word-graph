@@ -37,11 +37,11 @@ export function GroupFilterBar({
       className="pointer-events-none fixed top-[64px] md:top-[68px] inset-x-0 z-20 px-3 md:px-5"
     >
       <div className="mx-auto max-w-7xl">
-        <div className="pointer-events-auto flex items-center md:items-start gap-2 overflow-x-auto md:overflow-visible no-scrollbar py-1">
+        <div className="pointer-events-auto md:pointer-events-none flex items-center md:items-start gap-2 overflow-x-auto md:overflow-visible no-scrollbar py-1">
           <button
             type="button"
             onClick={() => onSelectGroup(null)}
-            className={`shrink-0 px-2.5 py-1 rounded-full text-xs font-medium border backdrop-blur-md transition cursor-pointer ${
+            className={`pointer-events-auto shrink-0 px-2.5 py-1 rounded-full text-xs font-medium border backdrop-blur-md transition cursor-pointer ${
               activeGroupId === null
                 ? `${tCfg.accentBtnClass} border-transparent shadow-sm`
                 : `${tCfg.panelClass} ${tCfg.hoverBgClass}`
@@ -61,7 +61,7 @@ export function GroupFilterBar({
                   key={g.id}
                   type="button"
                   onClick={() => onSelectGroup(active ? null : g.id)}
-                  className={`shrink-0 flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-medium border backdrop-blur-md transition cursor-pointer ${
+                  className={`pointer-events-auto shrink-0 flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-medium border backdrop-blur-md transition cursor-pointer ${
                     active
                       ? tCfg.isDark
                         ? 'text-slate-950 font-semibold shadow-sm'

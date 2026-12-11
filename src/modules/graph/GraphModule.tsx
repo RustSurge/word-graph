@@ -39,7 +39,9 @@ export function GraphModule({
 }: GraphModuleProps) {
   const graphRef = useRef<WordGraphHandle | null>(null)
   const [selectedNode, setSelectedNode] = useState<VocabNode | null>(null)
-  const [activeGroupId, setActiveGroupId] = useState<string | null>(null)
+  const [activeGroupId, setActiveGroupId] = useState<string | null>(
+    () => dataset.groups[0]?.id ?? null
+  )
   const [showMeaning, setShowMeaning] = useState(false)
   const [showGroupBoxes, setShowGroupBoxes] = useState(true)
 

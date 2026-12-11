@@ -467,6 +467,8 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
   const nodeMapRef = useRef<Map<string, VocabNode>>(new Map())
   const callbacksRef = useRef({ onSelectNode, onSelectGroup })
   callbacksRef.current = { onSelectNode, onSelectGroup }
+  const activeGroupIdRef = useRef(activeGroupId)
+  activeGroupIdRef.current = activeGroupId
 
   useEffect(() => {
     const map = new Map<string, VocabNode>()
@@ -524,12 +526,22 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
 
     cyRef.current = cy
 
-    // Fit entire 5x2 graph cleanly inside the unobstructed safe area below top bars
+    // Fit initial target (first active group if set, otherwise full graph) inside the safe area
     let cancelled = false
     let initRaf2 = 0
     const initRaf1 = requestAnimationFrame(() => {
       initRaf2 = requestAnimationFrame(() => {
         if (!cancelled && cyRef.current) {
+          const initGroup = activeGroupIdRef.current
+          if (initGroup) {
+            const eles = cyRef.current
+              .elements(`[groupId = "${initGroup}"]`)
+              .union(cyRef.current.getElementById(initGroup))
+            if (eles.length > 0) {
+              fitElementsInSafeArea(cyRef.current, eles, { animate: false, padding: 32, maxZoom: 1.5 })
+              return
+            }
+          }
           fitElementsInSafeArea(cyRef.current, cyRef.current.elements(), { animate: false, padding: 20 })
         }
       })

@@ -46,7 +46,6 @@ export interface VocabDataset {
 export type ThemeMode =
   | 'onedark'
   | 'gerry-oceanic'
-  | 'gerry-storm'
   | 'nord'
   | 'tokyo-night'
   | 'gruvbox-dark'

@@ -107,7 +107,7 @@ export function WordDetailPanel({
               title="聚焦查看整个分组"
             >
               <span className="w-2 h-2 rounded-full" style={{ backgroundColor: groupAccent }} />
-              {group.name} · {group.nameEn}
+              {group.nameEn} · {group.name}
               <Compass className="w-3 h-3 ml-0.5" />
             </button>
           </div>

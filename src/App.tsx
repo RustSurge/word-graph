@@ -12,7 +12,8 @@ const LEGACY_THEME_MAP: Record<string, ThemeMode> = {
   midnight: 'onedark',
   porcelain: 'gerry-light',
   forest: 'gerry-oceanic',
-  cyber: 'gerry-storm',
+  cyber: 'tokyo-night',
+  'gerry-storm': 'tokyo-night',
 }
 
 function getInitialTheme(): ThemeMode {

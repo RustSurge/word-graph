@@ -42,17 +42,7 @@
   background-size: 100% 100%, 100% 100%, 24px 24px;
 }
 
-/* 3. Gerry Storm (Muted palenight indigo) */
-.canvas-gerry-storm {
-  background-color: #232635;
-  background-image:
-    radial-gradient(circle at 18% 16%, rgba(130, 170, 255, 0.09), transparent 45%),
-    radial-gradient(circle at 84% 84%, rgba(199, 146, 234, 0.07), transparent 45%),
-    radial-gradient(rgba(166, 172, 205, 0.11) 1px, transparent 1px);
-  background-size: 100% 100%, 100% 100%, 24px 24px;
-}
-
-/* 4. Nord (Arctic polar slate) */
+/* 3. Nord (Arctic polar slate) */
 .canvas-nord {
   background-color: #2e3440;
   background-image:

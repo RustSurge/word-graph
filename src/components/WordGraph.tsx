@@ -274,7 +274,7 @@ function buildElements(dataset: VocabDataset, theme: ThemeMode): ElementDefiniti
         id: g.id,
         nodeType: 'group',
         groupId: g.id,
-        groupTitle: `${g.name} · ${g.wordCount}`,
+        groupTitle: `${g.nameEn} · ${g.name}`,
         baseColor: g.color,
         accent: p.accent,
         groupBg: p.groupBg,
@@ -352,8 +352,7 @@ function getLayoutOptions(dataset: VocabDataset) {
   if (hasPresetCoords) {
     return {
       name: 'preset',
-      fit: true,
-      padding: 72,
+      fit: false,
     }
   }
 
@@ -378,6 +377,76 @@ function getLayoutOptions(dataset: VocabDataset) {
     tilingPaddingVertical: 36,
     tilingPaddingHorizontal: 36,
   } as cytoscape.LayoutOptions
+}
+
+function getSafeViewportBounds(cy: Core, reserveRightPanel = false) {
+  const w = cy.width()
+  const h = cy.height()
+  const isDesktop = w >= 768
+
+  // Measure actual bottom edge of the floating GroupFilterBar (handles 1-row or 2-row wrap dynamically)
+  let measuredTop = isDesktop ? 130 : 120
+  if (typeof document !== 'undefined') {
+    const navEl = document.querySelector('nav[aria-label="主题分组筛选"]')
+    if (navEl) {
+      const rect = navEl.getBoundingClientRect()
+      if (rect.bottom > 0) {
+        measuredTop = Math.ceil(rect.bottom) + 22
+      }
+    }
+  }
+
+  const topInset = Math.min(measuredTop, Math.round(h * 0.38))
+  const leftInset = isDesktop ? 76 : 16
+  const rightInset = reserveRightPanel && isDesktop ? 348 : isDesktop ? 24 : 16
+  const bottomInset = reserveRightPanel && !isDesktop ? Math.round(h * 0.52) : isDesktop ? 40 : 24
+
+  const availW = Math.max(w - leftInset - rightInset, 180)
+  const availH = Math.max(h - topInset - bottomInset, 140)
+  return {
+    leftInset,
+    topInset,
+    availW,
+    availH,
+    centerX: leftInset + availW / 2,
+    centerY: topInset + availH / 2,
+  }
+}
+
+function fitElementsInSafeArea(
+  cy: Core,
+  eles: cytoscape.CollectionReturnValue,
+  options: { animate?: boolean; duration?: number; padding?: number; maxZoom?: number; reserveRightPanel?: boolean } = {}
+) {
+  if (eles.length === 0) return
+  const { animate = true, duration = 380, padding = 28, maxZoom = 1.6, reserveRightPanel = false } = options
+  cy.resize()
+
+  const bounds = getSafeViewportBounds(cy, reserveRightPanel)
+  const bb = eles.boundingBox({ includeLabels: true })
+  if (bb.w <= 0 || bb.h <= 0) return
+
+  const innerW = Math.max(bounds.availW - padding * 2, 120)
+  const innerH = Math.max(bounds.availH - padding * 2, 100)
+  const fitZoom = Math.min(innerW / bb.w, innerH / bb.h)
+  const targetZoom = Math.min(Math.max(fitZoom, cy.minZoom()), maxZoom)
+
+  const bbCenterX = (bb.x1 + bb.x2) / 2
+  const bbCenterY = (bb.y1 + bb.y2) / 2
+  const targetPan = {
+    x: bounds.centerX - bbCenterX * targetZoom,
+    y: bounds.centerY - bbCenterY * targetZoom,
+  }
+
+  cy.stop(true)
+  if (animate) {
+    cy.animate(
+      { zoom: targetZoom, pan: targetPan },
+      { duration, easing: 'ease-out-cubic' }
+    )
+  } else {
+    cy.viewport({ zoom: targetZoom, pan: targetPan })
+  }
 }
 
 export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function WordGraph(
@@ -417,8 +486,8 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
       style: buildStyles(theme, showMeaning, showGroupBoxes),
       layout: getLayoutOptions(dataset),
       minZoom: 0.18,
-      maxZoom: 3.5,
-      wheelSensitivity: 0.25,
+      maxZoom: 4,
+      wheelSensitivity: 2.0,
       textureOnViewport: dataset.nodes.length > 800,
       hideEdgesOnViewport: dataset.nodes.length > 2500,
       pixelRatio: 'auto',
@@ -455,8 +524,18 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
 
     cyRef.current = cy
 
-    // Repaint Canvas labels once web fonts (Inter / Noto Sans SC) finish loading
+    // Fit entire 5x2 graph cleanly inside the unobstructed safe area below top bars
     let cancelled = false
+    let initRaf2 = 0
+    const initRaf1 = requestAnimationFrame(() => {
+      initRaf2 = requestAnimationFrame(() => {
+        if (!cancelled && cyRef.current) {
+          fitElementsInSafeArea(cyRef.current, cyRef.current.elements(), { animate: false, padding: 20 })
+        }
+      })
+    })
+
+    // Repaint Canvas labels once web fonts (Inter / Noto Sans SC) finish loading
     if (typeof document !== 'undefined' && 'fonts' in document) {
       document.fonts.ready.then(() => {
         if (!cancelled && cyRef.current) {
@@ -467,6 +546,8 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
 
     return () => {
       cancelled = true
+      cancelAnimationFrame(initRaf1)
+      cancelAnimationFrame(initRaf2)
       cy.destroy()
       cyRef.current = null
     }
@@ -554,19 +635,7 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
         cy.resize()
         cy.stop(true)
 
-        const w = cy.width()
-        const h = cy.height()
-        const isDesktop = w >= 768
-        // True unobstructed canvas area (excluding top bars & detail card / bottom sheet)
-        const topInset = 122
-        const rightInset = isDesktop ? 348 : 16
-        const leftInset = isDesktop ? 76 : 16
-        const bottomInset = isDesktop ? 28 : Math.round(h * 0.52)
-
-        const availW = Math.max(w - leftInset - rightInset, 180)
-        const availH = Math.max(h - topInset - bottomInset, 160)
-        const viewCenterX = leftInset + availW / 2
-        const viewCenterY = topInset + availH / 2
+        const bounds = getSafeViewportBounds(cy, true)
 
         // Frame the selected word together with its connected center word (when it's a leaf word)
         const isCenter = Boolean(node.data('isCenter'))
@@ -575,14 +644,14 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
 
         const padW = bb.w + 140
         const padH = bb.h + 140
-        const fitZoom = Math.min(availW / Math.max(padW, 1), availH / Math.max(padH, 1))
+        const fitZoom = Math.min(bounds.availW / Math.max(padW, 1), bounds.availH / Math.max(padH, 1))
         const targetZoom = Math.min(Math.max(fitZoom, 0.72), 1.25)
 
         const centerX = (bb.x1 + bb.x2) / 2
         const centerY = (bb.y1 + bb.y2) / 2
         const targetPan = {
-          x: viewCenterX - centerX * targetZoom,
-          y: viewCenterY - centerY * targetZoom,
+          x: bounds.centerX - centerX * targetZoom,
+          y: bounds.centerY - centerY * targetZoom,
         }
 
         cy.animate(
@@ -596,35 +665,34 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
       focusGroup(groupId: string | null) {
         const cy = cyRef.current
         if (!cy) return
-        cy.stop(true)
         if (!groupId) {
-          cy.animate({ fit: { eles: cy.elements(), padding: 48 } }, { duration: 400, easing: 'ease-out-cubic' })
+          fitElementsInSafeArea(cy, cy.elements(), { animate: true, duration: 400, padding: 20 })
           return
         }
-        const eles = cy.elements(`[groupId = "${groupId}"]`)
+        const eles = cy.elements(`[groupId = "${groupId}"]`).union(cy.getElementById(groupId))
         if (eles.length === 0) return
-        cy.animate({ fit: { eles, padding: 64 } }, { duration: 420, easing: 'ease-out-cubic' })
+        fitElementsInSafeArea(cy, eles, { animate: true, duration: 420, padding: 32, maxZoom: 1.5 })
       },
       zoomIn() {
         const cy = cyRef.current
         if (!cy) return
         cy.animate(
-          { zoom: { level: Math.min(cy.zoom() * 1.35, cy.maxZoom()), renderedPosition: { x: cy.width() / 2, y: cy.height() / 2 } } },
-          { duration: 200 }
+          { zoom: { level: Math.min(cy.zoom() * 1.45, cy.maxZoom()), renderedPosition: { x: cy.width() / 2, y: cy.height() / 2 } } },
+          { duration: 180 }
         )
       },
       zoomOut() {
         const cy = cyRef.current
         if (!cy) return
         cy.animate(
-          { zoom: { level: Math.max(cy.zoom() / 1.35, cy.minZoom()), renderedPosition: { x: cy.width() / 2, y: cy.height() / 2 } } },
-          { duration: 200 }
+          { zoom: { level: Math.max(cy.zoom() / 1.45, cy.minZoom()), renderedPosition: { x: cy.width() / 2, y: cy.height() / 2 } } },
+          { duration: 180 }
         )
       },
       fitAll() {
         const cy = cyRef.current
         if (!cy) return
-        cy.animate({ fit: { eles: cy.elements(), padding: 48 } }, { duration: 360, easing: 'ease-out-cubic' })
+        fitElementsInSafeArea(cy, cy.elements(), { animate: true, duration: 360, padding: 20 })
       },
       relayout() {
         const cy = cyRef.current
@@ -641,10 +709,18 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
           const layout = cy.layout({
             name: 'preset',
             positions: (node: cytoscape.NodeSingular) => posMap.get(node.id()) ?? node.position(),
-            fit: true,
-            padding: 48,
+            fit: false,
             animate: true,
             animationDuration: 420,
+            stop: () => {
+              if (cyRef.current) {
+                fitElementsInSafeArea(cyRef.current, cyRef.current.elements(), {
+                  animate: true,
+                  duration: 320,
+                  padding: 20,
+                })
+              }
+            },
           } as cytoscape.LayoutOptions)
           layout.run()
           return

@@ -15,13 +15,12 @@
 
 ---
 
-## 二、 11 套主题基础色板（6 深 + 5 浅）
+## 二、 10 套主题基础色板（5 深 + 5 浅）
 
 | 主题 ID | 名称 | 定位 | 画布底色 | 悬浮面板 | 次级底块 | 边框色 | 主文字 | 次文字 | 主强调色 | 聚焦高亮 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | `onedark` | **One Dark**（默认） | 经典暗灰语法风 | `#282C34` | `#21252B` | `#2C313A` | `#363C47` | `#D7DAE0` | `#8B93A3` | `#61AFEF` | `#E5C07B` |
 | `gerry-oceanic` | **Gerry Oceanic** | 深海青蓝低眩光 | `#1D272E` | `#161F25` | `#212E36` | `#2A3943` | `#D3E0E8` | `#7F97A6` | `#5CCFE6` | `#FFCC66` |
-| `gerry-storm` | **Gerry Storm** | 午夜靛紫沉静风 | `#232635` | `#1C1F2C` | `#282C3E` | `#32374D` | `#D6DCF0` | `#8992B3` | `#82AAFF` | `#FFCB6B` |
 | `nord` | **Nord** | 北欧极地冷灰蓝 | `#2E3440` | `#242933` | `#333A47` | `#3B4252` | `#E5E9F0` | `#8F9BB0` | `#88C0D0` | `#EBCB8B` |
 | `tokyo-night` | **Tokyo Night** | 东京深邃夜空 | `#1A1B26` | `#16161E` | `#202333` | `#292E42` | `#C0CAF5` | `#737AA2` | `#7AA2F7` | `#E0AF68` |
 | `gruvbox-dark` | **Gruvbox Dark** | 复古暖棕护眼暗色 | `#282828` | `#1D2021` | `#32302F` | `#3C3836` | `#EBDBB2` | `#A89984` | `#FABD2F` | `#FABD2F` |
@@ -35,20 +34,20 @@
 
 ## 三、 10 大单词分组配色对照表
 
-### 深色主题（6 套）
+### 深色主题（5 套）
 
-| 分组 ID | 主题名称（中心词） | One Dark | Gerry Oceanic | Gerry Storm | Nord | Tokyo Night | Gruvbox Dark |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `g_people` | 人物与社会 (`people`) | `#61AFEF` | `#5CCFE6` | `#82AAFF` | `#88C0D0` | `#7AA2F7` | `#83A598` |
-| `g_study` | 教育与科研 (`study`) | `#C678DD` | `#C3A6FF` | `#C792EA` | `#B48EAD` | `#BB9AF7` | `#D3869B` |
-| `g_work` | 工作与商业 (`work`) | `#E5C07B` | `#FFCC66` | `#FFCB6B` | `#EBCB8B` | `#E0AF68` | `#FABD2F` |
-| `g_health` | 健康与生活 (`health`) | `#98C379` | `#87D37C` | `#C3E88D` | `#A3BE8C` | `#9ECE6A` | `#B8BB26` |
-| `g_time` | 时间与数量 (`time`) | `#56B6C2` | `#64D2C4` | `#89DDFF` | `#8FBCBB` | `#7DCFFF` | `#8EC07C` |
-| `g_action` | 动作与变化 (`make`) | `#E06C75` | `#F28779` | `#F07178` | `#BF616A` | `#F7768E` | `#FB4934` |
-| `g_mind` | 思维与表达 (`think`) | `#D19A66` | `#E091C8` | `#E298D4` | `#D08770` | `#FF9E64` | `#FE8019` |
-| `g_quality` | 性质与程度 (`good`) | `#E89B72` | `#FFA759` | `#F78C6C` | `#E0A485` | `#2AC3DE` | `#E5A95C` |
-| `g_pronoun` | 人称与指代 (`they`) | `#89A4F5` | `#7AA2F7` | `#9AA7FF` | `#81A1C1` | `#9D7CD8` | `#9AB8A8` |
-| `g_grammar` | 介词与连接 (`with`) | `#9DA5B4` | `#8DA3B2` | `#959DCB` | `#9AA7BC` | `#8B95BA` | `#A89984` |
+| 分组 ID | 主题名称（中心词） | One Dark | Gerry Oceanic | Nord | Tokyo Night | Gruvbox Dark |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `g_people` | 人物与社会 (`people`) | `#61AFEF` | `#5CCFE6` | `#88C0D0` | `#7AA2F7` | `#83A598` |
+| `g_study` | 教育与科研 (`study`) | `#C678DD` | `#C3A6FF` | `#B48EAD` | `#BB9AF7` | `#D3869B` |
+| `g_work` | 工作与商业 (`work`) | `#E5C07B` | `#FFCC66` | `#EBCB8B` | `#E0AF68` | `#FABD2F` |
+| `g_health` | 健康与生活 (`health`) | `#98C379` | `#87D37C` | `#A3BE8C` | `#9ECE6A` | `#B8BB26` |
+| `g_time` | 时间与数量 (`time`) | `#56B6C2` | `#64D2C4` | `#8FBCBB` | `#7DCFFF` | `#8EC07C` |
+| `g_action` | 动作与变化 (`make`) | `#E06C75` | `#F28779` | `#BF616A` | `#F7768E` | `#FB4934` |
+| `g_mind` | 思维与表达 (`think`) | `#D19A66` | `#E091C8` | `#D08770` | `#FF9E64` | `#FE8019` |
+| `g_quality` | 性质与程度 (`good`) | `#E89B72` | `#FFA759` | `#E0A485` | `#2AC3DE` | `#E5A95C` |
+| `g_pronoun` | 人称与指代 (`they`) | `#89A4F5` | `#7AA2F7` | `#81A1C1` | `#9D7CD8` | `#9AB8A8` |
+| `g_grammar` | 介词与连接 (`with`) | `#9DA5B4` | `#8DA3B2` | `#9AA7BC` | `#8B95BA` | `#A89984` |
 
 ### 浅色主题（5 套）
 
@@ -84,7 +83,7 @@
 ## 五、 代码落地位置与扩展方式
 
 * **主题定义**：`src/constants/themes.ts`（`THEME_LIST`、`getThemeConfig`、`resolveGroupColor`）
-* **画布点阵背景**：`src/index.css`（`.canvas-onedark` / `.canvas-gerry-oceanic` / `.canvas-gerry-storm` / `.canvas-nord` / `.canvas-tokyo-night` / `.canvas-gruvbox-dark` / `.canvas-gerry-light` / `.canvas-catppuccin-latte` / `.canvas-solarized-light` / `.canvas-everforest-light` / `.canvas-paper`）
+* **画布点阵背景**：`src/index.css`（`.canvas-onedark` / `.canvas-gerry-oceanic` / `.canvas-nord` / `.canvas-tokyo-night` / `.canvas-gruvbox-dark` / `.canvas-gerry-light` / `.canvas-catppuccin-latte` / `.canvas-solarized-light` / `.canvas-everforest-light` / `.canvas-paper`）
 * **类型定义**：`src/types/vocab.ts`（`ThemeMode`）
 * **持久化缓存**：`localStorage` 键名 `word-graph-theme`（默认 `onedark`）
 

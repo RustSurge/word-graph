@@ -10,8 +10,6 @@ interface TopToolbarProps {
   activeModule: AppModule
   isVisible: boolean
   onChangeModule: (module: AppModule) => void
-  totalWords: number
-  totalGroups: number
   nodes: VocabNode[]
   groupMap: Map<string, VocabGroup>
   showMeaning: boolean
@@ -21,15 +19,12 @@ interface TopToolbarProps {
   onToggleGroupBoxes: () => void
   onChangeTheme: (theme: ThemeMode) => void
   onSelectSearchResult: (node: VocabNode) => void
-  onResetAll: () => void
 }
 
 export function TopToolbar({
   activeModule,
   isVisible,
   onChangeModule,
-  totalWords,
-  totalGroups,
   nodes,
   groupMap,
   showMeaning,
@@ -39,7 +34,6 @@ export function TopToolbar({
   onToggleGroupBoxes,
   onChangeTheme,
   onSelectSearchResult,
-  onResetAll,
 }: TopToolbarProps) {
   const [query, setQuery] = useState('')
   const [isFocused, setIsFocused] = useState(false)
@@ -91,25 +85,15 @@ export function TopToolbar({
   }
 
   return (
-    <header className="pointer-events-none fixed top-0 inset-x-0 z-30 p-3 md:p-4">
-      <div className="mx-auto max-w-7xl flex flex-wrap items-center gap-2 md:gap-3">
-        {/* Module Switcher (Graph / Essay) */}
-        <ModuleSwitcher activeModule={activeModule} theme={theme} onChange={onChangeModule} />
+    <header className="pointer-events-none fixed top-0 inset-x-0 z-30 px-3 md:px-5 pt-3 md:pt-4">
+      <div className="mx-auto max-w-7xl flex flex-wrap items-center justify-between gap-2 md:gap-3">
+        {/* Left: Module Switcher */}
+        <div className="flex items-center gap-2 shrink-0">
+          <ModuleSwitcher activeModule={activeModule} theme={theme} onChange={onChangeModule} />
+        </div>
 
-        {/* Stats pill (click to reset graph view) */}
-        <button
-          type="button"
-          onClick={onResetAll}
-          className={`pointer-events-auto hidden xl:flex items-center gap-1.5 px-3 py-2 rounded-xl border backdrop-blur-md shadow-lg text-xs font-medium transition cursor-pointer ${tCfg.panelClass} ${tCfg.hoverBgClass}`}
-          title="点击回到全图视角"
-        >
-          <span>{totalWords} 词</span>
-          <span className={tCfg.mutedTextClass}>·</span>
-          <span>{totalGroups} 组</span>
-        </button>
-
-        {/* Search Input */}
-        <div className="pointer-events-auto relative flex-1 min-w-[160px] max-w-md">
+        {/* Center: Search Input */}
+        <div className="pointer-events-auto relative flex-1 min-w-[170px] max-w-lg">
           <div
             className={`flex items-center gap-2 px-3 py-2 rounded-xl border backdrop-blur-md shadow-lg transition ${tCfg.panelClass}`}
           >
@@ -202,20 +186,20 @@ export function TopToolbar({
           )}
         </div>
 
-        {/* Action Toggles + Theme Switcher */}
+        {/* Right: Uniform Feature Toggles + Theme Switcher */}
         <div
-          className={`pointer-events-auto flex items-center gap-1 p-1 rounded-xl border backdrop-blur-md shadow-lg ml-auto ${tCfg.panelClass}`}
+          className={`pointer-events-auto flex items-center gap-1 p-1 rounded-xl border backdrop-blur-md shadow-lg shrink-0 ${tCfg.panelClass}`}
         >
           <button
             type="button"
             onClick={onToggleMeaning}
             className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer ${
-              showMeaning ? `${tCfg.accentBtnClass} shadow-sm` : tCfg.hoverBgClass
+              showMeaning ? tCfg.accentSoftClass : `${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`
             }`}
-            title="切换节点显示英文/中英双语"
+            title="显示或隐藏节点中文释义"
           >
             <Languages className="w-3.5 h-3.5" />
-            <span className="hidden sm:inline">{showMeaning ? '双语' : '仅英文'}</span>
+            <span className="hidden sm:inline">释义</span>
           </button>
 
           <button

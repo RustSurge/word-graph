@@ -146,8 +146,6 @@ export function GraphModule({
         activeModule={activeModule}
         isVisible={isVisible}
         onChangeModule={onChangeModule}
-        totalWords={dataset.meta.totalWords}
-        totalGroups={dataset.meta.totalGroups}
         nodes={dataset.nodes}
         groupMap={groupMap}
         showMeaning={showMeaning}
@@ -157,7 +155,6 @@ export function GraphModule({
         onToggleGroupBoxes={() => setShowGroupBoxes((v) => !v)}
         onChangeTheme={onChangeTheme}
         onSelectSearchResult={handleJumpToWord}
-        onResetAll={handleResetAll}
       />
 
       <GroupFilterBar

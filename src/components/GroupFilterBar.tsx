@@ -21,20 +21,21 @@ export function GroupFilterBar({
   return (
     <nav
       aria-label="主题分组筛选"
-      className="pointer-events-none fixed top-[68px] md:top-[72px] inset-x-0 z-20 px-3 md:px-4"
+      className="pointer-events-none fixed top-[64px] md:top-[68px] inset-x-0 z-20 px-3 md:px-5"
     >
-      <div className="mx-auto max-w-6xl">
-        <div className="pointer-events-auto flex items-center gap-1.5 overflow-x-auto no-scrollbar py-1">
+      <div className="mx-auto max-w-7xl">
+        <div className="pointer-events-auto flex items-center gap-1.5 overflow-x-auto md:overflow-visible md:flex-wrap no-scrollbar py-1">
           <button
             type="button"
             onClick={() => onSelectGroup(null)}
-            className={`shrink-0 px-3 py-1.5 rounded-full text-xs font-medium border backdrop-blur-md transition cursor-pointer ${
+            className={`shrink-0 px-2.5 py-1 rounded-full text-xs font-medium border backdrop-blur-md transition cursor-pointer ${
               activeGroupId === null
-                ? `${tCfg.accentBtnClass} border-transparent shadow-md`
+                ? `${tCfg.accentBtnClass} border-transparent shadow-sm`
                 : `${tCfg.panelClass} ${tCfg.hoverBgClass}`
             }`}
+            title={`全部 ${groups.length} 组 · 共 ${totalWords} 词`}
           >
-            全部 ({totalWords})
+            全部 {totalWords}
           </button>
 
           {groups.map((g) => {
@@ -45,11 +46,11 @@ export function GroupFilterBar({
                 key={g.id}
                 type="button"
                 onClick={() => onSelectGroup(active ? null : g.id)}
-                className={`shrink-0 flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium border backdrop-blur-md transition cursor-pointer ${
+                className={`shrink-0 flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-medium border backdrop-blur-md transition cursor-pointer ${
                   active
                     ? tCfg.isDark
-                      ? 'text-slate-950 font-semibold shadow-md'
-                      : 'text-slate-900 font-semibold shadow-md'
+                      ? 'text-slate-950 font-semibold shadow-sm'
+                      : 'text-slate-900 font-semibold shadow-sm'
                     : `${tCfg.panelClass} ${tCfg.hoverBgClass}`
                 }`}
                 style={
@@ -59,6 +60,7 @@ export function GroupFilterBar({
                       : { backgroundColor: `${accent}2E`, borderColor: accent }
                     : undefined
                 }
+                title={`${g.name}（中心词：${g.centerWordId} · 共 ${g.wordCount} 词）`}
               >
                 <span
                   className="w-2 h-2 rounded-full shrink-0"
@@ -66,7 +68,7 @@ export function GroupFilterBar({
                 />
                 <span>{g.name}</span>
                 <span
-                  className={`text-[10px] ${
+                  className={`text-[10px] font-mono ${
                     active
                       ? tCfg.isDark
                         ? 'text-slate-900/75'
@@ -74,7 +76,7 @@ export function GroupFilterBar({
                       : tCfg.mutedTextClass
                   }`}
                 >
-                  {g.centerWordId} · {g.wordCount}
+                  {g.wordCount}
                 </span>
               </button>
             )

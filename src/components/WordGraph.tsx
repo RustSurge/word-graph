@@ -348,7 +348,7 @@ function getLayoutOptions(dataset: VocabDataset) {
     return {
       name: 'preset',
       fit: true,
-      padding: 44,
+      padding: 72,
     }
   }
 

@@ -1,4 +1,37 @@
-import type { VocabDataset } from '../types/vocab'
+import type { VocabDataset, VocabNode } from '../types/vocab'
+
+/** Concise Chinese label for compact graph cards (strips parenthetical grammar notes) */
+export function getShortMeaning(meaning: string): string {
+  const firstPart = meaning.split(/[；;]/)[0] ?? meaning
+  const cleaned = firstPart.replace(/（[^）]*）|\([^)]*\)/g, '').trim()
+  return cleaned || firstPart.trim()
+}
+
+/** Fixed, deterministic node card dimensions shared by browser renderer & offline layout */
+export function computeNodeBoxSize(node: Pick<VocabNode, 'word' | 'meaning' | 'isCenter'>): {
+  shortMeaning: string
+  boxW: number
+  boxH: number
+  textMaxW: number
+} {
+  const shortMeaning = getShortMeaning(node.meaning)
+  const cjkLen = Array.from(shortMeaning).reduce(
+    (sum, ch) => sum + (/[\u4e00-\u9fff\u3000-\u303f\uff00-\uffef]/.test(ch) ? 1 : 0.58),
+    0
+  )
+
+  if (node.isCenter) {
+    const enW = node.word.length * 9.6 + 34
+    const zhW = cjkLen * 13.5 + 34
+    const boxW = Math.min(Math.max(92, Math.round(Math.max(enW, zhW))), 148)
+    return { shortMeaning, boxW, boxH: 48, textMaxW: boxW - 12 }
+  }
+
+  const enW = node.word.length * 7.4 + 24
+  const zhW = cjkLen * 11.4 + 24
+  const boxW = Math.min(Math.max(66, Math.round(Math.max(enW, zhW))), 124)
+  return { shortMeaning, boxW, boxH: 36, textMaxW: boxW - 10 }
+}
 
 /**
  * Computes deterministic non-overlapping initial (x, y) coordinates arranged as

@@ -3,7 +3,7 @@ import cytoscape, { type Core, type ElementDefinition, type StylesheetStyle } fr
 import fcose from 'cytoscape-fcose'
 import { getThemeConfig, resolveGroupColor } from '../constants/themes'
 import type { ThemeMode, VocabDataset, VocabNode } from '../types/vocab'
-import { computeInitialSeedPositions } from '../utils/initialPositions'
+import { computeInitialSeedPositions, computeNodeBoxSize } from '../utils/initialPositions'
 
 let fcoseRegistered = false
 if (!fcoseRegistered) {
@@ -139,9 +139,9 @@ function buildStyles(theme: ThemeMode, showMeaning: boolean, showGroupBoxes: boo
       selector: 'node[nodeType = "word"]',
       style: {
         shape: 'round-rectangle',
-        width: 'label',
-        height: 'label',
-        padding: showMeaning ? '7px' : '6px',
+        width: 'data(boxW)',
+        height: 'data(boxH)',
+        padding: '0px',
         'background-color': 'data(nodeBg)',
         'border-width': 1.25,
         'border-color': 'data(nodeBorder)',
@@ -150,10 +150,11 @@ function buildStyles(theme: ThemeMode, showMeaning: boolean, showGroupBoxes: boo
         'font-family': GRAPH_FONT_FAMILY,
         'font-size': 11,
         'font-weight': 500,
+        'line-height': 1.22,
         'text-valign': 'center',
         'text-halign': 'center',
         'text-wrap': 'wrap',
-        'text-max-width': '116px',
+        'text-max-width': 'data(textMaxW)',
         'min-zoomed-font-size': 7,
         'transition-property': 'opacity, border-width, underlay-opacity',
         'transition-duration': 180,
@@ -163,9 +164,9 @@ function buildStyles(theme: ThemeMode, showMeaning: boolean, showGroupBoxes: boo
       selector: 'node[nodeType = "center"]',
       style: {
         shape: 'round-rectangle',
-        width: 'label',
-        height: 'label',
-        padding: '11px',
+        width: 'data(boxW)',
+        height: 'data(boxH)',
+        padding: '0px',
         'background-color': 'data(centerBg)',
         'border-width': 2,
         'border-color': 'data(centerBorder)',
@@ -176,12 +177,13 @@ function buildStyles(theme: ThemeMode, showMeaning: boolean, showGroupBoxes: boo
         label: showMeaning ? 'data(bilingualLabel)' : 'data(word)',
         color: 'data(centerText)',
         'font-family': GRAPH_FONT_FAMILY,
-        'font-size': 14.5,
+        'font-size': 13.5,
         'font-weight': 800,
+        'line-height': 1.2,
         'text-valign': 'center',
         'text-halign': 'center',
         'text-wrap': 'wrap',
-        'text-max-width': '135px',
+        'text-max-width': 'data(textMaxW)',
         'min-zoomed-font-size': 0,
         'z-index': 20,
         'transition-property': 'opacity, border-width, underlay-opacity',
@@ -290,7 +292,7 @@ function buildElements(dataset: VocabDataset, theme: ThemeMode): ElementDefiniti
   for (const n of dataset.nodes) {
     const baseColor = groupColorMap.get(n.groupId) ?? '#818CF8'
     const p = computeVisualPalette(n.groupId, baseColor, theme)
-    const shortMeaning = n.meaning.split('；')[0]
+    const { shortMeaning, boxW, boxH, textMaxW } = computeNodeBoxSize(n)
     const def: ElementDefinition = {
       data: {
         id: n.id,
@@ -299,6 +301,9 @@ function buildElements(dataset: VocabDataset, theme: ThemeMode): ElementDefiniti
         word: n.word,
         meaning: n.meaning,
         bilingualLabel: `${n.word}\n${shortMeaning}`,
+        boxW,
+        boxH,
+        textMaxW: `${textMaxW}px`,
         groupId: n.groupId,
         isCenter: n.isCenter,
         baseColor,

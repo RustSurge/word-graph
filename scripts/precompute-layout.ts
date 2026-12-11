@@ -11,7 +11,7 @@ import { resolve } from 'node:path'
 import cytoscape from 'cytoscape'
 import fcose from 'cytoscape-fcose'
 import type { VocabDataset } from '../src/types/vocab'
-import { computeInitialSeedPositions } from '../src/utils/initialPositions'
+import { computeInitialSeedPositions, computeNodeBoxSize } from '../src/utils/initialPositions'
 
 cytoscape.use(fcose)
 
@@ -25,17 +25,14 @@ const seedPositions = computeInitialSeedPositions(dataset)
 const elements: cytoscape.ElementDefinition[] = [
   ...dataset.groups.map((g) => ({ data: { id: g.id, isGroup: true } })),
   ...dataset.nodes.map((n) => {
-    const estWidth = n.isCenter
-      ? Math.max(108, Math.round(n.word.length * 12 + 36))
-      : Math.max(66, Math.round(n.word.length * 9.5 + 26))
-    const estHeight = n.isCenter ? 46 : 34
+    const { boxW, boxH } = computeNodeBoxSize(n)
     return {
       data: {
         id: n.id,
         parent: n.groupId,
         isCenter: n.isCenter,
-        estWidth,
-        estHeight,
+        estWidth: boxW,
+        estHeight: boxH,
       },
       position: seedPositions.get(n.id) ?? { x: 0, y: 0 },
     }

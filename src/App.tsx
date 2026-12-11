@@ -8,14 +8,24 @@ import type { ThemeMode } from './types/vocab'
 
 const THEME_STORAGE_KEY = 'word-graph-theme'
 
+const LEGACY_THEME_MAP: Record<string, ThemeMode> = {
+  midnight: 'onedark',
+  porcelain: 'gerry-light',
+  forest: 'gerry-oceanic',
+  cyber: 'gerry-storm',
+}
+
 function getInitialTheme(): ThemeMode {
   try {
-    const saved = localStorage.getItem(THEME_STORAGE_KEY) as ThemeMode | null
-    if (saved && saved in THEME_MAP) return saved
+    const saved = localStorage.getItem(THEME_STORAGE_KEY)
+    if (saved) {
+      if (saved in THEME_MAP) return saved as ThemeMode
+      if (saved in LEGACY_THEME_MAP) return LEGACY_THEME_MAP[saved]
+    }
   } catch {
     // ignore storage errors
   }
-  return 'midnight'
+  return 'onedark'
 }
 
 export function App() {

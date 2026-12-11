@@ -36,80 +36,199 @@ export interface ThemeConfig {
     focusBorder: string
     focusUnderlay: string
     dimNodeOpacity: number
-    /** Optional per-group color harmonization for specialized themes */
     groupColors?: Record<string, string>
   }
 }
 
 export const THEME_LIST: ThemeConfig[] = [
   {
-    id: 'midnight',
-    name: '星空深蓝',
-    desc: '默认午夜星云',
+    id: 'onedark',
+    name: 'One Dark',
+    desc: '经典暗灰语法配色',
     isDark: true,
-    swatch: '#38BDF8',
-    swatchRing: '#0B1020',
-    canvasClass: 'canvas-midnight',
-    pageTextClass: 'text-slate-100',
-    panelClass: 'bg-slate-900/82 border-slate-700/70 text-slate-100',
-    panelSolidClass: 'bg-slate-900/95 border-slate-700/80 text-slate-100',
-    mutedTextClass: 'text-slate-400',
-    subtleBgClass: 'bg-slate-800/70',
-    hoverBgClass: 'hover:bg-slate-800',
-    borderClass: 'border-slate-700/70',
-    accentBtnClass: 'bg-indigo-500 text-white',
-    accentSoftClass: 'bg-indigo-500/20 text-indigo-300',
+    swatch: '#61AFEF',
+    swatchRing: '#282C34',
+    canvasClass: 'canvas-onedark',
+    pageTextClass: 'text-[#D7DAE0]',
+    panelClass: 'bg-[#21252B]/90 border-[#363C47] text-[#D7DAE0]',
+    panelSolidClass: 'bg-[#21252B]/96 border-[#3A404D] text-[#D7DAE0]',
+    mutedTextClass: 'text-[#8B93A3]',
+    subtleBgClass: 'bg-[#2C313A]/85',
+    hoverBgClass: 'hover:bg-[#323844]',
+    borderClass: 'border-[#363C47]',
+    accentBtnClass: 'bg-[#61AFEF] text-[#1E222A]',
+    accentSoftClass: 'bg-[#61AFEF]/18 text-[#61AFEF]',
     graph: {
-      baseNodeHex: '#11182C',
-      baseBorderHex: '#1E293B',
-      nodeTintRatio: 0.16,
-      borderTintRatio: 0.56,
-      nodeText: '#E8EEF8',
+      baseNodeHex: '#282C34',
+      baseBorderHex: '#3E4451',
+      nodeTintRatio: 0.14,
+      borderTintRatio: 0.52,
+      nodeText: '#D7DAE0',
       centerMode: 'luminous',
       groupBgAlpha: 0.055,
-      groupBorderAlpha: 0.24,
-      groupLabelBg: '#0D1326',
-      edgeOpacity: 0.24,
-      underlayOpacity: 0.24,
-      underlayPadding: '7px',
-      focusBorder: '#FDE047',
-      focusUnderlay: '#FDE047',
-      dimNodeOpacity: 0.14,
+      groupBorderAlpha: 0.26,
+      groupLabelBg: '#23272F',
+      edgeOpacity: 0.28,
+      underlayOpacity: 0.18,
+      underlayPadding: '6px',
+      focusBorder: '#E5C07B',
+      focusUnderlay: '#E5C07B',
+      dimNodeOpacity: 0.15,
+      // Authentic Atom / JetBrains One Dark syntax accents
+      groupColors: {
+        g_people: '#61AFEF',  // One Dark Blue
+        g_study: '#C678DD',   // One Dark Purple
+        g_work: '#E5C07B',    // One Dark Chalk Yellow
+        g_health: '#98C379',  // One Dark Green
+        g_time: '#56B6C2',    // One Dark Cyan
+        g_action: '#E06C75',  // One Dark Coral Red
+        g_mind: '#D19A66',    // One Dark Soft Orange
+        g_quality: '#E89B72', // Warm Peach
+        g_pronoun: '#89A4F5', // Soft Periwinkle
+        g_grammar: '#9DA5B4', // Calm Cool Gray
+      },
     },
   },
   {
-    id: 'porcelain',
-    name: '极简浅白',
-    desc: '清爽瓷白画布',
+    id: 'gerry-oceanic',
+    name: 'Gerry Oceanic',
+    desc: '深海青蓝低眩光',
+    isDark: true,
+    swatch: '#5CCFE6',
+    swatchRing: '#1D272E',
+    canvasClass: 'canvas-gerry-oceanic',
+    pageTextClass: 'text-[#D3E0E8]',
+    panelClass: 'bg-[#161F25]/90 border-[#2A3943] text-[#D3E0E8]',
+    panelSolidClass: 'bg-[#172027]/96 border-[#2E3E49] text-[#D3E0E8]',
+    mutedTextClass: 'text-[#7F97A6]',
+    subtleBgClass: 'bg-[#212E36]/85',
+    hoverBgClass: 'hover:bg-[#273640]',
+    borderClass: 'border-[#2A3943]',
+    accentBtnClass: 'bg-[#5CCFE6] text-[#121A20]',
+    accentSoftClass: 'bg-[#5CCFE6]/18 text-[#5CCFE6]',
+    graph: {
+      baseNodeHex: '#1E2A32',
+      baseBorderHex: '#314450',
+      nodeTintRatio: 0.14,
+      borderTintRatio: 0.5,
+      nodeText: '#D6E3EB',
+      centerMode: 'luminous',
+      groupBgAlpha: 0.055,
+      groupBorderAlpha: 0.25,
+      groupLabelBg: '#19232A',
+      edgeOpacity: 0.27,
+      underlayOpacity: 0.18,
+      underlayPadding: '6px',
+      focusBorder: '#FFCC66',
+      focusUnderlay: '#FFCC66',
+      dimNodeOpacity: 0.15,
+      groupColors: {
+        g_people: '#5CCFE6',  // Oceanic Sky
+        g_study: '#C3A6FF',   // Soft Violet
+        g_work: '#FFCC66',    // Warm Sand Gold
+        g_health: '#87D37C',  // Oceanic Sage Green
+        g_time: '#64D2C4',    // Seafoam Teal
+        g_action: '#F28779',  // Muted Coral
+        g_mind: '#E091C8',    // Soft Orchid
+        g_quality: '#FFA759', // Soft Apricot
+        g_pronoun: '#7AA2F7', // Calm Ocean Blue
+        g_grammar: '#8DA3B2', // Mist Slate
+      },
+    },
+  },
+  {
+    id: 'gerry-storm',
+    name: 'Gerry Storm',
+    desc: '午夜靛紫沉静风',
+    isDark: true,
+    swatch: '#82AAFF',
+    swatchRing: '#232635',
+    canvasClass: 'canvas-gerry-storm',
+    pageTextClass: 'text-[#D6DCF0]',
+    panelClass: 'bg-[#1C1F2C]/90 border-[#32374D] text-[#D6DCF0]',
+    panelSolidClass: 'bg-[#1D202E]/96 border-[#363B52] text-[#D6DCF0]',
+    mutedTextClass: 'text-[#8992B3]',
+    subtleBgClass: 'bg-[#282C3E]/85',
+    hoverBgClass: 'hover:bg-[#2F3449]',
+    borderClass: 'border-[#32374D]',
+    accentBtnClass: 'bg-[#82AAFF] text-[#171A26]',
+    accentSoftClass: 'bg-[#82AAFF]/18 text-[#82AAFF]',
+    graph: {
+      baseNodeHex: '#25293A',
+      baseBorderHex: '#3B415C',
+      nodeTintRatio: 0.14,
+      borderTintRatio: 0.52,
+      nodeText: '#DAE0F2',
+      centerMode: 'luminous',
+      groupBgAlpha: 0.055,
+      groupBorderAlpha: 0.26,
+      groupLabelBg: '#1F2230',
+      edgeOpacity: 0.27,
+      underlayOpacity: 0.18,
+      underlayPadding: '6px',
+      focusBorder: '#FFCB6B',
+      focusUnderlay: '#FFCB6B',
+      dimNodeOpacity: 0.15,
+      groupColors: {
+        g_people: '#82AAFF',  // Storm Blue
+        g_study: '#C792EA',   // Palenight Purple
+        g_work: '#FFCB6B',    // Soft Amber
+        g_health: '#C3E88D',  // Soft Lime Mint
+        g_time: '#89DDFF',    // Ice Cyan
+        g_action: '#F07178',  // Soft Rose
+        g_mind: '#E298D4',    // Lavender Pink
+        g_quality: '#F78C6C', // Warm Terracotta
+        g_pronoun: '#9AA7FF', // Periwinkle
+        g_grammar: '#959DCB', // Storm Mist
+      },
+    },
+  },
+  {
+    id: 'gerry-light',
+    name: 'Gerry Light',
+    desc: '清爽极简亮色',
     isDark: false,
-    swatch: '#6366F1',
-    swatchRing: '#F6F8FC',
-    canvasClass: 'canvas-porcelain',
-    pageTextClass: 'text-slate-900',
-    panelClass: 'bg-white/90 border-slate-200/90 text-slate-900',
-    panelSolidClass: 'bg-white/96 border-slate-200 text-slate-900',
-    mutedTextClass: 'text-slate-500',
-    subtleBgClass: 'bg-slate-100/80',
-    hoverBgClass: 'hover:bg-slate-100',
-    borderClass: 'border-slate-200',
-    accentBtnClass: 'bg-indigo-600 text-white',
-    accentSoftClass: 'bg-indigo-500/12 text-indigo-600',
+    swatch: '#4078F2',
+    swatchRing: '#F5F7FA',
+    canvasClass: 'canvas-gerry-light',
+    pageTextClass: 'text-[#2C3340]',
+    panelClass: 'bg-white/92 border-[#DDE3EC] text-[#2C3340]',
+    panelSolidClass: 'bg-white/97 border-[#D8DFE9] text-[#2C3340]',
+    mutedTextClass: 'text-[#6B7688]',
+    subtleBgClass: 'bg-[#F1F4F9]/90',
+    hoverBgClass: 'hover:bg-[#E9EEF6]',
+    borderClass: 'border-[#DDE3EC]',
+    accentBtnClass: 'bg-[#4078F2] text-white',
+    accentSoftClass: 'bg-[#4078F2]/12 text-[#3266D6]',
     graph: {
       baseNodeHex: '#FFFFFF',
-      baseBorderHex: '#CBD5E1',
-      nodeTintRatio: 0.1,
-      borderTintRatio: 0.62,
-      nodeText: '#1E293B',
+      baseBorderHex: '#CFD7E3',
+      nodeTintRatio: 0.09,
+      borderTintRatio: 0.56,
+      nodeText: '#2C3340',
       centerMode: 'jewel',
-      groupBgAlpha: 0.065,
+      groupBgAlpha: 0.055,
       groupBorderAlpha: 0.24,
-      groupLabelBg: '#F6F8FC',
+      groupLabelBg: '#F5F7FA',
       edgeOpacity: 0.26,
-      underlayOpacity: 0.15,
-      underlayPadding: '6px',
-      focusBorder: '#D97706',
-      focusUnderlay: '#F59E0B',
+      underlayOpacity: 0.13,
+      underlayPadding: '5px',
+      focusBorder: '#C18401',
+      focusUnderlay: '#E5A00D',
       dimNodeOpacity: 0.18,
+      // Authentic One Light / Gerry Light crisp ink accents
+      groupColors: {
+        g_people: '#4078F2',  // One Light Blue
+        g_study: '#A626A4',   // One Light Purple
+        g_work: '#C18401',    // One Light Gold
+        g_health: '#50A14F',  // One Light Green
+        g_time: '#0184BC',    // One Light Cyan
+        g_action: '#E45649',  // One Light Coral
+        g_mind: '#B84B92',    // Berry Rose
+        g_quality: '#D2691E', // Warm Sienna
+        g_pronoun: '#5B6CE6', // Indigo
+        g_grammar: '#697587', // Slate Ink
+      },
     },
   },
   {
@@ -132,16 +251,16 @@ export const THEME_LIST: ThemeConfig[] = [
     graph: {
       baseNodeHex: '#FFFDF8',
       baseBorderHex: '#D6C7B2',
-      nodeTintRatio: 0.12,
-      borderTintRatio: 0.58,
+      nodeTintRatio: 0.11,
+      borderTintRatio: 0.56,
       nodeText: '#292524',
       centerMode: 'jewel',
-      groupBgAlpha: 0.075,
-      groupBorderAlpha: 0.28,
+      groupBgAlpha: 0.07,
+      groupBorderAlpha: 0.26,
       groupLabelBg: '#F5EFE4',
-      edgeOpacity: 0.28,
-      underlayOpacity: 0.14,
-      underlayPadding: '6px',
+      edgeOpacity: 0.27,
+      underlayOpacity: 0.13,
+      underlayPadding: '5px',
       focusBorder: '#B45309',
       focusUnderlay: '#D97706',
       dimNodeOpacity: 0.2,
@@ -159,100 +278,6 @@ export const THEME_LIST: ThemeConfig[] = [
       },
     },
   },
-  {
-    id: 'forest',
-    name: '森系护眼',
-    desc: '沉静松林墨绿',
-    isDark: true,
-    swatch: '#34D399',
-    swatchRing: '#0A1612',
-    canvasClass: 'canvas-forest',
-    pageTextClass: 'text-emerald-50',
-    panelClass: 'bg-[#0E1F19]/86 border-emerald-800/60 text-emerald-50',
-    panelSolidClass: 'bg-[#0F231C]/96 border-emerald-800/70 text-emerald-50',
-    mutedTextClass: 'text-emerald-300/70',
-    subtleBgClass: 'bg-emerald-950/75',
-    hoverBgClass: 'hover:bg-emerald-900/60',
-    borderClass: 'border-emerald-800/60',
-    accentBtnClass: 'bg-emerald-500 text-emerald-950',
-    accentSoftClass: 'bg-emerald-500/20 text-emerald-300',
-    graph: {
-      baseNodeHex: '#10221C',
-      baseBorderHex: '#1E3A31',
-      nodeTintRatio: 0.17,
-      borderTintRatio: 0.54,
-      nodeText: '#E6F7F0',
-      centerMode: 'luminous',
-      groupBgAlpha: 0.06,
-      groupBorderAlpha: 0.25,
-      groupLabelBg: '#0B1814',
-      edgeOpacity: 0.24,
-      underlayOpacity: 0.22,
-      underlayPadding: '7px',
-      focusBorder: '#FDE047',
-      focusUnderlay: '#FDE047',
-      dimNodeOpacity: 0.15,
-      groupColors: {
-        g_people: '#5EEAD4',
-        g_study: '#A3E635',
-        g_work: '#FCD34D',
-        g_health: '#34D399',
-        g_time: '#67E8F9',
-        g_action: '#FCA5A5',
-        g_mind: '#C4B5FD',
-        g_quality: '#FDBA74',
-        g_pronoun: '#86EFAC',
-        g_grammar: '#94B8AE',
-      },
-    },
-  },
-  {
-    id: 'cyber',
-    name: '赛博霓虹',
-    desc: '高对比暗紫光晕',
-    isDark: true,
-    swatch: '#F43F5E',
-    swatchRing: '#0A0618',
-    canvasClass: 'canvas-cyber',
-    pageTextClass: 'text-fuchsia-50',
-    panelClass: 'bg-[#120B26]/86 border-fuchsia-500/30 text-fuchsia-50',
-    panelSolidClass: 'bg-[#150D2E]/96 border-fuchsia-500/35 text-fuchsia-50',
-    mutedTextClass: 'text-violet-300/75',
-    subtleBgClass: 'bg-violet-950/70',
-    hoverBgClass: 'hover:bg-violet-900/55',
-    borderClass: 'border-fuchsia-500/25',
-    accentBtnClass: 'bg-fuchsia-500 text-white',
-    accentSoftClass: 'bg-fuchsia-500/20 text-fuchsia-300',
-    graph: {
-      baseNodeHex: '#140D2B',
-      baseBorderHex: '#2E1A5C',
-      nodeTintRatio: 0.18,
-      borderTintRatio: 0.72,
-      nodeText: '#F5F3FF',
-      centerMode: 'neon',
-      groupBgAlpha: 0.065,
-      groupBorderAlpha: 0.34,
-      groupLabelBg: '#0D071E',
-      edgeOpacity: 0.32,
-      underlayOpacity: 0.34,
-      underlayPadding: '9px',
-      focusBorder: '#22D3EE',
-      focusUnderlay: '#22D3EE',
-      dimNodeOpacity: 0.13,
-      groupColors: {
-        g_people: '#00E5FF',
-        g_study: '#C084FC',
-        g_work: '#FFE600',
-        g_health: '#00FF9D',
-        g_time: '#2DD4BF',
-        g_action: '#FF3D7F',
-        g_mind: '#FF4DFF',
-        g_quality: '#FF8A00',
-        g_pronoun: '#6366F1',
-        g_grammar: '#A5B4FC',
-      },
-    },
-  },
 ]
 
 export const THEME_MAP: Record<ThemeMode, ThemeConfig> = Object.fromEntries(
@@ -260,7 +285,7 @@ export const THEME_MAP: Record<ThemeMode, ThemeConfig> = Object.fromEntries(
 ) as Record<ThemeMode, ThemeConfig>
 
 export function getThemeConfig(theme: ThemeMode): ThemeConfig {
-  return THEME_MAP[theme] ?? THEME_MAP.midnight
+  return THEME_MAP[theme] ?? THEME_MAP.onedark
 }
 
 export function resolveGroupColor(groupId: string, defaultColor: string, theme: ThemeMode): string {

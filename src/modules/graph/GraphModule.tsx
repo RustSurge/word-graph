@@ -84,6 +84,20 @@ export function GraphModule({
     }
   }, [isVisible, pendingFocusWordId, nodeMap, onClearPendingFocus])
 
+  // Escape clears selected node in Graph tab
+  useEffect(() => {
+    if (!isVisible) return
+    const handleKeyDown = (e: KeyboardEvent) => {
+      const activeEl = document.activeElement
+      if (activeEl instanceof HTMLInputElement || activeEl instanceof HTMLTextAreaElement) return
+      if (e.key === 'Escape' && selectedNode) {
+        setSelectedNode(null)
+      }
+    }
+    window.addEventListener('keydown', handleKeyDown)
+    return () => window.removeEventListener('keydown', handleKeyDown)
+  }, [isVisible, selectedNode])
+
   const handleSelectNode = useCallback((node: VocabNode | null) => {
     setSelectedNode(node)
     if (node) {
@@ -130,6 +144,7 @@ export function GraphModule({
 
       <TopToolbar
         activeModule={activeModule}
+        isVisible={isVisible}
         onChangeModule={onChangeModule}
         totalWords={dataset.meta.totalWords}
         totalGroups={dataset.meta.totalGroups}
@@ -166,7 +181,7 @@ export function GraphModule({
         <div
           className={`pointer-events-none hidden md:flex fixed bottom-5 right-4 z-20 items-center gap-2 px-3 py-1.5 rounded-full text-xs border backdrop-blur-md ${tCfg.panelClass} ${tCfg.mutedTextClass}`}
         >
-          <span>滚轮缩放 · 拖拽平移 · 点击单词查看释义</span>
+          <span>滚轮缩放 · 拖拽平移 · 按 / 搜词 · 点击单词查看释义</span>
         </div>
       )}
 

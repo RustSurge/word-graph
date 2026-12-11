@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { Box, Languages, Search, X } from 'lucide-react'
 import { getThemeConfig, resolveGroupColor } from '../constants/themes'
 import type { AppModule } from '../types/essay'
@@ -8,6 +8,7 @@ import { ThemePicker } from './ThemePicker'
 
 interface TopToolbarProps {
   activeModule: AppModule
+  isVisible: boolean
   onChangeModule: (module: AppModule) => void
   totalWords: number
   totalGroups: number
@@ -25,6 +26,7 @@ interface TopToolbarProps {
 
 export function TopToolbar({
   activeModule,
+  isVisible,
   onChangeModule,
   totalWords,
   totalGroups,
@@ -43,6 +45,26 @@ export function TopToolbar({
   const [isFocused, setIsFocused] = useState(false)
   const inputRef = useRef<HTMLInputElement | null>(null)
   const tCfg = getThemeConfig(theme)
+
+  // Keyboard shortcut: `/` or Ctrl/Cmd+K focuses search input when Graph tab is active
+  useEffect(() => {
+    if (!isVisible) return
+    const handleKeyDown = (e: KeyboardEvent) => {
+      const activeEl = document.activeElement
+      const isTyping =
+        activeEl instanceof HTMLInputElement ||
+        activeEl instanceof HTMLTextAreaElement ||
+        (activeEl as HTMLElement | null)?.isContentEditable
+
+      if ((e.key === '/' && !isTyping) || ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k')) {
+        e.preventDefault()
+        inputRef.current?.focus()
+        inputRef.current?.select()
+      }
+    }
+    window.addEventListener('keydown', handleKeyDown)
+    return () => window.removeEventListener('keydown', handleKeyDown)
+  }, [isVisible])
 
   const results = useMemo(() => {
     const q = query.trim().toLowerCase()
@@ -111,7 +133,7 @@ export function TopToolbar({
               placeholder="搜索英文单词或中文释义..."
               className="w-full bg-transparent text-sm outline-none placeholder:opacity-55"
             />
-            {query && (
+            {query ? (
               <button
                 type="button"
                 onClick={() => setQuery('')}
@@ -120,6 +142,13 @@ export function TopToolbar({
               >
                 <X className="w-3.5 h-3.5" />
               </button>
+            ) : (
+              <kbd
+                className={`hidden md:inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-mono border opacity-65 ${tCfg.borderClass} ${tCfg.mutedTextClass}`}
+                title="按 / 快速搜索"
+              >
+                /
+              </kbd>
             )}
           </div>
 

@@ -25,6 +25,8 @@ interface EssayModuleProps {
 interface ActiveSelection {
   word: string
   sentenceId: string
+  /** Optional occurrence index within the sentence for accurate ← / → stepping */
+  wordIndex?: number
 }
 
 export function EssayModule({
@@ -157,6 +159,59 @@ export function EssayModule({
     setSelection({ word, sentenceId: 's1' })
   }
 
+  // Keyboard shortcuts in Essay tab: ← / → step word-by-word in current sentence, Esc clears selection
+  useEffect(() => {
+    if (!isVisible || !essay) return
+    const handleKeyDown = (e: KeyboardEvent) => {
+      const activeEl = document.activeElement
+      if (activeEl instanceof HTMLInputElement || activeEl instanceof HTMLTextAreaElement) return
+
+      if (e.key === 'Escape') {
+        setSelection(null)
+        return
+      }
+
+      if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+        const currentSentence = selection
+          ? sentenceMap.get(selection.sentenceId)
+          : essay.paragraphs[0]?.sentences[0]
+        if (!currentSentence) return
+
+        const words = Array.from(currentSentence.en.matchAll(/[A-Za-z]+/g)).map((m) =>
+          m[0].toLowerCase()
+        )
+        if (words.length === 0) return
+
+        e.preventDefault()
+
+        let currentIdx = -1
+        if (selection && selection.sentenceId === currentSentence.id) {
+          if (typeof selection.wordIndex === 'number' && selection.wordIndex < words.length) {
+            currentIdx = selection.wordIndex
+          } else {
+            currentIdx = words.indexOf(selection.word.toLowerCase())
+          }
+        }
+
+        const delta = e.key === 'ArrowRight' ? 1 : -1
+        const nextIdx =
+          currentIdx === -1
+            ? delta > 0
+              ? 0
+              : words.length - 1
+            : (currentIdx + delta + words.length) % words.length
+
+        setSelection({
+          word: words[nextIdx],
+          sentenceId: currentSentence.id,
+          wordIndex: nextIdx,
+        })
+      }
+    }
+    window.addEventListener('keydown', handleKeyDown)
+    return () => window.removeEventListener('keydown', handleKeyDown)
+  }, [isVisible, essay, selection, sentenceMap])
+
   return (
     <div className="w-full h-full flex flex-col overflow-hidden">
       {/* Top Header */}
@@ -269,26 +324,37 @@ export function EssayModule({
                         const isDetailedSentence = Boolean(sentence.detailed)
                         const tokens = sentence.en.split(/([A-Za-z]+)/g)
 
+                        let wordCounter = -1
                         return (
                           <div
                             key={sentence.id}
                             id={`essay-sentence-${sentence.id}`}
                             className={`rounded-xl p-3.5 transition border ${
-                              isDetailedSentence
-                                ? isSentenceActive
-                                  ? `${tCfg.subtleBgClass} border-indigo-400/50 shadow-sm`
-                                  : `${tCfg.subtleBgClass} ${tCfg.borderClass}`
-                                : isSentenceActive
+                              isSentenceActive
+                                ? `${tCfg.subtleBgClass} ${tCfg.borderClass} shadow-sm border-l-[3px]`
+                                : isDetailedSentence
                                   ? `${tCfg.subtleBgClass} ${tCfg.borderClass}`
                                   : 'border-transparent hover:border-slate-500/20'
                             }`}
+                            style={
+                              isSentenceActive
+                                ? { borderLeftColor: tCfg.swatch }
+                                : undefined
+                            }
                           >
                             {isDetailedSentence && (
                               <div className="flex items-center justify-between gap-2 mb-2">
-                                <span className={`inline-flex items-center gap-1 text-[11px] px-2 py-0.5 rounded-full font-semibold ${tCfg.accentSoftClass}`}>
-                                  <Sparkles className="w-3 h-3" />
-                                  第 1 句 · 全部 {detailedWordList.length} 词已精析
-                                </span>
+                                <div className="flex items-center gap-2 flex-wrap">
+                                  <span className={`inline-flex items-center gap-1 text-[11px] px-2 py-0.5 rounded-full font-semibold ${tCfg.accentSoftClass}`}>
+                                    <Sparkles className="w-3 h-3" />
+                                    第 1 句 · 全部 {detailedWordList.length} 词已精析
+                                  </span>
+                                  <span className={`hidden md:inline-flex items-center gap-1 text-[11px] font-mono ${tCfg.mutedTextClass}`}>
+                                    <kbd className={`px-1 py-0.2 rounded border text-[10px] ${tCfg.borderClass}`}>←</kbd>
+                                    <kbd className={`px-1 py-0.2 rounded border text-[10px] ${tCfg.borderClass}`}>→</kbd>
+                                    <span>逐词切换</span>
+                                  </span>
+                                </div>
                                 <button
                                   type="button"
                                   onClick={() => speakWord(sentence.en)}
@@ -308,10 +374,14 @@ export function EssayModule({
                                   return <span key={idx}>{token}</span>
                                 }
 
+                                wordCounter += 1
+                                const currentWordIdx = wordCounter
                                 const lower = token.toLowerCase()
                                 const isSelected =
                                   selection?.sentenceId === sentence.id &&
-                                  selection.word.toLowerCase() === lower
+                                  (typeof selection.wordIndex === 'number'
+                                    ? selection.wordIndex === currentWordIdx
+                                    : selection.word.toLowerCase() === lower)
                                 const hasDeepDetail =
                                   isDetailedSentence && lower in essay.wordDetails
                                 const vocab = nodeMap.get(lower)
@@ -324,7 +394,13 @@ export function EssayModule({
                                   <button
                                     key={idx}
                                     type="button"
-                                    onClick={() => setSelection({ word: lower, sentenceId: sentence.id })}
+                                    onClick={() =>
+                                      setSelection({
+                                        word: lower,
+                                        sentenceId: sentence.id,
+                                        wordIndex: currentWordIdx,
+                                      })
+                                    }
                                     className={`inline rounded-md px-0.5 -mx-0.5 transition cursor-pointer align-baseline ${
                                       isSelected
                                         ? 'font-bold shadow-sm'

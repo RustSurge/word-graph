@@ -102,6 +102,9 @@ function computeVisualPalette(groupId: string, baseColor: string, theme: ThemeMo
   }
 }
 
+const GRAPH_FONT_FAMILY =
+  '"Inter", "Noto Sans SC", "PingFang SC", "Segoe UI", "Hiragino Sans GB", "Microsoft YaHei UI", sans-serif'
+
 function buildStyles(theme: ThemeMode, showMeaning: boolean, showGroupBoxes: boolean): StylesheetStyle[] {
   const cfg = getThemeConfig(theme)
   const gCfg = cfg.graph
@@ -122,6 +125,7 @@ function buildStyles(theme: ThemeMode, showMeaning: boolean, showGroupBoxes: boo
         'text-halign': 'center',
         'text-margin-y': -11,
         color: 'data(groupLabel)',
+        'font-family': GRAPH_FONT_FAMILY,
         'font-size': 12.5,
         'font-weight': 700,
         'text-background-color': gCfg.groupLabelBg,
@@ -143,6 +147,7 @@ function buildStyles(theme: ThemeMode, showMeaning: boolean, showGroupBoxes: boo
         'border-color': 'data(nodeBorder)',
         label: showMeaning ? 'data(bilingualLabel)' : 'data(word)',
         color: 'data(nodeText)',
+        'font-family': GRAPH_FONT_FAMILY,
         'font-size': 11,
         'font-weight': 500,
         'text-valign': 'center',
@@ -170,6 +175,7 @@ function buildStyles(theme: ThemeMode, showMeaning: boolean, showGroupBoxes: boo
         'underlay-shape': 'round-rectangle',
         label: showMeaning ? 'data(bilingualLabel)' : 'data(word)',
         color: 'data(centerText)',
+        'font-family': GRAPH_FONT_FAMILY,
         'font-size': 14.5,
         'font-weight': 800,
         'text-valign': 'center',
@@ -444,7 +450,18 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
 
     cyRef.current = cy
 
+    // Repaint Canvas labels once web fonts (Inter / Noto Sans SC) finish loading
+    let cancelled = false
+    if (typeof document !== 'undefined' && 'fonts' in document) {
+      document.fonts.ready.then(() => {
+        if (!cancelled && cyRef.current) {
+          cyRef.current.style().update()
+        }
+      })
+    }
+
     return () => {
+      cancelled = true
       cy.destroy()
       cyRef.current = null
     }

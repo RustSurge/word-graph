@@ -7,21 +7,22 @@
 
 ```text
 单词图谱/
-├── public/data/words-351.json      # 前端静态图谱数据（351词 · 10组 · 341连线）
+├── public/data/
+│   ├── words-351.json              # 351 词知识图谱数据（10 组 · 341 连线）
+│   └── essay-351.json              # 351 词全覆盖精读作文 + 第 1 句全词深度精析
 ├── scripts/precompute-layout.ts    # Bun 离线预计算坐标脚本（扩展 6000+ 词时用）
 ├── src/
-│   ├── components/
-│   │   ├── WordGraph.tsx           # Cytoscape.js 图谱核心画布（分组/缩放分级/高亮）
-│   │   ├── TopToolbar.tsx          # 顶部悬浮栏（实时搜词、双语/分组框/明暗切换）
-│   │   ├── GroupFilterBar.tsx      # 10个主题分组快捷导航（横向滚动，适配移动端）
-│   │   ├── WordDetailPanel.tsx     # 单词详情（PC 右侧卡片 / 手机底部抽屉 + 发音）
-│   │   └── GraphControls.tsx       # 缩放 / 全屏适配 / 重新布局控制栏
-│   ├── hooks/useVocabData.ts       # 词库加载与分组索引
-│   ├── services/vocabService.ts    # 数据源抽象层（后期切 Hono + SQLite 只改此处）
-│   ├── types/vocab.ts              # 前后端共享的 TypeScript 数据契约
-│   ├── App.tsx
-│   ├── main.tsx
-│   └── index.css
+│   ├── constants/themes.ts         # 5 套全局主题（星空/浅白/暖纸/森系/赛博）
+│   ├── modules/
+│   │   ├── graph/GraphModule.tsx   # 板块 1：知识图谱
+│   │   └── essay/
+│   │       ├── EssayModule.tsx     # 板块 2：语境作文精读
+│   │       └── EssayWordPanel.tsx  # 右侧（手机端底部抽屉）5 板块单词精析卡片
+│   ├── components/                 # 共享切换器、主题选择器及图谱子组件
+│   ├── hooks/                      # 词库与作文数据加载 Hooks
+│   ├── services/                   # 数据源抽象层（后期切 Hono + SQLite 只改此处）
+│   ├── types/                      # 前后端共享的 TypeScript 数据契约
+│   ├── App.tsx / main.tsx / index.css
 ├── words-351.txt                   # 原始词表
 └── words-351.json                  # 原始生成的 JSON
 ```

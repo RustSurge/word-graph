@@ -1,12 +1,10 @@
-import { useCallback, useEffect, useRef, useState } from 'react'
-import { GraphControls } from './components/GraphControls'
-import { GroupFilterBar } from './components/GroupFilterBar'
-import { TopToolbar } from './components/TopToolbar'
-import { WordDetailPanel } from './components/WordDetailPanel'
-import { WordGraph, type WordGraphHandle } from './components/WordGraph'
+import { useCallback, useEffect, useState } from 'react'
 import { getThemeConfig, THEME_MAP } from './constants/themes'
 import { useVocabData } from './hooks/useVocabData'
-import type { ThemeMode, VocabNode } from './types/vocab'
+import { EssayModule } from './modules/essay/EssayModule'
+import { GraphModule } from './modules/graph/GraphModule'
+import type { AppModule } from './types/essay'
+import type { ThemeMode } from './types/vocab'
 
 const THEME_STORAGE_KEY = 'word-graph-theme'
 
@@ -21,14 +19,10 @@ function getInitialTheme(): ThemeMode {
 }
 
 export function App() {
-  const { dataset, loading, error, groupMap, groupWordsMap } = useVocabData()
-  const graphRef = useRef<WordGraphHandle | null>(null)
-
-  const [selectedNode, setSelectedNode] = useState<VocabNode | null>(null)
-  const [activeGroupId, setActiveGroupId] = useState<string | null>(null)
-  const [showMeaning, setShowMeaning] = useState(false)
-  const [showGroupBoxes, setShowGroupBoxes] = useState(true)
+  const { dataset, loading, error, groupMap, nodeMap, groupWordsMap } = useVocabData()
+  const [activeModule, setActiveModule] = useState<AppModule>('graph')
   const [theme, setTheme] = useState<ThemeMode>(getInitialTheme)
+  const [pendingFocusWordId, setPendingFocusWordId] = useState<string | null>(null)
 
   useEffect(() => {
     try {
@@ -38,32 +32,16 @@ export function App() {
     }
   }, [theme])
 
+  const handleJumpToGraph = useCallback((nodeId: string) => {
+    setPendingFocusWordId(nodeId)
+    setActiveModule('graph')
+  }, [])
+
+  const handleClearPendingFocus = useCallback(() => {
+    setPendingFocusWordId(null)
+  }, [])
+
   const tCfg = getThemeConfig(theme)
-
-  const handleSelectNode = useCallback((node: VocabNode | null) => {
-    setSelectedNode(node)
-    if (node) {
-      setActiveGroupId(node.groupId)
-    }
-  }, [])
-
-  const handleJumpToWord = useCallback((node: VocabNode) => {
-    setSelectedNode(node)
-    setActiveGroupId(node.groupId)
-    graphRef.current?.focusNode(node.id)
-  }, [])
-
-  const handleSelectGroup = useCallback((groupId: string | null) => {
-    setActiveGroupId(groupId)
-    setSelectedNode(null)
-    graphRef.current?.focusGroup(groupId)
-  }, [])
-
-  const handleResetAll = useCallback(() => {
-    setSelectedNode(null)
-    setActiveGroupId(null)
-    graphRef.current?.fitAll()
-  }, [])
 
   if (loading) {
     return (
@@ -83,80 +61,32 @@ export function App() {
     )
   }
 
-  const activeGroup = selectedNode ? groupMap.get(selectedNode.groupId) : undefined
-  const activeGroupWords = selectedNode ? (groupWordsMap.get(selectedNode.groupId) ?? []) : []
-
   return (
     <main className={`relative w-full h-full overflow-hidden transition-colors duration-300 ${tCfg.canvasClass} ${tCfg.pageTextClass}`}>
-      {/* Fullscreen Knowledge Graph Canvas */}
-      <div className="relative z-10 w-full h-full">
-        <WordGraph
-          ref={graphRef}
+      {activeModule === 'graph' ? (
+        <GraphModule
           dataset={dataset}
-          selectedNodeId={selectedNode?.id ?? null}
-          activeGroupId={activeGroupId}
-          showMeaning={showMeaning}
-          showGroupBoxes={showGroupBoxes}
+          groupMap={groupMap}
+          nodeMap={nodeMap}
+          groupWordsMap={groupWordsMap}
+          activeModule={activeModule}
           theme={theme}
-          onSelectNode={handleSelectNode}
-          onSelectGroup={handleSelectGroup}
+          pendingFocusWordId={pendingFocusWordId}
+          onClearPendingFocus={handleClearPendingFocus}
+          onChangeModule={setActiveModule}
+          onChangeTheme={setTheme}
         />
-      </div>
-
-      {/* Top Search & Controls */}
-      <TopToolbar
-        totalWords={dataset.meta.totalWords}
-        totalGroups={dataset.meta.totalGroups}
-        nodes={dataset.nodes}
-        groupMap={groupMap}
-        showMeaning={showMeaning}
-        showGroupBoxes={showGroupBoxes}
-        theme={theme}
-        onToggleMeaning={() => setShowMeaning((v) => !v)}
-        onToggleGroupBoxes={() => setShowGroupBoxes((v) => !v)}
-        onChangeTheme={setTheme}
-        onSelectSearchResult={handleJumpToWord}
-        onResetAll={handleResetAll}
-      />
-
-      {/* Group Navigation Pills */}
-      <GroupFilterBar
-        groups={dataset.groups}
-        totalWords={dataset.meta.totalWords}
-        activeGroupId={activeGroupId}
-        theme={theme}
-        onSelectGroup={handleSelectGroup}
-      />
-
-      {/* Canvas Zoom / Reset Controls */}
-      <GraphControls
-        theme={theme}
-        hasSelection={Boolean(selectedNode)}
-        onZoomIn={() => graphRef.current?.zoomIn()}
-        onZoomOut={() => graphRef.current?.zoomOut()}
-        onFitAll={handleResetAll}
-        onRelayout={() => graphRef.current?.relayout()}
-      />
-
-      {/* Subtle hint badge on bottom-right (PC only when no selection) */}
-      {!selectedNode && (
-        <div
-          className={`pointer-events-none hidden md:flex fixed bottom-5 right-4 z-20 items-center gap-2 px-3 py-1.5 rounded-full text-xs border backdrop-blur-md ${tCfg.panelClass} ${tCfg.mutedTextClass}`}
-        >
-          <span>滚轮缩放 · 拖拽画布 · 点击任意单词查看释义与发音</span>
-        </div>
+      ) : (
+        <EssayModule
+          activeModule={activeModule}
+          theme={theme}
+          nodeMap={nodeMap}
+          groupMap={groupMap}
+          onChangeModule={setActiveModule}
+          onChangeTheme={setTheme}
+          onJumpToGraph={handleJumpToGraph}
+        />
       )}
-
-      {/* Word Detail Card (PC right panel / Mobile bottom sheet) */}
-      <WordDetailPanel
-        node={selectedNode}
-        group={activeGroup}
-        groupWords={activeGroupWords}
-        theme={theme}
-        onClose={() => setSelectedNode(null)}
-        onSelectWord={handleJumpToWord}
-        onFocusGroup={handleSelectGroup}
-      />
     </main>
   )
 }

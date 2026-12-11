@@ -1,0 +1,157 @@
+import { useCallback, useEffect, useRef, useState } from 'react'
+import { GraphControls } from '../../components/GraphControls'
+import { GroupFilterBar } from '../../components/GroupFilterBar'
+import { TopToolbar } from '../../components/TopToolbar'
+import { WordDetailPanel } from '../../components/WordDetailPanel'
+import { WordGraph, type WordGraphHandle } from '../../components/WordGraph'
+import { getThemeConfig } from '../../constants/themes'
+import type { AppModule } from '../../types/essay'
+import type { ThemeMode, VocabDataset, VocabGroup, VocabNode } from '../../types/vocab'
+
+interface GraphModuleProps {
+  dataset: VocabDataset
+  groupMap: Map<string, VocabGroup>
+  nodeMap: Map<string, VocabNode>
+  groupWordsMap: Map<string, VocabNode[]>
+  activeModule: AppModule
+  theme: ThemeMode
+  pendingFocusWordId: string | null
+  onClearPendingFocus: () => void
+  onChangeModule: (module: AppModule) => void
+  onChangeTheme: (theme: ThemeMode) => void
+}
+
+export function GraphModule({
+  dataset,
+  groupMap,
+  nodeMap,
+  groupWordsMap,
+  activeModule,
+  theme,
+  pendingFocusWordId,
+  onClearPendingFocus,
+  onChangeModule,
+  onChangeTheme,
+}: GraphModuleProps) {
+  const graphRef = useRef<WordGraphHandle | null>(null)
+  const [selectedNode, setSelectedNode] = useState<VocabNode | null>(null)
+  const [activeGroupId, setActiveGroupId] = useState<string | null>(null)
+  const [showMeaning, setShowMeaning] = useState(false)
+  const [showGroupBoxes, setShowGroupBoxes] = useState(true)
+
+  const tCfg = getThemeConfig(theme)
+
+  // Handle cross-module jump from Essay -> Graph
+  useEffect(() => {
+    if (!pendingFocusWordId) return
+    const target = nodeMap.get(pendingFocusWordId)
+    if (target) {
+      setSelectedNode(target)
+      setActiveGroupId(target.groupId)
+      const timer = setTimeout(() => {
+        graphRef.current?.focusNode(target.id)
+      }, 120)
+      onClearPendingFocus()
+      return () => clearTimeout(timer)
+    }
+    onClearPendingFocus()
+  }, [pendingFocusWordId, nodeMap, onClearPendingFocus])
+
+  const handleSelectNode = useCallback((node: VocabNode | null) => {
+    setSelectedNode(node)
+    if (node) {
+      setActiveGroupId(node.groupId)
+    }
+  }, [])
+
+  const handleJumpToWord = useCallback((node: VocabNode) => {
+    setSelectedNode(node)
+    setActiveGroupId(node.groupId)
+    graphRef.current?.focusNode(node.id)
+  }, [])
+
+  const handleSelectGroup = useCallback((groupId: string | null) => {
+    setActiveGroupId(groupId)
+    setSelectedNode(null)
+    graphRef.current?.focusGroup(groupId)
+  }, [])
+
+  const handleResetAll = useCallback(() => {
+    setSelectedNode(null)
+    setActiveGroupId(null)
+    graphRef.current?.fitAll()
+  }, [])
+
+  const activeGroup = selectedNode ? groupMap.get(selectedNode.groupId) : undefined
+  const activeGroupWords = selectedNode ? (groupWordsMap.get(selectedNode.groupId) ?? []) : []
+
+  return (
+    <div className="relative w-full h-full overflow-hidden">
+      <div className="relative z-10 w-full h-full">
+        <WordGraph
+          ref={graphRef}
+          dataset={dataset}
+          selectedNodeId={selectedNode?.id ?? null}
+          activeGroupId={activeGroupId}
+          showMeaning={showMeaning}
+          showGroupBoxes={showGroupBoxes}
+          theme={theme}
+          onSelectNode={handleSelectNode}
+          onSelectGroup={handleSelectGroup}
+        />
+      </div>
+
+      <TopToolbar
+        activeModule={activeModule}
+        onChangeModule={onChangeModule}
+        totalWords={dataset.meta.totalWords}
+        totalGroups={dataset.meta.totalGroups}
+        nodes={dataset.nodes}
+        groupMap={groupMap}
+        showMeaning={showMeaning}
+        showGroupBoxes={showGroupBoxes}
+        theme={theme}
+        onToggleMeaning={() => setShowMeaning((v) => !v)}
+        onToggleGroupBoxes={() => setShowGroupBoxes((v) => !v)}
+        onChangeTheme={onChangeTheme}
+        onSelectSearchResult={handleJumpToWord}
+        onResetAll={handleResetAll}
+      />
+
+      <GroupFilterBar
+        groups={dataset.groups}
+        totalWords={dataset.meta.totalWords}
+        activeGroupId={activeGroupId}
+        theme={theme}
+        onSelectGroup={handleSelectGroup}
+      />
+
+      <GraphControls
+        theme={theme}
+        hasSelection={Boolean(selectedNode)}
+        onZoomIn={() => graphRef.current?.zoomIn()}
+        onZoomOut={() => graphRef.current?.zoomOut()}
+        onFitAll={handleResetAll}
+        onRelayout={() => graphRef.current?.relayout()}
+      />
+
+      {!selectedNode && (
+        <div
+          className={`pointer-events-none hidden md:flex fixed bottom-5 right-4 z-20 items-center gap-2 px-3 py-1.5 rounded-full text-xs border backdrop-blur-md ${tCfg.panelClass} ${tCfg.mutedTextClass}`}
+        >
+          <span>滚轮缩放 · 拖拽画布 · 点击任意单词查看释义与发音</span>
+        </div>
+      )}
+
+      <WordDetailPanel
+        node={selectedNode}
+        group={activeGroup}
+        groupWords={activeGroupWords}
+        theme={theme}
+        onClose={() => setSelectedNode(null)}
+        onSelectWord={handleJumpToWord}
+        onFocusGroup={handleSelectGroup}
+      />
+    </div>
+  )
+}

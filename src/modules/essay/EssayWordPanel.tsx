@@ -1,0 +1,339 @@
+import {
+  Blocks,
+  BookMarked,
+  Lightbulb,
+  MessageSquareQuote,
+  Network,
+  Sparkles,
+  Volume2,
+  X,
+} from 'lucide-react'
+import { getThemeConfig, resolveGroupColor } from '../../constants/themes'
+import { speakWord } from '../../services/vocabService'
+import type { EssaySentence, EssayWordDetail } from '../../types/essay'
+import type { ThemeMode, VocabGroup, VocabNode } from '../../types/vocab'
+
+interface EssayWordPanelProps {
+  selectedWord: string | null
+  sentence: EssaySentence | null
+  detail: EssayWordDetail | null
+  vocabNode: VocabNode | null
+  group: VocabGroup | undefined
+  detailedWords: string[]
+  theme: ThemeMode
+  onClose: () => void
+  onSelectDetailedWord: (word: string) => void
+  onJumpToGraph: (nodeId: string) => void
+}
+
+function renderHighlightedSentence(text: string, targetWord: string, accentColor: string, isDark: boolean) {
+  const tokens = text.split(/([A-Za-z]+)/g)
+  const lowerTarget = targetWord.toLowerCase()
+  return tokens.map((part, idx) => {
+    if (part.toLowerCase() === lowerTarget) {
+      return (
+        <mark
+          key={idx}
+          className="px-1.5 py-0.5 mx-0.5 rounded-md font-bold not-italic"
+          style={{
+            backgroundColor: isDark ? `${accentColor}33` : `${accentColor}26`,
+            color: isDark ? accentColor : '#0F172A',
+            boxShadow: `inset 0 0 0 1px ${accentColor}66`,
+          }}
+        >
+          {part}
+        </mark>
+      )
+    }
+    return <span key={idx}>{part}</span>
+  })
+}
+
+export function EssayWordPanel({
+  selectedWord,
+  sentence,
+  detail,
+  vocabNode,
+  group,
+  detailedWords,
+  theme,
+  onClose,
+  onSelectDetailedWord,
+  onJumpToGraph,
+}: EssayWordPanelProps) {
+  const tCfg = getThemeConfig(theme)
+  const accent = group ? resolveGroupColor(group.id, group.color, theme) : tCfg.swatch
+
+  if (!selectedWord) {
+    return (
+      <aside
+        className={`hidden lg:flex flex-col items-center justify-center text-center p-8 rounded-2xl border backdrop-blur-xl h-full ${tCfg.panelClass}`}
+      >
+        <div className={`w-12 h-12 rounded-2xl flex items-center justify-center mb-3 ${tCfg.accentSoftClass}`}>
+          <Sparkles className="w-6 h-6" />
+        </div>
+        <h3 className="text-base font-bold">点击左侧任意单词查看精析</h3>
+        <p className={`mt-1.5 text-xs leading-relaxed max-w-xs ${tCfg.mutedTextClass}`}>
+          第 1 句的全部 {detailedWords.length} 个单词已完成完整 5 板块精析（单词信息、记忆口诀、本句状态、常见场景、常见结构）。
+        </p>
+        <div className="mt-4 flex flex-wrap justify-center gap-1.5 max-w-xs">
+          {detailedWords.slice(0, 8).map((w) => (
+            <button
+              key={w}
+              type="button"
+              onClick={() => onSelectDetailedWord(w)}
+              className={`px-2.5 py-1 rounded-lg text-xs border transition cursor-pointer ${tCfg.subtleBgClass} ${tCfg.borderClass} ${tCfg.hoverBgClass}`}
+            >
+              {w}
+            </button>
+          ))}
+        </div>
+      </aside>
+    )
+  }
+
+  const displayWord = detail?.word ?? vocabNode?.word ?? selectedWord
+  const phonetic = detail?.phonetic ?? vocabNode?.phonetic ?? ''
+  const pos = detail?.pos ?? vocabNode?.pos ?? ''
+  const meaning = detail?.meaning ?? vocabNode?.meaning ?? '（未收录在 351 词表中的辅助词）'
+
+  return (
+    <aside
+      aria-label="单词精析卡片"
+      className={`
+        fixed inset-x-0 bottom-0 z-40 rounded-t-2xl max-h-[78vh] flex flex-col border shadow-2xl backdrop-blur-xl
+        lg:static lg:z-auto lg:rounded-2xl lg:max-h-full lg:h-full lg:shadow-xl
+        ${tCfg.panelSolidClass}
+      `}
+    >
+      {/* Mobile handle */}
+      <div className="flex justify-center pt-2 pb-1 lg:hidden">
+        <div className={`w-10 h-1 rounded-full ${tCfg.isDark ? 'bg-white/20' : 'bg-black/15'}`} />
+      </div>
+
+      {/* 1. 单词信息 (Fixed Header) */}
+      <div className={`px-4 sm:px-5 pt-3 lg:pt-4 pb-3.5 border-b shrink-0 ${tCfg.borderClass}`}>
+        <div className="flex items-start justify-between gap-2">
+          <div className="min-w-0">
+            <div className="flex items-center gap-2 flex-wrap">
+              <h2 className="text-2xl font-extrabold tracking-tight">{displayWord}</h2>
+              {detail && (
+                <span
+                  className="inline-flex items-center gap-1 text-[10px] px-2 py-0.5 rounded-full font-semibold"
+                  style={{ backgroundColor: `${accent}24`, color: accent }}
+                >
+                  <Sparkles className="w-2.5 h-2.5" />
+                  深度精析
+                </span>
+              )}
+              {group && (
+                <span
+                  className="inline-flex items-center gap-1 text-[10px] px-2 py-0.5 rounded-full font-medium"
+                  style={{ backgroundColor: `${accent}18`, color: accent }}
+                >
+                  <span className="w-1.5 h-1.5 rounded-full" style={{ backgroundColor: accent }} />
+                  {group.name}
+                </span>
+              )}
+            </div>
+
+            <div className="mt-1.5 flex items-center gap-2 flex-wrap">
+              {phonetic && (
+                <span className={`text-sm font-mono ${tCfg.mutedTextClass}`}>{phonetic}</span>
+              )}
+              {pos && (
+                <span className={`text-[11px] px-2 py-0.5 rounded-md font-medium ${tCfg.subtleBgClass}`}>
+                  {pos}
+                </span>
+              )}
+              <button
+                type="button"
+                onClick={() => speakWord(displayWord)}
+                className={`inline-flex items-center gap-1 text-xs px-2.5 py-0.5 rounded-full font-medium transition cursor-pointer hover:opacity-85 ${tCfg.accentSoftClass}`}
+                title="点击朗读单词发音"
+              >
+                <Volume2 className="w-3.5 h-3.5" />
+                发音
+              </button>
+              {vocabNode && (
+                <button
+                  type="button"
+                  onClick={() => onJumpToGraph(vocabNode.id)}
+                  className={`inline-flex items-center gap-1 text-xs px-2.5 py-0.5 rounded-full border transition cursor-pointer ${tCfg.borderClass} ${tCfg.hoverBgClass}`}
+                  title="跳转到知识图谱定位该词"
+                >
+                  <Network className="w-3 h-3" />
+                  看图谱
+                </button>
+              )}
+            </div>
+          </div>
+
+          <button
+            type="button"
+            onClick={onClose}
+            className={`p-1.5 rounded-lg transition cursor-pointer lg:hidden ${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`}
+            aria-label="关闭卡片"
+          >
+            <X className="w-4 h-4" />
+          </button>
+        </div>
+
+        <p className="mt-2.5 text-base font-semibold leading-snug">{meaning}</p>
+      </div>
+
+      {/* Scrollable Body */}
+      <div className="flex-1 overflow-y-auto thin-scrollbar px-4 sm:px-5 py-4 space-y-4">
+        {detail ? (
+          <>
+            {/* 2. 记忆口诀 */}
+            <section
+              className="rounded-xl p-3.5 border"
+              style={{
+                backgroundColor: `${accent}14`,
+                borderColor: `${accent}38`,
+              }}
+            >
+              <div className="flex items-center gap-1.5 text-xs font-bold mb-1" style={{ color: accent }}>
+                <Lightbulb className="w-3.5 h-3.5" />
+                <span>记忆口诀</span>
+              </div>
+              <p className="text-sm font-semibold leading-relaxed">{detail.mnemonic}</p>
+            </section>
+
+            {/* 3. 在该句的状态 */}
+            <section className={`rounded-xl p-3.5 border ${tCfg.subtleBgClass} ${tCfg.borderClass}`}>
+              <div className="flex items-center gap-1.5 text-xs font-bold mb-2">
+                <BookMarked className="w-3.5 h-3.5" style={{ color: accent }} />
+                <span>在本句中的状态</span>
+              </div>
+
+              {sentence && (
+                <p className={`text-xs leading-relaxed mb-2.5 pb-2.5 border-b ${tCfg.borderClass}`}>
+                  {renderHighlightedSentence(sentence.en, displayWord, accent, tCfg.isDark)}
+                </p>
+              )}
+
+              <div className="grid grid-cols-2 gap-2 text-xs mb-2.5">
+                <div className={`rounded-lg px-2.5 py-1.5 border ${tCfg.borderClass}`}>
+                  <div className={`text-[10px] ${tCfg.mutedTextClass}`}>本句词性</div>
+                  <div className="font-semibold mt-0.5">{detail.sentenceRole.posInSentence}</div>
+                </div>
+                <div className={`rounded-lg px-2.5 py-1.5 border ${tCfg.borderClass}`}>
+                  <div className={`text-[10px] ${tCfg.mutedTextClass}`}>本句意思</div>
+                  <div className="font-semibold mt-0.5">{detail.sentenceRole.meaningInSentence}</div>
+                </div>
+              </div>
+
+              <div className="space-y-1.5 text-xs leading-relaxed">
+                <div>
+                  <span className={`font-semibold ${tCfg.mutedTextClass}`}>形态与成分：</span>
+                  <span>{detail.sentenceRole.formStatus}</span>
+                </div>
+                <div>
+                  <span className={`font-semibold ${tCfg.mutedTextClass}`}>句中搭配：</span>
+                  <code
+                    className="px-1.5 py-0.5 rounded font-mono text-[11px] font-semibold"
+                    style={{ backgroundColor: `${accent}20`, color: accent }}
+                  >
+                    {detail.sentenceRole.collocation}
+                  </code>
+                </div>
+                <p className={`pt-1 ${tCfg.mutedTextClass}`}>{detail.sentenceRole.grammarNote}</p>
+              </div>
+            </section>
+
+            {/* 4. 常见场景 */}
+            <section>
+              <div className="flex items-center gap-1.5 text-xs font-bold mb-2">
+                <MessageSquareQuote className="w-3.5 h-3.5" style={{ color: accent }} />
+                <span>常见场景（点喇叭可听例句）</span>
+              </div>
+              <div className="space-y-2">
+                {detail.scenarios.map((sc, i) => (
+                  <div
+                    key={i}
+                    className={`rounded-xl p-3 border transition ${tCfg.subtleBgClass} ${tCfg.borderClass}`}
+                  >
+                    <div className="flex items-center justify-between gap-2 mb-1">
+                      <div className="flex items-center gap-2 flex-wrap min-w-0">
+                        <span className="text-xs font-bold" style={{ color: accent }}>
+                          {sc.phrase}
+                        </span>
+                        <span className="text-xs font-medium">{sc.meaning}</span>
+                      </div>
+                      <button
+                        type="button"
+                        onClick={() => speakWord(sc.en)}
+                        className={`p-1 rounded-md shrink-0 transition cursor-pointer ${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`}
+                        title="朗读例句"
+                        aria-label="朗读例句"
+                      >
+                        <Volume2 className="w-3.5 h-3.5" />
+                      </button>
+                    </div>
+                    <div className="text-xs font-medium leading-relaxed">{sc.en}</div>
+                    <div className={`text-[11px] mt-0.5 ${tCfg.mutedTextClass}`}>{sc.zh}</div>
+                  </div>
+                ))}
+              </div>
+            </section>
+
+            {/* 5. 常见结构 */}
+            <section>
+              <div className="flex items-center gap-1.5 text-xs font-bold mb-2">
+                <Blocks className="w-3.5 h-3.5" style={{ color: accent }} />
+                <span>常见结构速查</span>
+              </div>
+              <div className={`rounded-xl border divide-y overflow-hidden ${tCfg.borderClass}`}>
+                {detail.structures.map((st, i) => (
+                  <div key={i} className={`px-3 py-2.5 ${tCfg.subtleBgClass}`}>
+                    <div className="text-xs font-bold" style={{ color: accent }}>
+                      {st.pattern}
+                    </div>
+                    <div className="mt-0.5 flex items-baseline justify-between gap-2 flex-wrap">
+                      <span className="text-xs font-medium font-mono">{st.example}</span>
+                      <span className={`text-[11px] ${tCfg.mutedTextClass}`}>{st.zh}</span>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </section>
+          </>
+        ) : (
+          /* Graceful fallback for sentences 2..35 before their deep cards are authored */
+          <div className="space-y-4">
+            {sentence && (
+              <section className={`rounded-xl p-3.5 border ${tCfg.subtleBgClass} ${tCfg.borderClass}`}>
+                <div className="text-xs font-bold mb-1.5">所在句子</div>
+                <p className="text-xs leading-relaxed">
+                  {renderHighlightedSentence(sentence.en, displayWord, accent, tCfg.isDark)}
+                </p>
+                <p className={`text-xs mt-1.5 ${tCfg.mutedTextClass}`}>{sentence.zh}</p>
+              </section>
+            )}
+
+            <section className={`rounded-xl p-3.5 border border-dashed ${tCfg.borderClass}`}>
+              <div className="text-xs font-semibold mb-1">深度精析待补充</div>
+              <p className={`text-xs leading-relaxed ${tCfg.mutedTextClass}`}>
+                当前已优先完成<strong>第 1 句</strong>全部 {detailedWords.length} 个单词的 5 板块精析（记忆口诀、本句状态、常见场景、常见结构）。你可以先点击下面任意词预览完整卡片效果：
+              </p>
+              <div className="mt-2.5 flex flex-wrap gap-1.5">
+                {detailedWords.map((w) => (
+                  <button
+                    key={w}
+                    type="button"
+                    onClick={() => onSelectDetailedWord(w)}
+                    className={`px-2 py-1 rounded-lg text-xs font-medium border transition cursor-pointer ${tCfg.subtleBgClass} ${tCfg.borderClass} ${tCfg.hoverBgClass}`}
+                  >
+                    {w}
+                  </button>
+                ))}
+              </div>
+            </section>
+          </div>
+        )}
+      </div>
+    </aside>
+  )
+}

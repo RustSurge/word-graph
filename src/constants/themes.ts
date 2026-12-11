@@ -41,6 +41,7 @@ export interface ThemeConfig {
 }
 
 export const THEME_LIST: ThemeConfig[] = [
+  // ==================== Dark Themes (6) ====================
   {
     id: 'onedark',
     name: 'One Dark',
@@ -74,18 +75,17 @@ export const THEME_LIST: ThemeConfig[] = [
       focusBorder: '#E5C07B',
       focusUnderlay: '#E5C07B',
       dimNodeOpacity: 0.15,
-      // Authentic Atom / JetBrains One Dark syntax accents
       groupColors: {
-        g_people: '#61AFEF',  // One Dark Blue
-        g_study: '#C678DD',   // One Dark Purple
-        g_work: '#E5C07B',    // One Dark Chalk Yellow
-        g_health: '#98C379',  // One Dark Green
-        g_time: '#56B6C2',    // One Dark Cyan
-        g_action: '#E06C75',  // One Dark Coral Red
-        g_mind: '#D19A66',    // One Dark Soft Orange
-        g_quality: '#E89B72', // Warm Peach
-        g_pronoun: '#89A4F5', // Soft Periwinkle
-        g_grammar: '#9DA5B4', // Calm Cool Gray
+        g_people: '#61AFEF',
+        g_study: '#C678DD',
+        g_work: '#E5C07B',
+        g_health: '#98C379',
+        g_time: '#56B6C2',
+        g_action: '#E06C75',
+        g_mind: '#D19A66',
+        g_quality: '#E89B72',
+        g_pronoun: '#89A4F5',
+        g_grammar: '#9DA5B4',
       },
     },
   },
@@ -123,16 +123,16 @@ export const THEME_LIST: ThemeConfig[] = [
       focusUnderlay: '#FFCC66',
       dimNodeOpacity: 0.15,
       groupColors: {
-        g_people: '#5CCFE6',  // Oceanic Sky
-        g_study: '#C3A6FF',   // Soft Violet
-        g_work: '#FFCC66',    // Warm Sand Gold
-        g_health: '#87D37C',  // Oceanic Sage Green
-        g_time: '#64D2C4',    // Seafoam Teal
-        g_action: '#F28779',  // Muted Coral
-        g_mind: '#E091C8',    // Soft Orchid
-        g_quality: '#FFA759', // Soft Apricot
-        g_pronoun: '#7AA2F7', // Calm Ocean Blue
-        g_grammar: '#8DA3B2', // Mist Slate
+        g_people: '#5CCFE6',
+        g_study: '#C3A6FF',
+        g_work: '#FFCC66',
+        g_health: '#87D37C',
+        g_time: '#64D2C4',
+        g_action: '#F28779',
+        g_mind: '#E091C8',
+        g_quality: '#FFA759',
+        g_pronoun: '#7AA2F7',
+        g_grammar: '#8DA3B2',
       },
     },
   },
@@ -170,23 +170,166 @@ export const THEME_LIST: ThemeConfig[] = [
       focusUnderlay: '#FFCB6B',
       dimNodeOpacity: 0.15,
       groupColors: {
-        g_people: '#82AAFF',  // Storm Blue
-        g_study: '#C792EA',   // Palenight Purple
-        g_work: '#FFCB6B',    // Soft Amber
-        g_health: '#C3E88D',  // Soft Lime Mint
-        g_time: '#89DDFF',    // Ice Cyan
-        g_action: '#F07178',  // Soft Rose
-        g_mind: '#E298D4',    // Lavender Pink
-        g_quality: '#F78C6C', // Warm Terracotta
-        g_pronoun: '#9AA7FF', // Periwinkle
-        g_grammar: '#959DCB', // Storm Mist
+        g_people: '#82AAFF',
+        g_study: '#C792EA',
+        g_work: '#FFCB6B',
+        g_health: '#C3E88D',
+        g_time: '#89DDFF',
+        g_action: '#F07178',
+        g_mind: '#E298D4',
+        g_quality: '#F78C6C',
+        g_pronoun: '#9AA7FF',
+        g_grammar: '#959DCB',
       },
     },
   },
   {
+    id: 'nord',
+    name: 'Nord',
+    desc: '北欧极地冷灰蓝',
+    isDark: true,
+    swatch: '#88C0D0',
+    swatchRing: '#2E3440',
+    canvasClass: 'canvas-nord',
+    pageTextClass: 'text-[#E5E9F0]',
+    panelClass: 'bg-[#242933]/92 border-[#3B4252] text-[#E5E9F0]',
+    panelSolidClass: 'bg-[#242933]/97 border-[#434C5E] text-[#E5E9F0]',
+    mutedTextClass: 'text-[#8F9BB0]',
+    subtleBgClass: 'bg-[#333A47]/85',
+    hoverBgClass: 'hover:bg-[#3B4252]',
+    borderClass: 'border-[#3B4252]',
+    accentBtnClass: 'bg-[#88C0D0] text-[#242933]',
+    accentSoftClass: 'bg-[#88C0D0]/18 text-[#88C0D0]',
+    graph: {
+      baseNodeHex: '#323846',
+      baseBorderHex: '#4C566A',
+      nodeTintRatio: 0.15,
+      borderTintRatio: 0.5,
+      nodeText: '#ECEFF4',
+      centerMode: 'luminous',
+      groupBgAlpha: 0.06,
+      groupBorderAlpha: 0.26,
+      groupLabelBg: '#292E39',
+      edgeOpacity: 0.28,
+      underlayOpacity: 0.17,
+      underlayPadding: '6px',
+      focusBorder: '#EBCB8B',
+      focusUnderlay: '#EBCB8B',
+      dimNodeOpacity: 0.16,
+      groupColors: {
+        g_people: '#88C0D0',  // Nord Frost Cyan
+        g_study: '#B48EAD',   // Nord Aurora Purple
+        g_work: '#EBCB8B',    // Nord Aurora Yellow
+        g_health: '#A3BE8C',  // Nord Aurora Green
+        g_time: '#8FBCBB',    // Nord Frost Teal
+        g_action: '#BF616A',  // Nord Aurora Red
+        g_mind: '#D08770',    // Nord Aurora Orange
+        g_quality: '#E0A485', // Warm Frost Peach
+        g_pronoun: '#81A1C1', // Nord Frost Blue
+        g_grammar: '#9AA7BC', // Polar Mist
+      },
+    },
+  },
+  {
+    id: 'tokyo-night',
+    name: 'Tokyo Night',
+    desc: '东京深邃夜空',
+    isDark: true,
+    swatch: '#7AA2F7',
+    swatchRing: '#1A1B26',
+    canvasClass: 'canvas-tokyo-night',
+    pageTextClass: 'text-[#C0CAF5]',
+    panelClass: 'bg-[#16161E]/90 border-[#292E42] text-[#C0CAF5]',
+    panelSolidClass: 'bg-[#16161E]/96 border-[#2F354D] text-[#C0CAF5]',
+    mutedTextClass: 'text-[#737AA2]',
+    subtleBgClass: 'bg-[#202333]/88',
+    hoverBgClass: 'hover:bg-[#282C40]',
+    borderClass: 'border-[#292E42]',
+    accentBtnClass: 'bg-[#7AA2F7] text-[#16161E]',
+    accentSoftClass: 'bg-[#7AA2F7]/18 text-[#7AA2F7]',
+    graph: {
+      baseNodeHex: '#1F2335',
+      baseBorderHex: '#333B57',
+      nodeTintRatio: 0.15,
+      borderTintRatio: 0.54,
+      nodeText: '#C8D3F5',
+      centerMode: 'luminous',
+      groupBgAlpha: 0.055,
+      groupBorderAlpha: 0.27,
+      groupLabelBg: '#171924',
+      edgeOpacity: 0.27,
+      underlayOpacity: 0.2,
+      underlayPadding: '6px',
+      focusBorder: '#E0AF68',
+      focusUnderlay: '#E0AF68',
+      dimNodeOpacity: 0.14,
+      groupColors: {
+        g_people: '#7AA2F7',  // Tokyo Blue
+        g_study: '#BB9AF7',   // Tokyo Purple
+        g_work: '#E0AF68',    // Tokyo Amber
+        g_health: '#9ECE6A',  // Tokyo Green
+        g_time: '#7DCFFF',    // Tokyo Sky Cyan
+        g_action: '#F7768E',  // Tokyo Rose
+        g_mind: '#FF9E64',    // Tokyo Orange
+        g_quality: '#2AC3DE', // Tokyo Electric Teal
+        g_pronoun: '#9D7CD8', // Tokyo Violet
+        g_grammar: '#8B95BA', // Tokyo Mist
+      },
+    },
+  },
+  {
+    id: 'gruvbox-dark',
+    name: 'Gruvbox Dark',
+    desc: '复古暖棕护眼暗色',
+    isDark: true,
+    swatch: '#FABD2F',
+    swatchRing: '#282828',
+    canvasClass: 'canvas-gruvbox-dark',
+    pageTextClass: 'text-[#EBDBB2]',
+    panelClass: 'bg-[#1D2021]/92 border-[#3C3836] text-[#EBDBB2]',
+    panelSolidClass: 'bg-[#1D2021]/97 border-[#504945] text-[#EBDBB2]',
+    mutedTextClass: 'text-[#A89984]',
+    subtleBgClass: 'bg-[#32302F]/88',
+    hoverBgClass: 'hover:bg-[#3C3836]',
+    borderClass: 'border-[#3C3836]',
+    accentBtnClass: 'bg-[#FABD2F] text-[#1D2021]',
+    accentSoftClass: 'bg-[#FABD2F]/18 text-[#FABD2F]',
+    graph: {
+      baseNodeHex: '#2E2C2A',
+      baseBorderHex: '#504945',
+      nodeTintRatio: 0.15,
+      borderTintRatio: 0.52,
+      nodeText: '#F2E5BC',
+      centerMode: 'luminous',
+      groupBgAlpha: 0.06,
+      groupBorderAlpha: 0.27,
+      groupLabelBg: '#242322',
+      edgeOpacity: 0.28,
+      underlayOpacity: 0.17,
+      underlayPadding: '6px',
+      focusBorder: '#FABD2F',
+      focusUnderlay: '#FABD2F',
+      dimNodeOpacity: 0.16,
+      groupColors: {
+        g_people: '#83A598',  // Gruvbox Blue-Aqua
+        g_study: '#D3869B',   // Gruvbox Dusty Pink
+        g_work: '#FABD2F',    // Gruvbox Warm Yellow
+        g_health: '#B8BB26',  // Gruvbox Olive Green
+        g_time: '#8EC07C',    // Gruvbox Sage Aqua
+        g_action: '#FB4934',  // Gruvbox Warm Red
+        g_mind: '#FE8019',    // Gruvbox Amber Orange
+        g_quality: '#E5A95C', // Gruvbox Ochre
+        g_pronoun: '#9AB8A8', // Soft Eucalyptus
+        g_grammar: '#A89984', // Gruvbox Warm Gray
+      },
+    },
+  },
+
+  // ==================== Light Themes (5) ====================
+  {
     id: 'gerry-light',
     name: 'Gerry Light',
-    desc: '清爽极简亮色',
+    desc: '清爽极简亮白',
     isDark: false,
     swatch: '#4078F2',
     swatchRing: '#F5F7FA',
@@ -216,18 +359,158 @@ export const THEME_LIST: ThemeConfig[] = [
       focusBorder: '#C18401',
       focusUnderlay: '#E5A00D',
       dimNodeOpacity: 0.18,
-      // Authentic One Light / Gerry Light crisp ink accents
       groupColors: {
-        g_people: '#4078F2',  // One Light Blue
-        g_study: '#A626A4',   // One Light Purple
-        g_work: '#C18401',    // One Light Gold
-        g_health: '#50A14F',  // One Light Green
-        g_time: '#0184BC',    // One Light Cyan
-        g_action: '#E45649',  // One Light Coral
-        g_mind: '#B84B92',    // Berry Rose
-        g_quality: '#D2691E', // Warm Sienna
-        g_pronoun: '#5B6CE6', // Indigo
-        g_grammar: '#697587', // Slate Ink
+        g_people: '#4078F2',
+        g_study: '#A626A4',
+        g_work: '#C18401',
+        g_health: '#50A14F',
+        g_time: '#0184BC',
+        g_action: '#E45649',
+        g_mind: '#B84B92',
+        g_quality: '#D2691E',
+        g_pronoun: '#5B6CE6',
+        g_grammar: '#697587',
+      },
+    },
+  },
+  {
+    id: 'catppuccin-latte',
+    name: 'Catppuccin Latte',
+    desc: '拿铁柔灰淡雅风',
+    isDark: false,
+    swatch: '#8839EF',
+    swatchRing: '#EFF1F5',
+    canvasClass: 'canvas-catppuccin-latte',
+    pageTextClass: 'text-[#4C4F69]',
+    panelClass: 'bg-[#F8F9FC]/92 border-[#DCE0E8] text-[#4C4F69]',
+    panelSolidClass: 'bg-[#FAFBFE]/97 border-[#D4D8E3] text-[#4C4F69]',
+    mutedTextClass: 'text-[#7C7F93]',
+    subtleBgClass: 'bg-[#E6E9EF]/80',
+    hoverBgClass: 'hover:bg-[#E6E9EF]',
+    borderClass: 'border-[#DCE0E8]',
+    accentBtnClass: 'bg-[#8839EF] text-white',
+    accentSoftClass: 'bg-[#8839EF]/12 text-[#742ED4]',
+    graph: {
+      baseNodeHex: '#FFFFFF',
+      baseBorderHex: '#CCD0DA',
+      nodeTintRatio: 0.1,
+      borderTintRatio: 0.55,
+      nodeText: '#4C4F69',
+      centerMode: 'jewel',
+      groupBgAlpha: 0.06,
+      groupBorderAlpha: 0.24,
+      groupLabelBg: '#EFF1F5',
+      edgeOpacity: 0.26,
+      underlayOpacity: 0.13,
+      underlayPadding: '5px',
+      focusBorder: '#DF8E1D',
+      focusUnderlay: '#DF8E1D',
+      dimNodeOpacity: 0.19,
+      groupColors: {
+        g_people: '#1E66F5',
+        g_study: '#8839EF',
+        g_work: '#DF8E1D',
+        g_health: '#40A02B',
+        g_time: '#179299',
+        g_action: '#D20F39',
+        g_mind: '#EA76CB',
+        g_quality: '#FE640B',
+        g_pronoun: '#7287FD',
+        g_grammar: '#6C6F85',
+      },
+    },
+  },
+  {
+    id: 'solarized-light',
+    name: 'Solarized Light',
+    desc: '经典柔光米黄',
+    isDark: false,
+    swatch: '#268BD2',
+    swatchRing: '#FDF6E3',
+    canvasClass: 'canvas-solarized-light',
+    pageTextClass: 'text-[#4F636B]',
+    panelClass: 'bg-[#F7F0DC]/92 border-[#DFD6BE] text-[#4F636B]',
+    panelSolidClass: 'bg-[#FAF3E1]/97 border-[#D8CEB4] text-[#4F636B]',
+    mutedTextClass: 'text-[#839496]',
+    subtleBgClass: 'bg-[#EEE8D5]/85',
+    hoverBgClass: 'hover:bg-[#E9E2CE]',
+    borderClass: 'border-[#DFD6BE]',
+    accentBtnClass: 'bg-[#268BD2] text-white',
+    accentSoftClass: 'bg-[#268BD2]/14 text-[#1E75B4]',
+    graph: {
+      baseNodeHex: '#FFFCF2',
+      baseBorderHex: '#D6CCB2',
+      nodeTintRatio: 0.1,
+      borderTintRatio: 0.56,
+      nodeText: '#475B62',
+      centerMode: 'jewel',
+      groupBgAlpha: 0.065,
+      groupBorderAlpha: 0.25,
+      groupLabelBg: '#FDF6E3',
+      edgeOpacity: 0.27,
+      underlayOpacity: 0.13,
+      underlayPadding: '5px',
+      focusBorder: '#B58900',
+      focusUnderlay: '#B58900',
+      dimNodeOpacity: 0.2,
+      groupColors: {
+        g_people: '#268BD2',  // Solarized Blue
+        g_study: '#6C71C4',   // Solarized Violet
+        g_work: '#B58900',    // Solarized Yellow
+        g_health: '#859900',  // Solarized Olive Green
+        g_time: '#2AA198',    // Solarized Cyan
+        g_action: '#DC322F',  // Solarized Red
+        g_mind: '#D33682',    // Solarized Magenta
+        g_quality: '#CB4B16', // Solarized Orange
+        g_pronoun: '#4E7AC7', // Soft Cobalt
+        g_grammar: '#657B83', // Solarized Base00
+      },
+    },
+  },
+  {
+    id: 'everforest-light',
+    name: 'Everforest Light',
+    desc: '森雾浅绿护眼',
+    isDark: false,
+    swatch: '#35A77C',
+    swatchRing: '#F2F6F0',
+    canvasClass: 'canvas-everforest-light',
+    pageTextClass: 'text-[#3C4B42]',
+    panelClass: 'bg-[#F8FBF6]/92 border-[#D4E0D1] text-[#3C4B42]',
+    panelSolidClass: 'bg-[#FAFDF8]/97 border-[#CBD9C7] text-[#3C4B42]',
+    mutedTextClass: 'text-[#6F8275]',
+    subtleBgClass: 'bg-[#E9F0E6]/85',
+    hoverBgClass: 'hover:bg-[#E1EBDD]',
+    borderClass: 'border-[#D4E0D1]',
+    accentBtnClass: 'bg-[#35A77C] text-white',
+    accentSoftClass: 'bg-[#35A77C]/14 text-[#268460]',
+    graph: {
+      baseNodeHex: '#FCFDFB',
+      baseBorderHex: '#C8D7C4',
+      nodeTintRatio: 0.11,
+      borderTintRatio: 0.56,
+      nodeText: '#37463D',
+      centerMode: 'jewel',
+      groupBgAlpha: 0.065,
+      groupBorderAlpha: 0.25,
+      groupLabelBg: '#F2F6F0',
+      edgeOpacity: 0.27,
+      underlayOpacity: 0.13,
+      underlayPadding: '5px',
+      focusBorder: '#DFA000',
+      focusUnderlay: '#DFA000',
+      dimNodeOpacity: 0.19,
+      groupColors: {
+        g_people: '#3A94C5',  // Everforest Blue
+        g_study: '#B8629B',   // Everforest Plum
+        g_work: '#C78E00',    // Everforest Yellow
+        g_health: '#6D9100',  // Everforest Moss Green
+        g_time: '#35A77C',    // Everforest Aqua
+        g_action: '#E65350',  // Everforest Coral Red
+        g_mind: '#C96D95',    // Botanical Rose
+        g_quality: '#E07224', // Everforest Orange
+        g_pronoun: '#5680B8', // Slate Mist Blue
+        g_grammar: '#687C70', // Forest Gray
       },
     },
   },

@@ -15,34 +15,55 @@
 
 ---
 
-## 二、 5 套主题基础色板
+## 二、 11 套主题基础色板（6 深 + 5 浅）
 
 | 主题 ID | 名称 | 定位 | 画布底色 | 悬浮面板 | 次级底块 | 边框色 | 主文字 | 次文字 | 主强调色 | 聚焦高亮 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | `onedark` | **One Dark**（默认） | 经典暗灰语法风 | `#282C34` | `#21252B` | `#2C313A` | `#363C47` | `#D7DAE0` | `#8B93A3` | `#61AFEF` | `#E5C07B` |
 | `gerry-oceanic` | **Gerry Oceanic** | 深海青蓝低眩光 | `#1D272E` | `#161F25` | `#212E36` | `#2A3943` | `#D3E0E8` | `#7F97A6` | `#5CCFE6` | `#FFCC66` |
 | `gerry-storm` | **Gerry Storm** | 午夜靛紫沉静风 | `#232635` | `#1C1F2C` | `#282C3E` | `#32374D` | `#D6DCF0` | `#8992B3` | `#82AAFF` | `#FFCB6B` |
-| `gerry-light` | **Gerry Light** | 清爽极简亮色 | `#F5F7FA` | `#FFFFFF` | `#F1F4F9` | `#DDE3EC` | `#2C3340` | `#6B7688` | `#4078F2` | `#C18401` |
+| `nord` | **Nord** | 北欧极地冷灰蓝 | `#2E3440` | `#242933` | `#333A47` | `#3B4252` | `#E5E9F0` | `#8F9BB0` | `#88C0D0` | `#EBCB8B` |
+| `tokyo-night` | **Tokyo Night** | 东京深邃夜空 | `#1A1B26` | `#16161E` | `#202333` | `#292E42` | `#C0CAF5` | `#737AA2` | `#7AA2F7` | `#E0AF68` |
+| `gruvbox-dark` | **Gruvbox Dark** | 复古暖棕护眼暗色 | `#282828` | `#1D2021` | `#32302F` | `#3C3836` | `#EBDBB2` | `#A89984` | `#FABD2F` | `#FABD2F` |
+| `gerry-light` | **Gerry Light** | 清爽极简亮白 | `#F5F7FA` | `#FFFFFF` | `#F1F4F9` | `#DDE3EC` | `#2C3340` | `#6B7688` | `#4078F2` | `#C18401` |
+| `catppuccin-latte` | **Catppuccin Latte** | 拿铁柔灰淡雅风 | `#EFF1F5` | `#F8F9FC` | `#E6E9EF` | `#DCE0E8` | `#4C4F69` | `#7C7F93` | `#8839EF` | `#DF8E1D` |
+| `solarized-light` | **Solarized Light** | 经典柔光米黄 | `#FDF6E3` | `#F7F0DC` | `#EEE8D5` | `#DFD6BE` | `#4F636B` | `#839496` | `#268BD2` | `#B58900` |
+| `everforest-light` | **Everforest Light** | 森雾浅绿护眼 | `#F2F6F0` | `#F8FBF6` | `#E9F0E6` | `#D4E0D1` | `#3C4B42` | `#6F8275` | `#35A77C` | `#DFA000` |
 | `paper` | **暖纸护眼** | 低蓝光羊皮纸 | `#F5EFE4` | `#FAF5EB` | `#EFE6D5` | `#DFD3BE` | `#292524` | `#78716C` | `#B45309` | `#B45309` |
 
 ---
 
 ## 三、 10 大单词分组配色对照表
 
-每个主题都对 10 个词库分组做了色相和明度校准，避免相邻分组撞色：
+### 深色主题（6 套）
 
-| 分组 ID | 主题名称（中心词） | One Dark | Gerry Oceanic | Gerry Storm | Gerry Light | 暖纸护眼 |
+| 分组 ID | 主题名称（中心词） | One Dark | Gerry Oceanic | Gerry Storm | Nord | Tokyo Night | Gruvbox Dark |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `g_people` | 人物与社会 (`people`) | `#61AFEF` | `#5CCFE6` | `#82AAFF` | `#88C0D0` | `#7AA2F7` | `#83A598` |
+| `g_study` | 教育与科研 (`study`) | `#C678DD` | `#C3A6FF` | `#C792EA` | `#B48EAD` | `#BB9AF7` | `#D3869B` |
+| `g_work` | 工作与商业 (`work`) | `#E5C07B` | `#FFCC66` | `#FFCB6B` | `#EBCB8B` | `#E0AF68` | `#FABD2F` |
+| `g_health` | 健康与生活 (`health`) | `#98C379` | `#87D37C` | `#C3E88D` | `#A3BE8C` | `#9ECE6A` | `#B8BB26` |
+| `g_time` | 时间与数量 (`time`) | `#56B6C2` | `#64D2C4` | `#89DDFF` | `#8FBCBB` | `#7DCFFF` | `#8EC07C` |
+| `g_action` | 动作与变化 (`make`) | `#E06C75` | `#F28779` | `#F07178` | `#BF616A` | `#F7768E` | `#FB4934` |
+| `g_mind` | 思维与表达 (`think`) | `#D19A66` | `#E091C8` | `#E298D4` | `#D08770` | `#FF9E64` | `#FE8019` |
+| `g_quality` | 性质与程度 (`good`) | `#E89B72` | `#FFA759` | `#F78C6C` | `#E0A485` | `#2AC3DE` | `#E5A95C` |
+| `g_pronoun` | 人称与指代 (`they`) | `#89A4F5` | `#7AA2F7` | `#9AA7FF` | `#81A1C1` | `#9D7CD8` | `#9AB8A8` |
+| `g_grammar` | 介词与连接 (`with`) | `#9DA5B4` | `#8DA3B2` | `#959DCB` | `#9AA7BC` | `#8B95BA` | `#A89984` |
+
+### 浅色主题（5 套）
+
+| 分组 ID | 主题名称（中心词） | Gerry Light | Catppuccin Latte | Solarized Light | Everforest Light | 暖纸护眼 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `g_people` | 人物与社会 (`people`) | `#61AFEF` | `#5CCFE6` | `#82AAFF` | `#4078F2` | `#2E7D9B` |
-| `g_study` | 教育与科研 (`study`) | `#C678DD` | `#C3A6FF` | `#C792EA` | `#A626A4` | `#7C5BA6` |
-| `g_work` | 工作与商业 (`work`) | `#E5C07B` | `#FFCC66` | `#FFCB6B` | `#C18401` | `#C27D38` |
-| `g_health` | 健康与生活 (`health`) | `#98C379` | `#87D37C` | `#C3E88D` | `#50A14F` | `#3A8767` |
-| `g_time` | 时间与数量 (`time`) | `#56B6C2` | `#64D2C4` | `#89DDFF` | `#0184BC` | `#2E8B84` |
-| `g_action` | 动作与变化 (`make`) | `#E06C75` | `#F28779` | `#F07178` | `#E45649` | `#C2555A` |
-| `g_mind` | 思维与表达 (`think`) | `#D19A66` | `#E091C8` | `#E298D4` | `#B84B92` | `#A85587` |
-| `g_quality` | 性质与程度 (`good`) | `#E89B72` | `#FFA759` | `#F78C6C` | `#D2691E` | `#CC6B3A` |
-| `g_pronoun` | 人称与指代 (`they`) | `#89A4F5` | `#7AA2F7` | `#9AA7FF` | `#5B6CE6` | `#5669A8` |
-| `g_grammar` | 介词与连接 (`with`) | `#9DA5B4` | `#8DA3B2` | `#959DCB` | `#697587` | `#6E7A85` |
+| `g_people` | 人物与社会 (`people`) | `#4078F2` | `#1E66F5` | `#268BD2` | `#3A94C5` | `#2E7D9B` |
+| `g_study` | 教育与科研 (`study`) | `#A626A4` | `#8839EF` | `#6C71C4` | `#B8629B` | `#7C5BA6` |
+| `g_work` | 工作与商业 (`work`) | `#C18401` | `#DF8E1D` | `#B58900` | `#C78E00` | `#C27D38` |
+| `g_health` | 健康与生活 (`health`) | `#50A14F` | `#40A02B` | `#859900` | `#6D9100` | `#3A8767` |
+| `g_time` | 时间与数量 (`time`) | `#0184BC` | `#179299` | `#2AA198` | `#35A77C` | `#2E8B84` |
+| `g_action` | 动作与变化 (`make`) | `#E45649` | `#D20F39` | `#DC322F` | `#E65350` | `#C2555A` |
+| `g_mind` | 思维与表达 (`think`) | `#B84B92` | `#EA76CB` | `#D33682` | `#C96D95` | `#A85587` |
+| `g_quality` | 性质与程度 (`good`) | `#D2691E` | `#FE640B` | `#CB4B16` | `#E07224` | `#CC6B3A` |
+| `g_pronoun` | 人称与指代 (`they`) | `#5B6CE6` | `#7287FD` | `#4E7AC7` | `#5680B8` | `#5669A8` |
+| `g_grammar` | 介词与连接 (`with`) | `#697587` | `#6C6F85` | `#657B83` | `#687C70` | `#6E7A85` |
 
 ---
 
@@ -63,7 +84,7 @@
 ## 五、 代码落地位置与扩展方式
 
 * **主题定义**：`src/constants/themes.ts`（`THEME_LIST`、`getThemeConfig`、`resolveGroupColor`）
-* **画布点阵背景**：`src/index.css`（`.canvas-onedark` / `.canvas-gerry-oceanic` / `.canvas-gerry-storm` / `.canvas-gerry-light` / `.canvas-paper`）
+* **画布点阵背景**：`src/index.css`（`.canvas-onedark` / `.canvas-gerry-oceanic` / `.canvas-gerry-storm` / `.canvas-nord` / `.canvas-tokyo-night` / `.canvas-gruvbox-dark` / `.canvas-gerry-light` / `.canvas-catppuccin-latte` / `.canvas-solarized-light` / `.canvas-everforest-light` / `.canvas-paper`）
 * **类型定义**：`src/types/vocab.ts`（`ThemeMode`）
 * **持久化缓存**：`localStorage` 键名 `word-graph-theme`（默认 `onedark`）
 

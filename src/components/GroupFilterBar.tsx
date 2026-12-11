@@ -9,6 +9,19 @@ interface GroupFilterBarProps {
   onSelectGroup: (groupId: string | null) => void
 }
 
+const SHORT_GROUP_LABELS: Record<string, string> = {
+  g_people: '人物',
+  g_study: '教育',
+  g_work: '工作',
+  g_health: '健康',
+  g_time: '时间',
+  g_action: '动作',
+  g_mind: '思维',
+  g_quality: '性质',
+  g_pronoun: '指代',
+  g_grammar: '连接',
+}
+
 export function GroupFilterBar({
   groups,
   totalWords,
@@ -41,6 +54,7 @@ export function GroupFilterBar({
           {groups.map((g) => {
             const active = activeGroupId === g.id
             const accent = resolveGroupColor(g.id, g.color, theme)
+            const shortName = SHORT_GROUP_LABELS[g.id] ?? g.name.slice(0, 2)
             return (
               <button
                 key={g.id}
@@ -60,23 +74,23 @@ export function GroupFilterBar({
                       : { backgroundColor: `${accent}2E`, borderColor: accent }
                     : undefined
                 }
-                title={`${g.name}（中心词：${g.centerWordId} · 共 ${g.wordCount} 词）`}
+                title={`${g.name} · ${g.nameEn}（中心词：${g.centerWordId} · 共 ${g.wordCount} 词）`}
               >
                 <span
                   className="w-2 h-2 rounded-full shrink-0"
                   style={{ backgroundColor: active && tCfg.isDark ? '#0B1020' : accent }}
                 />
-                <span>{g.name}</span>
+                <span>{shortName}</span>
                 <span
-                  className={`text-[10px] font-mono ${
+                  className={`text-[11px] font-medium ${
                     active
                       ? tCfg.isDark
-                        ? 'text-slate-900/75'
+                        ? 'text-slate-900/80'
                         : 'text-slate-700'
                       : tCfg.mutedTextClass
                   }`}
                 >
-                  {g.wordCount}
+                  {g.centerWordId}
                 </span>
               </button>
             )

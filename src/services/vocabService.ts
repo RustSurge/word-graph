@@ -11,11 +11,13 @@ export interface VocabDataProvider {
   getWordDetail?(id: string): Promise<VocabNode | null>
 }
 
+const DEFAULT_VOCAB_URL = `${import.meta.env.BASE_URL}data/words-351.json`
+
 class JsonVocabProvider implements VocabDataProvider {
   private readonly url: string
   private cache: VocabDataset | null = null
 
-  constructor(url = '/data/words-351.json') {
+  constructor(url = DEFAULT_VOCAB_URL) {
     this.url = url
   }
 
@@ -52,7 +54,7 @@ class JsonVocabProvider implements VocabDataProvider {
  * }
  */
 
-export const vocabService: VocabDataProvider = new JsonVocabProvider('/data/words-351.json')
+export const vocabService: VocabDataProvider = new JsonVocabProvider(DEFAULT_VOCAB_URL)
 
 /** Zero-dependency browser English pronunciation using Web Speech API */
 export function speakWord(word: string): boolean {

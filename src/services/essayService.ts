@@ -4,11 +4,13 @@ export interface EssayDataProvider {
   loadEssay(): Promise<EssayDataset>
 }
 
+const DEFAULT_ESSAY_URL = `${import.meta.env.BASE_URL}data/essay-351.json`
+
 class JsonEssayProvider implements EssayDataProvider {
   private readonly url: string
   private cache: EssayDataset | null = null
 
-  constructor(url = '/data/essay-351.json') {
+  constructor(url = DEFAULT_ESSAY_URL) {
     this.url = url
   }
 
@@ -24,4 +26,4 @@ class JsonEssayProvider implements EssayDataProvider {
   }
 }
 
-export const essayService: EssayDataProvider = new JsonEssayProvider('/data/essay-351.json')
+export const essayService: EssayDataProvider = new JsonEssayProvider(DEFAULT_ESSAY_URL)

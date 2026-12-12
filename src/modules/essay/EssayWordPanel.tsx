@@ -9,7 +9,7 @@ import {
   Volume2,
   X,
 } from 'lucide-react'
-import { getThemeConfig } from '../../constants/themes'
+import { formatPosAbbr, getThemeConfig } from '../../constants/themes'
 import { speakWord } from '../../services/vocabService'
 import type { EssaySentence, EssayWordDetail, WordSentenceRole } from '../../types/essay'
 import type { ThemeMode, VocabGroup, VocabNode } from '../../types/vocab'
@@ -167,8 +167,11 @@ export function EssayWordPanel({
               <span className={`text-sm font-mono ${tCfg.mutedTextClass}`}>{phonetic}</span>
             )}
             {pos && (
-              <span className={`text-[11px] px-2 py-0.5 rounded-md font-medium ${tCfg.subtleBgClass}`}>
-                {pos}
+              <span
+                className={`text-[11px] font-mono px-2 py-0.5 rounded-md font-medium ${tCfg.subtleBgClass}`}
+                title={pos}
+              >
+                {formatPosAbbr(pos)}
               </span>
             )}
           </div>

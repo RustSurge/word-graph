@@ -210,13 +210,65 @@ export function resolveGroupColor(groupId: string, defaultColor: string, theme: 
 
 export type PosCategory = 'noun' | 'verb' | 'adj' | 'adv' | 'func'
 
-export const POS_LEGEND_ITEMS: ReadonlyArray<{ key: PosCategory; label: string }> = [
-  { key: 'noun', label: '名词' },
-  { key: 'verb', label: '动词' },
-  { key: 'adj', label: '形容词' },
-  { key: 'adv', label: '副词' },
-  { key: 'func', label: '虚词' },
+export const POS_LEGEND_ITEMS: ReadonlyArray<{ key: PosCategory; label: string; abbr: string }> = [
+  { key: 'noun', label: '名词', abbr: 'n.' },
+  { key: 'verb', label: '动词', abbr: 'v.' },
+  { key: 'adj', label: '形容词', abbr: 'adj.' },
+  { key: 'adv', label: '副词', abbr: 'adv.' },
+  { key: 'func', label: '虚词', abbr: 'prep./conj.' },
 ]
+
+export function formatPosAbbr(posText: string): string {
+  if (!posText) return ''
+  // Strip parenthetical explanations like （过去分词/过去式） before splitting on '/'
+  const cleaned = posText.replace(/[（(][^）)]*[）)]/g, '')
+  const parts = cleaned.split(/[\/／]/).map((p) => p.trim()).filter(Boolean)
+  const mapped: string[] = []
+
+  const pushUnique = (abbr: string) => {
+    if (!mapped.includes(abbr)) mapped.push(abbr)
+  }
+
+  for (const part of parts) {
+    if (/^[A-Za-z.\s-]+$/.test(part)) {
+      pushUnique(part)
+      continue
+    }
+    if (part.includes('动名词')) {
+      pushUnique('v-ing')
+    } else if (part.includes('情态动词')) {
+      pushUnique('modal v.')
+    } else if (part.includes('助动词')) {
+      pushUnique('aux.')
+    } else if (part.includes('不定式符号')) {
+      pushUnique('inf.')
+    } else if (part.includes('代词')) {
+      pushUnique('pron.')
+    } else if (part.includes('冠词')) {
+      pushUnique('art.')
+    } else if (part.includes('限定词')) {
+      pushUnique('det.')
+    } else if (part.includes('介词')) {
+      pushUnique('prep.')
+    } else if (part.includes('连词')) {
+      pushUnique('conj.')
+    } else if (part.includes('数词') || part.includes('序数词')) {
+      pushUnique('num.')
+    } else if (part.includes('形容词')) {
+      pushUnique('adj.')
+    } else if (part.includes('副词')) {
+      pushUnique('adv.')
+    } else if (part.includes('动词') || part.includes('系动词')) {
+      pushUnique('v.')
+    } else if (part.includes('名词')) {
+      pushUnique('n.')
+    } else {
+      pushUnique(part)
+    }
+  }
+
+  return mapped.length > 0 ? mapped.join(' / ') : posText
+}
 
 const POS_TO_GROUP_KEY: Record<PosCategory, string> = {
   noun: 'g_people',

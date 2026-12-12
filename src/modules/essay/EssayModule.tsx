@@ -468,7 +468,10 @@ export function EssayModule({
                           opacity: isFunc ? 0.55 : 0.88,
                         }}
                       />
-                      <span>{item.label}</span>
+                      <span>
+                        {item.label}{' '}
+                        <span className="font-mono opacity-75">{item.abbr}</span>
+                      </span>
                     </span>
                   )
                 })}

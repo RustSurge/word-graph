@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import { CheckCircle2, Eye, EyeOff, Sparkles, Volume2 } from 'lucide-react'
+import { Eye, EyeOff, Highlighter, Volume2 } from 'lucide-react'
 import { ModuleSwitcher } from '../../components/ModuleSwitcher'
 import { ThemePicker } from '../../components/ThemePicker'
 import { getThemeConfig, resolveGroupColor } from '../../constants/themes'
@@ -226,12 +226,9 @@ export function EssayModule({
             <ModuleSwitcher activeModule={activeModule} theme={theme} onChange={onChangeModule} />
             {essay && (
               <span
-                className={`hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl border text-xs font-medium backdrop-blur-md ${tCfg.panelClass}`}
+                className={`hidden sm:inline-flex items-center px-3 py-1.5 rounded-xl border text-xs font-medium backdrop-blur-md ${tCfg.panelClass} ${tCfg.mutedTextClass}`}
               >
-                <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />
-                <span>
-                  已收录 {essay.meta.coveredWords}/{essay.meta.totalTargetWords} 词 · 已精析 {essay.meta.detailedSentences}/{essay.meta.totalSentences ?? sentenceMap.size} 句（{essay.meta.detailedWords} 词）
-                </span>
+                {essay.meta.totalTargetWords} 词 · {essay.meta.totalSentences ?? sentenceMap.size} 句
               </span>
             )}
           </div>
@@ -257,10 +254,10 @@ export function EssayModule({
               className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer ${
                 highlightVocab ? tCfg.accentSoftClass : `${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`
               }`}
-              title="高亮已精析的单词"
+              title="切换单词底部彩色下划线标注"
             >
-              <Sparkles className="w-3.5 h-3.5" />
-              <span className="hidden sm:inline">精析高亮</span>
+              <Highlighter className="w-3.5 h-3.5" />
+              <span className="hidden sm:inline">词汇标注</span>
             </button>
 
             <ThemePicker theme={theme} onChangeTheme={onChangeTheme} />
@@ -287,18 +284,21 @@ export function EssayModule({
             >
               {/* Essay Title */}
               <div className={`pb-4 mb-5 border-b ${tCfg.borderClass}`}>
-                <div className="flex items-center gap-2 flex-wrap mb-1.5">
-                  <span className={`text-[11px] px-2.5 py-0.5 rounded-full font-semibold ${tCfg.accentSoftClass}`}>
-                    351 高频词精读短文
-                  </span>
-                  <span className={`text-[11px] ${tCfg.mutedTextClass}`}>
-                    点击单词查看解析，带下划线的词语包含完整精析
-                  </span>
-                </div>
                 <h1 className="text-xl sm:text-2xl font-extrabold tracking-tight leading-snug">
                   {essay.meta.title}
                 </h1>
-                <p className={`mt-1 text-sm ${tCfg.mutedTextClass}`}>{essay.meta.titleZh}</p>
+                <div className="mt-1.5 flex items-center justify-between gap-2 flex-wrap">
+                  <p className={`text-sm ${tCfg.mutedTextClass}`}>{essay.meta.titleZh}</p>
+                  <span className={`inline-flex items-center gap-1.5 text-[11px] ${tCfg.mutedTextClass}`}>
+                    <span>点击任意单词查看用法</span>
+                    <span className="hidden md:inline-flex items-center gap-1 font-mono">
+                      <span>·</span>
+                      <kbd className={`px-1 rounded border text-[10px] ${tCfg.borderClass}`}>←</kbd>
+                      <kbd className={`px-1 rounded border text-[10px] ${tCfg.borderClass}`}>→</kbd>
+                      <span>逐词切换</span>
+                    </span>
+                  </span>
+                </div>
               </div>
 
               {/* Paragraphs */}
@@ -333,102 +333,87 @@ export function EssayModule({
                           <div
                             key={sentence.id}
                             id={`essay-sentence-${sentence.id}`}
-                            className={`rounded-xl p-3.5 transition-colors border ${
+                            className={`group rounded-xl p-3.5 transition-colors border ${
                               isDetailedSentence
                                 ? `${tCfg.subtleBgClass} ${tCfg.borderClass}`
                                 : 'border-transparent hover:border-slate-500/20'
                             }`}
                           >
-                            {isDetailedSentence && (
-                              <div className="flex items-center justify-between gap-2 mb-2">
-                                <div className="flex items-center gap-2 flex-wrap">
-                                  <span className={`inline-flex items-center gap-1 text-[11px] px-2 py-0.5 rounded-full font-semibold ${tCfg.accentSoftClass}`}>
-                                    <Sparkles className="w-3 h-3" />
-                                    {sentence.id.toUpperCase()} · 已精析
-                                  </span>
-                                  {sentence.id === 's1' && (
-                                    <span className={`hidden md:inline-flex items-center gap-1 text-[11px] font-mono ${tCfg.mutedTextClass}`}>
-                                      <kbd className={`px-1 py-0.2 rounded border text-[10px] ${tCfg.borderClass}`}>←</kbd>
-                                      <kbd className={`px-1 py-0.2 rounded border text-[10px] ${tCfg.borderClass}`}>→</kbd>
-                                      <span>逐词切换</span>
-                                    </span>
-                                  )}
-                                </div>
-                                <button
-                                  type="button"
-                                  onClick={() => speakWord(sentence.en)}
-                                  className={`inline-flex items-center gap-1 text-[11px] px-2 py-0.5 rounded-md transition cursor-pointer ${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`}
-                                  title="朗读本句"
-                                >
-                                  <Volume2 className="w-3.5 h-3.5" />
-                                  朗读本句
-                                </button>
-                              </div>
-                            )}
+                            <div className="flex items-start gap-2">
+                              <p className="flex-1 min-w-0 text-[17px] sm:text-[18px] leading-[1.9] tracking-[0.01em] font-normal">
+                                {tokens.map((token, idx) => {
+                                  const isWord = /^[A-Za-z]+$/.test(token)
+                                  if (!isWord) {
+                                    return <span key={idx}>{token}</span>
+                                  }
 
-                            <p className="text-[17px] sm:text-[18px] leading-[1.9] tracking-[0.01em] font-normal">
-                              {tokens.map((token, idx) => {
-                                const isWord = /^[A-Za-z]+$/.test(token)
-                                if (!isWord) {
-                                  return <span key={idx}>{token}</span>
-                                }
+                                  wordCounter += 1
+                                  const currentWordIdx = wordCounter
+                                  const lower = token.toLowerCase()
+                                  const isSelected =
+                                    selection?.sentenceId === sentence.id &&
+                                    (typeof selection.wordIndex === 'number'
+                                      ? selection.wordIndex === currentWordIdx
+                                      : selection.word.toLowerCase() === lower)
+                                  const hasDeepDetail =
+                                    lower in essay.wordDetails &&
+                                    (isDetailedSentence || Boolean(essay.sentenceRoles?.[sentence.id]?.[lower]))
+                                  const vocab = nodeMap.get(lower)
+                                  const group = vocab ? groupMap.get(vocab.groupId) : undefined
+                                  const wordAccent = group
+                                    ? resolveGroupColor(group.id, group.color, theme)
+                                    : tCfg.swatch
 
-                                wordCounter += 1
-                                const currentWordIdx = wordCounter
-                                const lower = token.toLowerCase()
-                                const isSelected =
-                                  selection?.sentenceId === sentence.id &&
-                                  (typeof selection.wordIndex === 'number'
-                                    ? selection.wordIndex === currentWordIdx
-                                    : selection.word.toLowerCase() === lower)
-                                const hasDeepDetail =
-                                  lower in essay.wordDetails &&
-                                  (isDetailedSentence || Boolean(essay.sentenceRoles?.[sentence.id]?.[lower]))
-                                const vocab = nodeMap.get(lower)
-                                const group = vocab ? groupMap.get(vocab.groupId) : undefined
-                                const wordAccent = group
-                                  ? resolveGroupColor(group.id, group.color, theme)
-                                  : tCfg.swatch
-
-                                return (
-                                  <button
-                                    key={idx}
-                                    type="button"
-                                    onClick={() =>
-                                      setSelection({
-                                        word: lower,
-                                        sentenceId: sentence.id,
-                                        wordIndex: currentWordIdx,
-                                      })
-                                    }
-                                    className={`inline rounded-md px-0.5 -mx-0.5 transition-colors cursor-pointer align-baseline font-medium ${
-                                      !isSelected && !(hasDeepDetail && highlightVocab)
-                                        ? 'hover:underline decoration-dotted underline-offset-4'
-                                        : ''
-                                    }`}
-                                    style={
-                                      isSelected
-                                        ? {
-                                            backgroundColor: wordAccent,
-                                            color: tCfg.isDark ? '#0B1020' : '#FFFFFF',
-                                          }
-                                        : hasDeepDetail && highlightVocab
+                                  return (
+                                    <button
+                                      key={idx}
+                                      type="button"
+                                      onClick={() =>
+                                        setSelection({
+                                          word: lower,
+                                          sentenceId: sentence.id,
+                                          wordIndex: currentWordIdx,
+                                        })
+                                      }
+                                      className={`inline rounded-md px-0.5 -mx-0.5 transition-colors cursor-pointer align-baseline font-medium ${
+                                        !isSelected && !(hasDeepDetail && highlightVocab)
+                                          ? 'hover:underline decoration-dotted underline-offset-4'
+                                          : ''
+                                      }`}
+                                      style={
+                                        isSelected
                                           ? {
-                                              boxShadow: `inset 0 -2px 0 ${wordAccent}99`,
+                                              backgroundColor: wordAccent,
+                                              color: tCfg.isDark ? '#0B1020' : '#FFFFFF',
                                             }
-                                          : undefined
-                                    }
-                                    title={
-                                      vocab
-                                        ? `${vocab.word} ${vocab.phonetic} · ${vocab.meaning}`
-                                        : token
-                                    }
-                                  >
-                                    {token}
-                                  </button>
-                                )
-                              })}
-                            </p>
+                                          : hasDeepDetail && highlightVocab
+                                            ? {
+                                                boxShadow: `inset 0 -2px 0 ${wordAccent}99`,
+                                              }
+                                            : undefined
+                                      }
+                                      title={
+                                        vocab
+                                          ? `${vocab.word} ${vocab.phonetic} · ${vocab.meaning}`
+                                          : token
+                                      }
+                                    >
+                                      {token}
+                                    </button>
+                                  )
+                                })}
+                              </p>
+
+                              <button
+                                type="button"
+                                onClick={() => speakWord(sentence.en)}
+                                className={`mt-1 shrink-0 p-1.5 rounded-lg opacity-45 group-hover:opacity-100 focus:opacity-100 transition cursor-pointer ${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`}
+                                title="朗读本句"
+                                aria-label="朗读本句"
+                              >
+                                <Volume2 className="w-3.5 h-3.5" />
+                              </button>
+                            </div>
 
                             <p
                               onClick={() => handleToggleRevealSentence(sentence.id)}

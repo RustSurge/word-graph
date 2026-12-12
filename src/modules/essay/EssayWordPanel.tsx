@@ -84,7 +84,7 @@ export function EssayWordPanel({
         </div>
         <h3 className="text-base font-bold">点击左侧单词查看解析</h3>
         <p className={`mt-1.5 text-xs leading-relaxed max-w-xs ${tCfg.mutedTextClass}`}>
-          点击短文中的任意单词即可查看释义与用法，带下划线的单词已支持完整 5 板块精析。
+          点击短文中的任意单词即可查看释义、句中成分与常见用法。
         </p>
         <div className="mt-4 flex flex-wrap justify-center gap-1.5 max-w-xs">
           {detailedWords.slice(0, 8).map((w) => (
@@ -124,70 +124,54 @@ export function EssayWordPanel({
       {/* 1. 单词信息 (Fixed Header) */}
       <div className={`px-4 sm:px-5 pt-3 lg:pt-4 pb-3.5 border-b shrink-0 ${tCfg.borderClass}`}>
         <div className="flex items-start justify-between gap-2">
-          <div className="min-w-0">
-            <div className="flex items-center gap-2 flex-wrap">
-              <h2 className="text-2xl font-extrabold tracking-tight">{displayWord}</h2>
-              {detail && (
-                <span
-                  className="inline-flex items-center gap-1 text-[10px] px-2 py-0.5 rounded-full font-semibold"
-                  style={{ backgroundColor: `${accent}24`, color: accent }}
-                >
-                  <Sparkles className="w-2.5 h-2.5" />
-                  已精析
-                </span>
-              )}
-              {group && (
-                <span
-                  className="inline-flex items-center gap-1 text-[10px] px-2 py-0.5 rounded-full font-medium"
-                  style={{ backgroundColor: `${accent}18`, color: accent }}
-                >
-                  <span className="w-1.5 h-1.5 rounded-full" style={{ backgroundColor: accent }} />
-                  {group.name}
-                </span>
-              )}
-            </div>
+          <h2 className="text-2xl font-extrabold tracking-tight leading-none pt-0.5 min-w-0 break-words">
+            {displayWord}
+          </h2>
 
-            <div className="mt-1.5 flex items-center gap-2 flex-wrap">
-              {phonetic && (
-                <span className={`text-sm font-mono ${tCfg.mutedTextClass}`}>{phonetic}</span>
-              )}
-              {pos && (
-                <span className={`text-[11px] px-2 py-0.5 rounded-md font-medium ${tCfg.subtleBgClass}`}>
-                  {pos}
-                </span>
-              )}
+          <div className="flex items-center gap-1.5 shrink-0 flex-wrap justify-end">
+            <button
+              type="button"
+              onClick={() => speakWord(displayWord)}
+              className={`inline-flex items-center gap-1 text-xs px-2.5 py-1 rounded-full font-medium transition cursor-pointer hover:opacity-85 ${tCfg.accentSoftClass}`}
+              title="点击朗读单词发音"
+            >
+              <Volume2 className="w-3.5 h-3.5" />
+              发音
+            </button>
+            {vocabNode && (
               <button
                 type="button"
-                onClick={() => speakWord(displayWord)}
-                className={`inline-flex items-center gap-1 text-xs px-2.5 py-0.5 rounded-full font-medium transition cursor-pointer hover:opacity-85 ${tCfg.accentSoftClass}`}
-                title="点击朗读单词发音"
+                onClick={() => onJumpToGraph(vocabNode.id)}
+                className={`inline-flex items-center gap-1 text-xs px-2.5 py-1 rounded-full border transition cursor-pointer ${tCfg.borderClass} ${tCfg.hoverBgClass}`}
+                title="在知识图谱中定位该词"
               >
-                <Volume2 className="w-3.5 h-3.5" />
-                发音
+                <Network className="w-3 h-3" />
+                图谱定位
               </button>
-              {vocabNode && (
-                <button
-                  type="button"
-                  onClick={() => onJumpToGraph(vocabNode.id)}
-                  className={`inline-flex items-center gap-1 text-xs px-2.5 py-0.5 rounded-full border transition cursor-pointer ${tCfg.borderClass} ${tCfg.hoverBgClass}`}
-                  title="在知识图谱中定位该词"
-                >
-                  <Network className="w-3 h-3" />
-                  图谱定位
-                </button>
-              )}
-            </div>
+            )}
+            <button
+              type="button"
+              onClick={onClose}
+              className={`p-1.5 rounded-lg transition cursor-pointer lg:hidden ${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`}
+              aria-label="关闭卡片"
+            >
+              <X className="w-4 h-4" />
+            </button>
           </div>
-
-          <button
-            type="button"
-            onClick={onClose}
-            className={`p-1.5 rounded-lg transition cursor-pointer lg:hidden ${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`}
-            aria-label="关闭卡片"
-          >
-            <X className="w-4 h-4" />
-          </button>
         </div>
+
+        {(phonetic || pos) && (
+          <div className="mt-2 flex items-center gap-2 flex-wrap">
+            {phonetic && (
+              <span className={`text-sm font-mono ${tCfg.mutedTextClass}`}>{phonetic}</span>
+            )}
+            {pos && (
+              <span className={`text-[11px] px-2 py-0.5 rounded-md font-medium ${tCfg.subtleBgClass}`}>
+                {pos}
+              </span>
+            )}
+          </div>
+        )}
 
         <p className="mt-2.5 text-base font-semibold leading-snug">{meaning}</p>
       </div>
@@ -336,9 +320,9 @@ export function EssayWordPanel({
             )}
 
             <section className={`rounded-xl p-3.5 border border-dashed ${tCfg.borderClass}`}>
-              <div className="text-xs font-semibold mb-1">精析内容待补充</div>
+              <div className="text-xs font-semibold mb-1">详细用法待补充</div>
               <p className={`text-xs leading-relaxed ${tCfg.mutedTextClass}`}>
-                当前词语精析内容待补充，可先点击短文中带下划线的词语或下方示例查看完整精析：
+                当前词语详细用法待补充，可先点击短文中带彩色下划线的词语或下方示例查看：
               </p>
               <div className="mt-2.5 flex flex-wrap gap-1.5">
                 {detailedWords.map((w) => (

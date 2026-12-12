@@ -43,14 +43,4 @@ export interface VocabDataset {
   edges: VocabEdge[]
 }
 
-export type ThemeMode =
-  | 'onedark'
-  | 'gerry-oceanic'
-  | 'nord'
-  | 'tokyo-night'
-  | 'gruvbox-dark'
-  | 'gerry-light'
-  | 'catppuccin-latte'
-  | 'solarized-light'
-  | 'everforest-light'
-  | 'paper'
+export type ThemeMode = 'mist' | 'midnight' | 'parchment'

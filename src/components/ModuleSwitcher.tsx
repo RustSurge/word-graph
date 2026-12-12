@@ -16,7 +16,7 @@ export function ModuleSwitcher({ activeModule, theme, onChange }: ModuleSwitcher
     <div
       role="tablist"
       aria-label="功能板块切换"
-      className={`pointer-events-auto inline-flex items-center p-1 rounded-xl border backdrop-blur-md shadow-lg ${tCfg.panelClass}`}
+      className={`pointer-events-auto inline-flex items-center p-1 rounded-xl border backdrop-blur-md ${tCfg.panelClass}`}
     >
       <button
         type="button"

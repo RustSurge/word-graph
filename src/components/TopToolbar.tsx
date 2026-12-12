@@ -95,7 +95,7 @@ export function TopToolbar({
         {/* Center: Search Input */}
         <div className="pointer-events-auto relative flex-1 min-w-[170px] max-w-lg">
           <div
-            className={`flex items-center gap-2 px-3 py-2 rounded-xl border backdrop-blur-md shadow-lg transition ${tCfg.panelClass}`}
+            className={`flex items-center gap-2 px-3 py-2 rounded-xl border backdrop-blur-md transition ${tCfg.panelClass}`}
           >
             <Search className={`w-4 h-4 shrink-0 ${tCfg.mutedTextClass}`} />
             <input
@@ -138,7 +138,7 @@ export function TopToolbar({
 
           {isFocused && query.trim().length > 0 && (
             <div
-              className={`absolute left-0 right-0 mt-1.5 rounded-xl border backdrop-blur-xl shadow-2xl overflow-hidden max-h-72 overflow-y-auto thin-scrollbar ${tCfg.panelSolidClass}`}
+              className={`absolute left-0 right-0 mt-1.5 rounded-xl border backdrop-blur-xl overflow-hidden max-h-72 overflow-y-auto thin-scrollbar ${tCfg.panelSolidClass}`}
             >
               {results.length === 0 ? (
                 <div className={`px-3.5 py-4 text-xs text-center ${tCfg.mutedTextClass}`}>
@@ -188,7 +188,7 @@ export function TopToolbar({
 
         {/* Right: Uniform Feature Toggles + Theme Switcher */}
         <div
-          className={`pointer-events-auto flex items-center gap-1 p-1 rounded-xl border backdrop-blur-md shadow-lg shrink-0 ${tCfg.panelClass}`}
+          className={`pointer-events-auto flex items-center gap-1 p-1 rounded-xl border backdrop-blur-md shrink-0 ${tCfg.panelClass}`}
         >
           <button
             type="button"

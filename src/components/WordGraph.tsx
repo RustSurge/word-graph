@@ -52,40 +52,20 @@ function mixHex(baseHex: string, accentHex: string, ratio: number): string {
   return `#${((1 << 24) + (r << 16) + (g << 8) + b).toString(16).slice(1)}`
 }
 
-function relativeLuminance(hex: string): number {
-  const [r, g, b] = parseHex(hex).map((v) => v / 255)
-  return 0.2126 * r + 0.7152 * g + 0.0722 * b
-}
-
 function computeVisualPalette(groupId: string, baseColor: string, theme: ThemeMode) {
   const cfg = getThemeConfig(theme)
   const gCfg = cfg.graph
   const accent = resolveGroupColor(groupId, baseColor, theme)
 
-  const nodeBg = mixHex(gCfg.baseNodeHex, accent, gCfg.nodeTintRatio)
-  const nodeBorder = mixHex(gCfg.baseBorderHex, accent, gCfg.borderTintRatio)
+  // Rule 1: Regular word nodes stay completely neutral; only hubs, group frames & active states carry color
+  const nodeBg = gCfg.baseNodeHex
+  const nodeBorder = gCfg.baseBorderHex
 
-  let centerBg: string
-  let centerBorder: string
-  let centerText: string
-
-  if (gCfg.centerMode === 'jewel') {
-    centerBg = mixHex('#141824', accent, 0.78)
-    centerBorder = mixHex('#FFFFFF', centerBg, 0.28)
-    centerText = '#FFFFFF'
-  } else if (gCfg.centerMode === 'neon') {
-    centerBg = accent
-    centerBorder = '#FFFFFF'
-    centerText = relativeLuminance(accent) > 0.45 ? '#090516' : '#FFFFFF'
-  } else {
-    centerBg = accent
-    centerBorder = mixHex('#FFFFFF', accent, 0.35)
-    centerText = relativeLuminance(accent) > 0.42 ? '#090E1A' : '#FFFFFF'
-  }
-
-  const groupLabel = cfg.isDark
-    ? mixHex('#E2E8F0', accent, 0.74)
-    : mixHex('#1C1917', accent, 0.68)
+  const centerBg = accent
+  const centerBorder = cfg.isDark
+    ? mixHex('#FFFFFF', accent, 0.72)
+    : mixHex('#0F172A', accent, 0.85)
+  const centerText = gCfg.centerText
 
   return {
     accent,
@@ -97,8 +77,8 @@ function computeVisualPalette(groupId: string, baseColor: string, theme: ThemeMo
     centerText,
     groupBg: hexToRgba(accent, gCfg.groupBgAlpha),
     groupBorder: hexToRgba(accent, gCfg.groupBorderAlpha),
-    groupLabel,
-    edgeColor: gCfg.centerMode === 'jewel' ? centerBg : accent,
+    groupLabel: accent,
+    edgeColor: gCfg.edgeNeutral,
   }
 }
 
@@ -116,7 +96,7 @@ function buildStyles(theme: ThemeMode, showMeaning: boolean, showGroupBoxes: boo
         shape: 'round-rectangle',
         'background-color': showGroupBoxes ? 'data(groupBg)' : 'rgba(0,0,0,0)',
         'background-opacity': showGroupBoxes ? 1 : 0,
-        'border-width': showGroupBoxes ? 1.25 : 0,
+        'border-width': showGroupBoxes ? 1 : 0,
         'border-color': 'data(groupBorder)',
         'border-style': 'solid',
         padding: '30px',
@@ -126,11 +106,11 @@ function buildStyles(theme: ThemeMode, showMeaning: boolean, showGroupBoxes: boo
         'text-margin-y': -11,
         color: 'data(groupLabel)',
         'font-family': GRAPH_FONT_FAMILY,
-        'font-size': 12.5,
+        'font-size': 12,
         'font-weight': 700,
         'text-background-color': gCfg.groupLabelBg,
-        'text-background-opacity': showGroupBoxes ? 0.92 : 0,
-        'text-background-padding': '5px',
+        'text-background-opacity': showGroupBoxes ? 0.96 : 0,
+        'text-background-padding': '6px',
         'text-background-shape': 'roundrectangle',
         'min-zoomed-font-size': 4,
       },
@@ -143,7 +123,7 @@ function buildStyles(theme: ThemeMode, showMeaning: boolean, showGroupBoxes: boo
         height: 'data(boxH)',
         padding: '0px',
         'background-color': 'data(nodeBg)',
-        'border-width': 1.25,
+        'border-width': 1,
         'border-color': 'data(nodeBorder)',
         label: showMeaning ? 'data(bilingualLabel)' : 'data(word)',
         color: 'data(nodeText)',
@@ -156,7 +136,7 @@ function buildStyles(theme: ThemeMode, showMeaning: boolean, showGroupBoxes: boo
         'text-wrap': 'wrap',
         'text-max-width': 'data(textMaxW)',
         'min-zoomed-font-size': 7,
-        'transition-property': 'opacity, border-width, underlay-opacity',
+        'transition-property': 'opacity, border-width, border-color, underlay-opacity',
         'transition-duration': 180,
       },
     },
@@ -168,7 +148,7 @@ function buildStyles(theme: ThemeMode, showMeaning: boolean, showGroupBoxes: boo
         height: 'data(boxH)',
         padding: '0px',
         'background-color': 'data(centerBg)',
-        'border-width': 2,
+        'border-width': 1,
         'border-color': 'data(centerBorder)',
         'underlay-color': 'data(accent)',
         'underlay-padding': gCfg.underlayPadding,
@@ -178,7 +158,7 @@ function buildStyles(theme: ThemeMode, showMeaning: boolean, showGroupBoxes: boo
         color: 'data(centerText)',
         'font-family': GRAPH_FONT_FAMILY,
         'font-size': 13.5,
-        'font-weight': 800,
+        'font-weight': 700,
         'line-height': 1.2,
         'text-valign': 'center',
         'text-halign': 'center',
@@ -193,21 +173,22 @@ function buildStyles(theme: ThemeMode, showMeaning: boolean, showGroupBoxes: boo
     {
       selector: 'edge',
       style: {
-        width: 1.05,
+        width: 1,
         'line-color': 'data(edgeColor)',
         'line-opacity': gCfg.edgeOpacity,
         'curve-style': 'straight',
-        'transition-property': 'line-opacity, width',
+        'transition-property': 'line-opacity, line-color, width',
         'transition-duration': 180,
       },
     },
     {
       selector: 'node.hovered',
       style: {
-        'border-width': 2.2,
+        'border-width': 1.75,
+        'border-color': 'data(accent)',
         'underlay-color': 'data(accent)',
-        'underlay-padding': '5px',
-        'underlay-opacity': cfg.isDark ? 0.28 : 0.16,
+        'underlay-padding': '4px',
+        'underlay-opacity': cfg.isDark ? 0.2 : 0.12,
         'underlay-shape': 'round-rectangle',
         'z-index': 35,
       },
@@ -216,7 +197,6 @@ function buildStyles(theme: ThemeMode, showMeaning: boolean, showGroupBoxes: boo
       selector: 'node.highlighted',
       style: {
         opacity: 1,
-        'border-width': 2,
         'z-index': 30,
       },
     },
@@ -224,11 +204,11 @@ function buildStyles(theme: ThemeMode, showMeaning: boolean, showGroupBoxes: boo
       selector: 'node.selected-focus',
       style: {
         opacity: 1,
-        'border-width': 3,
+        'border-width': 2.5,
         'border-color': gCfg.focusBorder,
         'underlay-color': gCfg.focusUnderlay,
-        'underlay-padding': '8px',
-        'underlay-opacity': cfg.isDark ? 0.34 : 0.22,
+        'underlay-padding': '7px',
+        'underlay-opacity': cfg.isDark ? 0.28 : 0.18,
         'underlay-shape': 'round-rectangle',
         'z-index': 45,
       },
@@ -236,7 +216,8 @@ function buildStyles(theme: ThemeMode, showMeaning: boolean, showGroupBoxes: boo
     {
       selector: 'edge.highlighted',
       style: {
-        width: 2,
+        width: 1.75,
+        'line-color': 'data(accent)',
         'line-opacity': 0.85,
         'z-index': 25,
       },
@@ -336,6 +317,7 @@ function buildElements(dataset: VocabDataset, theme: ThemeMode): ElementDefiniti
         groupId: e.groupId,
         relation: e.relation,
         baseColor,
+        accent: p.accent,
         edgeColor: p.edgeColor,
       },
     })
@@ -596,6 +578,7 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
         const gId = edge.data('groupId') as string
         const baseColor = edge.data('baseColor') as string
         const p = computeVisualPalette(gId, baseColor, theme)
+        edge.data('accent', p.accent)
         edge.data('edgeColor', p.edgeColor)
       })
       cy.style(buildStyles(theme, showMeaning, showGroupBoxes))
@@ -626,7 +609,7 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
         const groupBox = cy.getElementById(activeGroupId)
         const active = groupNodes.union(groupBox)
         cy.elements().addClass('dimmed')
-        active.removeClass('dimmed').addClass('highlighted')
+        active.removeClass('dimmed')
       }
     })
   }, [selectedNodeId, activeGroupId])

@@ -22,104 +22,25 @@
   }
 }
 
-/* 1. One Dark (JetBrains / Atom classic matte dark) */
-.canvas-onedark {
-  background-color: #282c34;
-  background-image:
-    radial-gradient(circle at 18% 16%, rgba(97, 175, 239, 0.08), transparent 45%),
-    radial-gradient(circle at 84% 84%, rgba(198, 120, 221, 0.06), transparent 45%),
-    radial-gradient(rgba(171, 178, 191, 0.11) 1px, transparent 1px);
-  background-size: 100% 100%, 100% 100%, 24px 24px;
+/* 1. Mist (雾白 · 日间主力) */
+.canvas-mist {
+  background-color: #f4f6fa;
+  background-image: radial-gradient(rgba(26, 33, 48, 0.085) 1px, transparent 1px);
+  background-size: 24px 24px;
 }
 
-/* 2. Gerry Oceanic (Calm deep oceanic blue-green) */
-.canvas-gerry-oceanic {
-  background-color: #1d272e;
-  background-image:
-    radial-gradient(circle at 18% 16%, rgba(92, 207, 230, 0.08), transparent 45%),
-    radial-gradient(circle at 82% 84%, rgba(100, 210, 196, 0.06), transparent 45%),
-    radial-gradient(rgba(155, 185, 201, 0.1) 1px, transparent 1px);
-  background-size: 100% 100%, 100% 100%, 24px 24px;
+/* 2. Midnight (墨夜 · 夜间主力) */
+.canvas-midnight {
+  background-color: #0f1218;
+  background-image: radial-gradient(rgba(232, 236, 243, 0.065) 1px, transparent 1px);
+  background-size: 24px 24px;
 }
 
-/* 3. Nord (Arctic polar slate) */
-.canvas-nord {
-  background-color: #2e3440;
-  background-image:
-    radial-gradient(circle at 18% 16%, rgba(136, 192, 208, 0.09), transparent 45%),
-    radial-gradient(circle at 84% 84%, rgba(180, 142, 173, 0.07), transparent 45%),
-    radial-gradient(rgba(216, 222, 233, 0.1) 1px, transparent 1px);
-  background-size: 100% 100%, 100% 100%, 24px 24px;
-}
-
-/* 5. Tokyo Night (Deep twilight ink) */
-.canvas-tokyo-night {
-  background-color: #1a1b26;
-  background-image:
-    radial-gradient(circle at 18% 16%, rgba(122, 162, 247, 0.1), transparent 45%),
-    radial-gradient(circle at 84% 84%, rgba(187, 154, 247, 0.08), transparent 45%),
-    radial-gradient(rgba(192, 202, 245, 0.1) 1px, transparent 1px);
-  background-size: 100% 100%, 100% 100%, 24px 24px;
-}
-
-/* 6. Gruvbox Dark (Warm retro charcoal) */
-.canvas-gruvbox-dark {
-  background-color: #282828;
-  background-image:
-    radial-gradient(circle at 18% 16%, rgba(250, 189, 47, 0.07), transparent 45%),
-    radial-gradient(circle at 84% 84%, rgba(131, 165, 152, 0.07), transparent 45%),
-    radial-gradient(rgba(235, 219, 178, 0.1) 1px, transparent 1px);
-  background-size: 100% 100%, 100% 100%, 24px 24px;
-}
-
-/* 7. Gerry Light (Clean crisp cool light) */
-.canvas-gerry-light {
-  background-color: #f5f7fa;
-  background-image:
-    radial-gradient(circle at 18% 16%, rgba(64, 120, 242, 0.06), transparent 45%),
-    radial-gradient(circle at 84% 84%, rgba(1, 132, 188, 0.05), transparent 45%),
-    radial-gradient(rgba(105, 117, 135, 0.14) 1px, transparent 1px);
-  background-size: 100% 100%, 100% 100%, 24px 24px;
-}
-
-/* 8. Catppuccin Latte (Soft pastel gray-lavender light) */
-.canvas-catppuccin-latte {
-  background-color: #eff1f5;
-  background-image:
-    radial-gradient(circle at 18% 16%, rgba(136, 57, 239, 0.07), transparent 45%),
-    radial-gradient(circle at 84% 84%, rgba(30, 102, 245, 0.06), transparent 45%),
-    radial-gradient(rgba(108, 111, 133, 0.15) 1px, transparent 1px);
-  background-size: 100% 100%, 100% 100%, 24px 24px;
-}
-
-/* 9. Solarized Light (Classic warm cream daylight) */
-.canvas-solarized-light {
-  background-color: #fdf6e3;
-  background-image:
-    radial-gradient(circle at 18% 16%, rgba(38, 139, 210, 0.07), transparent 46%),
-    radial-gradient(circle at 84% 84%, rgba(42, 161, 152, 0.07), transparent 46%),
-    radial-gradient(rgba(131, 148, 150, 0.18) 1px, transparent 1px);
-  background-size: 100% 100%, 100% 100%, 24px 24px;
-}
-
-/* 10. Everforest Light (Misty sage green eye-care) */
-.canvas-everforest-light {
-  background-color: #f2f6f0;
-  background-image:
-    radial-gradient(circle at 18% 16%, rgba(53, 167, 124, 0.08), transparent 46%),
-    radial-gradient(circle at 84% 84%, rgba(109, 145, 0, 0.07), transparent 46%),
-    radial-gradient(rgba(104, 124, 112, 0.15) 1px, transparent 1px);
-  background-size: 100% 100%, 100% 100%, 24px 24px;
-}
-
-/* 11. 暖纸护眼 */
-.canvas-paper {
-  background-color: #f5efe4;
-  background-image:
-    radial-gradient(circle at 16% 18%, rgba(194, 125, 56, 0.09), transparent 46%),
-    radial-gradient(circle at 84% 82%, rgba(58, 135, 103, 0.07), transparent 46%),
-    radial-gradient(rgba(120, 102, 82, 0.15) 1px, transparent 1px);
-  background-size: 100% 100%, 100% 100%, 24px 24px;
+/* 3. Parchment (暖纸 · 护眼阅读) */
+.canvas-parchment {
+  background-color: #f4eee2;
+  background-image: radial-gradient(rgba(92, 76, 56, 0.095) 1px, transparent 1px);
+  background-size: 24px 24px;
 }
 
 /* Custom subtle scrollbars for filter bar and panels */
@@ -139,9 +60,9 @@
   background: transparent;
 }
 .thin-scrollbar::-webkit-scrollbar-thumb {
-  background: rgba(148, 163, 184, 0.38);
+  background: rgba(148, 163, 184, 0.34);
   border-radius: 9999px;
 }
 .thin-scrollbar::-webkit-scrollbar-thumb:hover {
-  background: rgba(148, 163, 184, 0.62);
+  background: rgba(148, 163, 184, 0.56);
 }

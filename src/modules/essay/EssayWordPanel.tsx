@@ -9,7 +9,7 @@ import {
   Volume2,
   X,
 } from 'lucide-react'
-import { getThemeConfig, resolveGroupColor } from '../../constants/themes'
+import { getThemeConfig } from '../../constants/themes'
 import { speakWord } from '../../services/vocabService'
 import type { EssaySentence, EssayWordDetail, WordSentenceRole } from '../../types/essay'
 import type { ThemeMode, VocabGroup, VocabNode } from '../../types/vocab'
@@ -38,9 +38,9 @@ function renderHighlightedSentence(text: string, targetWord: string, accentColor
           key={idx}
           className="px-1.5 py-0.5 mx-0.5 rounded-md font-bold not-italic"
           style={{
-            backgroundColor: isDark ? `${accentColor}33` : `${accentColor}26`,
-            color: isDark ? accentColor : '#0F172A',
-            boxShadow: `inset 0 0 0 1px ${accentColor}66`,
+            backgroundColor: isDark ? `${accentColor}2E` : `${accentColor}1E`,
+            color: isDark ? accentColor : 'inherit',
+            boxShadow: `inset 0 0 0 1px ${accentColor}52`,
           }}
         >
           {part}
@@ -57,7 +57,7 @@ export function EssayWordPanel({
   detail,
   sentenceRole,
   vocabNode,
-  group,
+  group: _group,
   detailedWords,
   theme,
   onClose,
@@ -65,7 +65,8 @@ export function EssayWordPanel({
   onJumpToGraph,
 }: EssayWordPanelProps) {
   const tCfg = getThemeConfig(theme)
-  const accent = group ? resolveGroupColor(group.id, group.color, theme) : tCfg.swatch
+  // Rule 4: Single unified accent color across the entire detail panel for calm editorial rhythm
+  const accent = tCfg.swatch
   const bodyScrollRef = useRef<HTMLDivElement | null>(null)
 
   useEffect(() => {
@@ -111,8 +112,8 @@ export function EssayWordPanel({
     <aside
       aria-label="单词精析卡片"
       className={`
-        fixed inset-x-0 bottom-0 z-40 rounded-t-2xl max-h-[80vh] flex flex-col min-h-0 overflow-hidden border shadow-2xl backdrop-blur-xl
-        lg:static lg:z-auto lg:rounded-2xl lg:max-h-full lg:h-full lg:shadow-xl
+        fixed inset-x-0 bottom-0 z-40 rounded-t-2xl max-h-[80vh] flex flex-col min-h-0 overflow-hidden border backdrop-blur-xl
+        lg:static lg:z-auto lg:rounded-2xl lg:max-h-full lg:h-full
         ${tCfg.panelSolidClass}
       `}
     >
@@ -187,8 +188,8 @@ export function EssayWordPanel({
             <section
               className="rounded-xl p-3.5 border"
               style={{
-                backgroundColor: `${accent}14`,
-                borderColor: `${accent}38`,
+                backgroundColor: `${accent}12`,
+                borderColor: `${accent}30`,
               }}
             >
               <div className="flex items-center gap-1.5 text-xs font-bold mb-1" style={{ color: accent }}>

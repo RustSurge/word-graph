@@ -62,46 +62,27 @@ export function GroupFilterBar({
                   type="button"
                   onClick={() => onSelectGroup(active ? null : g.id)}
                   className={`pointer-events-auto shrink-0 flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-medium border backdrop-blur-md transition cursor-pointer ${
-                    active
-                      ? tCfg.isDark
-                        ? 'text-slate-950 font-semibold shadow-sm'
-                        : 'text-slate-900 font-semibold shadow-sm'
-                      : `${tCfg.panelClass} ${tCfg.hoverBgClass}`
+                    active ? `${tCfg.pageTextClass} font-semibold shadow-sm` : `${tCfg.panelClass} ${tCfg.hoverBgClass}`
                   }`}
                   style={
                     active
-                      ? tCfg.isDark
-                        ? { backgroundColor: accent, borderColor: accent }
-                        : { backgroundColor: `${accent}2E`, borderColor: accent }
+                      ? {
+                          backgroundColor: tCfg.isDark ? `${accent}24` : `${accent}16`,
+                          borderColor: tCfg.isDark ? `${accent}88` : `${accent}70`,
+                        }
                       : undefined
                   }
                   title={`${g.nameEn} · ${g.name}（中心词：${g.centerWordId} · 共 ${g.wordCount} 词）`}
                 >
                   <span
                     className="w-2 h-2 rounded-full shrink-0"
-                    style={{ backgroundColor: active && tCfg.isDark ? '#0B1020' : accent }}
+                    style={{ backgroundColor: accent }}
                   />
                   <span className="text-xs font-semibold">{g.centerWordId}</span>
-                  <span
-                    className={`text-xs ${
-                      active
-                        ? tCfg.isDark
-                          ? 'text-slate-900/85'
-                          : 'text-slate-800'
-                        : tCfg.mutedTextClass
-                    }`}
-                  >
+                  <span className={`text-xs ${active ? 'opacity-90' : tCfg.mutedTextClass}`}>
                     {shortName}
                   </span>
-                  <span
-                    className={`text-[11px] font-mono ${
-                      active
-                        ? tCfg.isDark
-                          ? 'text-slate-900/70'
-                          : 'text-slate-600'
-                        : `${tCfg.mutedTextClass} opacity-80`
-                    }`}
-                  >
+                  <span className={`text-[11px] font-mono ${tCfg.mutedTextClass} ${active ? 'opacity-90' : 'opacity-75'}`}>
                     {g.wordCount}
                   </span>
                 </button>

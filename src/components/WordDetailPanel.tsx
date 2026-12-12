@@ -34,7 +34,7 @@ export function WordDetailPanel({
   return (
     <aside
       aria-label="单词详情"
-      className={`fixed z-30 shadow-2xl border backdrop-blur-xl transition-all
+      className={`fixed z-30 border backdrop-blur-xl transition-all
         bottom-0 inset-x-0 rounded-t-2xl max-h-[54vh] flex flex-col
         md:bottom-auto md:top-[128px] md:right-4 md:left-auto md:w-80 md:rounded-2xl md:max-h-[calc(100vh-152px)]
         ${tCfg.panelSolidClass}`}
@@ -51,7 +51,7 @@ export function WordDetailPanel({
             <div className="flex items-center gap-2 flex-wrap">
               <h2 className="text-2xl font-extrabold tracking-tight break-words">{node.word}</h2>
               {node.isCenter && (
-                <span className="inline-flex items-center gap-1 text-[11px] px-2 py-0.5 rounded-full bg-amber-500/20 text-amber-500 font-semibold">
+                <span className={`inline-flex items-center gap-1 text-[11px] px-2 py-0.5 rounded-full font-semibold ${tCfg.accentSoftClass}`}>
                   <Sparkles className="w-3 h-3" />
                   中心词
                 </span>
@@ -103,7 +103,7 @@ export function WordDetailPanel({
               type="button"
               onClick={() => onFocusGroup(group.id)}
               className="inline-flex items-center gap-1.5 text-xs px-2.5 py-1 rounded-full font-medium transition cursor-pointer hover:opacity-90"
-              style={{ backgroundColor: `${groupAccent}24`, color: groupAccent }}
+              style={{ backgroundColor: `${groupAccent}16`, color: groupAccent }}
               title="聚焦查看整个分组"
             >
               <span className="w-2 h-2 rounded-full" style={{ backgroundColor: groupAccent }} />
@@ -130,7 +130,7 @@ export function WordDetailPanel({
                 <span className="font-bold text-sm">{centerNode.word}</span>
                 <span className={`ml-2 text-xs ${tCfg.mutedTextClass}`}>{centerNode.meaning}</span>
               </div>
-              <span className="text-[10px] font-medium" style={{ color: groupAccent }}>
+              <span className="text-[10px] font-medium" style={{ color: tCfg.swatch }}>
                 查看
               </span>
             </button>
@@ -149,7 +149,7 @@ export function WordDetailPanel({
                 onClick={() => onSelectWord(peer)}
                 className={`px-2.5 py-1 rounded-lg text-xs border transition cursor-pointer ${
                   peer.isCenter
-                    ? 'border-amber-500/40 bg-amber-500/15 text-amber-500 font-semibold'
+                    ? `${tCfg.accentSoftClass} border-transparent font-semibold`
                     : `${tCfg.subtleBgClass} ${tCfg.borderClass} ${tCfg.hoverBgClass}`
                 }`}
                 title={`${peer.word} ${peer.meaning}`}

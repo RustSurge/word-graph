@@ -2,7 +2,12 @@ import { useEffect, useMemo, useState } from 'react'
 import { Eye, EyeOff, Highlighter, Volume2 } from 'lucide-react'
 import { ModuleSwitcher } from '../../components/ModuleSwitcher'
 import { ThemePicker } from '../../components/ThemePicker'
-import { getThemeConfig, resolveGroupColor } from '../../constants/themes'
+import {
+  classifyPosCategory,
+  getThemeConfig,
+  POS_LEGEND_ITEMS,
+  resolvePosColor,
+} from '../../constants/themes'
 import { useEssayData } from '../../hooks/useEssayData'
 import { speakWord } from '../../services/vocabService'
 import type { AppModule, EssaySentence } from '../../types/essay'
@@ -234,7 +239,7 @@ export function EssayModule({
           </div>
 
           <div
-            className={`flex items-center gap-1 p-1 rounded-xl border backdrop-blur-md shadow-lg ${tCfg.panelClass}`}
+            className={`flex items-center gap-1 p-1 rounded-xl border backdrop-blur-md ${tCfg.panelClass}`}
           >
             <button
               type="button"
@@ -254,7 +259,7 @@ export function EssayModule({
               className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer ${
                 highlightVocab ? tCfg.accentSoftClass : `${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`
               }`}
-              title="切换单词底部彩色下划线标注"
+              title="切换词性下划线标注"
             >
               <Highlighter className="w-3.5 h-3.5" />
               <span className="hidden sm:inline">词汇标注</span>
@@ -269,7 +274,10 @@ export function EssayModule({
       <div className="flex-1 min-h-0 px-3 md:px-5 pb-4 pt-1">
         {loading ? (
           <div className="w-full h-full flex flex-col items-center justify-center gap-3">
-            <div className="w-8 h-8 rounded-full border-2 border-indigo-500 border-t-transparent animate-spin" />
+            <div
+              className="w-8 h-8 rounded-full border-2 animate-spin"
+              style={{ borderColor: tCfg.swatch, borderTopColor: 'transparent' }}
+            />
             <p className={`text-sm ${tCfg.mutedTextClass}`}>正在加载 351 词精读作文...</p>
           </div>
         ) : error || !essay ? (
@@ -278,28 +286,29 @@ export function EssayModule({
           </div>
         ) : (
           <div className="mx-auto max-w-7xl h-full min-h-0 grid grid-cols-1 grid-rows-[minmax(0,1fr)] lg:grid-cols-[minmax(0,1fr)_420px] xl:grid-cols-[minmax(0,1fr)_450px] gap-4">
-            {/* Left: Scrollable Essay Reader */}
+            {/* Left: Scrollable Essay Reader + Fixed Bottom-Left POS Legend */}
             <section
-              className={`min-h-0 rounded-2xl border backdrop-blur-xl overflow-y-auto thin-scrollbar p-4 sm:p-6 md:p-7 ${tCfg.panelClass}`}
+              className={`min-h-0 flex flex-col overflow-hidden rounded-2xl border backdrop-blur-xl ${tCfg.panelClass}`}
             >
-              {/* Essay Title */}
-              <div className={`pb-4 mb-5 border-b ${tCfg.borderClass}`}>
-                <h1 className="text-xl sm:text-2xl font-extrabold tracking-tight leading-snug">
-                  {essay.meta.title}
-                </h1>
-                <div className="mt-1.5 flex items-center justify-between gap-2 flex-wrap">
-                  <p className={`text-sm ${tCfg.mutedTextClass}`}>{essay.meta.titleZh}</p>
-                  <span className={`inline-flex items-center gap-1.5 text-[11px] ${tCfg.mutedTextClass}`}>
-                    <span>点击任意单词查看用法</span>
-                    <span className="hidden md:inline-flex items-center gap-1 font-mono">
-                      <span>·</span>
-                      <kbd className={`px-1 rounded border text-[10px] ${tCfg.borderClass}`}>←</kbd>
-                      <kbd className={`px-1 rounded border text-[10px] ${tCfg.borderClass}`}>→</kbd>
-                      <span>逐词切换</span>
+              <div className="flex-1 min-h-0 overflow-y-auto thin-scrollbar p-4 sm:p-6 md:p-7">
+                {/* Essay Title */}
+                <div className={`pb-4 mb-5 border-b ${tCfg.borderClass}`}>
+                  <h1 className="text-xl sm:text-2xl font-extrabold tracking-tight leading-snug">
+                    {essay.meta.title}
+                  </h1>
+                  <div className="mt-1.5 flex items-center justify-between gap-2 flex-wrap">
+                    <p className={`text-sm ${tCfg.mutedTextClass}`}>{essay.meta.titleZh}</p>
+                    <span className={`inline-flex items-center gap-1.5 text-[11px] ${tCfg.mutedTextClass}`}>
+                      <span>点击任意单词查看用法</span>
+                      <span className="hidden md:inline-flex items-center gap-1 font-mono">
+                        <span>·</span>
+                        <kbd className={`px-1 rounded border text-[10px] ${tCfg.borderClass}`}>←</kbd>
+                        <kbd className={`px-1 rounded border text-[10px] ${tCfg.borderClass}`}>→</kbd>
+                        <span>逐词切换</span>
+                      </span>
                     </span>
-                  </span>
+                  </div>
                 </div>
-              </div>
 
               {/* Paragraphs */}
               <div className="space-y-6 pb-20 lg:pb-6">
@@ -359,10 +368,12 @@ export function EssayModule({
                                     lower in essay.wordDetails &&
                                     (isDetailedSentence || Boolean(essay.sentenceRoles?.[sentence.id]?.[lower]))
                                   const vocab = nodeMap.get(lower)
-                                  const group = vocab ? groupMap.get(vocab.groupId) : undefined
-                                  const wordAccent = group
-                                    ? resolveGroupColor(group.id, group.color, theme)
-                                    : tCfg.swatch
+                                  const rolePos = essay.sentenceRoles?.[sentence.id]?.[lower]?.posInSentence
+                                  const posCat = classifyPosCategory(
+                                    rolePos ?? essay.wordDetails[lower]?.pos ?? vocab?.pos
+                                  )
+                                  const underlineColor = resolvePosColor(posCat, theme)
+                                  const isFuncWord = posCat === 'func'
 
                                   return (
                                     <button
@@ -383,12 +394,14 @@ export function EssayModule({
                                       style={
                                         isSelected
                                           ? {
-                                              backgroundColor: wordAccent,
-                                              color: tCfg.isDark ? '#0B1020' : '#FFFFFF',
+                                              backgroundColor: tCfg.swatch,
+                                              color: tCfg.isDark ? '#0F1218' : '#FFFFFF',
                                             }
                                           : hasDeepDetail && highlightVocab
                                             ? {
-                                                boxShadow: `inset 0 -2px 0 ${wordAccent}99`,
+                                                boxShadow: isFuncWord
+                                                  ? `inset 0 -1.5px 0 ${underlineColor}${tCfg.isDark ? '52' : '48'}`
+                                                  : `inset 0 -2px 0 ${underlineColor}${tCfg.isDark ? 'B3' : '9E'}`,
                                               }
                                             : undefined
                                       }
@@ -433,6 +446,33 @@ export function EssayModule({
                   </article>
                 ))}
               </div>
+              </div>
+
+              <footer
+                aria-label="词性标注颜色说明"
+                className={`shrink-0 px-4 sm:px-6 md:px-7 py-2 border-t flex items-center gap-x-4 gap-y-1 flex-wrap text-[11px] transition-opacity duration-150 ${tCfg.borderClass} ${tCfg.mutedTextClass} ${
+                  highlightVocab ? 'opacity-100' : 'opacity-40'
+                }`}
+              >
+                <span className="font-medium opacity-75">词性</span>
+                {POS_LEGEND_ITEMS.map((item) => {
+                  const color = resolvePosColor(item.key, theme)
+                  const isFunc = item.key === 'func'
+                  return (
+                    <span key={item.key} className="inline-flex items-center gap-1.5">
+                      <span
+                        className="inline-block w-3.5 rounded-full"
+                        style={{
+                          height: isFunc ? '1.5px' : '2px',
+                          backgroundColor: color,
+                          opacity: isFunc ? 0.55 : 0.88,
+                        }}
+                      />
+                      <span>{item.label}</span>
+                    </span>
+                  )
+                })}
+              </footer>
             </section>
 
             {/* Right: Deep Word Analysis Card (PC side panel / Mobile bottom sheet) */}

@@ -13,9 +13,6 @@ export function ThemePicker({ theme, onChangeTheme }: ThemePickerProps) {
   const menuRef = useRef<HTMLDivElement | null>(null)
   const tCfg = getThemeConfig(theme)
 
-  const darkThemes = THEME_LIST.filter((t) => t.isDark)
-  const lightThemes = THEME_LIST.filter((t) => !t.isDark)
-
   useEffect(() => {
     if (!open) return
     const handleOutsideClick = (e: MouseEvent) => {
@@ -37,7 +34,7 @@ export function ThemePicker({ theme, onChangeTheme }: ThemePickerProps) {
           onChangeTheme(item.id)
           setOpen(false)
         }}
-        className={`w-full flex items-center justify-between gap-2 px-2.5 py-2 rounded-xl text-left transition cursor-pointer ${
+        className={`w-full flex items-center justify-between gap-2.5 px-2.5 py-2 rounded-xl text-left transition cursor-pointer ${
           active ? tCfg.accentSoftClass : tCfg.hoverBgClass
         }`}
       >
@@ -46,14 +43,17 @@ export function ThemePicker({ theme, onChangeTheme }: ThemePickerProps) {
             className="w-4 h-4 rounded-full shrink-0 flex items-center justify-center"
             style={{
               backgroundColor: item.swatchRing,
-              boxShadow: `0 0 0 1.5px ${item.swatch}`,
+              boxShadow: `inset 0 0 0 1px ${item.isDark ? 'rgba(255,255,255,0.16)' : 'rgba(15,23,42,0.14)'}, 0 0 0 1.5px ${item.swatch}`,
             }}
           >
-            <span className="w-2 h-2 rounded-full" style={{ backgroundColor: item.swatch }} />
+            <span className="w-1.5 h-1.5 rounded-full" style={{ backgroundColor: item.swatch }} />
           </span>
           <div className="min-w-0 leading-tight">
-            <div className="text-xs font-semibold truncate">{item.name}</div>
-            <div className={`text-[10px] truncate ${tCfg.mutedTextClass}`}>{item.desc}</div>
+            <div className="text-xs font-semibold truncate">
+              {item.name}
+              <span className={`ml-1.5 text-[10px] font-normal ${tCfg.mutedTextClass}`}>{item.nameEn}</span>
+            </div>
+            <div className={`text-[10px] mt-0.5 truncate ${tCfg.mutedTextClass}`}>{item.desc}</div>
           </div>
         </div>
         {active && <Check className="w-3.5 h-3.5 shrink-0" />}
@@ -74,27 +74,20 @@ export function ThemePicker({ theme, onChangeTheme }: ThemePickerProps) {
       >
         <Palette className="w-3.5 h-3.5" />
         <span
-          className="w-2.5 h-2.5 rounded-full border border-white/40 shrink-0"
-          style={{ backgroundColor: tCfg.swatch }}
+          className="w-2.5 h-2.5 rounded-full shrink-0"
+          style={{
+            backgroundColor: tCfg.swatch,
+            boxShadow: tCfg.isDark ? '0 0 0 1px rgba(255,255,255,0.2)' : '0 0 0 1px rgba(15,23,42,0.12)',
+          }}
         />
         <span className="hidden md:inline">{tCfg.name}</span>
       </button>
 
       {open && (
         <div
-          className={`absolute right-0 mt-2 w-56 rounded-2xl border backdrop-blur-xl shadow-2xl p-1.5 z-50 max-h-[72vh] overflow-y-auto thin-scrollbar ${tCfg.panelSolidClass}`}
+          className={`absolute right-0 mt-2 w-56 rounded-2xl border backdrop-blur-xl p-1.5 z-50 ${tCfg.panelSolidClass}`}
         >
-          <div className={`px-2.5 pt-1.5 pb-1 text-[10px] font-semibold uppercase tracking-wider ${tCfg.mutedTextClass}`}>
-            深色主题 ({darkThemes.length})
-          </div>
-          <div className="space-y-0.5">{darkThemes.map(renderItem)}</div>
-
-          <div className={`my-1.5 mx-2 border-t ${tCfg.borderClass}`} />
-
-          <div className={`px-2.5 pt-1 pb-1 text-[10px] font-semibold uppercase tracking-wider ${tCfg.mutedTextClass}`}>
-            浅色主题 ({lightThemes.length})
-          </div>
-          <div className="space-y-0.5">{lightThemes.map(renderItem)}</div>
+          <div className="space-y-0.5">{THEME_LIST.map(renderItem)}</div>
         </div>
       )}
     </div>

@@ -1,13 +1,13 @@
 # 英语单词知识图谱 (Word Knowledge Graph)
 
-前端使用 **Bun + Vite + React + TypeScript + Tailwind CSS** 搭建页面（兼顾 PC 和手机端），用 **Cytoscape.js**（配 `fcose` 分组布局 + 固化坐标）渲染单词知识图谱，并配套「语境作文精读」与「10 套深浅主题（参考 One Dark / Gerry Themes）」；
+前端使用 **Bun + Vite + React + TypeScript + Tailwind CSS** 搭建页面（兼顾 PC 和手机端），用 **Cytoscape.js**（配 `fcose` 分组布局 + 固化坐标）渲染单词知识图谱，并配套「语境作文精读」与「3 套 OKLCH 统一设计系统主题（雾白 / 墨夜 / 暖纸）」；
 数据前期直接读静态 **JSON** 文件（免服务器托管于 Cloudflare Pages），后期扩展到 6000+ 词时可无缝切换为 **Bun + Hono + SQLite / Cloudflare D1**。
 
 ## 核心功能
 
 * **知识图谱板块**：351 高频词按 10 大主题分组辐射，支持固化坐标秒开、中英文即时搜词（`/` 或 `Ctrl+K`）、固定卡片尺寸双语释义切换、点击朗读与「作文定位」跳转。
 * **语境作文板块**：全覆盖 351 词的 6 段英文短文，支持点击单词查看 5 板块精析（单词信息 / 记忆口诀 / 句中状态 / 常见场景 / 常见结构）、毛玻璃译文自测、`← / →` 方向键逐词精读与「图谱定位」双向联动。
-* **10 套精选主题**：5 深（One Dark / Gerry Oceanic / Nord / Tokyo Night / Gruvbox Dark）+ 5 浅（Gerry Light / Catppuccin Latte / Solarized Light / Everforest Light / 暖纸护眼），详见 [THEMES.md](./THEMES.md)。
+* **3 套精选主题**：雾白 Mist（默认日间）/ 墨夜 Midnight（夜间）/ 暖纸 Parchment（护眼阅读），采用 OKLCH 感知等亮分组色与中性普通节点，详见 [THEMES.md](./THEMES.md)。
 
 ## 目录结构
 
@@ -20,7 +20,7 @@
 │       └── essay-351.json          # 351 词全覆盖精读作文与两层精析数据
 ├── scripts/precompute-layout.ts    # Bun 离线预计算坐标脚本（扩展 6000+ 词用）
 ├── src/
-│   ├── constants/themes.ts         # 10 套全局主题配色配置
+│   ├── constants/themes.ts         # 3 套全局主题设计系统配置
 │   ├── modules/
 │   │   ├── graph/GraphModule.tsx   # 板块 1：知识图谱
 │   │   └── essay/

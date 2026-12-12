@@ -24,7 +24,7 @@ export function GraphControls({
 
   return (
     <div
-      className={`fixed left-3 md:left-4 z-20 flex flex-col gap-1 p-1 rounded-2xl border backdrop-blur-md shadow-lg transition-all ${
+      className={`fixed left-3 md:left-4 z-20 flex flex-col gap-1 p-1 rounded-2xl border backdrop-blur-md transition-all ${
         hasSelection ? 'bottom-[56vh] md:bottom-5' : 'bottom-4 md:bottom-5'
       } ${tCfg.panelClass}`}
     >

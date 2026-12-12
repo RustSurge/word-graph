@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from 'react'
-import { getThemeConfig, THEME_MAP } from './constants/themes'
+import { DEFAULT_THEME, getThemeConfig, THEME_MAP } from './constants/themes'
 import { useVocabData } from './hooks/useVocabData'
 import { EssayModule } from './modules/essay/EssayModule'
 import { GraphModule } from './modules/graph/GraphModule'
@@ -9,11 +9,20 @@ import type { ThemeMode } from './types/vocab'
 const THEME_STORAGE_KEY = 'word-graph-theme'
 
 const LEGACY_THEME_MAP: Record<string, ThemeMode> = {
-  midnight: 'onedark',
-  porcelain: 'gerry-light',
-  forest: 'gerry-oceanic',
-  cyber: 'tokyo-night',
-  'gerry-storm': 'tokyo-night',
+  onedark: 'midnight',
+  'gerry-oceanic': 'midnight',
+  nord: 'midnight',
+  'tokyo-night': 'midnight',
+  'gruvbox-dark': 'midnight',
+  forest: 'midnight',
+  cyber: 'midnight',
+  'gerry-storm': 'midnight',
+  'gerry-light': 'mist',
+  'catppuccin-latte': 'mist',
+  'everforest-light': 'mist',
+  porcelain: 'mist',
+  'solarized-light': 'parchment',
+  paper: 'parchment',
 }
 
 function getInitialTheme(): ThemeMode {
@@ -26,7 +35,7 @@ function getInitialTheme(): ThemeMode {
   } catch {
     // ignore storage errors
   }
-  return 'onedark'
+  return DEFAULT_THEME
 }
 
 export function App() {
@@ -75,7 +84,10 @@ export function App() {
   if (loading) {
     return (
       <div className={`w-full h-full flex flex-col items-center justify-center gap-3 ${tCfg.canvasClass} ${tCfg.pageTextClass}`}>
-        <div className="w-9 h-9 rounded-full border-2 border-indigo-500 border-t-transparent animate-spin" />
+        <div
+          className="w-9 h-9 rounded-full border-2 animate-spin"
+          style={{ borderColor: tCfg.swatch, borderTopColor: 'transparent' }}
+        />
         <p className={`text-sm ${tCfg.mutedTextClass}`}>正在加载英语单词知识图谱...</p>
       </div>
     )

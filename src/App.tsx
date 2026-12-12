@@ -53,6 +53,8 @@ export function App() {
     } catch {
       // ignore storage errors
     }
+    const cfg = getThemeConfig(theme)
+    document.documentElement.style.backgroundColor = cfg.swatchRing
   }, [theme])
 
   const handleChangeModule = useCallback((mod: AppModule) => {

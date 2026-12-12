@@ -9,7 +9,7 @@ export default defineConfig({
       output: {
         manualChunks: {
           react: ['react', 'react-dom'],
-          graph: ['cytoscape', 'cytoscape-fcose'],
+          graph: ['cytoscape'],
         },
       },
     },

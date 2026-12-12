@@ -10,7 +10,7 @@ import {
   X,
 } from 'lucide-react'
 import { formatPosAbbr, getThemeConfig } from '../../constants/themes'
-import { speakWord } from '../../services/vocabService'
+import { speakWord, useActiveSpeechKey } from '../../services/vocabService'
 import type { EssaySentence, EssayWordDetail, WordSentenceRole } from '../../types/essay'
 import type { ThemeMode, VocabGroup, VocabNode } from '../../types/vocab'
 
@@ -65,6 +65,7 @@ export function EssayWordPanel({
   onJumpToGraph,
 }: EssayWordPanelProps) {
   const tCfg = getThemeConfig(theme)
+  const activeSpeechKey = useActiveSpeechKey()
   // Rule 4: Single unified accent color across the entire detail panel for calm editorial rhythm
   const accent = tCfg.swatch
   const bodyScrollRef = useRef<HTMLDivElement | null>(null)
@@ -107,16 +108,25 @@ export function EssayWordPanel({
   const phonetic = detail?.phonetic ?? vocabNode?.phonetic ?? ''
   const pos = detail?.pos ?? vocabNode?.pos ?? ''
   const meaning = detail?.meaning ?? vocabNode?.meaning ?? '语境辅助词'
+  const wordSpeechKey = `essay-word:${displayWord.toLowerCase()}`
+  const isWordSpeaking = activeSpeechKey === wordSpeechKey
 
   return (
-    <aside
-      aria-label="单词精析卡片"
-      className={`
-        fixed inset-x-0 bottom-0 z-40 rounded-t-2xl max-h-[80vh] flex flex-col min-h-0 overflow-hidden border backdrop-blur-xl
-        lg:static lg:z-auto lg:rounded-2xl lg:max-h-full lg:h-full
-        ${tCfg.panelSolidClass}
-      `}
-    >
+    <>
+      {/* Mobile backdrop overlay so tapping outside the bottom sheet closes it cleanly */}
+      <div
+        aria-hidden="true"
+        onClick={onClose}
+        className="fixed inset-0 z-30 bg-black/30 backdrop-blur-[1px] lg:hidden"
+      />
+      <aside
+        aria-label="单词精析卡片"
+        className={`
+          fixed inset-x-0 bottom-0 z-40 rounded-t-2xl max-h-[80vh] flex flex-col min-h-0 overflow-hidden border backdrop-blur-xl
+          lg:static lg:z-auto lg:rounded-2xl lg:max-h-full lg:h-full
+          ${tCfg.panelSolidClass}
+        `}
+      >
       {/* Mobile handle */}
       <div className="flex justify-center pt-2 pb-1 lg:hidden">
         <div className={`w-10 h-1 rounded-full ${tCfg.isDark ? 'bg-white/20' : 'bg-black/15'}`} />
@@ -132,12 +142,14 @@ export function EssayWordPanel({
           <div className="flex items-center gap-1.5 shrink-0 flex-wrap justify-end">
             <button
               type="button"
-              onClick={() => speakWord(displayWord)}
-              className={`inline-flex items-center gap-1 text-xs px-2.5 py-1 rounded-full font-medium transition cursor-pointer hover:opacity-85 ${tCfg.accentSoftClass}`}
-              title="点击朗读单词发音"
+              onClick={() => speakWord(displayWord, wordSpeechKey)}
+              className={`inline-flex items-center gap-1 text-xs px-2.5 py-1 rounded-full font-medium transition cursor-pointer hover:opacity-85 ${
+                isWordSpeaking ? tCfg.accentBtnClass : tCfg.accentSoftClass
+              }`}
+              title={isWordSpeaking ? '点击停止朗读' : '点击朗读单词发音'}
             >
-              <Volume2 className="w-3.5 h-3.5" />
-              发音
+              <Volume2 className={`w-3.5 h-3.5 ${isWordSpeaking ? 'animate-pulse' : ''}`} />
+              {isWordSpeaking ? '停止' : '发音'}
             </button>
             {vocabNode && (
               <button
@@ -272,15 +284,23 @@ export function EssayWordPanel({
                         </span>
                         <span className="text-xs font-medium">{sc.meaning}</span>
                       </div>
-                      <button
-                        type="button"
-                        onClick={() => speakWord(sc.en)}
-                        className={`p-1 rounded-md shrink-0 transition cursor-pointer ${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`}
-                        title="朗读例句"
-                        aria-label="朗读例句"
-                      >
-                        <Volume2 className="w-3.5 h-3.5" />
-                      </button>
+                      {(() => {
+                        const scKey = `essay-scenario:${displayWord.toLowerCase()}:${i}`
+                        const isScSpeaking = activeSpeechKey === scKey
+                        return (
+                          <button
+                            type="button"
+                            onClick={() => speakWord(sc.en, scKey)}
+                            className={`p-1 rounded-md shrink-0 transition cursor-pointer ${
+                              isScSpeaking ? tCfg.accentSoftClass : `${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`
+                            }`}
+                            title={isScSpeaking ? '停止朗读例句' : '朗读例句'}
+                            aria-label={isScSpeaking ? '停止朗读例句' : '朗读例句'}
+                          >
+                            <Volume2 className={`w-3.5 h-3.5 ${isScSpeaking ? 'animate-pulse' : ''}`} />
+                          </button>
+                        )
+                      })()}
                     </div>
                     <div className="text-xs font-medium leading-relaxed">{sc.en}</div>
                     <div className={`text-[11px] mt-0.5 ${tCfg.mutedTextClass}`}>{sc.zh}</div>
@@ -345,5 +365,6 @@ export function EssayWordPanel({
         )}
       </div>
     </aside>
+    </>
   )
 }

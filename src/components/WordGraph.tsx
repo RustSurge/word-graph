@@ -1,14 +1,17 @@
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react'
 import cytoscape, { type Core, type ElementDefinition, type StylesheetStyle } from 'cytoscape'
-import fcose from 'cytoscape-fcose'
 import { getThemeConfig, resolveGroupColor } from '../constants/themes'
 import type { ThemeMode, VocabDataset, VocabNode } from '../types/vocab'
 import { computeInitialSeedPositions, computeNodeBoxSize } from '../utils/initialPositions'
 
 let fcoseRegistered = false
-if (!fcoseRegistered) {
-  cytoscape.use(fcose)
-  fcoseRegistered = true
+async function ensureFcoseRegistered(): Promise<void> {
+  if (fcoseRegistered) return
+  const { default: fcose } = await import('cytoscape-fcose')
+  if (!fcoseRegistered) {
+    cytoscape.use(fcose)
+    fcoseRegistered = true
+  }
 }
 
 export interface WordGraphHandle {
@@ -83,7 +86,7 @@ function computeVisualPalette(groupId: string, baseColor: string, theme: ThemeMo
 }
 
 const GRAPH_FONT_FAMILY =
-  '"Inter", "Noto Sans SC", "PingFang SC", "Segoe UI", "Hiragino Sans GB", "Microsoft YaHei UI", sans-serif'
+  '"Inter", "PingFang SC", "Segoe UI", "Hiragino Sans GB", "Microsoft YaHei UI", sans-serif'
 
 function buildStyles(theme: ThemeMode, showMeaning: boolean, showGroupBoxes: boolean): StylesheetStyle[] {
   const cfg = getThemeConfig(theme)
@@ -464,11 +467,15 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
     const container = containerRef.current
     if (!container) return
 
+    const hasPresetCoords =
+      dataset.nodes.length > 0 &&
+      dataset.nodes.every((n) => typeof n.x === 'number' && typeof n.y === 'number')
+
     const cy = cytoscape({
       container,
       elements: buildElements(dataset, theme),
       style: buildStyles(theme, showMeaning, showGroupBoxes),
-      layout: getLayoutOptions(dataset),
+      layout: { name: 'preset', fit: false },
       minZoom: 0.18,
       maxZoom: 4,
       wheelSensitivity: 2.0,
@@ -511,25 +518,55 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
     // Fit initial target (first active group if set, otherwise full graph) inside the safe area
     let cancelled = false
     let initRaf2 = 0
+    const fitInitial = () => {
+      if (cancelled || !cyRef.current) return
+      const initGroup = activeGroupIdRef.current
+      if (initGroup) {
+        const eles = cyRef.current
+          .elements(`[groupId = "${initGroup}"]`)
+          .union(cyRef.current.getElementById(initGroup))
+        if (eles.length > 0) {
+          fitElementsInSafeArea(cyRef.current, eles, { animate: false, padding: 32, maxZoom: 1.5 })
+          return
+        }
+      }
+      fitElementsInSafeArea(cyRef.current, cyRef.current.elements(), { animate: false, padding: 20 })
+    }
+
     const initRaf1 = requestAnimationFrame(() => {
       initRaf2 = requestAnimationFrame(() => {
-        if (!cancelled && cyRef.current) {
-          const initGroup = activeGroupIdRef.current
-          if (initGroup) {
-            const eles = cyRef.current
-              .elements(`[groupId = "${initGroup}"]`)
-              .union(cyRef.current.getElementById(initGroup))
-            if (eles.length > 0) {
-              fitElementsInSafeArea(cyRef.current, eles, { animate: false, padding: 32, maxZoom: 1.5 })
-              return
-            }
-          }
-          fitElementsInSafeArea(cyRef.current, cyRef.current.elements(), { animate: false, padding: 20 })
+        if (!hasPresetCoords) {
+          void ensureFcoseRegistered().then(() => {
+            if (cancelled || !cyRef.current) return
+            const layout = cyRef.current.layout({
+              ...getLayoutOptions(dataset),
+              stop: fitInitial,
+            } as cytoscape.LayoutOptions)
+            layout.run()
+          })
+          return
         }
+        fitInitial()
       })
     })
 
-    // Repaint Canvas labels once web fonts (Inter / Noto Sans SC) finish loading
+    // Auto-resize canvas when browser window resizes or mobile orientation changes
+    let resizeRaf = 0
+    let resizeObserver: ResizeObserver | null = null
+    if (typeof ResizeObserver !== 'undefined') {
+      resizeObserver = new ResizeObserver(() => {
+        if (cancelled) return
+        cancelAnimationFrame(resizeRaf)
+        resizeRaf = requestAnimationFrame(() => {
+          if (!cancelled && cyRef.current && container.clientWidth > 0 && container.clientHeight > 0) {
+            cyRef.current.resize()
+          }
+        })
+      })
+      resizeObserver.observe(container)
+    }
+
+    // Repaint Canvas labels once web fonts (Inter) finish loading
     if (typeof document !== 'undefined' && 'fonts' in document) {
       document.fonts.ready.then(() => {
         if (!cancelled && cyRef.current) {
@@ -542,6 +579,8 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
       cancelled = true
       cancelAnimationFrame(initRaf1)
       cancelAnimationFrame(initRaf2)
+      cancelAnimationFrame(resizeRaf)
+      resizeObserver?.disconnect()
       cy.destroy()
       cyRef.current = null
     }
@@ -721,12 +760,15 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
           return
         }
 
-        const layout = cy.layout({
-          ...getLayoutOptions(dataset),
-          animate: true,
-          animationDuration: 500,
-        } as cytoscape.LayoutOptions)
-        layout.run()
+        void ensureFcoseRegistered().then(() => {
+          if (!cyRef.current) return
+          const layout = cyRef.current.layout({
+            ...getLayoutOptions(dataset),
+            animate: true,
+            animationDuration: 500,
+          } as cytoscape.LayoutOptions)
+          layout.run()
+        })
       },
     }),
     [dataset]

@@ -1,6 +1,6 @@
 import { BookOpenText, Compass, Sparkles, Volume2, X } from 'lucide-react'
 import { getThemeConfig, resolveGroupColor } from '../constants/themes'
-import { speakWord } from '../services/vocabService'
+import { speakWord, useActiveSpeechKey } from '../services/vocabService'
 import type { ThemeMode, VocabGroup, VocabNode } from '../types/vocab'
 
 interface WordDetailPanelProps {
@@ -27,6 +27,9 @@ export function WordDetailPanel({
   if (!node) return null
 
   const tCfg = getThemeConfig(theme)
+  const activeSpeechKey = useActiveSpeechKey()
+  const speechKey = `graph-word:${node.id}`
+  const isSpeaking = activeSpeechKey === speechKey
   const centerNode = groupWords.find((w) => w.isCenter)
   const peerWords = groupWords.filter((w) => w.id !== node.id)
   const groupAccent = group ? resolveGroupColor(group.id, group.color, theme) : '#6366F1'
@@ -64,12 +67,14 @@ export function WordDetailPanel({
               </span>
               <button
                 type="button"
-                onClick={() => speakWord(node.word)}
-                className={`inline-flex items-center gap-1 text-xs px-2 py-0.5 rounded-full transition cursor-pointer hover:opacity-85 ${tCfg.accentSoftClass}`}
-                title="点击朗读发音"
+                onClick={() => speakWord(node.word, speechKey)}
+                className={`inline-flex items-center gap-1 text-xs px-2 py-0.5 rounded-full transition cursor-pointer hover:opacity-85 ${
+                  isSpeaking ? tCfg.accentBtnClass : tCfg.accentSoftClass
+                }`}
+                title={isSpeaking ? '点击停止朗读' : '点击朗读发音'}
               >
-                <Volume2 className="w-3.5 h-3.5" />
-                发音
+                <Volume2 className={`w-3.5 h-3.5 ${isSpeaking ? 'animate-pulse' : ''}`} />
+                {isSpeaking ? '停止' : '发音'}
               </button>
               {onJumpToEssay && (
                 <button

@@ -9,7 +9,7 @@ import {
   resolvePosColor,
 } from '../../constants/themes'
 import { useEssayData } from '../../hooks/useEssayData'
-import { speakWord } from '../../services/vocabService'
+import { speakWord, useActiveSpeechKey } from '../../services/vocabService'
 import type { AppModule, EssaySentence } from '../../types/essay'
 import type { ThemeMode, VocabGroup, VocabNode } from '../../types/vocab'
 import { EssayWordPanel } from './EssayWordPanel'
@@ -74,6 +74,7 @@ export function EssayModule({
   }
 
   const tCfg = getThemeConfig(theme)
+  const activeSpeechKey = useActiveSpeechKey()
 
   // Only once on very first open (desktop): pre-select the very first word of Sentence 1
   useEffect(() => {
@@ -321,15 +322,25 @@ export function EssayModule({
                           {para.title}
                         </span>
                       </h2>
-                      <button
-                        type="button"
-                        onClick={() => speakWord(para.sentences.map((s) => s.en).join(' '))}
-                        className={`inline-flex items-center gap-1 text-[11px] px-2 py-1 rounded-lg transition cursor-pointer ${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`}
-                        title="朗读本段"
-                      >
-                        <Volume2 className="w-3.5 h-3.5" />
-                        <span>朗读</span>
-                      </button>
+                      {(() => {
+                        const paraKey = `essay-para:${para.id}`
+                        const isParaSpeaking = activeSpeechKey === paraKey
+                        return (
+                          <button
+                            type="button"
+                            onClick={() => speakWord(para.sentences.map((s) => s.en).join(' '), paraKey)}
+                            className={`inline-flex items-center gap-1 text-[11px] px-2 py-1 rounded-lg transition cursor-pointer ${
+                              isParaSpeaking
+                                ? tCfg.accentSoftClass
+                                : `${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`
+                            }`}
+                            title={isParaSpeaking ? '点击停止朗读' : '朗读本段'}
+                          >
+                            <Volume2 className={`w-3.5 h-3.5 ${isParaSpeaking ? 'animate-pulse' : ''}`} />
+                            <span>{isParaSpeaking ? '停止' : '朗读'}</span>
+                          </button>
+                        )
+                      })()}
                     </div>
 
                     <div className="space-y-3">
@@ -417,15 +428,25 @@ export function EssayModule({
                                 })}
                               </p>
 
-                              <button
-                                type="button"
-                                onClick={() => speakWord(sentence.en)}
-                                className={`mt-1 shrink-0 p-1.5 rounded-lg opacity-45 group-hover:opacity-100 focus:opacity-100 transition cursor-pointer ${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`}
-                                title="朗读本句"
-                                aria-label="朗读本句"
-                              >
-                                <Volume2 className="w-3.5 h-3.5" />
-                              </button>
+                              {(() => {
+                                const sentKey = `essay-sent:${sentence.id}`
+                                const isSentSpeaking = activeSpeechKey === sentKey
+                                return (
+                                  <button
+                                    type="button"
+                                    onClick={() => speakWord(sentence.en, sentKey)}
+                                    className={`mt-1 shrink-0 p-1.5 rounded-lg transition cursor-pointer ${
+                                      isSentSpeaking
+                                        ? `${tCfg.accentSoftClass} opacity-100`
+                                        : `opacity-45 group-hover:opacity-100 focus:opacity-100 ${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`
+                                    }`}
+                                    title={isSentSpeaking ? '停止朗读本句' : '朗读本句'}
+                                    aria-label={isSentSpeaking ? '停止朗读本句' : '朗读本句'}
+                                  >
+                                    <Volume2 className={`w-3.5 h-3.5 ${isSentSpeaking ? 'animate-pulse' : ''}`} />
+                                  </button>
+                                )
+                              })()}
                             </div>
 
                             <p

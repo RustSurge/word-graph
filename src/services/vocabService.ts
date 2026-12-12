@@ -1,3 +1,4 @@
+import { useSyncExternalStore } from 'react'
 import type { VocabDataset, VocabNode } from '../types/vocab'
 
 /**
@@ -38,37 +39,245 @@ class JsonVocabProvider implements VocabDataProvider {
   }
 }
 
-/**
- * Future Bun + Hono + SQLite provider template:
- *
- * class ApiVocabProvider implements VocabDataProvider {
- *   constructor(private baseUrl = '/api') {}
- *   async loadDataset(): Promise<VocabDataset> {
- *     const res = await fetch(`${this.baseUrl}/graph/skeleton`)
- *     return res.json()
- *   }
- *   async getWordDetail(id: string): Promise<VocabNode | null> {
- *     const res = await fetch(`${this.baseUrl}/words/${encodeURIComponent(id)}`)
- *     return res.ok ? res.json() : null
- *   }
- * }
- */
-
 export const vocabService: VocabDataProvider = new JsonVocabProvider(DEFAULT_VOCAB_URL)
 
-/** Zero-dependency browser English pronunciation using Web Speech API */
-export function speakWord(word: string): boolean {
+// ==================== Enhanced Pronunciation Controller ====================
+
+let activeSpeechKey: string | null = null
+let activeAudio: HTMLAudioElement | null = null
+let activeUtterance: SpeechSynthesisUtterance | null = null
+let pendingTimer: number | null = null
+let speechSessionId = 0
+let cachedPreferredVoice: SpeechSynthesisVoice | null = null
+const speechListeners = new Set<() => void>()
+
+function emitSpeechState(nextKey: string | null) {
+  if (activeSpeechKey === nextKey) return
+  activeSpeechKey = nextKey
+  for (const listener of speechListeners) {
+    listener()
+  }
+}
+
+function subscribeSpeech(listener: () => void) {
+  speechListeners.add(listener)
+  return () => {
+    speechListeners.delete(listener)
+  }
+}
+
+function getSpeechSnapshot() {
+  return activeSpeechKey
+}
+
+/** Reactive hook returning the key of the currently playing word/sentence/paragraph (or null) */
+export function useActiveSpeechKey(): string | null {
+  return useSyncExternalStore(subscribeSpeech, getSpeechSnapshot, () => null)
+}
+
+function pickBestEnglishVoice(): SpeechSynthesisVoice | null {
+  if (typeof window === 'undefined' || !('speechSynthesis' in window)) return null
+  const voices = window.speechSynthesis.getVoices()
+  if (voices.length === 0) return cachedPreferredVoice
+
+  const enVoices = voices.filter((v) => v.lang.toLowerCase().startsWith('en'))
+  if (enVoices.length === 0) return null
+
+  const preferredPatterns = [
+    /microsoft\s+(aria|jenny|guy|ana).*online/i,
+    /google\s+us\s+english/i,
+    /samantha/i,
+    /alex/i,
+    /aria|jenny|zira/i,
+  ]
+
+  for (const pattern of preferredPatterns) {
+    const match = enVoices.find((v) => pattern.test(v.name))
+    if (match) {
+      cachedPreferredVoice = match
+      return match
+    }
+  }
+
+  const usVoice = enVoices.find((v) => v.lang.toLowerCase() === 'en-us') ?? enVoices[0]
+  cachedPreferredVoice = usVoice
+  return usVoice
+}
+
+if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+  pickBestEnglishVoice()
+  window.speechSynthesis.addEventListener?.('voiceschanged', () => {
+    pickBestEnglishVoice()
+  })
+}
+
+export function stopSpeaking(): void {
+  speechSessionId += 1
+  if (pendingTimer !== null) {
+    window.clearTimeout(pendingTimer)
+    pendingTimer = null
+  }
+  if (activeAudio) {
+    activeAudio.onended = null
+    activeAudio.onerror = null
+    activeAudio.pause()
+    activeAudio.src = ''
+    activeAudio = null
+  }
+  if (activeUtterance) {
+    activeUtterance.onend = null
+    activeUtterance.onerror = null
+    activeUtterance = null
+  }
+  if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+    try {
+      window.speechSynthesis.cancel()
+    } catch {
+      // ignore synthesis cancel errors
+    }
+  }
+  emitSpeechState(null)
+}
+
+function speakViaWebSpeech(text: string, session: number): boolean {
   if (typeof window === 'undefined' || !('speechSynthesis' in window)) {
+    if (session === speechSessionId) emitSpeechState(null)
     return false
   }
+
+  const synth = window.speechSynthesis
+  const wasBusy = synth.speaking || synth.pending
   try {
-    window.speechSynthesis.cancel()
-    const utterance = new SpeechSynthesisUtterance(word)
-    utterance.lang = 'en-US'
-    utterance.rate = 0.92
-    window.speechSynthesis.speak(utterance)
-    return true
+    if (wasBusy) synth.cancel()
   } catch {
+    // ignore
+  }
+
+  const start = () => {
+    if (session !== speechSessionId) return
+    try {
+      const utterance = new SpeechSynthesisUtterance(text)
+      utterance.lang = 'en-US'
+      utterance.rate = 0.94
+      const voice = pickBestEnglishVoice()
+      if (voice) utterance.voice = voice
+
+      // Keep strong reference so Chromium doesn't GC long utterances mid-playback
+      activeUtterance = utterance
+      utterance.onend = () => {
+        if (session === speechSessionId) {
+          if (activeUtterance) {
+    activeUtterance.onend = null
+    activeUtterance.onerror = null
+    activeUtterance = null
+  }
+          emitSpeechState(null)
+        }
+      }
+      utterance.onerror = () => {
+        if (session === speechSessionId) {
+          if (activeUtterance) {
+    activeUtterance.onend = null
+    activeUtterance.onerror = null
+    activeUtterance = null
+  }
+          emitSpeechState(null)
+        }
+      }
+      synth.speak(utterance)
+    } catch {
+      if (session === speechSessionId) {
+        if (activeUtterance) {
+    activeUtterance.onend = null
+    activeUtterance.onerror = null
+    activeUtterance = null
+  }
+        emitSpeechState(null)
+      }
+    }
+  }
+
+  // Chromium occasionally drops utterances invoked synchronously right after cancel()
+  if (wasBusy) {
+    pendingTimer = window.setTimeout(() => {
+      pendingTimer = null
+      start()
+    }, 45)
+  } else {
+    start()
+  }
+  return true
+}
+
+const SINGLE_WORD_RE = /^[A-Za-z]+(?:[-'][A-Za-z]+)*$/
+
+/**
+ * Play English pronunciation:
+ * - Single words try real human US dictionary audio first, falling back seamlessly to Web Speech API.
+ * - Sentences/paragraphs use upgraded Web Speech API with best available en-US voice.
+ * - Clicking the same playing key again toggles playback off.
+ */
+export function speakWord(text: string, key?: string): boolean {
+  const clean = text.trim()
+  if (!clean || typeof window === 'undefined') return false
+
+  const targetKey = key ?? clean
+  if (activeSpeechKey === targetKey) {
+    stopSpeaking()
     return false
   }
+
+  stopSpeaking()
+  const session = speechSessionId
+  emitSpeechState(targetKey)
+
+  if (SINGLE_WORD_RE.test(clean) && typeof Audio !== 'undefined') {
+    const audio = new Audio(
+      `https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(clean.toLowerCase())}&type=2`
+    )
+    activeAudio = audio
+    let settled = false
+
+    const fallback = () => {
+      if (settled || session !== speechSessionId) return
+      settled = true
+      if (pendingTimer !== null) {
+        window.clearTimeout(pendingTimer)
+        pendingTimer = null
+      }
+      if (activeAudio === audio) {
+        activeAudio.onended = null
+        activeAudio.onerror = null
+        activeAudio.pause()
+        activeAudio = null
+      }
+      speakViaWebSpeech(clean, session)
+    }
+
+    // Fast fallback if remote audio hangs on restricted networks
+    pendingTimer = window.setTimeout(fallback, 2200)
+
+    audio.onplaying = () => {
+      if (pendingTimer !== null) {
+        window.clearTimeout(pendingTimer)
+        pendingTimer = null
+      }
+    }
+    audio.onended = () => {
+      settled = true
+      if (session === speechSessionId) {
+        activeAudio = null
+        emitSpeechState(null)
+      }
+    }
+    audio.onerror = fallback
+
+    const playPromise = audio.play()
+    if (playPromise && typeof playPromise.catch === 'function') {
+      playPromise.catch(fallback)
+    }
+    return true
+  }
+
+  return speakViaWebSpeech(clean, session)
 }

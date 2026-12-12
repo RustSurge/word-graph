@@ -2,19 +2,32 @@
 <html lang="zh-CN">
   <head>
     <meta charset="UTF-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
-    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <title>英语单词知识图谱 · Word Graph</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      ;(function () {
+        try {
+          var saved = localStorage.getItem('word-graph-theme')
+          var darkKeys = ['midnight', 'onedark', 'gerry-oceanic', 'nord', 'tokyo-night', 'gruvbox-dark', 'forest', 'cyber', 'gerry-storm']
+          var warmKeys = ['parchment', 'paper', 'solarized-light']
+          var bg = '#f4f6fa', fg = '#1a2130'
+          if (saved && darkKeys.indexOf(saved) !== -1) { bg = '#0f1218'; fg = '#e8ecf3' }
+          else if (saved && warmKeys.indexOf(saved) !== -1) { bg = '#f4eee2'; fg = '#2a241c' }
+          document.documentElement.style.backgroundColor = bg
+          document.documentElement.style.color = fg
+        } catch (e) {}
+      })()
+    </script>
+    <link rel="preconnect" href="https://fonts.loli.net" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600;700&display=swap"
+      href="https://fonts.loli.net/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
       rel="stylesheet"
+      media="print"
+      onload="this.media='all'"
     />
   </head>
-  <body class="bg-[#282c34] text-[#d7dae0] antialiased selection:bg-[#61afef]/30 overflow-hidden">
+  <body class="antialiased selection:bg-[#315dd4]/20 overflow-hidden">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

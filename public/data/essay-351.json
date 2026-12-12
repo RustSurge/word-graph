@@ -4,8 +4,8 @@
     "titleZh": "现代人的健康、学习与工作之旅（351词全覆盖精读）",
     "coveredWords": 351,
     "totalTargetWords": 351,
-    "detailedSentences": 5,
-    "detailedWords": 103,
+    "detailedSentences": 11,
+    "detailedWords": 209,
     "totalSentences": 35
   },
   "paragraphs": [
@@ -54,32 +54,38 @@
         {
           "id": "s6",
           "en": "First, good health is the base of everything we do, because without a strong body and a fresh brain, few tasks seem easy.",
-          "zh": "首先，良好的健康是我们所做一切的基础，因为没有强健的身体和清醒的大脑，几乎没有事情显得轻松。"
+          "zh": "首先，良好的健康是我们所做一切的基础，因为没有强健的身体和清醒的大脑，几乎没有事情显得轻松。",
+          "detailed": true
         },
         {
           "id": "s7",
           "en": "According to a recent American research report, a healthy diet, clean water, and enough sleep can reduce the risk of serious disease and create lasting energy.",
-          "zh": "根据美国近期的一份研究报告，健康的饮食、洁净的饮水和充足的睡眠可以降低患严重疾病的风险并创造持久的能量。"
+          "zh": "根据美国近期的一份研究报告，健康的饮食、洁净的饮水和充足的睡眠可以降低患严重疾病的风险并创造持久的能量。",
+          "detailed": true
         },
         {
           "id": "s8",
           "en": "Every scientist and researcher will often study the link between daily food and physical activity, and how they affect human living quality over a long term.",
-          "zh": "每位科学家和研究人员都会经常研究日常饮食与体力活动之间的联系，以及它们如何在长期内影响人类的生活质量。"
+          "zh": "每位科学家和研究人员都会经常研究日常饮食与体力活动之间的联系，以及它们如何在长期内影响人类的生活质量。",
+          "detailed": true
         },
         {
           "id": "s9",
           "en": "In one survey with over two million people, each participant who would eat well, sleep early, and walk their dog outside could feel much better than those who stay inside all day.",
-          "zh": "在一项超过两百万人参加的调查中，每一位饮食良好、早睡并在户外遛狗的参与者，都比整天待在室内的人感觉好得多。"
+          "zh": "在一项超过两百万人参加的调查中，每一位饮食良好、早睡并在户外遛狗的参与者，都比整天待在室内的人感觉好得多。",
+          "detailed": true
         },
         {
           "id": "s10",
           "en": "Actually, a lack of rest and care may cause people to fall into bad habits, while even a little outdoor play and a quick move around the park help keep the mind calm.",
-          "zh": "事实上，缺乏休息与照料可能让人陷入不良习惯，而哪怕一点点户外玩耍或在公园里简单走动，也有助于保持头脑平静。"
+          "zh": "事实上，缺乏休息与照料可能让人陷入不良习惯，而哪怕一点点户外玩耍或在公园里简单走动，也有助于保持头脑平静。",
+          "detailed": true
         },
         {
           "id": "s11",
           "en": "Whether you live in a small house or a large building, taking care of your inner self and every animal at home brings real love and a deep sense of peace.",
-          "zh": "无论你住在小房子还是大楼里，照顾好内在的自我以及家里的每一只动物，都会带来真挚的爱与深深的宁静感。"
+          "zh": "无论你住在小房子还是大楼里，照顾好内在的自我以及家里的每一只动物，都会带来真挚的爱与深深的宁静感。",
+          "detailed": true
         }
       ]
     },
@@ -432,6 +438,90 @@
         }
       ]
     },
+    "according": {
+      "word": "according",
+      "phonetic": "/əˈkɔːrdɪŋ/",
+      "meaning": "根据；按照（固定搭配 according to）",
+      "pos": "副词 / 介词短语成分",
+      "mnemonic": "according：几乎永远和 to 牵手出现——according to = 根据……（绝不能说 according to me）",
+      "scenarios": [
+        {
+          "phrase": "according to + 报告/人",
+          "meaning": "根据……所说",
+          "en": "According to a recent report, sleep matters most.",
+          "zh": "根据近期一份报告，睡眠最重要。"
+        },
+        {
+          "phrase": "according to plan",
+          "meaning": "按照计划",
+          "en": "Everything is going according to plan.",
+          "zh": "一切都在按计划进行。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "According to + 名词, 主句",
+          "example": "According to the survey, ...",
+          "zh": "根据这项调查，……"
+        }
+      ]
+    },
+    "activity": {
+      "word": "activity",
+      "phonetic": "/ækˈtɪvəti/",
+      "meaning": "活动；运动；活跃",
+      "pos": "名词",
+      "mnemonic": "activity：active（活跃的）变名词 → 活动（复数 activities）",
+      "scenarios": [
+        {
+          "phrase": "physical activity",
+          "meaning": "体力活动，体育锻炼",
+          "en": "Daily physical activity boosts energy.",
+          "zh": "每天的体力活动能提升精力。"
+        },
+        {
+          "phrase": "outdoor activities",
+          "meaning": "户外活动",
+          "en": "Kids love outdoor activities on weekends.",
+          "zh": "孩子们周末喜欢户外活动。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "physical / daily / outdoor + activity",
+          "example": "physical activity",
+          "zh": "体力活动"
+        }
+      ]
+    },
+    "actually": {
+      "word": "actually",
+      "phonetic": "/ˈæktʃuəli/",
+      "meaning": "实际上；事实上",
+      "pos": "副词",
+      "mnemonic": "actually：放句首表“其实/说实话”，相当于 in fact，口语书面都超高频",
+      "scenarios": [
+        {
+          "phrase": "Actually, + 句子",
+          "meaning": "事实上，其实……",
+          "en": "Actually, a short walk helps a lot.",
+          "zh": "其实，散一小会儿步很有帮助。"
+        },
+        {
+          "phrase": "not actually",
+          "meaning": "实际上并不",
+          "en": "This word is not actually hard.",
+          "zh": "这个词其实并不难。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "Actually, + 完整句子",
+          "example": "Actually, lack of rest hurts focus.",
+          "zh": "事实上，缺乏休息会伤害专注力。"
+        }
+      ]
+    },
     "adult": {
       "word": "adult",
       "phonetic": "/ˈædʌlt/",
@@ -468,6 +558,34 @@
           "pattern": "adult + 名词",
           "example": "adult education",
           "zh": "成人教育"
+        }
+      ]
+    },
+    "affect": {
+      "word": "affect",
+      "phonetic": "/əˈfekt/",
+      "meaning": "影响；打动",
+      "pos": "动词",
+      "mnemonic": "affect（动词：影响）vs effect（名词：效果/影响）——牢记「a 动作，e 结果」",
+      "scenarios": [
+        {
+          "phrase": "affect + 健康/质量",
+          "meaning": "影响……",
+          "en": "Daily food affects your health deeply.",
+          "zh": "日常饮食深刻影响你的健康。"
+        },
+        {
+          "phrase": "be affected by",
+          "meaning": "受……影响",
+          "en": "Sleep is easily affected by stress.",
+          "zh": "睡眠很容易受压力影响。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "主语 + affect + 名词",
+          "example": "affect human living quality",
+          "zh": "影响人类生活质量"
         }
       ]
     },
@@ -510,6 +628,45 @@
         }
       ]
     },
+    "all": {
+      "word": "all",
+      "phonetic": "/ɔːl/",
+      "meaning": "全部；所有的；整整",
+      "pos": "限定词 / 代词",
+      "mnemonic": "all：三者及以上全包用 all（两者用 both），all day = 整天",
+      "scenarios": [
+        {
+          "phrase": "all day / all night",
+          "meaning": "一整天 / 整晚",
+          "en": "Don't stay inside all day.",
+          "zh": "别一整天待在屋里。"
+        },
+        {
+          "phrase": "all of + 复数",
+          "meaning": "所有的……",
+          "en": "All of us need clean water.",
+          "zh": "我们所有人都需要干净的水。"
+        },
+        {
+          "phrase": "above all / after all",
+          "meaning": "最重要的是 / 毕竟",
+          "en": "After all, health comes first.",
+          "zh": "毕竟，健康第一。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "all + day / week / year",
+          "example": "stay inside all day",
+          "zh": "整天待在室内"
+        },
+        {
+          "pattern": "all (of) + the + 名词",
+          "example": "all the words",
+          "zh": "所有单词"
+        }
+      ]
+    },
     "almost": {
       "word": "almost",
       "phonetic": "/ˈɔːlmoʊst/",
@@ -546,6 +703,34 @@
           "pattern": "almost + 形容词 / 数字",
           "example": "almost ten years",
           "zh": "将近十年"
+        }
+      ]
+    },
+    "american": {
+      "word": "American",
+      "phonetic": "/əˈmerɪkən/",
+      "meaning": "美国的；美国人的；美国人",
+      "pos": "形容词 / 名词",
+      "mnemonic": "American：America（美国）加 n → 美国的 / 美国人（首字母永远大写！）",
+      "scenarios": [
+        {
+          "phrase": "American + 名词",
+          "meaning": "美国的……",
+          "en": "An American research report shared this finding.",
+          "zh": "一份美国研究报告分享了这一发现。"
+        },
+        {
+          "phrase": "American English",
+          "meaning": "美式英语",
+          "en": "This app uses American English pronunciation.",
+          "zh": "这个应用采用美式英语发音。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "an American + 名词",
+          "example": "a recent American research report",
+          "zh": "近期一份美国研究报告"
         }
       ]
     },
@@ -635,6 +820,34 @@
           "pattern": "比较级 + and + 比较级",
           "example": "more and more people",
           "zh": "越来越多的人"
+        }
+      ]
+    },
+    "animal": {
+      "word": "animal",
+      "phonetic": "/ˈænɪml/",
+      "meaning": "动物",
+      "pos": "名词",
+      "mnemonic": "animal：所有动物的总称（野生动物 wild animals，家里宠物 pets）",
+      "scenarios": [
+        {
+          "phrase": "wild / farm animal",
+          "meaning": "野生动物 / 农场动物",
+          "en": "We should protect wild animals.",
+          "zh": "我们应当保护野生动物。"
+        },
+        {
+          "phrase": "every animal at home",
+          "meaning": "家里的每只小动物",
+          "en": "Take good care of every animal at home.",
+          "zh": "照顾好家里的每一只小动物。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "an / every + animal",
+          "example": "every animal at home",
+          "zh": "家里的每只动物"
         }
       ]
     },
@@ -838,6 +1051,72 @@
         }
       ]
     },
+    "bad": {
+      "word": "bad",
+      "phonetic": "/bæd/",
+      "meaning": "坏的；不良的；糟糕的",
+      "pos": "形容词",
+      "mnemonic": "bad：good 的反义词，比较级/最高级不规则：bad → worse → worst",
+      "scenarios": [
+        {
+          "phrase": "bad habits",
+          "meaning": "不良习惯",
+          "en": "Lack of rest leads to bad habits.",
+          "zh": "缺乏休息会导致不良习惯。"
+        },
+        {
+          "phrase": "be bad for",
+          "meaning": "对……有害",
+          "en": "Too much stress is bad for your body.",
+          "zh": "压力太大对身体有害。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "bad + 名词",
+          "example": "bad habits / bad news",
+          "zh": "坏习惯 / 坏消息"
+        },
+        {
+          "pattern": "be bad for + 名词",
+          "example": "bad for your health",
+          "zh": "对健康有害"
+        }
+      ]
+    },
+    "base": {
+      "word": "base",
+      "phonetic": "/beɪs/",
+      "meaning": "基础；底座；基地；以……为基础",
+      "pos": "名词 / 动词",
+      "mnemonic": "base：最底层支撑叫「基础」，动词常用 be based on（基于……）",
+      "scenarios": [
+        {
+          "phrase": "the base of ...",
+          "meaning": "……的基础",
+          "en": "Good health is the base of everything.",
+          "zh": "好身体是一切的基础。"
+        },
+        {
+          "phrase": "be based on",
+          "meaning": "基于，以……为依据",
+          "en": "The report is based on real data.",
+          "zh": "这份报告基于真实数据。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "the base of + 名词",
+          "example": "the base of everything",
+          "zh": "一切的基础"
+        },
+        {
+          "pattern": "be based on + 名词",
+          "example": "based on research",
+          "zh": "基于研究"
+        }
+      ]
+    },
     "be": {
       "word": "be",
       "phonetic": "/biː/",
@@ -874,6 +1153,39 @@
           "pattern": "to + be + 名词/形容词",
           "example": "want to be healthy",
           "zh": "想要保持健康"
+        }
+      ]
+    },
+    "because": {
+      "word": "because",
+      "phonetic": "/bɪˈkɔːz/",
+      "meaning": "因为",
+      "pos": "连词",
+      "mnemonic": "because：英语里「because 和 so 不能同时出现在一句话里」（中文可以，英文只能二选一！）",
+      "scenarios": [
+        {
+          "phrase": "because + 完整句子",
+          "meaning": "因为……",
+          "en": "I slept early because I felt tired.",
+          "zh": "我早睡了，因为我觉得累了。"
+        },
+        {
+          "phrase": "because of + 名词",
+          "meaning": "因为/由于某事（后不接句子）",
+          "en": "We stayed home because of the rain.",
+          "zh": "因为下雨我们待在家里。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "主句, because + 原因从句",
+          "example": "health matters, because without it...",
+          "zh": "健康很重要，因为没有它……"
+        },
+        {
+          "pattern": "because of + 名词短语",
+          "example": "because of hard work",
+          "zh": "因为努力工作"
         }
       ]
     },
@@ -994,6 +1306,96 @@
         }
       ]
     },
+    "better": {
+      "word": "better",
+      "phonetic": "/ˈbetər/",
+      "meaning": "更好的；更好地（good/well 的比较级）",
+      "pos": "形容词 / 副词",
+      "mnemonic": "better：good/well → better → best，前面加 much 叫 much better（好得多）",
+      "scenarios": [
+        {
+          "phrase": "feel much better",
+          "meaning": "感觉好得多",
+          "en": "After a good sleep, I feel much better.",
+          "zh": "睡了个好觉后，我感觉好多了。"
+        },
+        {
+          "phrase": "better than",
+          "meaning": "比……更好",
+          "en": "Fresh food is better than fast food.",
+          "zh": "新鲜食物比快餐更好。"
+        },
+        {
+          "phrase": "had better do",
+          "meaning": "最好做某事",
+          "en": "You had better drink more water.",
+          "zh": "你最好多喝点水。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "(much) better than + 对象",
+          "example": "much better than those who stay inside",
+          "zh": "比整天待在室内的人好得多"
+        }
+      ]
+    },
+    "between": {
+      "word": "between",
+      "phonetic": "/bɪˈtwiːn/",
+      "meaning": "在……之间（常指两者）",
+      "pos": "介词",
+      "mnemonic": "between：专管「两者之间」（between A and B）；三者及以上之中用 among",
+      "scenarios": [
+        {
+          "phrase": "between A and B",
+          "meaning": "在 A 和 B 之间",
+          "en": "Study the link between food and health.",
+          "zh": "研究饮食与健康之间的联系。"
+        },
+        {
+          "phrase": "between + 时间/数字",
+          "meaning": "在……和……之间",
+          "en": "Call me between two and four.",
+          "zh": "两点到四点之间给我打电话。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "between A and B",
+          "example": "between daily food and physical activity",
+          "zh": "在日常饮食与体力活动之间"
+        }
+      ]
+    },
+    "body": {
+      "word": "body",
+      "phonetic": "/ˈbɑːdi/",
+      "meaning": "身体；主体",
+      "pos": "名词",
+      "mnemonic": "body：身体（body and mind = 身心），还构成 everybody / somebody / nobody",
+      "scenarios": [
+        {
+          "phrase": "a strong / healthy body",
+          "meaning": "强健的 / 健康的身体",
+          "en": "Exercise builds a strong body.",
+          "zh": "锻炼能塑造强健的身体。"
+        },
+        {
+          "phrase": "body and mind",
+          "meaning": "身心",
+          "en": "Sleep restores both body and mind.",
+          "zh": "睡眠能恢复身心状态。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "形容词 + body",
+          "example": "a strong body",
+          "zh": "强健的身体"
+        }
+      ]
+    },
     "both": {
       "word": "both",
       "phonetic": "/boʊθ/",
@@ -1030,6 +1432,90 @@
           "pattern": "both of + them/us/the...",
           "example": "both of us",
           "zh": "我们俩"
+        }
+      ]
+    },
+    "brain": {
+      "word": "brain",
+      "phonetic": "/breɪn/",
+      "meaning": "大脑；智力",
+      "pos": "名词",
+      "mnemonic": "brain：生理器官叫「大脑（brain）」，抽象思维心智叫「头脑/心灵（mind）」",
+      "scenarios": [
+        {
+          "phrase": "a fresh brain",
+          "meaning": "清醒的大脑",
+          "en": "Morning is great for a fresh brain.",
+          "zh": "早晨很适合清醒的大脑学习。"
+        },
+        {
+          "phrase": "use your brain",
+          "meaning": "动动脑筋",
+          "en": "Puzzles keep your brain active.",
+          "zh": "益智游戏能让大脑保持活跃。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "形容词 + brain",
+          "example": "a fresh brain / human brain",
+          "zh": "清醒的大脑 / 人类大脑"
+        }
+      ]
+    },
+    "brings": {
+      "word": "brings",
+      "phonetic": "/brɪŋz/",
+      "meaning": "带来；引起（bring 的第三人称单数）",
+      "pos": "动词（第三人称单数）",
+      "mnemonic": "brings：bring 是「带过来/带来（好结果）」，take 是「带走」",
+      "scenarios": [
+        {
+          "phrase": "bring love / peace / joy",
+          "meaning": "带来爱 / 宁静 / 喜悦",
+          "en": "Kindness brings real love and peace.",
+          "zh": "友善带来真挚的爱与宁静。"
+        },
+        {
+          "phrase": "bring about",
+          "meaning": "引起，导致",
+          "en": "Small habits bring about big changes.",
+          "zh": "小习惯会带来大改变。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "单数主语/动名词 + brings + 名词",
+          "example": "taking care ... brings real love",
+          "zh": "照顾好……会带来真挚的爱"
+        }
+      ]
+    },
+    "building": {
+      "word": "building",
+      "phonetic": "/ˈbɪldɪŋ/",
+      "meaning": "建筑物；大楼",
+      "pos": "名词",
+      "mnemonic": "building：build（建造）+ ing → 建起来的房子 → 大楼/建筑物",
+      "scenarios": [
+        {
+          "phrase": "a large / office building",
+          "meaning": "一座大楼 / 办公楼",
+          "en": "She works in a large office building.",
+          "zh": "她在一座大型办公楼里工作。"
+        },
+        {
+          "phrase": "tall buildings",
+          "meaning": "高楼大厦",
+          "en": "The city is full of tall buildings.",
+          "zh": "这座城市高楼林立。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "a + 形容词 + building",
+          "example": "a large building",
+          "zh": "一座大楼"
         }
       ]
     },
@@ -1072,6 +1558,34 @@
         }
       ]
     },
+    "calm": {
+      "word": "calm",
+      "phonetic": "/kɑːm/",
+      "meaning": "平静的；冷静的；使平静",
+      "pos": "形容词 / 动词",
+      "mnemonic": "calm：字母 l 不发音！读作 /kɑːm/，经典短语 keep calm / calm down",
+      "scenarios": [
+        {
+          "phrase": "keep the mind calm",
+          "meaning": "保持头脑平静",
+          "en": "A walk in the park keeps the mind calm.",
+          "zh": "在公园散步能保持头脑平静。"
+        },
+        {
+          "phrase": "calm down",
+          "meaning": "冷静下来",
+          "en": "Take a breath and calm down.",
+          "zh": "深呼吸，冷静下来。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "keep / stay + (名词) + calm",
+          "example": "keep the mind calm",
+          "zh": "保持头脑平静"
+        }
+      ]
+    },
     "can": {
       "word": "can",
       "phonetic": "/kæn/",
@@ -1108,6 +1622,73 @@
           "pattern": "Can + 主语 + 动词原形?",
           "example": "Can we talk?",
           "zh": "我们能聊聊吗？"
+        }
+      ]
+    },
+    "care": {
+      "word": "care",
+      "phonetic": "/ker/",
+      "meaning": "照顾；关心；在乎",
+      "pos": "名词 / 动词",
+      "mnemonic": "care：名词「照料（take care of）」，动词「在乎（I don't care / care about）」",
+      "scenarios": [
+        {
+          "phrase": "take care of",
+          "meaning": "照顾，照料",
+          "en": "Take care of your health and family.",
+          "zh": "照顾好你的健康和家人。"
+        },
+        {
+          "phrase": "care about",
+          "meaning": "关心，在乎",
+          "en": "True friends really care about you.",
+          "zh": "真正的朋友真心关心你。"
+        },
+        {
+          "phrase": "lack of care",
+          "meaning": "缺乏照料",
+          "en": "Plants dry out from a lack of care.",
+          "zh": "植物缺乏照料会枯萎。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "take care of + 人/物",
+          "example": "taking care of your inner self",
+          "zh": "照顾好内在的自我"
+        },
+        {
+          "pattern": "care about + 人/事",
+          "example": "care about quality",
+          "zh": "注重质量"
+        }
+      ]
+    },
+    "cause": {
+      "word": "cause",
+      "phonetic": "/kɔːz/",
+      "meaning": "导致；引起；原因",
+      "pos": "动词 / 名词",
+      "mnemonic": "cause：动词「导致某人做某事（cause sb to do）」，名词「起因（cause and effect 因果）」",
+      "scenarios": [
+        {
+          "phrase": "cause sb to do",
+          "meaning": "导致某人做某事",
+          "en": "Stress may cause people to lose sleep.",
+          "zh": "压力可能导致人们失眠。"
+        },
+        {
+          "phrase": "cause a problem / disease",
+          "meaning": "引发问题 / 疾病",
+          "en": "Bad diet can cause health problems.",
+          "zh": "不良饮食会引发健康问题。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "cause + 人 + to + 动词原形",
+          "example": "cause people to fall into bad habits",
+          "zh": "导致人们陷入不良习惯"
         }
       ]
     },
@@ -1189,6 +1770,34 @@
         }
       ]
     },
+    "clean": {
+      "word": "clean",
+      "phonetic": "/kliːn/",
+      "meaning": "干净的；洁净的；打扫",
+      "pos": "形容词 / 动词",
+      "mnemonic": "clean：形容词「干净/清爽（clean water）」，动词「打扫（clean the room）」",
+      "scenarios": [
+        {
+          "phrase": "clean water / air",
+          "meaning": "洁净的水 / 清新的空气",
+          "en": "Everyone needs clean water and fresh air.",
+          "zh": "每个人都需要洁净的水和新鲜空气。"
+        },
+        {
+          "phrase": "clean up",
+          "meaning": "收拾干净，清理",
+          "en": "Please clean up your desk after work.",
+          "zh": "下班后请把桌面收拾干净。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "clean + 名词",
+          "example": "clean water / clean room",
+          "zh": "洁净的水 / 整洁的房间"
+        }
+      ]
+    },
     "clear": {
       "word": "clear",
       "phonetic": "/klɪr/",
@@ -1225,6 +1834,34 @@
           "pattern": "It is clear that ...",
           "example": "It is clear that sleep matters.",
           "zh": "很明显睡眠很重要。"
+        }
+      ]
+    },
+    "could": {
+      "word": "could",
+      "phonetic": "/kʊd/",
+      "meaning": "能够；可以（can 的过去式/委婉语气）",
+      "pos": "情态动词",
+      "mnemonic": "could：一是 can 的过去式「那时能够」，二是现在时的礼貌委婉请求（Could you help me?）",
+      "scenarios": [
+        {
+          "phrase": "could + 动词原形（过去/假设）",
+          "meaning": "能够，可能会",
+          "en": "Participants could feel much better.",
+          "zh": "参与者能够感觉好得多。"
+        },
+        {
+          "phrase": "Could you ...?",
+          "meaning": "请问你能……吗？（比 can 更礼貌）",
+          "en": "Could you speak a little slower?",
+          "zh": "请问你能说慢一点吗？"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "主语 + could + 动词原形",
+          "example": "could feel much better",
+          "zh": "能够感觉好得多"
         }
       ]
     },
@@ -1267,6 +1904,62 @@
         }
       ]
     },
+    "create": {
+      "word": "create",
+      "phonetic": "/kriˈeɪt/",
+      "meaning": "创造；产生；创建",
+      "pos": "动词",
+      "mnemonic": "create：从无到有地「创造」（衍生词 creative 有创意的，creation 创造物）",
+      "scenarios": [
+        {
+          "phrase": "create energy / value",
+          "meaning": "产生能量 / 创造价值",
+          "en": "Good habits create lasting energy.",
+          "zh": "好习惯能创造持久的能量。"
+        },
+        {
+          "phrase": "create a new product",
+          "meaning": "打造一款新产品",
+          "en": "The team created a useful tool.",
+          "zh": "团队打造了一款实用工具。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "create + 名词",
+          "example": "create lasting energy / create a plan",
+          "zh": "创造持久能量 / 创建计划"
+        }
+      ]
+    },
+    "daily": {
+      "word": "daily",
+      "phonetic": "/ˈdeɪli/",
+      "meaning": "日常的；每天的；每日",
+      "pos": "形容词 / 副词",
+      "mnemonic": "daily：day（天）变 y 为 i 加 ly → 每天的/日常的",
+      "scenarios": [
+        {
+          "phrase": "daily life / food / habit",
+          "meaning": "日常生活 / 日常饮食 / 每日习惯",
+          "en": "Daily food shapes our body.",
+          "zh": "日常饮食塑造我们的身体。"
+        },
+        {
+          "phrase": "on a daily basis",
+          "meaning": "每天，按日",
+          "en": "Review words on a daily basis.",
+          "zh": "每天坚持复习单词。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "daily + 名词",
+          "example": "daily food / daily routine",
+          "zh": "日常饮食 / 每日作息"
+        }
+      ]
+    },
     "day": {
       "word": "day",
       "phonetic": "/deɪ/",
@@ -1303,6 +1996,118 @@
           "pattern": "every / one / all + day",
           "example": "one day / all day",
           "zh": "有一天 / 整天"
+        }
+      ]
+    },
+    "deep": {
+      "word": "deep",
+      "phonetic": "/diːp/",
+      "meaning": "深的；深厚的；深沉的",
+      "pos": "形容词 / 副词",
+      "mnemonic": "deep：水深叫 deep，情感/呼吸/睡眠很深沉也叫 deep（deep sleep / deep breath）",
+      "scenarios": [
+        {
+          "phrase": "a deep sense of peace",
+          "meaning": "深深的宁静感",
+          "en": "A warm home brings a deep sense of peace.",
+          "zh": "温暖的家带来深深的宁静感。"
+        },
+        {
+          "phrase": "deep breath / sleep",
+          "meaning": "深呼吸 / 深度睡眠",
+          "en": "Take a deep breath when stressed.",
+          "zh": "有压力时深吸一口气。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "a deep + 抽象名词",
+          "example": "a deep sense of peace",
+          "zh": "深深的宁静感"
+        }
+      ]
+    },
+    "diet": {
+      "word": "diet",
+      "phonetic": "/ˈdaɪət/",
+      "meaning": "日常饮食；节食",
+      "pos": "名词 / 动词",
+      "mnemonic": "diet：平时吃什么叫「日常饮食（a healthy diet）」，控制少吃叫「节食（be on a diet）」",
+      "scenarios": [
+        {
+          "phrase": "a healthy / balanced diet",
+          "meaning": "健康饮食 / 均衡饮食",
+          "en": "A healthy diet keeps disease away.",
+          "zh": "健康的饮食能远离疾病。"
+        },
+        {
+          "phrase": "be on a diet",
+          "meaning": "在节食",
+          "en": "He is on a low-sugar diet.",
+          "zh": "他在坚持低糖饮食。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "a + 形容词 + diet",
+          "example": "a healthy diet",
+          "zh": "健康的饮食"
+        }
+      ]
+    },
+    "disease": {
+      "word": "disease",
+      "phonetic": "/dɪˈziːz/",
+      "meaning": "疾病；病症",
+      "pos": "名词",
+      "mnemonic": "disease：dis（不）+ ease（舒适）→ 身体不舒服 → 疾病",
+      "scenarios": [
+        {
+          "phrase": "serious / heart disease",
+          "meaning": "严重疾病 / 心脏病",
+          "en": "Exercise lowers the risk of serious disease.",
+          "zh": "锻炼能降低患严重疾病的风险。"
+        },
+        {
+          "phrase": "prevent disease",
+          "meaning": "预防疾病",
+          "en": "Clean water helps prevent disease.",
+          "zh": "洁净饮水有助于预防疾病。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "the risk of + (形容词) + disease",
+          "example": "the risk of serious disease",
+          "zh": "患严重疾病的风险"
+        }
+      ]
+    },
+    "do": {
+      "word": "do",
+      "phonetic": "/duː/",
+      "meaning": "做；干；助动词",
+      "pos": "动词 / 助动词",
+      "mnemonic": "do：实义动词「做一切事（everything we do）」，助动词帮普通动词构成否定与疑问",
+      "scenarios": [
+        {
+          "phrase": "everything we do",
+          "meaning": "我们所做的一切",
+          "en": "Health affects everything we do.",
+          "zh": "健康影响我们所做的一切。"
+        },
+        {
+          "phrase": "do exercise / homework",
+          "meaning": "做运动 / 做作业",
+          "en": "Do some light exercise in the morning.",
+          "zh": "早上做点轻度运动。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "主语 + do + 宾语",
+          "example": "everything we do",
+          "zh": "我们所做的一切"
         }
       ]
     },
@@ -1345,6 +2150,34 @@
         }
       ]
     },
+    "dog": {
+      "word": "dog",
+      "phonetic": "/dɔːɡ/",
+      "meaning": "狗",
+      "pos": "名词",
+      "mnemonic": "dog：遛狗叫 walk the dog（这里的 walk 当及物动词“牵着走”）",
+      "scenarios": [
+        {
+          "phrase": "walk the / one's dog",
+          "meaning": "遛狗",
+          "en": "She walks her dog in the park every morning.",
+          "zh": "她每天早上在公园遛狗。"
+        },
+        {
+          "phrase": "a pet dog",
+          "meaning": "宠物狗",
+          "en": "Having a pet dog brings joy at home.",
+          "zh": "家里养只宠物狗会带来欢乐。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "walk + one's + dog",
+          "example": "walk their dog outside",
+          "zh": "在户外遛狗"
+        }
+      ]
+    },
     "each": {
       "word": "each",
       "phonetic": "/iːtʃ/",
@@ -1381,6 +2214,90 @@
           "pattern": "each other",
           "example": "help each other",
           "zh": "互相帮助"
+        }
+      ]
+    },
+    "early": {
+      "word": "early",
+      "phonetic": "/ˈɜːrli/",
+      "meaning": "早地；早期的",
+      "pos": "副词 / 形容词",
+      "mnemonic": "early：反义词 late（晚/迟到），早睡早起 = sleep early and wake up early",
+      "scenarios": [
+        {
+          "phrase": "sleep / get up early",
+          "meaning": "早睡 / 早起",
+          "en": "People who sleep early feel fresher.",
+          "zh": "早睡的人感觉更精神。"
+        },
+        {
+          "phrase": "early morning",
+          "meaning": "清晨",
+          "en": "The park is quiet in the early morning.",
+          "zh": "清晨的公园很安静。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "动词 + early",
+          "example": "sleep early / arrive early",
+          "zh": "早睡 / 早到"
+        }
+      ]
+    },
+    "easy": {
+      "word": "easy",
+      "phonetic": "/ˈiːzi/",
+      "meaning": "容易的；轻松的",
+      "pos": "形容词",
+      "mnemonic": "easy：反义词 hard / difficult，口语常用 Take it easy（放轻松，别紧张）",
+      "scenarios": [
+        {
+          "phrase": "seem / look easy",
+          "meaning": "显得容易 / 看起来简单",
+          "en": "Without sleep, few tasks seem easy.",
+          "zh": "缺觉时，几乎没多少事显得轻松。"
+        },
+        {
+          "phrase": "Take it easy!",
+          "meaning": "放轻松，别着急！",
+          "en": "Take it easy and rest for a while.",
+          "zh": "放轻松，休息一会儿吧。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "seem / be + easy (to do)",
+          "example": "few tasks seem easy",
+          "zh": "几乎没有任务显得容易"
+        }
+      ]
+    },
+    "eat": {
+      "word": "eat",
+      "phonetic": "/iːt/",
+      "meaning": "吃；进食",
+      "pos": "动词",
+      "mnemonic": "eat：不规则动词三态 eat → ate → eaten，吃得健康叫 eat well",
+      "scenarios": [
+        {
+          "phrase": "eat well / healthy",
+          "meaning": "吃得好 / 吃得健康",
+          "en": "Remember to eat well even when busy.",
+          "zh": "再忙也要记得好好吃饭。"
+        },
+        {
+          "phrase": "eat out",
+          "meaning": "出去吃，下馆子",
+          "en": "We rarely eat out on weekdays.",
+          "zh": "我们工作日很少在外面吃。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "eat + 副词 / 食物",
+          "example": "eat well / eat fresh food",
+          "zh": "吃得好 / 吃新鲜食物"
         }
       ]
     },
@@ -1459,6 +2376,34 @@
           "pattern": "this / great + effort",
           "example": "show the result of this effort",
           "zh": "展现这份努力的成果"
+        }
+      ]
+    },
+    "energy": {
+      "word": "energy",
+      "phonetic": "/ˈenərdʒi/",
+      "meaning": "精力；能量；能源",
+      "pos": "名词（不可数）",
+      "mnemonic": "energy：人身上的活力叫「精力（full of energy）」，自然界里的动力叫「能源（clean energy）」",
+      "scenarios": [
+        {
+          "phrase": "lasting energy",
+          "meaning": "持久的精力/能量",
+          "en": "Healthy sleep creates lasting energy.",
+          "zh": "健康睡眠能创造持久的精力。"
+        },
+        {
+          "phrase": "full of energy",
+          "meaning": "精力充沛",
+          "en": "She looks full of energy every morning.",
+          "zh": "她每天早上都看起来精力充沛。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "形容词 + energy",
+          "example": "lasting energy / clean energy",
+          "zh": "持久能量 / 清洁能源"
         }
       ]
     },
@@ -1579,6 +2524,34 @@
         }
       ]
     },
+    "everything": {
+      "word": "everything",
+      "phonetic": "/ˈevriθɪŋ/",
+      "meaning": "一切；所有事物",
+      "pos": "不定代词",
+      "mnemonic": "everything：every + thing = 每一样东西 → 一切（作主语永远按单数算：Everything is fine）",
+      "scenarios": [
+        {
+          "phrase": "everything we do",
+          "meaning": "我们所做的一切",
+          "en": "Health is the base of everything we do.",
+          "zh": "健康是我们所做一切的基础。"
+        },
+        {
+          "phrase": "Everything is fine / ready",
+          "meaning": "一切都好 / 准备就绪",
+          "en": "Don't worry, everything is ready.",
+          "zh": "别担心，一切都准备好了。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "everything + (that) 定语从句",
+          "example": "everything we do",
+          "zh": "我们所做的一切"
+        }
+      ]
+    },
     "faced": {
       "word": "faced",
       "phonetic": "/feɪst/",
@@ -1615,6 +2588,90 @@
           "pattern": "be faced with + 名词",
           "example": "be faced with risk",
           "zh": "面临风险"
+        }
+      ]
+    },
+    "fall": {
+      "word": "fall",
+      "phonetic": "/fɔːl/",
+      "meaning": "落下；陷入；秋天",
+      "pos": "动词 / 名词",
+      "mnemonic": "fall：具体是「掉落/摔倒」，抽象常搭 into 表「不知不觉陷入（fall into bad habits / fall asleep）」",
+      "scenarios": [
+        {
+          "phrase": "fall into + 坏习惯/状态",
+          "meaning": "陷入……",
+          "en": "Tiredness may cause you to fall into bad habits.",
+          "zh": "疲惫可能让你陷入坏习惯。"
+        },
+        {
+          "phrase": "fall asleep",
+          "meaning": "入睡，睡着",
+          "en": "He fell asleep in five minutes.",
+          "zh": "他五分钟就睡着了。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "fall into + 名词",
+          "example": "fall into bad habits",
+          "zh": "陷入不良习惯"
+        }
+      ]
+    },
+    "feel": {
+      "word": "feel",
+      "phonetic": "/fiːl/",
+      "meaning": "感觉；觉得；触摸",
+      "pos": "连系动词 / 动词",
+      "mnemonic": "feel：感官系动词，后面直接接形容词（feel good / feel better / feel tired）",
+      "scenarios": [
+        {
+          "phrase": "feel much better",
+          "meaning": "感觉好得多",
+          "en": "Walking outside makes you feel much better.",
+          "zh": "去户外走走会让你感觉好得多。"
+        },
+        {
+          "phrase": "feel like + 名词/ing",
+          "meaning": "想要……",
+          "en": "I feel like taking a short break.",
+          "zh": "我想短暂休息一下。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "feel + 形容词/比较级",
+          "example": "feel much better / feel calm",
+          "zh": "感觉好得多 / 感到平静"
+        }
+      ]
+    },
+    "few": {
+      "word": "few",
+      "phonetic": "/fjuː/",
+      "meaning": "很少的；几乎没有（修饰可数复数）",
+      "pos": "限定词 / 代词",
+      "mnemonic": "few vs a few：没 a 偏否定「几乎没有（few tasks）」；有 a 偏肯定「有几个（a few friends）」",
+      "scenarios": [
+        {
+          "phrase": "few + 可数复数（偏否定）",
+          "meaning": "几乎没有……",
+          "en": "Without energy, few tasks seem easy.",
+          "zh": "没有精力时，几乎没什么任务显得轻松。"
+        },
+        {
+          "phrase": "a few + 可数复数（肯定）",
+          "meaning": "几个，一些",
+          "en": "Wait a few minutes, please.",
+          "zh": "请等几分钟。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "few + 可数复数名词",
+          "example": "few tasks / few people",
+          "zh": "几乎没有任务 / 没几个人"
         }
       ]
     },
@@ -1657,6 +2714,34 @@
         }
       ]
     },
+    "first": {
+      "word": "first",
+      "phonetic": "/fɜːrst/",
+      "meaning": "第一；首先",
+      "pos": "副词 / 序数词",
+      "mnemonic": "first：文章分点论述起手式——First, ... Second, ... Third, ...",
+      "scenarios": [
+        {
+          "phrase": "First, ...",
+          "meaning": "首先……（列举第 1 点）",
+          "en": "First, good health is the base of all.",
+          "zh": "首先，良好的健康是一切的基础。"
+        },
+        {
+          "phrase": "at first",
+          "meaning": "起初，一开始",
+          "en": "It seemed hard at first, then got easier.",
+          "zh": "一开始觉得难，后来就变容易了。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "First, + 完整句子",
+          "example": "First, good health is the base...",
+          "zh": "首先，良好的健康是基础……"
+        }
+      ]
+    },
     "focus": {
       "word": "focus",
       "phonetic": "/ˈfoʊkəs/",
@@ -1693,6 +2778,34 @@
           "pattern": "clear / main + focus",
           "example": "the main focus of the report",
           "zh": "报告的核心焦点"
+        }
+      ]
+    },
+    "food": {
+      "word": "food",
+      "phonetic": "/fuːd/",
+      "meaning": "食物；食品",
+      "pos": "名词（多不可数）",
+      "mnemonic": "food：泛指“食物”不可数（healthy food / fast food）",
+      "scenarios": [
+        {
+          "phrase": "daily / healthy food",
+          "meaning": "日常食物 / 健康食品",
+          "en": "Daily food affects our energy level.",
+          "zh": "日常食物影响我们的精力水平。"
+        },
+        {
+          "phrase": "fast / junk food",
+          "meaning": "快餐 / 垃圾食品",
+          "en": "Try to eat less junk food.",
+          "zh": "尽量少吃垃圾食品。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "形容词 + food",
+          "example": "daily food / fresh food",
+          "zh": "日常食物 / 新鲜食物"
         }
       ]
     },
@@ -1774,6 +2887,34 @@
         }
       ]
     },
+    "fresh": {
+      "word": "fresh",
+      "phonetic": "/freʃ/",
+      "meaning": "清新的；新鲜的；精神饱满的",
+      "pos": "形容词",
+      "mnemonic": "fresh：水果叫「新鲜」，空气叫「清新」，大脑睡饱后也叫「清爽清醒（a fresh brain）」",
+      "scenarios": [
+        {
+          "phrase": "a fresh brain / mind",
+          "meaning": "清醒的大脑 / 清爽的思绪",
+          "en": "Enough sleep gives you a fresh brain.",
+          "zh": "充足睡眠让你头脑清醒。"
+        },
+        {
+          "phrase": "fresh air / food",
+          "meaning": "新鲜空气 / 新鲜食物",
+          "en": "Open the window for some fresh air.",
+          "zh": "打开窗户透点新鲜空气。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "fresh + 名词",
+          "example": "a fresh brain / fresh water",
+          "zh": "清醒的大脑 / 淡水"
+        }
+      ]
+    },
     "future": {
       "word": "future",
       "phonetic": "/ˈfjuːtʃər/",
@@ -1821,6 +2962,62 @@
           "pattern": "形容词 + future",
           "example": "a better future",
           "zh": "更好的未来"
+        }
+      ]
+    },
+    "good": {
+      "word": "good",
+      "phonetic": "/ɡʊd/",
+      "meaning": "好的；有益的；良好的",
+      "pos": "形容词",
+      "mnemonic": "good：修饰名词（good health / good habit），修饰动词要换副词 well",
+      "scenarios": [
+        {
+          "phrase": "good health / habit",
+          "meaning": "良好的健康 / 好习惯",
+          "en": "Good health is worth more than money.",
+          "zh": "良好的健康比金钱更宝贵。"
+        },
+        {
+          "phrase": "be good for",
+          "meaning": "对……有好处",
+          "en": "Early sleep is good for your brain.",
+          "zh": "早睡对大脑有好处。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "good + 名词",
+          "example": "good health / good news",
+          "zh": "良好的健康 / 好消息"
+        }
+      ]
+    },
+    "habits": {
+      "word": "habits",
+      "phonetic": "/ˈhæbɪts/",
+      "meaning": "习惯（habit 的复数）",
+      "pos": "名词（复数）",
+      "mnemonic": "habits：habit + s → 多个日常习惯（good habits 好习惯 / bad habits 坏习惯）",
+      "scenarios": [
+        {
+          "phrase": "bad / good habits",
+          "meaning": "坏习惯 / 好习惯",
+          "en": "Good habits build a better future.",
+          "zh": "好习惯塑造更好的未来。"
+        },
+        {
+          "phrase": "fall into / break bad habits",
+          "meaning": "陷入 / 改掉坏习惯",
+          "en": "It takes patience to break bad habits.",
+          "zh": "改掉坏习惯需要耐心。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "形容词 + habits",
+          "example": "bad habits / daily habits",
+          "zh": "不良习惯 / 日常习惯"
         }
       ]
     },
@@ -1991,6 +3188,95 @@
         }
       ]
     },
+    "healthy": {
+      "word": "healthy",
+      "phonetic": "/ˈhelθi/",
+      "meaning": "健康的；有益健康的",
+      "pos": "形容词",
+      "mnemonic": "healthy：health（名词：健康）加 y → 健康的（形容词）",
+      "scenarios": [
+        {
+          "phrase": "a healthy diet / lifestyle",
+          "meaning": "健康的饮食 / 生活方式",
+          "en": "A healthy diet keeps you energetic.",
+          "zh": "健康的饮食让你精力充沛。"
+        },
+        {
+          "phrase": "stay healthy",
+          "meaning": "保持健康",
+          "en": "Walk daily to stay healthy.",
+          "zh": "每天散步来保持健康。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "healthy + 名词",
+          "example": "a healthy diet / healthy food",
+          "zh": "健康饮食 / 健康食品"
+        }
+      ]
+    },
+    "help": {
+      "word": "help",
+      "phonetic": "/help/",
+      "meaning": "帮助；有助于",
+      "pos": "动词 / 名词",
+      "mnemonic": "help：后面接动词时既可以带 to 也可以省 to——help (to) keep = 有助于保持",
+      "scenarios": [
+        {
+          "phrase": "help + 动词原形",
+          "meaning": "有助于做某事",
+          "en": "Outdoor play helps keep the mind calm.",
+          "zh": "户外活动有助于保持头脑平静。"
+        },
+        {
+          "phrase": "help sb with sth",
+          "meaning": "在某方面帮助某人",
+          "en": "Can you help me with this sentence?",
+          "zh": "你能帮我看看这个句子吗？"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "help + (to) 动词原形",
+          "example": "help keep the mind calm",
+          "zh": "有助于保持头脑平静"
+        },
+        {
+          "pattern": "help + 人 + (to) do",
+          "example": "help students learn",
+          "zh": "帮助学生学习"
+        }
+      ]
+    },
+    "home": {
+      "word": "home",
+      "phonetic": "/hoʊm/",
+      "meaning": "家；在家（偏重温暖的家庭感）",
+      "pos": "名词 / 副词",
+      "mnemonic": "home vs house：house 指砖瓦建的「房子建筑」，home 指有温度的「家」（at home 在家）",
+      "scenarios": [
+        {
+          "phrase": "at home",
+          "meaning": "在家里",
+          "en": "Every animal at home deserves love.",
+          "zh": "家里的每只动物都值得被爱。"
+        },
+        {
+          "phrase": "go / come home",
+          "meaning": "回家（不加 to！）",
+          "en": "Let's go home before dark.",
+          "zh": "我们天黑前回家吧。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "at home",
+          "example": "stay at home / animal at home",
+          "zh": "待在家 / 家里的动物"
+        }
+      ]
+    },
     "hour": {
       "word": "hour",
       "phonetic": "/ˈaʊər/",
@@ -2027,6 +3313,34 @@
           "pattern": "half an hour",
           "example": "wait half an hour",
           "zh": "等半小时"
+        }
+      ]
+    },
+    "house": {
+      "word": "house",
+      "phonetic": "/haʊs/",
+      "meaning": "房子；住宅",
+      "pos": "名词",
+      "mnemonic": "house：指实实在在的「房子」（a small house），和有情感的 home 互补",
+      "scenarios": [
+        {
+          "phrase": "a small / big house",
+          "meaning": "一栋小房子 / 大房子",
+          "en": "They live in a small house near the park.",
+          "zh": "他们住在公园附近的一栋小房子里。"
+        },
+        {
+          "phrase": "housework",
+          "meaning": "家务活",
+          "en": "The family shares the housework.",
+          "zh": "全家人一起分担家务。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "in a + 形容词 + house",
+          "example": "live in a small house",
+          "zh": "住在小房子里"
         }
       ]
     },
@@ -2110,6 +3424,34 @@
           "pattern": "however + 形容词/副词",
           "example": "however late it is",
           "zh": "无论多晚"
+        }
+      ]
+    },
+    "human": {
+      "word": "human",
+      "phonetic": "/ˈhjuːmən/",
+      "meaning": "人类的；人的；人",
+      "pos": "形容词 / 名词",
+      "mnemonic": "human：作形容词修饰名词表「人类的（human brain / human life）」，human being = 人类",
+      "scenarios": [
+        {
+          "phrase": "human + 名词",
+          "meaning": "人类的……",
+          "en": "Food affects human living quality.",
+          "zh": "食物影响人类的生活质量。"
+        },
+        {
+          "phrase": "human being",
+          "meaning": "人类，人",
+          "en": "Every human being needs rest.",
+          "zh": "每个人都需要休息。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "human + 名词",
+          "example": "human living quality / human body",
+          "zh": "人类生活质量 / 人体"
         }
       ]
     },
@@ -2241,6 +3583,118 @@
         }
       ]
     },
+    "inner": {
+      "word": "inner",
+      "phonetic": "/ˈɪnər/",
+      "meaning": "内在的；内心的；内部的",
+      "pos": "形容词",
+      "mnemonic": "inner：in（在里面）变形容词 → 内在的（反义词 outer 外在的）",
+      "scenarios": [
+        {
+          "phrase": "inner self / peace",
+          "meaning": "内在自我 / 内心的平静",
+          "en": "Take care of your inner self.",
+          "zh": "照顾好你内在的自我。"
+        },
+        {
+          "phrase": "inner strength",
+          "meaning": "内在力量",
+          "en": "Calmness gives you inner strength.",
+          "zh": "平静会赋予你内在力量。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "inner + 名词",
+          "example": "your inner self / inner peace",
+          "zh": "你的内在自我 / 内心平静"
+        }
+      ]
+    },
+    "inside": {
+      "word": "inside",
+      "phonetic": "/ˌɪnˈsaɪd/",
+      "meaning": "在室内；在里面；内部",
+      "pos": "副词 / 介词",
+      "mnemonic": "inside：in + side = 里边 → 在室内（反义词 outside 在户外）",
+      "scenarios": [
+        {
+          "phrase": "stay inside",
+          "meaning": "待在室内",
+          "en": "Don't stay inside all day.",
+          "zh": "不要整天待在室内。"
+        },
+        {
+          "phrase": "inside the house",
+          "meaning": "在房子里面",
+          "en": "It is warm inside the house.",
+          "zh": "屋子里面很暖和。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "stay / go + inside",
+          "example": "stay inside all day",
+          "zh": "整天待在室内"
+        }
+      ]
+    },
+    "into": {
+      "word": "into",
+      "phonetic": "/ˈɪntuː/",
+      "meaning": "进入；陷入；变成",
+      "pos": "介词",
+      "mnemonic": "into：in + to = 带着「移动进入」的动态感（fall into 陷入，turn into 变成）",
+      "scenarios": [
+        {
+          "phrase": "fall into + 状态/习惯",
+          "meaning": "陷入……",
+          "en": "It is easy to fall into bad habits.",
+          "zh": "人很容易陷入坏习惯。"
+        },
+        {
+          "phrase": "walk / go into",
+          "meaning": "走进……",
+          "en": "She walked into the classroom.",
+          "zh": "她走进了教室。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "动词 + into + 名词",
+          "example": "fall into bad habits / turn into reality",
+          "zh": "陷入坏习惯 / 变为现实"
+        }
+      ]
+    },
+    "is": {
+      "word": "is",
+      "phonetic": "/ɪz/",
+      "meaning": "是（be 的第三人称单数现在时）",
+      "pos": "系动词",
+      "mnemonic": "is：单数主语（he / she / it / 不可数名词 good health）的专属“是”",
+      "scenarios": [
+        {
+          "phrase": "单数主语 + is + 名词/形容词",
+          "meaning": "……是……",
+          "en": "Good health is the base of everything.",
+          "zh": "良好的健康是一切的基础。"
+        },
+        {
+          "phrase": "There is ...",
+          "meaning": "有……（单数）",
+          "en": "There is a park near my home.",
+          "zh": "我家附近有个公园。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "单数/不可数主语 + is + 表语",
+          "example": "good health is the base",
+          "zh": "健康是基础"
+        }
+      ]
+    },
     "it": {
       "word": "it",
       "phonetic": "/ɪt/",
@@ -2347,6 +3801,90 @@
         }
       ]
     },
+    "lack": {
+      "word": "lack",
+      "phonetic": "/læk/",
+      "meaning": "缺乏；不足；缺少",
+      "pos": "名词 / 动词",
+      "mnemonic": "lack：名词常说 a lack of + 某物（缺乏……）；动词直接 lack + 某物（不加 of！）",
+      "scenarios": [
+        {
+          "phrase": "a lack of + 名词",
+          "meaning": "缺乏……",
+          "en": "A lack of sleep hurts your brain.",
+          "zh": "缺乏睡眠会伤害大脑。"
+        },
+        {
+          "phrase": "lack + 名词（动词）",
+          "meaning": "缺少……",
+          "en": "He never lacks patience.",
+          "zh": "他从不缺乏耐心。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "a lack of + 名词",
+          "example": "a lack of rest and care",
+          "zh": "缺乏休息与照料"
+        }
+      ]
+    },
+    "large": {
+      "word": "large",
+      "phonetic": "/lɑːrdʒ/",
+      "meaning": "大的；大规模的；宽敞的",
+      "pos": "形容词",
+      "mnemonic": "large：比 big 更偏书面，形容空间面积、建筑物、数量规模（a large building / large number）",
+      "scenarios": [
+        {
+          "phrase": "a large building / room",
+          "meaning": "一座大楼 / 宽敞的房间",
+          "en": "They work in a large building.",
+          "zh": "他们在一座大楼里工作。"
+        },
+        {
+          "phrase": "a large number of",
+          "meaning": "大量的",
+          "en": "A large number of people joined the survey.",
+          "zh": "大量的人参加了这项调查。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "a large + 名词",
+          "example": "a large building / a large family",
+          "zh": "一座大楼 / 一个大家庭"
+        }
+      ]
+    },
+    "lasting": {
+      "word": "lasting",
+      "phonetic": "/ˈlæstɪŋ/",
+      "meaning": "持久的；长久的",
+      "pos": "形容词",
+      "mnemonic": "lasting：last（动词：持续）+ ing → 持续不断的 → 持久的",
+      "scenarios": [
+        {
+          "phrase": "lasting energy / peace",
+          "meaning": "持久的能量 / 长久的安宁",
+          "en": "Good sleep creates lasting energy.",
+          "zh": "好睡眠创造持久的能量。"
+        },
+        {
+          "phrase": "a lasting friendship",
+          "meaning": "长久的友谊",
+          "en": "Trust builds a lasting friendship.",
+          "zh": "信任能建立长久的友谊。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "lasting + 抽象名词",
+          "example": "lasting energy / lasting effect",
+          "zh": "持久精力 / 深远影响"
+        }
+      ]
+    },
     "life": {
       "word": "life",
       "phonetic": "/laɪf/",
@@ -2397,6 +3935,62 @@
         }
       ]
     },
+    "link": {
+      "word": "link",
+      "phonetic": "/lɪŋk/",
+      "meaning": "联系；关联；链接",
+      "pos": "名词 / 动词",
+      "mnemonic": "link：铁链的一环叫 link，引申为「两件事之间的关联（link between A and B）」和网页「链接」",
+      "scenarios": [
+        {
+          "phrase": "the link between A and B",
+          "meaning": "A 和 B 之间的联系",
+          "en": "Scientists study the link between diet and health.",
+          "zh": "科学家研究饮食和健康之间的联系。"
+        },
+        {
+          "phrase": "click the link",
+          "meaning": "点击链接",
+          "en": "Click the link to read the report.",
+          "zh": "点击链接阅读报告。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "the link between A and B",
+          "example": "the link between food and activity",
+          "zh": "饮食与活动之间的联系"
+        }
+      ]
+    },
+    "little": {
+      "word": "little",
+      "phonetic": "/ˈlɪtl/",
+      "meaning": "一点儿（a little）；几乎没有；小的",
+      "pos": "限定词 / 形容词 / 副词",
+      "mnemonic": "a little vs little：有 a 表「有一点儿（a little outdoor play）」；没 a 表「几乎没有」（接不可数名词）",
+      "scenarios": [
+        {
+          "phrase": "a little + 不可数名词",
+          "meaning": "一点儿……",
+          "en": "Even a little outdoor play helps.",
+          "zh": "哪怕一点点户外玩耍也有帮助。"
+        },
+        {
+          "phrase": "a little + 形容词",
+          "meaning": "稍微有点……",
+          "en": "I feel a little tired today.",
+          "zh": "我今天觉得稍微有点累。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "a little + 不可数名词",
+          "example": "a little outdoor play / a little water",
+          "zh": "一点户外活动 / 一点水"
+        }
+      ]
+    },
     "live": {
       "word": "live",
       "phonetic": "/lɪv/",
@@ -2433,6 +4027,62 @@
           "pattern": "live in + 地点",
           "example": "live in the city",
           "zh": "住在城里"
+        }
+      ]
+    },
+    "living": {
+      "word": "living",
+      "phonetic": "/ˈlɪvɪŋ/",
+      "meaning": "生活的；活着的；生计",
+      "pos": "形容词 / 名词",
+      "mnemonic": "living：live 去 e 加 ing，修饰名词表「与生活相关的（living quality 生活质量 / living room 客厅）」",
+      "scenarios": [
+        {
+          "phrase": "living quality / standard",
+          "meaning": "生活质量 / 生活水平",
+          "en": "Good habits raise your living quality.",
+          "zh": "好习惯能提高你的生活质量。"
+        },
+        {
+          "phrase": "make a living",
+          "meaning": "谋生",
+          "en": "She makes a living as a designer.",
+          "zh": "她靠做设计师谋生。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "living + 名词",
+          "example": "living quality / living space",
+          "zh": "生活质量 / 居住空间"
+        }
+      ]
+    },
+    "long": {
+      "word": "long",
+      "phonetic": "/lɔːŋ/",
+      "meaning": "长的；长期的；长久地",
+      "pos": "形容词 / 副词",
+      "mnemonic": "long：空间长度「长」，时间跨度「长期（over a long term）」",
+      "scenarios": [
+        {
+          "phrase": "over a long term / in the long run",
+          "meaning": "从长期来看",
+          "en": "Daily exercise helps over a long term.",
+          "zh": "长期来看每天锻炼大有益处。"
+        },
+        {
+          "phrase": "how long",
+          "meaning": "多久 / 多长",
+          "en": "How long do you sleep each night?",
+          "zh": "你每晚睡多久？"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "over a long + term / time",
+          "example": "over a long term",
+          "zh": "在长期内"
         }
       ]
     },
@@ -2511,6 +4161,34 @@
           "pattern": "动词 + a lot",
           "example": "learn a lot / sleep a lot",
           "zh": "学到很多 / 睡很多"
+        }
+      ]
+    },
+    "love": {
+      "word": "love",
+      "phonetic": "/lʌv/",
+      "meaning": "爱；热爱；喜爱",
+      "pos": "名词 / 动词",
+      "mnemonic": "love：名词不可数（real love），动词后可接 to do 或 doing（love walking）",
+      "scenarios": [
+        {
+          "phrase": "real love",
+          "meaning": "真挚的爱",
+          "en": "Home brings real love and warmth.",
+          "zh": "家带来真挚的爱与温暖。"
+        },
+        {
+          "phrase": "love + 动词-ing / 名词",
+          "meaning": "非常喜欢……",
+          "en": "I love walking in the morning.",
+          "zh": "我超喜欢早上散步。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "形容词 + love",
+          "example": "real love / family love",
+          "zh": "真爱 / 亲情"
         }
       ]
     },
@@ -2608,6 +4286,96 @@
         }
       ]
     },
+    "may": {
+      "word": "may",
+      "phonetic": "/meɪ/",
+      "meaning": "可能；也许；可以",
+      "pos": "情态动词",
+      "mnemonic": "may：推测表「也许/可能（may cause）」，请求表礼貌「我可以……吗（May I...?）」",
+      "scenarios": [
+        {
+          "phrase": "may + 动词原形（推测）",
+          "meaning": "可能会导致 / 也许会",
+          "en": "Lack of rest may cause bad habits.",
+          "zh": "缺乏休息可能会导致坏习惯。"
+        },
+        {
+          "phrase": "May I ...?",
+          "meaning": "我可以……吗？",
+          "en": "May I ask you a question?",
+          "zh": "我可以问你一个问题吗？"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "主语 + may + 动词原形",
+          "example": "may cause people to fall",
+          "zh": "可能导致人们陷入"
+        }
+      ]
+    },
+    "million": {
+      "word": "million",
+      "phonetic": "/ˈmɪljən/",
+      "meaning": "百万",
+      "pos": "数词",
+      "mnemonic": "million：前面有具体数字时不加 s（two million）；模糊概数才加 s（millions of 数百万的）",
+      "scenarios": [
+        {
+          "phrase": "数字 + million + 复数",
+          "meaning": "几百万……",
+          "en": "Over two million people joined the survey.",
+          "zh": "超过两百万人参加了这项调查。"
+        },
+        {
+          "phrase": "millions of",
+          "meaning": "数以百万计的",
+          "en": "Millions of students learn online.",
+          "zh": "数以百万计的学生在线学习。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "具体数字 + million（不加 s）",
+          "example": "over two million people",
+          "zh": "超过两百万人"
+        }
+      ]
+    },
+    "mind": {
+      "word": "mind",
+      "phonetic": "/maɪnd/",
+      "meaning": "头脑；心智；介意",
+      "pos": "名词 / 动词",
+      "mnemonic": "mind：名词指「思想/心境（keep the mind calm）」，动词指「介意（Do you mind...?）」",
+      "scenarios": [
+        {
+          "phrase": "keep the mind calm",
+          "meaning": "保持心境平静",
+          "en": "Nature helps keep the mind calm.",
+          "zh": "大自然有助于保持头脑平静。"
+        },
+        {
+          "phrase": "Never mind!",
+          "meaning": "没关系！别介意！",
+          "en": "Sorry I'm late. — Never mind!",
+          "zh": "抱歉我迟到了。——没关系！"
+        },
+        {
+          "phrase": "keep in mind",
+          "meaning": "牢记在心",
+          "en": "Keep this simple rule in mind.",
+          "zh": "把这条简单规则牢记在心。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "keep the mind + 形容词",
+          "example": "keep the mind calm / clear",
+          "zh": "保持头脑平静 / 清醒"
+        }
+      ]
+    },
     "minute": {
       "word": "minute",
       "phonetic": "/ˈmɪnɪt/",
@@ -2647,6 +4415,34 @@
         }
       ]
     },
+    "move": {
+      "word": "move",
+      "phonetic": "/muːv/",
+      "meaning": "移动；活动；走动；搬家",
+      "pos": "动词 / 名词",
+      "mnemonic": "move：既可当动词「移动/搬家」，也可当名词「一次走动/举措（a quick move）」",
+      "scenarios": [
+        {
+          "phrase": "a quick move around ...",
+          "meaning": "四处快走/活动一下",
+          "en": "A quick move around the park clears your head.",
+          "zh": "在公园里快步走一圈能清醒头脑。"
+        },
+        {
+          "phrase": "move to + 地方",
+          "meaning": "搬到某地",
+          "en": "They moved to a quieter area.",
+          "zh": "他们搬到了一个更安静的片区。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "a + 形容词 + move",
+          "example": "a quick move / a smart move",
+          "zh": "一次轻快走动 / 明智之举"
+        }
+      ]
+    },
     "moving": {
       "word": "moving",
       "phonetic": "/ˈmuːvɪŋ/",
@@ -2677,6 +4473,34 @@
           "pattern": "be + moving + 方向",
           "example": "things are moving fast",
           "zh": "事情进展很快"
+        }
+      ]
+    },
+    "much": {
+      "word": "much",
+      "phonetic": "/mʌtʃ/",
+      "meaning": "……得多（修饰比较级）；许多（不可数）",
+      "pos": "副词 / 限定词",
+      "mnemonic": "much：修饰比较级是金牌搭档——much better（好得多）、much easier（容易得多）",
+      "scenarios": [
+        {
+          "phrase": "much + 比较级",
+          "meaning": "……得多",
+          "en": "You will feel much better after a walk.",
+          "zh": "散完步你会感觉好得多。"
+        },
+        {
+          "phrase": "too much + 不可数名词",
+          "meaning": "太多……",
+          "en": "Too much stress hurts sleep.",
+          "zh": "压力太多会伤害睡眠。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "much + 形容词/副词比较级",
+          "example": "much better / much stronger",
+          "zh": "好得多 / 强得多"
         }
       ]
     },
@@ -2755,6 +4579,34 @@
           "pattern": "名词 A + of + 名词 B",
           "example": "the quality of life",
           "zh": "生活质量"
+        }
+      ]
+    },
+    "often": {
+      "word": "often",
+      "phonetic": "/ˈɔːfn/",
+      "meaning": "经常；常常",
+      "pos": "频率副词",
+      "mnemonic": "often：频率排位 always（总是）> usually（通常）> often（经常）> sometimes（有时）",
+      "scenarios": [
+        {
+          "phrase": "will / do + often + 动词",
+          "meaning": "经常做某事",
+          "en": "Scientists often study daily habits.",
+          "zh": "科学家经常研究日常习惯。"
+        },
+        {
+          "phrase": "how often",
+          "meaning": "多久一次",
+          "en": "How often do you exercise?",
+          "zh": "你多久锻炼一次？"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "助动词/情态动词 + often + 实义动词",
+          "example": "will often study",
+          "zh": "会经常研究"
         }
       ]
     },
@@ -2914,6 +4766,96 @@
         }
       ]
     },
+    "outdoor": {
+      "word": "outdoor",
+      "phonetic": "/ˈaʊtdɔːr/",
+      "meaning": "户外的；室外的（形容词）",
+      "pos": "形容词",
+      "mnemonic": "outdoor（形容词，放名词前：outdoor play）vs outdoors（副词，放动词后：play outdoors）",
+      "scenarios": [
+        {
+          "phrase": "outdoor play / sports",
+          "meaning": "户外玩耍 / 户外运动",
+          "en": "Outdoor play keeps children healthy.",
+          "zh": "户外玩耍让孩子保持健康。"
+        },
+        {
+          "phrase": "outdoor air",
+          "meaning": "户外空气",
+          "en": "Step out for some fresh outdoor air.",
+          "zh": "出去呼吸点新鲜户外空气。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "outdoor + 名词",
+          "example": "outdoor play / outdoor activity",
+          "zh": "户外玩耍 / 户外活动"
+        }
+      ]
+    },
+    "outside": {
+      "word": "outside",
+      "phonetic": "/ˌaʊtˈsaɪd/",
+      "meaning": "在户外；在外面",
+      "pos": "副词 / 介词",
+      "mnemonic": "outside：out + side = 外边（反义词 inside），放动词后表“在室外/去户外”",
+      "scenarios": [
+        {
+          "phrase": "walk / go outside",
+          "meaning": "在户外走动 / 出门",
+          "en": "Walk your dog outside after dinner.",
+          "zh": "晚饭后去户外遛遛狗。"
+        },
+        {
+          "phrase": "outside the building",
+          "meaning": "在大楼外面",
+          "en": "Let's meet outside the building.",
+          "zh": "我们在大楼外面碰面吧。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "动词 + ... + outside",
+          "example": "walk their dog outside",
+          "zh": "在户外遛狗"
+        }
+      ]
+    },
+    "over": {
+      "word": "over",
+      "phonetic": "/ˈoʊvər/",
+      "meaning": "超过（数字前）；在……期间；在上方",
+      "pos": "介词 / 副词",
+      "mnemonic": "over：数字前 =「超过（over two million）」；时间段前 =「历经/在……期间（over a long term）」",
+      "scenarios": [
+        {
+          "phrase": "over + 数字",
+          "meaning": "超过……（≈ more than）",
+          "en": "Over two million people joined.",
+          "zh": "超过两百万人加入了。"
+        },
+        {
+          "phrase": "over a long term / period",
+          "meaning": "在很长一段时间内",
+          "en": "Habits matter over a long term.",
+          "zh": "习惯在长期内起决定作用。"
+        },
+        {
+          "phrase": "be over",
+          "meaning": "结束了",
+          "en": "The rain is finally over.",
+          "zh": "雨终于停了。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "over + 数字 / 时间段",
+          "example": "over two million / over a long term",
+          "zh": "超过两百万 / 在长期内"
+        }
+      ]
+    },
     "own": {
       "word": "own",
       "phonetic": "/oʊn/",
@@ -2992,6 +4934,62 @@
         }
       ]
     },
+    "park": {
+      "word": "park",
+      "phonetic": "/pɑːrk/",
+      "meaning": "公园；停车",
+      "pos": "名词 / 动词",
+      "mnemonic": "park：名词是「公园（in the park）」，动词是「停放汽车（park a car）」",
+      "scenarios": [
+        {
+          "phrase": "around / in the park",
+          "meaning": "在公园周围 / 在公园里",
+          "en": "A walk around the park relaxes your mind.",
+          "zh": "绕公园走一圈能放松心情。"
+        },
+        {
+          "phrase": "park a car",
+          "meaning": "停车",
+          "en": "You can park your car over there.",
+          "zh": "你可以把车停在那边。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "around / in + the park",
+          "example": "move around the park",
+          "zh": "在公园周围走动"
+        }
+      ]
+    },
+    "participant": {
+      "word": "participant",
+      "phonetic": "/pɑːrˈtɪsɪpənt/",
+      "meaning": "参与者；参加者",
+      "pos": "名词",
+      "mnemonic": "participant：participate（参加）+ ant（表人）→ 参与者（调研/实验文章必考词）",
+      "scenarios": [
+        {
+          "phrase": "each / every participant",
+          "meaning": "每一位参与者",
+          "en": "Each participant answered ten questions.",
+          "zh": "每位参与者回答了十个问题。"
+        },
+        {
+          "phrase": "survey participants",
+          "meaning": "调查受访者",
+          "en": "The survey included young participants.",
+          "zh": "这项调查涵盖了年轻参与者。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "each / a + participant",
+          "example": "each participant who ...",
+          "zh": "每一位……的参与者"
+        }
+      ]
+    },
     "patience": {
       "word": "patience",
       "phonetic": "/ˈpeɪʃns/",
@@ -3028,6 +5026,34 @@
           "pattern": "have patience with + 人/事",
           "example": "have patience with yourself",
           "zh": "对自己有耐心"
+        }
+      ]
+    },
+    "peace": {
+      "word": "peace",
+      "phonetic": "/piːs/",
+      "meaning": "宁静；平静；和平",
+      "pos": "名词（不可数）",
+      "mnemonic": "peace：既指世界「和平」，也指内心「安宁（a sense of peace / peace of mind）」",
+      "scenarios": [
+        {
+          "phrase": "a sense of peace",
+          "meaning": "宁静感，平和感",
+          "en": "Home brings a deep sense of peace.",
+          "zh": "家带来深深的宁静感。"
+        },
+        {
+          "phrase": "peace of mind",
+          "meaning": "内心的安宁",
+          "en": "Good planning brings peace of mind.",
+          "zh": "良好的规划带来内心踏实。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "a (deep) sense of peace",
+          "example": "a deep sense of peace",
+          "zh": "深深的宁静感"
         }
       ]
     },
@@ -3120,6 +5146,62 @@
         }
       ]
     },
+    "physical": {
+      "word": "physical",
+      "phonetic": "/ˈfɪzɪkl/",
+      "meaning": "身体的；体力的；物理的",
+      "pos": "形容词",
+      "mnemonic": "physical：身体的/体力的（反义词 mental 心理的），常搭 physical activity / physical health",
+      "scenarios": [
+        {
+          "phrase": "physical activity",
+          "meaning": "体力活动，身体锻炼",
+          "en": "Regular physical activity reduces stress.",
+          "zh": "规律的体力活动能减轻压力。"
+        },
+        {
+          "phrase": "physical health",
+          "meaning": "身体健康",
+          "en": "Diet is key to physical health.",
+          "zh": "饮食是身体健康的关键。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "physical + 名词",
+          "example": "physical activity / physical exercise",
+          "zh": "体力活动 / 体育锻炼"
+        }
+      ]
+    },
+    "play": {
+      "word": "play",
+      "phonetic": "/pleɪ/",
+      "meaning": "玩耍；运动；演奏；发挥（作用）",
+      "pos": "名词 / 动词",
+      "mnemonic": "play：不只当动词「玩」，当不可数名词时指「玩耍/嬉戏活动（outdoor play）」",
+      "scenarios": [
+        {
+          "phrase": "outdoor play",
+          "meaning": "户外玩耍/游戏",
+          "en": "Outdoor play refreshes the mind.",
+          "zh": "户外玩耍能让人焕然一新。"
+        },
+        {
+          "phrase": "play an important part",
+          "meaning": "起重要作用",
+          "en": "Sleep plays an important part in health.",
+          "zh": "睡眠在健康中起重要作用。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "形容词 + play（名词）",
+          "example": "a little outdoor play",
+          "zh": "一点户外玩耍"
+        }
+      ]
+    },
     "problem": {
       "word": "problem",
       "phonetic": "/ˈprɑːbləm/",
@@ -3198,6 +5280,62 @@
         }
       ]
     },
+    "quality": {
+      "word": "quality",
+      "phonetic": "/ˈkwɑːləti/",
+      "meaning": "质量；品质",
+      "pos": "名词",
+      "mnemonic": "quality（质量）vs quantity（数量）——记住 l 是「量质（质量）」，n 是「数目（数量）」",
+      "scenarios": [
+        {
+          "phrase": "living / sleep quality",
+          "meaning": "生活质量 / 睡眠质量",
+          "en": "Daily habits shape your living quality.",
+          "zh": "日常习惯塑造你的生活质量。"
+        },
+        {
+          "phrase": "high quality",
+          "meaning": "高质量的",
+          "en": "Focus on high quality over speed.",
+          "zh": "注重高质量胜过盲目求快。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "名词/形容词 + quality",
+          "example": "human living quality / high quality",
+          "zh": "人类生活质量 / 高质量"
+        }
+      ]
+    },
+    "quick": {
+      "word": "quick",
+      "phonetic": "/kwɪk/",
+      "meaning": "快速的；短暂轻快的",
+      "pos": "形容词",
+      "mnemonic": "quick：强调「用时短、动作利落」（a quick walk / a quick look）",
+      "scenarios": [
+        {
+          "phrase": "a quick move / walk / break",
+          "meaning": "快走一圈 / 短暂休息",
+          "en": "Take a quick walk between tasks.",
+          "zh": "在任务间隙快走一小会儿。"
+        },
+        {
+          "phrase": "quick learner",
+          "meaning": "学得很快的人",
+          "en": "She is a very quick learner.",
+          "zh": "她学东西非常快。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "a quick + 单数名词",
+          "example": "a quick move / a quick check",
+          "zh": "轻快走动 / 快速检查"
+        }
+      ]
+    },
     "real": {
       "word": "real",
       "phonetic": "/riːəl/",
@@ -3270,6 +5408,202 @@
         }
       ]
     },
+    "reduce": {
+      "word": "reduce",
+      "phonetic": "/rɪˈduːs/",
+      "meaning": "减少；降低",
+      "pos": "动词",
+      "mnemonic": "reduce：re（向回）+ duce（引导）→ 往回拉低 → 降低（反义词 increase 增加）",
+      "scenarios": [
+        {
+          "phrase": "reduce the risk of",
+          "meaning": "降低……的风险",
+          "en": "Clean water reduces the risk of disease.",
+          "zh": "洁净饮水能降低患病风险。"
+        },
+        {
+          "phrase": "reduce stress / cost",
+          "meaning": "减轻压力 / 降低成本",
+          "en": "Deep breathing helps reduce stress.",
+          "zh": "深呼吸有助于减轻压力。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "reduce + the risk of / 名词",
+          "example": "reduce the risk of serious disease",
+          "zh": "降低严重疾病的风险"
+        }
+      ]
+    },
+    "report": {
+      "word": "report",
+      "phonetic": "/rɪˈpɔːrt/",
+      "meaning": "报告；报道",
+      "pos": "名词 / 动词",
+      "mnemonic": "report：re（回）+ port（搬运）→ 把调查情况带回来写下来 → 报告",
+      "scenarios": [
+        {
+          "phrase": "a research report",
+          "meaning": "一份研究报告",
+          "en": "Read the latest research report carefully.",
+          "zh": "仔细阅读这份最新研究报告。"
+        },
+        {
+          "phrase": "news report",
+          "meaning": "新闻报道",
+          "en": "Did you see the news report today?",
+          "zh": "你看到今天的新闻报道了吗？"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "a + 形容词/名词 + report",
+          "example": "an American research report",
+          "zh": "一份美国研究报告"
+        }
+      ]
+    },
+    "research": {
+      "word": "research",
+      "phonetic": "/rɪˈsɜːrtʃ/",
+      "meaning": "研究；调查（不可数）",
+      "pos": "名词 / 动词",
+      "mnemonic": "research：re（反复）+ search（搜寻）→ 反复查证 → 研究（作名词不可数，不加 s）",
+      "scenarios": [
+        {
+          "phrase": "research report / finding",
+          "meaning": "研究报告 / 研究发现",
+          "en": "The research report gave clear advice.",
+          "zh": "这份研究报告给出了明确建议。"
+        },
+        {
+          "phrase": "do research on",
+          "meaning": "做关于……的研究",
+          "en": "They do research on healthy sleep.",
+          "zh": "他们做关于健康睡眠的研究。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "research + 名词",
+          "example": "research report / research team",
+          "zh": "研究报告 / 研究团队"
+        }
+      ]
+    },
+    "researcher": {
+      "word": "researcher",
+      "phonetic": "/rɪˈsɜːrtʃər/",
+      "meaning": "研究员；调查人员",
+      "pos": "名词",
+      "mnemonic": "researcher：research（研究）+ er（人）→ 研究员",
+      "scenarios": [
+        {
+          "phrase": "scientist and researcher",
+          "meaning": "科学家和研究员",
+          "en": "Every researcher checks the data twice.",
+          "zh": "每位研究员都会把数据核对两遍。"
+        },
+        {
+          "phrase": "lead researcher",
+          "meaning": "首席研究员",
+          "en": "The lead researcher shared the survey result.",
+          "zh": "首席研究员分享了调查结果。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "a / every + researcher",
+          "example": "every scientist and researcher",
+          "zh": "每位科学家和研究员"
+        }
+      ]
+    },
+    "rest": {
+      "word": "rest",
+      "phonetic": "/rest/",
+      "meaning": "休息；其余部分",
+      "pos": "名词 / 动词",
+      "mnemonic": "rest：一义是「休息（take a rest / lack of rest）」，二义加 the 叫「剩下的（the rest of）」",
+      "scenarios": [
+        {
+          "phrase": "lack of rest",
+          "meaning": "缺乏休息",
+          "en": "A lack of rest makes you lose focus.",
+          "zh": "缺乏休息会让你注意力涣散。"
+        },
+        {
+          "phrase": "take / get some rest",
+          "meaning": "休息一会儿",
+          "en": "You worked hard—go get some rest.",
+          "zh": "你辛苦了，去休息一会儿吧。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "lack of / get some + rest",
+          "example": "a lack of rest and care",
+          "zh": "缺乏休息与照料"
+        }
+      ]
+    },
+    "risk": {
+      "word": "risk",
+      "phonetic": "/rɪsk/",
+      "meaning": "风险；危险；冒……的风险",
+      "pos": "名词 / 动词",
+      "mnemonic": "risk：三大高频搭配——reduce the risk（降风险）、take a risk（冒险）、at risk（处于风险中）",
+      "scenarios": [
+        {
+          "phrase": "the risk of + 名词",
+          "meaning": "……的风险",
+          "en": "Good habits reduce the risk of disease.",
+          "zh": "好习惯降低患病风险。"
+        },
+        {
+          "phrase": "take a risk",
+          "meaning": "冒一次险",
+          "en": "Sometimes growth means taking a smart risk.",
+          "zh": "有时成长意味着冒一次理智的风险。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "reduce / increase + the risk of + 名词",
+          "example": "reduce the risk of serious disease",
+          "zh": "降低患严重疾病的风险"
+        }
+      ]
+    },
+    "scientist": {
+      "word": "scientist",
+      "phonetic": "/ˈsaɪəntɪst/",
+      "meaning": "科学家",
+      "pos": "名词",
+      "mnemonic": "scientist：science（科学）去 ce 加 tist（专家）→ 科学家",
+      "scenarios": [
+        {
+          "phrase": "every scientist",
+          "meaning": "每一位科学家",
+          "en": "Every scientist values real evidence.",
+          "zh": "每位科学家都看重真实证据。"
+        },
+        {
+          "phrase": "data scientist",
+          "meaning": "数据科学家",
+          "en": "He works as a data scientist.",
+          "zh": "他的职业是数据科学家。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "a / every + scientist",
+          "example": "every scientist and researcher",
+          "zh": "每位科学家和研究员"
+        }
+      ]
+    },
     "see": {
       "word": "see",
       "phonetic": "/siː/",
@@ -3309,6 +5643,118 @@
         }
       ]
     },
+    "seem": {
+      "word": "seem",
+      "phonetic": "/siːm/",
+      "meaning": "似乎；看起来；显得",
+      "pos": "连系动词",
+      "mnemonic": "seem：比 is 更委婉含蓄的“看起来是”（seem easy = 显得容易）",
+      "scenarios": [
+        {
+          "phrase": "seem + 形容词",
+          "meaning": "显得……，似乎……",
+          "en": "Few tasks seem easy when you are tired.",
+          "zh": "累的时候几乎没多少事显得轻松。"
+        },
+        {
+          "phrase": "seem to do",
+          "meaning": "似乎在做……",
+          "en": "She seems to know the answer.",
+          "zh": "她似乎知道答案。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "主语 + seem + 形容词",
+          "example": "few tasks seem easy",
+          "zh": "几乎没有任务显得容易"
+        }
+      ]
+    },
+    "self": {
+      "word": "self",
+      "phonetic": "/self/",
+      "meaning": "自己；自我",
+      "pos": "名词",
+      "mnemonic": "self：既是反身代词词根（yourself / myself），也可单独作名词表「自我（inner self）」",
+      "scenarios": [
+        {
+          "phrase": "your inner self",
+          "meaning": "你的内在自我",
+          "en": "Take quiet time for your inner self.",
+          "zh": "给自己内在的自我留点安静时间。"
+        },
+        {
+          "phrase": "self-care / self-study",
+          "meaning": "自我照顾 / 自学",
+          "en": "Self-care is not selfish.",
+          "zh": "照顾好自己并不是自私。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "one's + (inner / true) + self",
+          "example": "your inner self",
+          "zh": "你的内在自我"
+        }
+      ]
+    },
+    "sense": {
+      "word": "sense",
+      "phonetic": "/sens/",
+      "meaning": "感觉；意识；意义",
+      "pos": "名词 / 动词",
+      "mnemonic": "sense：核心搭配 a sense of + 抽象名词（安全感/宁静感/幽默感）+ make sense（有道理）",
+      "scenarios": [
+        {
+          "phrase": "a sense of peace / humor",
+          "meaning": "宁静感 / 幽默感",
+          "en": "Home gives us a deep sense of peace.",
+          "zh": "家给我们深深的宁静感。"
+        },
+        {
+          "phrase": "make sense",
+          "meaning": "讲得通，有道理",
+          "en": "Your explanation really makes sense.",
+          "zh": "你的解释非常有道理。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "a (deep) sense of + 名词",
+          "example": "a deep sense of peace",
+          "zh": "深深的宁静感"
+        }
+      ]
+    },
+    "serious": {
+      "word": "serious",
+      "phonetic": "/ˈsɪriəs/",
+      "meaning": "严重的；严肃的；认真的",
+      "pos": "形容词",
+      "mnemonic": "serious：形容问题/病症叫「严重的（serious disease）」，形容态度叫「认真的（Are you serious?）」",
+      "scenarios": [
+        {
+          "phrase": "serious disease / problem",
+          "meaning": "严重疾病 / 严重问题",
+          "en": "Early checks prevent serious disease.",
+          "zh": "早筛查能预防严重疾病。"
+        },
+        {
+          "phrase": "be serious about",
+          "meaning": "对……是认真的",
+          "en": "She is serious about learning English.",
+          "zh": "她学英语是非常认真的。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "serious + 名词",
+          "example": "serious disease / serious risk",
+          "zh": "严重疾病 / 严重风险"
+        }
+      ]
+    },
     "show": {
       "word": "show",
       "phonetic": "/ʃoʊ/",
@@ -3345,6 +5791,62 @@
           "pattern": "show + 人 + 物",
           "example": "show him the way",
           "zh": "给他指路"
+        }
+      ]
+    },
+    "sleep": {
+      "word": "sleep",
+      "phonetic": "/sliːp/",
+      "meaning": "睡眠；睡觉",
+      "pos": "名词 / 动词",
+      "mnemonic": "sleep：名词不可数（enough sleep），动词三态 sleep → slept → slept",
+      "scenarios": [
+        {
+          "phrase": "enough / good sleep",
+          "meaning": "充足睡眠 / 好睡眠",
+          "en": "Enough sleep keeps your brain fresh.",
+          "zh": "充足睡眠让你头脑清醒。"
+        },
+        {
+          "phrase": "sleep early / well",
+          "meaning": "早睡 / 睡得好",
+          "en": "Try to sleep early tonight.",
+          "zh": "今晚尽量早点睡。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "enough + sleep（名词） / sleep + 副词（动词）",
+          "example": "enough sleep / sleep early",
+          "zh": "充足睡眠 / 早睡"
+        }
+      ]
+    },
+    "small": {
+      "word": "small",
+      "phonetic": "/smɔːl/",
+      "meaning": "小的；少量的",
+      "pos": "形容词",
+      "mnemonic": "small：large / big 的反义词，既形容尺寸「小房子」，也形容幅度「一小步（small steps）」",
+      "scenarios": [
+        {
+          "phrase": "a small house / city",
+          "meaning": "一栋小房子 / 小城",
+          "en": "A small house can still feel warm.",
+          "zh": "小房子也能让人倍感温暖。"
+        },
+        {
+          "phrase": "small steps",
+          "meaning": "微小的脚步",
+          "en": "Big goals start with small steps.",
+          "zh": "大目标始于小步。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "a small + 名词",
+          "example": "a small house",
+          "zh": "一栋小房子"
         }
       ]
     },
@@ -3426,6 +5928,34 @@
         }
       ]
     },
+    "stay": {
+      "word": "stay",
+      "phonetic": "/steɪ/",
+      "meaning": "停留；待在；保持",
+      "pos": "动词 / 名词",
+      "mnemonic": "stay：接地点表「待在某处（stay inside / stay at home）」，接形容词表「保持（stay healthy）」",
+      "scenarios": [
+        {
+          "phrase": "stay inside / at home",
+          "meaning": "待在室内 / 待在家",
+          "en": "Don't stay inside all day.",
+          "zh": "别一整天待在室内。"
+        },
+        {
+          "phrase": "stay healthy / calm",
+          "meaning": "保持健康 / 保持冷静",
+          "en": "Drink water to stay healthy.",
+          "zh": "多喝水保持健康。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "stay + 地点副词 / 形容词",
+          "example": "stay inside / stay calm",
+          "zh": "待在室内 / 保持冷静"
+        }
+      ]
+    },
     "stress": {
       "word": "stress",
       "phonetic": "/stres/",
@@ -3465,6 +5995,34 @@
         }
       ]
     },
+    "strong": {
+      "word": "strong",
+      "phonetic": "/strɔːŋ/",
+      "meaning": "强健的；强壮的；强烈的",
+      "pos": "形容词",
+      "mnemonic": "strong：比较级 stronger（第 1 段已学），形容身体「强健」、风「强劲」、咖啡「浓」",
+      "scenarios": [
+        {
+          "phrase": "a strong body",
+          "meaning": "强健的身体",
+          "en": "Daily exercise builds a strong body.",
+          "zh": "每天锻炼打造强健的身体。"
+        },
+        {
+          "phrase": "strong support",
+          "meaning": "强有力的支持",
+          "en": "She had strong support from her family.",
+          "zh": "她得到了家人的大力支持。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "a strong + 名词",
+          "example": "a strong body / strong habit",
+          "zh": "强健身体 / 稳固习惯"
+        }
+      ]
+    },
     "stronger": {
       "word": "stronger",
       "phonetic": "/ˈstrɔːŋɡər/",
@@ -3495,6 +6053,62 @@
           "pattern": "stronger + than + 对象",
           "example": "stronger than yesterday",
           "zh": "比昨天更强"
+        }
+      ]
+    },
+    "study": {
+      "word": "study",
+      "phonetic": "/ˈstʌdi/",
+      "meaning": "研究；学习；书房",
+      "pos": "动词 / 名词",
+      "mnemonic": "study：学生读书叫「学习」，科学家深入分析叫「研究」（图谱「教育与科研」中心词！）",
+      "scenarios": [
+        {
+          "phrase": "study + 课题/联系",
+          "meaning": "研究……",
+          "en": "Researchers study the link between diet and health.",
+          "zh": "研究员研究饮食与健康的联系。"
+        },
+        {
+          "phrase": "study hard",
+          "meaning": "努力学习",
+          "en": "Students study hard before exams.",
+          "zh": "学生考前刻苦学习。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "study + 名词 / how 从句",
+          "example": "study the link between A and B",
+          "zh": "研究 A 与 B 之间的联系"
+        }
+      ]
+    },
+    "survey": {
+      "word": "survey",
+      "phonetic": "/ˈsɜːrveɪ/",
+      "meaning": "调查；问卷调查；勘测",
+      "pos": "名词 / 动词",
+      "mnemonic": "survey：sur（从上往下）+ vey（看）→ 全面查看统计 → 调查",
+      "scenarios": [
+        {
+          "phrase": "in a / one survey",
+          "meaning": "在一项调查中",
+          "en": "In one survey, most people wanted better sleep.",
+          "zh": "一项调查中，大多数人希望睡得更好。"
+        },
+        {
+          "phrase": "do / conduct a survey",
+          "meaning": "开展一项调查",
+          "en": "The school did a survey on reading.",
+          "zh": "学校做了一项关于阅读的调查。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "in + one / a + survey",
+          "example": "in one survey with over two million people",
+          "zh": "在一项超过两百万人参加的调查中"
         }
       ]
     },
@@ -3534,6 +6148,118 @@
           "pattern": "单数主语 + takes + 名词",
           "example": "she takes notes",
           "zh": "她记笔记"
+        }
+      ]
+    },
+    "taking": {
+      "word": "taking",
+      "phonetic": "/ˈteɪkɪŋ/",
+      "meaning": "照顾（taking care）；采取（take 的动名词）",
+      "pos": "动名词 (v-ing)",
+      "mnemonic": "taking：take 去 e 加 ing，放句首作主语时表示「做……这件事」（taking care of = 照顾好……这件事）",
+      "scenarios": [
+        {
+          "phrase": "taking care of + 人/物",
+          "meaning": "照顾……（作主语）",
+          "en": "Taking care of yourself brings peace.",
+          "zh": "照顾好自己会带来宁静。"
+        },
+        {
+          "phrase": "taking notes / a walk",
+          "meaning": "记笔记 / 散步",
+          "en": "Taking a short walk helps clear the mind.",
+          "zh": "散一会儿步有助于清醒头脑。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "Taking care of + 名词 + 单数动词",
+          "example": "taking care of your inner self brings love",
+          "zh": "照顾好内在自我会带来爱"
+        }
+      ]
+    },
+    "tasks": {
+      "word": "tasks",
+      "phonetic": "/tæsks/",
+      "meaning": "任务；工作事项（task 的复数）",
+      "pos": "名词（复数）",
+      "mnemonic": "tasks：task（具体一项任务）+ s → 多项任务（few tasks = 几乎没几项任务）",
+      "scenarios": [
+        {
+          "phrase": "daily tasks",
+          "meaning": "日常任务",
+          "en": "Finish your key daily tasks first.",
+          "zh": "先完成每天的核心任务。"
+        },
+        {
+          "phrase": "few tasks seem easy",
+          "meaning": "几乎没有任务显得轻松",
+          "en": "Without sleep, few tasks seem easy.",
+          "zh": "睡不够时几乎没多少事显得轻松。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "few / daily / hard + tasks",
+          "example": "few tasks seem easy",
+          "zh": "几乎没有任务显得容易"
+        }
+      ]
+    },
+    "term": {
+      "word": "term",
+      "phonetic": "/tɜːrm/",
+      "meaning": "期限；时期；术语；学期",
+      "pos": "名词",
+      "mnemonic": "term：时间上是「期限/学期（long term 长期）」，专业上叫「术语（technical term）」",
+      "scenarios": [
+        {
+          "phrase": "over a long term / long-term",
+          "meaning": "在长期内 / 长期的",
+          "en": "Good habits pay off over a long term.",
+          "zh": "好习惯在长期内会有回报。"
+        },
+        {
+          "phrase": "in terms of",
+          "meaning": "就……而言",
+          "en": "This plan is great in terms of cost.",
+          "zh": "就成本而言这个方案很棒。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "over a long / short + term",
+          "example": "over a long term",
+          "zh": "在长期内"
+        }
+      ]
+    },
+    "than": {
+      "word": "than",
+      "phonetic": "/ðæn/",
+      "meaning": "比（用于比较级）",
+      "pos": "连词 / 介词",
+      "mnemonic": "than（比：better than）vs then（然后/那时）——a 是比较，e 是时间！",
+      "scenarios": [
+        {
+          "phrase": "比较级 + than",
+          "meaning": "比……更……",
+          "en": "They feel much better than those inside.",
+          "zh": "他们比待在室内的人感觉好得多。"
+        },
+        {
+          "phrase": "more than",
+          "meaning": "超过，多于",
+          "en": "More than 300 words are in this graph.",
+          "zh": "图谱里有超过 300 个单词。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "形容词/副词比较级 + than + 比较对象",
+          "example": "much better than those who...",
+          "zh": "比那些……的人好得多"
         }
       ]
     },
@@ -3654,6 +6380,34 @@
         }
       ]
     },
+    "they": {
+      "word": "they",
+      "phonetic": "/ðeɪ/",
+      "meaning": "他们；她们；它们（主格）",
+      "pos": "人称代词",
+      "mnemonic": "they：既可指多个人「他们」，也能指多个事物「它们」（本句指代 daily food 和 physical activity）",
+      "scenarios": [
+        {
+          "phrase": "they + 动词原形（指物/人）",
+          "meaning": "他们 / 它们",
+          "en": "Food and sleep matter; they affect health.",
+          "zh": "饮食和睡眠很重要，它们影响健康。"
+        },
+        {
+          "phrase": "they are",
+          "meaning": "他们是 / 它们是",
+          "en": "They are working on a new plan.",
+          "zh": "他们正在推进一个新计划。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "they + 动词原形",
+          "example": "how they affect human living quality",
+          "zh": "它们如何影响人类生活质量"
+        }
+      ]
+    },
     "think": {
       "word": "think",
       "phonetic": "/θɪŋk/",
@@ -3740,6 +6494,34 @@
           "pattern": "this + 时间",
           "example": "this month / this year",
           "zh": "这个月 / 今年"
+        }
+      ]
+    },
+    "those": {
+      "word": "those",
+      "phonetic": "/ðoʊz/",
+      "meaning": "那些；那些人（that 的复数）",
+      "pos": "指示代词",
+      "mnemonic": "those：阅读超高频万能句式——those who + 动词 =「那些做某事的人」",
+      "scenarios": [
+        {
+          "phrase": "those who + 从句",
+          "meaning": "那些……的人",
+          "en": "Those who sleep early feel fresher.",
+          "zh": "那些早睡的人感觉更清醒。"
+        },
+        {
+          "phrase": "those + 复数名词",
+          "meaning": "那些……",
+          "en": "Look at those tall trees in the park.",
+          "zh": "看公园里那些高大的树。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "those who + 动词复数",
+          "example": "those who stay inside all day",
+          "zh": "那些整天待在室内的人"
         }
       ]
     },
@@ -3960,6 +6742,62 @@
         }
       ]
     },
+    "two": {
+      "word": "two",
+      "phonetic": "/tuː/",
+      "meaning": "二；两个",
+      "pos": "数词",
+      "mnemonic": "two：数字 2（读音和 to / too 完全一样！）",
+      "scenarios": [
+        {
+          "phrase": "two million / two hours",
+          "meaning": "两百万 / 两小时",
+          "en": "Over two million people joined.",
+          "zh": "超过两百万人参加了。"
+        },
+        {
+          "phrase": "two ways",
+          "meaning": "两种方式",
+          "en": "There are two ways to solve this.",
+          "zh": "有两种方法解决这个问题。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "two + 复数名词 / million",
+          "example": "over two million people",
+          "zh": "超过两百万人"
+        }
+      ]
+    },
+    "walk": {
+      "word": "walk",
+      "phonetic": "/wɔːk/",
+      "meaning": "步行；散步；遛（狗）",
+      "pos": "动词 / 名词",
+      "mnemonic": "walk：字母 l 不发音！自己走叫「散步（take a walk）」，带宠物走叫「遛（walk the dog）」",
+      "scenarios": [
+        {
+          "phrase": "walk one's dog",
+          "meaning": "遛狗",
+          "en": "He walks his dog outside every evening.",
+          "zh": "他每天傍晚去外面遛狗。"
+        },
+        {
+          "phrase": "take / go for a walk",
+          "meaning": "去散步",
+          "en": "How about a walk in the park?",
+          "zh": "去公园散散步怎么样？"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "walk + one's dog / 副词",
+          "example": "walk their dog outside",
+          "zh": "在户外遛狗"
+        }
+      ]
+    },
     "want": {
       "word": "want",
       "phonetic": "/wɑːnt/",
@@ -3996,6 +6834,34 @@
           "pattern": "want + 人 + to do",
           "example": "want you to succeed",
           "zh": "希望你成功"
+        }
+      ]
+    },
+    "water": {
+      "word": "water",
+      "phonetic": "/ˈwɔːtər/",
+      "meaning": "水；浇水",
+      "pos": "名词 / 动词",
+      "mnemonic": "water：名词不可数（clean water / a glass of water），动词指给花草「浇水」",
+      "scenarios": [
+        {
+          "phrase": "clean / warm water",
+          "meaning": "洁净的水 / 温水",
+          "en": "Drink enough clean water every day.",
+          "zh": "每天喝足够洁净的水。"
+        },
+        {
+          "phrase": "water the plants",
+          "meaning": "给植物浇水",
+          "en": "Don't forget to water the flowers.",
+          "zh": "别忘了给花浇水。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "clean / fresh + water",
+          "example": "clean water",
+          "zh": "洁净饮水"
         }
       ]
     },
@@ -4105,6 +6971,90 @@
         }
       ]
     },
+    "whether": {
+      "word": "whether",
+      "phonetic": "/ˈweðər/",
+      "meaning": "无论；不管；是否",
+      "pos": "连词",
+      "mnemonic": "whether：常见两大格局——「Whether A or B（无论 A 还是 B）」和「whether ... or not（是否）」",
+      "scenarios": [
+        {
+          "phrase": "Whether ... or ...",
+          "meaning": "无论……还是……",
+          "en": "Whether you live in a house or building, stay warm.",
+          "zh": "无论住在房子还是大楼，都要保重温暖。"
+        },
+        {
+          "phrase": "whether ... or not",
+          "meaning": "不管是不是……",
+          "en": "I don't know whether he will come or not.",
+          "zh": "我不知道他来不来。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "Whether + A + or + B, 主句",
+          "example": "Whether you live in a small house or a large building, ...",
+          "zh": "无论你住在小房子还是大楼里，……"
+        }
+      ]
+    },
+    "while": {
+      "word": "while",
+      "phonetic": "/waɪl/",
+      "meaning": "而（表对比）；当……时候；一会儿",
+      "pos": "连词 / 名词",
+      "mnemonic": "while：放在逗号后最常表「对比：而……」（一边坏情况，while 另一边好情况）；名词 for a while = 一会儿",
+      "scenarios": [
+        {
+          "phrase": "..., while ...（对比）",
+          "meaning": "……，而……",
+          "en": "Stress hurts focus, while outdoor play helps calm the mind.",
+          "zh": "压力伤专注，而户外玩耍助平静。"
+        },
+        {
+          "phrase": "for a while",
+          "meaning": "一会儿",
+          "en": "Sit down and rest for a while.",
+          "zh": "坐下来休息一会儿吧。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "句子 A, while 句子 B",
+          "example": "...bad habits, while even a little outdoor play...",
+          "zh": "……坏习惯，而哪怕一点点户外玩耍……"
+        }
+      ]
+    },
+    "who": {
+      "word": "who",
+      "phonetic": "/huː/",
+      "meaning": "谁；……的人（引导定语从句指人）",
+      "pos": "关系代词 / 疑问代词",
+      "mnemonic": "who：问句里是「谁」，放在人名/名词（participant / those）后面则是「修饰前面那个人的定语从句桥梁」",
+      "scenarios": [
+        {
+          "phrase": "人 + who + 动词",
+          "meaning": "做某事的……人",
+          "en": "Those who stay inside feel tired.",
+          "zh": "那些待在室内的人觉得累。"
+        },
+        {
+          "phrase": "Who is ...?",
+          "meaning": "谁是……？",
+          "en": "Who is the author of this book?",
+          "zh": "这本书的作者是谁？"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "人/those + who + 动词",
+          "example": "each participant who would eat well / those who stay inside",
+          "zh": "每位饮食良好的参与者 / 那些待在室内的人"
+        }
+      ]
+    },
     "will": {
       "word": "will",
       "phonetic": "/wɪl/",
@@ -4136,6 +7086,68 @@
           "pattern": "主语 + will + 动词原形",
           "example": "you will be able to become stronger",
           "zh": "你将能够变得更强"
+        }
+      ]
+    },
+    "with": {
+      "word": "with",
+      "phonetic": "/wɪð/",
+      "meaning": "具有；带有；和……一起；用",
+      "pos": "介词",
+      "mnemonic": "with：万能伴随介词——「和人一起 + 带有某种规模/特征（survey with 2 million people）+ 用工具」（图谱中心词！）",
+      "scenarios": [
+        {
+          "phrase": "名词 + with + 特征/规模",
+          "meaning": "带有/包含……的",
+          "en": "A survey with over two million people.",
+          "zh": "一项超过两百万人参加的调查。"
+        },
+        {
+          "phrase": "with + 人",
+          "meaning": "和某人一起",
+          "en": "I had dinner with my family.",
+          "zh": "我和家人一起吃了晚饭。"
+        },
+        {
+          "phrase": "with + 工具/方式",
+          "meaning": "用……",
+          "en": "Write down new words with a pen.",
+          "zh": "用笔记下新单词。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "名词 + with + 宾语",
+          "example": "one survey with over two million people",
+          "zh": "一项超过两百万人的调查"
+        }
+      ]
+    },
+    "without": {
+      "word": "without",
+      "phonetic": "/wɪˈðaʊt/",
+      "meaning": "没有；缺乏（with 的反义词）",
+      "pos": "介词",
+      "mnemonic": "without：with + out = 没有了 → 脱离/没有（后接名词或动词-ing）",
+      "scenarios": [
+        {
+          "phrase": "without + 名词",
+          "meaning": "没有……",
+          "en": "Without a strong body, few tasks seem easy.",
+          "zh": "没有强健的身体，几乎没多少事显得轻松。"
+        },
+        {
+          "phrase": "without + 动词-ing",
+          "meaning": "没有做某事就……",
+          "en": "He left without saying goodbye.",
+          "zh": "他没道别就走了。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "without + 名词 / 动词-ing",
+          "example": "without a strong body and a fresh brain",
+          "zh": "没有强健的身体和清醒的大脑"
         }
       ]
     },
@@ -4225,6 +7237,34 @@
           "pattern": "in the world",
           "example": "every country in the world",
           "zh": "世界上的每个国家"
+        }
+      ]
+    },
+    "would": {
+      "word": "would",
+      "phonetic": "/wʊd/",
+      "meaning": "会；常常（过去习惯）；愿意（will 的过去式）",
+      "pos": "情态动词",
+      "mnemonic": "would：除了是 will 的过去式，还能表示「过去一贯的习惯（常常会……）」和礼貌邀请（Would you like...?）",
+      "scenarios": [
+        {
+          "phrase": "would + 动词原形（习惯）",
+          "meaning": "常常会，习惯于",
+          "en": "Participants who would eat well felt great.",
+          "zh": "那些一贯饮食良好的参与者感觉很棒。"
+        },
+        {
+          "phrase": "Would you like ...?",
+          "meaning": "你想要……吗？（礼貌询问）",
+          "en": "Would you like a cup of warm water?",
+          "zh": "你想喝杯温水吗？"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "主语 + would + 动词原形",
+          "example": "who would eat well, sleep early",
+          "zh": "那些常常吃得好、睡得早的人"
         }
       ]
     },
@@ -5183,6 +8223,1117 @@
         "formStatus": "连接两个相同名词构成递进副词短语 day by day",
         "grammarNote": "同类高分表达还有 step by step（一步步）、year by year（逐年）。",
         "collocation": "day by day"
+      }
+    },
+    "s6": {
+      "first": {
+        "posInSentence": "副词 (adv.)",
+        "meaningInSentence": "首先",
+        "formStatus": "句首序数过渡词，引出全文第一个核心分论点（健康）",
+        "grammarNote": "与后面第 3 段 Second、第 4 段 Third 形成清晰的三段式结构。",
+        "collocation": "First, ..."
+      },
+      "good": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "良好的",
+        "formStatus": "作定语修饰不可数名词 health",
+        "grammarNote": "good health 是最地道的“身体健康”说法，不加冠词 a。",
+        "collocation": "good health"
+      },
+      "health": {
+        "posInSentence": "不可数名词 (n.)",
+        "meaningInSentence": "健康",
+        "formStatus": "作主句主语（单数概念，配合系动词 is）",
+        "grammarNote": "同时也是图谱「健康与生活」分组的中心词，点明整段主题。",
+        "collocation": "good health is the base of ..."
+      },
+      "is": {
+        "posInSentence": "系动词 (v.)",
+        "meaningInSentence": "是",
+        "formStatus": "be 的第三人称单数，连接主语 good health 和表语 the base...",
+        "grammarNote": "下定义句型“A is the base of B”（A 是 B 的基础）。",
+        "collocation": "health is the base of everything"
+      },
+      "the": {
+        "posInSentence": "定冠词 (art.)",
+        "meaningInSentence": "这个（特指基础）",
+        "formStatus": "修饰 base，因后有 of everything 限定所以特指用 the",
+        "grammarNote": "the base of ... 是常见固定结构：“……的基础”。",
+        "collocation": "the base of everything"
+      },
+      "base": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "基础；根基",
+        "formStatus": "单数名词，作主句表语",
+        "grammarNote": "形象比喻健康就像盖房子的地基，撑起一切日常活动。",
+        "collocation": "the base of everything we do"
+      },
+      "of": {
+        "posInSentence": "介词 (prep.)",
+        "meaningInSentence": "……的",
+        "formStatus": "连接 base 与 everything we do，构成所属定语",
+        "grammarNote": "倒着翻成中文：“我们所做一切的基础”。",
+        "collocation": "the base of everything"
+      },
+      "everything": {
+        "posInSentence": "不定代词 (pron.)",
+        "meaningInSentence": "一切",
+        "formStatus": "作介词 of 的宾语，后跟省略了 that 的定语从句 we do",
+        "grammarNote": "everything (that) we do = 我们所做的一切，省略 that 更流畅地道。",
+        "collocation": "everything we do"
+      },
+      "we": {
+        "posInSentence": "人称代词 (pron.)",
+        "meaningInSentence": "我们",
+        "formStatus": "作定语从句 we do 的主语",
+        "grammarNote": "泛指我们每一个人。",
+        "collocation": "everything we do"
+      },
+      "do": {
+        "posInSentence": "动词 (vt.)",
+        "meaningInSentence": "做",
+        "formStatus": "一般现在时原形，作定语从句谓语（逻辑宾语是前面的 everything）",
+        "grammarNote": "这里 do 是实义动词“做”，不是助动词。",
+        "collocation": "everything we do"
+      },
+      "because": {
+        "posInSentence": "连词 (conj.)",
+        "meaningInSentence": "因为",
+        "formStatus": "引导原因状语从句，解释为何健康是一切的基础",
+        "grammarNote": "直接引出反面论证：如果没有强健身体和清醒大脑，一切都变难。",
+        "collocation": "because without ..."
+      },
+      "without": {
+        "posInSentence": "介词 (prep.)",
+        "meaningInSentence": "没有；缺乏",
+        "formStatus": "引导条件介词短语（without a strong body and a fresh brain）",
+        "grammarNote": "相当于 if you don't have...，用 without 写条件非常凝练高级。",
+        "collocation": "without a strong body and a fresh brain"
+      },
+      "a": {
+        "posInSentence": "不定冠词 (art.)",
+        "meaningInSentence": "一副 / 一个",
+        "formStatus": "出现两次：修饰 a strong body 和 a fresh brain",
+        "grammarNote": "body 和 brain 都是可数单数名词，配形容词描述状态时习惯加 a。",
+        "collocation": "a strong body / a fresh brain"
+      },
+      "strong": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "强健的；强壮的",
+        "formStatus": "作定语修饰 body",
+        "grammarNote": "与后面的 fresh（清醒的）形成“身体 + 大脑”的工整对仗。",
+        "collocation": "a strong body"
+      },
+      "body": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "身体",
+        "formStatus": "单数名词，与 brain 并列作介词 without 的宾语",
+        "grammarNote": "从体能层面说明健康的必要性。",
+        "collocation": "a strong body"
+      },
+      "and": {
+        "posInSentence": "并列连词 (conj.)",
+        "meaningInSentence": "和",
+        "formStatus": "连接 a strong body 和 a fresh brain 两个并列宾语",
+        "grammarNote": "把“强健的身体”和“清醒的大脑”合为一体。",
+        "collocation": "a strong body and a fresh brain"
+      },
+      "fresh": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "清醒的；精力充沛的",
+        "formStatus": "作定语修饰 brain",
+        "grammarNote": "这里不是“新鲜”，而是指睡饱后头脑清爽不混沌的状态。",
+        "collocation": "a fresh brain"
+      },
+      "brain": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "大脑",
+        "formStatus": "单数名词，与 body 并列作 without 的宾语",
+        "grammarNote": "从脑力层面呼应前面的身体。",
+        "collocation": "a fresh brain"
+      },
+      "few": {
+        "posInSentence": "限定词 (det.)",
+        "meaningInSentence": "几乎没有（偏否定）",
+        "formStatus": "修饰复数名词 tasks，构成从句主语",
+        "grammarNote": "注意没加 a：few tasks 表达否定意味“几乎没什么任务”。",
+        "collocation": "few tasks seem easy"
+      },
+      "tasks": {
+        "posInSentence": "名词 (n. 复数)",
+        "meaningInSentence": "任务；事情",
+        "formStatus": "复数名词，作原因从句的主语",
+        "grammarNote": "复数主语决定后面的系动词 seem 用原形。",
+        "collocation": "few tasks seem easy"
+      },
+      "seem": {
+        "posInSentence": "连系动词 (v.)",
+        "meaningInSentence": "显得；看起来",
+        "formStatus": "一般现在时原形，后接形容词 easy 作表语",
+        "grammarNote": "比 are 更贴切地表达“主观感受上显得轻松”。",
+        "collocation": "few tasks seem easy"
+      },
+      "easy": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "容易的；轻松的",
+        "formStatus": "作系动词 seem 的表语",
+        "grammarNote": "整句收尾：没好身体和清醒大脑，几乎没多少事显得容易。",
+        "collocation": "seem easy"
+      }
+    },
+    "s7": {
+      "according": {
+        "posInSentence": "固定短语成分",
+        "meaningInSentence": "根据（与 to 连用）",
+        "formStatus": "句首与 to 构成介词短语 According to ... 引出权威依据",
+        "grammarNote": "议论文引证报告/研究数据时最经典的起手式。",
+        "collocation": "According to a recent American research report"
+      },
+      "to": {
+        "posInSentence": "介词 (prep.)",
+        "meaningInSentence": "依据（与 according 固定搭配）",
+        "formStatus": "与 according 绑定为 according to，后接名词短语",
+        "grammarNote": "注意这里 to 是介词，后面接名词 report，不是不定式。",
+        "collocation": "According to ..."
+      },
+      "a": {
+        "posInSentence": "不定冠词 (art.)",
+        "meaningInSentence": "一份 / 一种",
+        "formStatus": "出现两次：a recent American research report 与 a healthy diet",
+        "grammarNote": "分别修饰单数可数名词 report 和 diet。",
+        "collocation": "a recent ... report / a healthy diet"
+      },
+      "recent": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "近期的",
+        "formStatus": "作前置定语修饰 report",
+        "grammarNote": "多个定语修饰 report 的顺序：时间(recent) + 国籍(American) + 类别(research) + 名词(report)。",
+        "collocation": "a recent American research report"
+      },
+      "american": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "美国的",
+        "formStatus": "专有形容词（首字母大写），作定语修饰 research report",
+        "grammarNote": "说明研究报告的来源地，增强说服力。",
+        "collocation": "American research report"
+      },
+      "research": {
+        "posInSentence": "名词作定语 (n.)",
+        "meaningInSentence": "研究的",
+        "formStatus": "不可数名词直接放在 report 前作定语，构成复合名词",
+        "grammarNote": "英语常用“名词 + 名词”表达分类：research report = 研究报告。",
+        "collocation": "research report"
+      },
+      "report": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "报告",
+        "formStatus": "单数名词，作 According to 的核心宾语",
+        "grammarNote": "前面一串定语（recent American research）全都在修饰这个 report。",
+        "collocation": "According to a ... research report"
+      },
+      "healthy": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "健康的",
+        "formStatus": "作定语修饰名词 diet",
+        "grammarNote": "a healthy diet 是三大健康要素的第一项。",
+        "collocation": "a healthy diet"
+      },
+      "diet": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "日常饮食",
+        "formStatus": "与 clean water、enough sleep 并列作主句主语",
+        "grammarNote": "这里不是“节食”，而是指每天规律摄入的“健康饮食”。",
+        "collocation": "a healthy diet"
+      },
+      "clean": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "洁净的",
+        "formStatus": "作定语修饰不可数名词 water",
+        "grammarNote": "突出饮用水卫生安全的重要性。",
+        "collocation": "clean water"
+      },
+      "water": {
+        "posInSentence": "不可数名词 (n.)",
+        "meaningInSentence": "水；饮水",
+        "formStatus": "不可数名词（不加 a/s），作并列主语第 2 项",
+        "grammarNote": "三大健康要素的第二项：洁净饮水。",
+        "collocation": "clean water"
+      },
+      "and": {
+        "posInSentence": "并列连词 (conj.)",
+        "meaningInSentence": "和；并且",
+        "formStatus": "出现两次：连接三项并列主语，以及连接两个并列谓语动词 reduce 和 create",
+        "grammarNote": "一举让句子结构工整：三个主语（饮食/水/睡眠）共同产生两个动作（降风险/造能量）。",
+        "collocation": "reduce ... and create ..."
+      },
+      "enough": {
+        "posInSentence": "限定词 (det.)",
+        "meaningInSentence": "充足的",
+        "formStatus": "放在不可数名词 sleep 前作定语",
+        "grammarNote": "enough 修饰名词放前面：enough sleep = 充足的睡眠。",
+        "collocation": "enough sleep"
+      },
+      "sleep": {
+        "posInSentence": "不可数名词 (n.)",
+        "meaningInSentence": "睡眠",
+        "formStatus": "不可数名词，作并列主语第 3 项",
+        "grammarNote": "三大健康要素的第三项：充足睡眠。",
+        "collocation": "enough sleep"
+      },
+      "can": {
+        "posInSentence": "情态动词 (modal v.)",
+        "meaningInSentence": "能够；可以",
+        "formStatus": "管辖后面两个并列原形动词 reduce 和 create",
+        "grammarNote": "表示这三项健康习惯客观上能够带来的双重好处。",
+        "collocation": "can reduce ... and create ..."
+      },
+      "reduce": {
+        "posInSentence": "动词 (vt.)",
+        "meaningInSentence": "降低；减少",
+        "formStatus": "动词原形（跟在情态动词 can 后），并列谓语第 1 项",
+        "grammarNote": "reduce the risk of ... 是医学与健康报道的高频黄金搭配。",
+        "collocation": "reduce the risk of serious disease"
+      },
+      "the": {
+        "posInSentence": "定冠词 (art.)",
+        "meaningInSentence": "这个（特指患病风险）",
+        "formStatus": "修饰 risk，因后面有 of serious disease 限定而用 the",
+        "grammarNote": "特指“患严重疾病的那种风险”。",
+        "collocation": "the risk of serious disease"
+      },
+      "risk": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "风险",
+        "formStatus": "单数名词，作 reduce 的宾语",
+        "grammarNote": "搭配 of + 疾病，表示“患某种病的风险”。",
+        "collocation": "the risk of serious disease"
+      },
+      "of": {
+        "posInSentence": "介词 (prep.)",
+        "meaningInSentence": "……的",
+        "formStatus": "连接 risk 与 serious disease",
+        "grammarNote": "明确指出是什么方面的风险。",
+        "collocation": "the risk of serious disease"
+      },
+      "serious": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "严重的",
+        "formStatus": "作定语修饰 disease",
+        "grammarNote": "这里指“重症、严重疾病”。",
+        "collocation": "serious disease"
+      },
+      "disease": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "疾病",
+        "formStatus": "泛指“疾病”作不可数名词，作介词 of 的宾语",
+        "grammarNote": "泛指各类疾病总称时常用单数不可数形式 disease。",
+        "collocation": "serious disease"
+      },
+      "create": {
+        "posInSentence": "动词 (vt.)",
+        "meaningInSentence": "创造；产生",
+        "formStatus": "动词原形，与 reduce 并列共用情态动词 can",
+        "grammarNote": "和前面的“降低风险（防害）”对称，这里强调“创造持久精力（增益）”。",
+        "collocation": "create lasting energy"
+      },
+      "lasting": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "持久的",
+        "formStatus": "作定语修饰不可数名词 energy",
+        "grammarNote": "比单纯说 energy 更精准，强调稳定持久而非短暂亢奋。",
+        "collocation": "lasting energy"
+      },
+      "energy": {
+        "posInSentence": "不可数名词 (n.)",
+        "meaningInSentence": "精力；能量",
+        "formStatus": "不可数名词，作动词 create 的宾语",
+        "grammarNote": "点出健康饮食、喝水与睡眠带来的直接正向收获。",
+        "collocation": "create lasting energy"
+      }
+    },
+    "s8": {
+      "every": {
+        "posInSentence": "限定词 (det.)",
+        "meaningInSentence": "每一位",
+        "formStatus": "修饰单数名词 scientist（并共享修饰 researcher）",
+        "grammarNote": "后面接单数名词，强调科研界普遍关注的共性。",
+        "collocation": "Every scientist and researcher"
+      },
+      "scientist": {
+        "posInSentence": "名词 (n. 单数)",
+        "meaningInSentence": "科学家",
+        "formStatus": "与 researcher 并列作本句主语",
+        "grammarNote": "配合 every 用单数形式。",
+        "collocation": "Every scientist and researcher"
+      },
+      "and": {
+        "posInSentence": "并列连词 (conj.)",
+        "meaningInSentence": "和；以及",
+        "formStatus": "本句出现三次：连接两个主语、连接 food 与 activity、连接两个研究宾语",
+        "grammarNote": "梳理长句小技巧：看到 and 就找它左右两边的对称成分，整句立刻清晰！",
+        "collocation": "study [the link ...] and [how they affect ...]"
+      },
+      "researcher": {
+        "posInSentence": "名词 (n. 单数)",
+        "meaningInSentence": "研究员",
+        "formStatus": "与 scientist 并列作主语",
+        "grammarNote": "扩大范围，涵盖广义的科研调查人员。",
+        "collocation": "Every scientist and researcher"
+      },
+      "will": {
+        "posInSentence": "情态助动词 (aux.)",
+        "meaningInSentence": "会；常常会",
+        "formStatus": "与 often study 构成习惯性倾向表达",
+        "grammarNote": "will + often + 动词原形不仅表将来，也常表“一贯会这么做”。",
+        "collocation": "will often study"
+      },
+      "often": {
+        "posInSentence": "频率副词 (adv.)",
+        "meaningInSentence": "经常",
+        "formStatus": "放在助动词 will 和实义动词 study 中间",
+        "grammarNote": "记住副词站位规律：“情助 be 之后，实义动词之前”。",
+        "collocation": "will often study"
+      },
+      "study": {
+        "posInSentence": "动词 (vt.)",
+        "meaningInSentence": "研究",
+        "formStatus": "动词原形，后接两个并列宾语（the link... 和 how 从句）",
+        "grammarNote": "这里作科研语境下的“研究”，而不是学生“学习”。",
+        "collocation": "study the link between ... and ..."
+      },
+      "the": {
+        "posInSentence": "定冠词 (art.)",
+        "meaningInSentence": "这种（特指两者之间的联系）",
+        "formStatus": "修饰 link，因后面有 between ... 限定而特指",
+        "grammarNote": "the link between A and B 是学术阅读超高频固定结构。",
+        "collocation": "the link between A and B"
+      },
+      "link": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "联系；关联",
+        "formStatus": "单数名词，作 study 的第 1 个宾语",
+        "grammarNote": "指日常饮食与体力活动之间的内在关系。",
+        "collocation": "the link between daily food and physical activity"
+      },
+      "between": {
+        "posInSentence": "介词 (prep.)",
+        "meaningInSentence": "在……之间",
+        "formStatus": "构成 between A and B，作后置定语修饰 link",
+        "grammarNote": "专门连接两个事物：daily food 和 physical activity。",
+        "collocation": "between daily food and physical activity"
+      },
+      "daily": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "日常的",
+        "formStatus": "作定语修饰不可数名词 food",
+        "grammarNote": "强调是每天吃的家常饮食，而非偶尔一顿。",
+        "collocation": "daily food"
+      },
+      "food": {
+        "posInSentence": "不可数名词 (n.)",
+        "meaningInSentence": "食物；饮食",
+        "formStatus": "between 的第 1 个宾语",
+        "grammarNote": "与后面的 physical activity 构成饮食与运动双核心。",
+        "collocation": "daily food"
+      },
+      "physical": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "体力的；身体的",
+        "formStatus": "作定语修饰 activity",
+        "grammarNote": "physical activity 是英文医学文献里“体力活动/锻炼”的标准术语。",
+        "collocation": "physical activity"
+      },
+      "activity": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "活动",
+        "formStatus": "between 的第 2 个宾语",
+        "grammarNote": "广义涵盖散步、家务、运动等所有身体活动。",
+        "collocation": "physical activity"
+      },
+      "how": {
+        "posInSentence": "连词 (conj.)",
+        "meaningInSentence": "如何；怎样",
+        "formStatus": "引导宾语从句（作 study 的第 2 个宾语）",
+        "grammarNote": "注意从句用陈述语序：how they affect...（不能倒装成 how do they affect）。",
+        "collocation": "study ... and how they affect ..."
+      },
+      "they": {
+        "posInSentence": "人称代词 (pron.)",
+        "meaningInSentence": "它们（指代日常饮食与体力活动）",
+        "formStatus": "作 how 宾语从句的主语（复数）",
+        "grammarNote": "回指前面提到的 daily food and physical activity 这两样事物。",
+        "collocation": "how they affect ..."
+      },
+      "affect": {
+        "posInSentence": "动词 (vt.)",
+        "meaningInSentence": "影响",
+        "formStatus": "一般现在时原形（配合复数主语 they）",
+        "grammarNote": "动词用 a 开头的 affect，直接接宾语 human living quality。",
+        "collocation": "affect human living quality"
+      },
+      "human": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "人类的",
+        "formStatus": "作定语修饰 living quality",
+        "grammarNote": "human + living + quality 三词连用：“人类生活质量”。",
+        "collocation": "human living quality"
+      },
+      "living": {
+        "posInSentence": "形容词/名词定语",
+        "meaningInSentence": "生活的",
+        "formStatus": "修饰名词 quality，构成“生活质量”",
+        "grammarNote": "living quality ≈ quality of life，简洁紧凑。",
+        "collocation": "human living quality"
+      },
+      "quality": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "质量",
+        "formStatus": "单数不可数名词，作动词 affect 的宾语",
+        "grammarNote": "强调不仅活着，更要活得有质量。",
+        "collocation": "human living quality"
+      },
+      "over": {
+        "posInSentence": "介词 (prep.)",
+        "meaningInSentence": "在……期间；历经",
+        "formStatus": "引导时间跨度状语 over a long term",
+        "grammarNote": "over + 一段时间表示“贯穿这段较长时间的累积过程”。",
+        "collocation": "over a long term"
+      },
+      "a": {
+        "posInSentence": "不定冠词 (art.)",
+        "meaningInSentence": "一段",
+        "formStatus": "修饰单数可数名词 term",
+        "grammarNote": "over a long term = 在一段很长的时期内。",
+        "collocation": "over a long term"
+      },
+      "long": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "长期的；长的",
+        "formStatus": "作定语修饰 term",
+        "grammarNote": "突出健康影响是长期累积的结果。",
+        "collocation": "over a long term"
+      },
+      "term": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "时期；期限",
+        "formStatus": "单数名词，作介词 over 的宾语",
+        "grammarNote": "这里指时间跨度“长期”，而不是“术语”或“学期”。",
+        "collocation": "over a long term"
+      }
+    },
+    "s9": {
+      "in": {
+        "posInSentence": "介词 (prep.)",
+        "meaningInSentence": "在……（调查）中",
+        "formStatus": "句首引出背景状语（In one survey...）",
+        "grammarNote": "引用某项调查或研究的结果时，习惯用 In one/a survey。",
+        "collocation": "In one survey"
+      },
+      "one": {
+        "posInSentence": "数词 (num.)",
+        "meaningInSentence": "一项；某一个",
+        "formStatus": "修饰单数名词 survey，比 a 更突出具体某一项大调查",
+        "grammarNote": "常用来引出具体案例：“在某一项调查中”。",
+        "collocation": "In one survey"
+      },
+      "survey": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "调查；问卷调研",
+        "formStatus": "单数名词，后带 with 短语说明样本规模",
+        "grammarNote": "后置定语 with over two million people 说明这是一项超大规模调研。",
+        "collocation": "one survey with over two million people"
+      },
+      "with": {
+        "posInSentence": "介词 (prep.)",
+        "meaningInSentence": "包含；有……参加",
+        "formStatus": "引出后置定语，说明 survey 的参与人数",
+        "grammarNote": "名词 + with + 人数/规模，简洁表达“有……参加的”。",
+        "collocation": "survey with over two million people"
+      },
+      "over": {
+        "posInSentence": "介词 (prep.)",
+        "meaningInSentence": "超过；多于",
+        "formStatus": "修饰数字 two million，相当于 more than",
+        "grammarNote": "注意对比：s8 的 over 表“历经一段时期”，这里在数字前表“超过”。",
+        "collocation": "over two million people"
+      },
+      "two": {
+        "posInSentence": "数词 (num.)",
+        "meaningInSentence": "两；二",
+        "formStatus": "与 million 组合构成具体大数“两百万”",
+        "grammarNote": "具体数字加 million 时，million 不加 s。",
+        "collocation": "over two million people"
+      },
+      "million": {
+        "posInSentence": "数词 (num.)",
+        "meaningInSentence": "百万",
+        "formStatus": "前有具体数字 two，故用原形不加 s",
+        "grammarNote": "two million people = 两百万人。",
+        "collocation": "two million people"
+      },
+      "people": {
+        "posInSentence": "名词 (n. 复数)",
+        "meaningInSentence": "人；受访者",
+        "formStatus": "集合复数名词，作介词 with 的宾语",
+        "grammarNote": "说明调查覆盖的庞大人群。",
+        "collocation": "over two million people"
+      },
+      "each": {
+        "posInSentence": "限定词 (det.)",
+        "meaningInSentence": "每一位",
+        "formStatus": "修饰单数名词 participant，构成主句主语",
+        "grammarNote": "强调这群习惯良好的参与者中的每一个个体。",
+        "collocation": "each participant"
+      },
+      "participant": {
+        "posInSentence": "名词 (n. 单数)",
+        "meaningInSentence": "参与者",
+        "formStatus": "主句核心主语，后面跟一个较长的 who 定语从句修饰它",
+        "grammarNote": "找主干技巧：跳过 who...outside，主干就是 each participant could feel much better。",
+        "collocation": "each participant who ..."
+      },
+      "who": {
+        "posInSentence": "关系代词 (pron.)",
+        "meaningInSentence": "引导定语从句指代人（无实义）",
+        "formStatus": "本句出现两次：分别修饰 each participant 和 those",
+        "grammarNote": "两次都在定语从句里作主语，精准对比“两类不同生活习惯的人”。",
+        "collocation": "participant who ... / those who ..."
+      },
+      "would": {
+        "posInSentence": "情态动词 (modal v.)",
+        "meaningInSentence": "常常会；习惯于",
+        "formStatus": "后接三个并列原形动词（eat、sleep、walk），表一贯的日常习惯",
+        "grammarNote": "与后文主句的 could 相呼应，保持叙述语气统一。",
+        "collocation": "would eat well, sleep early, and walk ..."
+      },
+      "eat": {
+        "posInSentence": "动词 (vi.)",
+        "meaningInSentence": "吃饭；饮食",
+        "formStatus": "动词原形，定语从句并列动作第 1 项",
+        "grammarNote": "后接副词 well，意为“饮食均衡、吃得好”。",
+        "collocation": "eat well"
+      },
+      "well": {
+        "posInSentence": "副词 (adv.)",
+        "meaningInSentence": "很好地",
+        "formStatus": "修饰动词 eat",
+        "grammarNote": "eat well = 好好吃饭、吃得营养。",
+        "collocation": "eat well"
+      },
+      "sleep": {
+        "posInSentence": "动词 (vi.)",
+        "meaningInSentence": "睡觉",
+        "formStatus": "动词原形，定语从句并列动作第 2 项",
+        "grammarNote": "注意对比：s7 里 sleep 是名词“睡眠”，这里作动词“睡觉”。",
+        "collocation": "sleep early"
+      },
+      "early": {
+        "posInSentence": "副词 (adv.)",
+        "meaningInSentence": "早地",
+        "formStatus": "副词修饰动词 sleep",
+        "grammarNote": "sleep early = 早睡。",
+        "collocation": "sleep early"
+      },
+      "and": {
+        "posInSentence": "并列连词 (conj.)",
+        "meaningInSentence": "并且；和",
+        "formStatus": "连接三个好习惯动作的最后一项（eat, sleep, and walk）",
+        "grammarNote": "把饮食、作息、户外活动三个动作串成排比。",
+        "collocation": "eat well, sleep early, and walk their dog"
+      },
+      "walk": {
+        "posInSentence": "动词 (vt.)",
+        "meaningInSentence": "遛（狗）",
+        "formStatus": "及物动词原形，定语从句并列动作第 3 项",
+        "grammarNote": "walk 后面直接跟宠物（walk their dog）表示“牵出去遛”。",
+        "collocation": "walk their dog outside"
+      },
+      "their": {
+        "posInSentence": "物主代词 (pron.)",
+        "meaningInSentence": "他们的",
+        "formStatus": "修饰 dog，用现代英语中性单数复指 each participant",
+        "grammarNote": "现代英语指代性别不明的单数人（each participant / everyone）常直接用 their，不用写繁琐的 his or her。",
+        "collocation": "walk their dog"
+      },
+      "dog": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "狗",
+        "formStatus": "单数名词，作及物动词 walk 的宾语",
+        "grammarNote": "具体生动的日常细节，比抽象说“户外运动”更有画面感。",
+        "collocation": "walk their dog outside"
+      },
+      "outside": {
+        "posInSentence": "副词 (adv.)",
+        "meaningInSentence": "在户外",
+        "formStatus": "地点副词修饰 walk their dog，与句尾的 inside 鲜明对比",
+        "grammarNote": "outside（户外）vs inside（室内），形成直接反义对照。",
+        "collocation": "walk their dog outside"
+      },
+      "could": {
+        "posInSentence": "情态动词 (modal v.)",
+        "meaningInSentence": "能够；会",
+        "formStatus": "与 feel 构成主句核心谓语，呼应前文的 would",
+        "grammarNote": "柔和陈述调研发现的结果：“能够感觉好得多”。",
+        "collocation": "could feel much better"
+      },
+      "feel": {
+        "posInSentence": "连系动词 (v.)",
+        "meaningInSentence": "感觉；觉得",
+        "formStatus": "动词原形，后接比较级 better 作表语",
+        "grammarNote": "感官系动词直接接形容词/比较级表示身心感受。",
+        "collocation": "feel much better"
+      },
+      "much": {
+        "posInSentence": "副词 (adv.)",
+        "meaningInSentence": "……得多",
+        "formStatus": "修饰比较级 better，加强比较程度",
+        "grammarNote": "修饰比较级不能用 very（不能说 very better），要用 much better！",
+        "collocation": "much better than"
+      },
+      "better": {
+        "posInSentence": "形容词比较级 (adj.)",
+        "meaningInSentence": "更好的",
+        "formStatus": "good/well 的比较级，作系动词 feel 的表语",
+        "grammarNote": "与后面的 than 引出对比对象。",
+        "collocation": "feel much better than"
+      },
+      "than": {
+        "posInSentence": "连词 (conj.)",
+        "meaningInSentence": "比",
+        "formStatus": "引导比较对象 those who stay inside all day",
+        "grammarNote": "标准比较结构：much better than + 对比人群。",
+        "collocation": "much better than those who ..."
+      },
+      "those": {
+        "posInSentence": "指示代词 (pron.)",
+        "meaningInSentence": "那些人",
+        "formStatus": "指代人群，后接 who 定语从句",
+        "grammarNote": "those who ...（那些……的人）是英语写作极高级的指人句式。",
+        "collocation": "those who stay inside all day"
+      },
+      "stay": {
+        "posInSentence": "动词 (vi.)",
+        "meaningInSentence": "待在；停留",
+        "formStatus": "一般现在时原形（配合复数先行词 those）",
+        "grammarNote": "与 inside 搭配，描绘久坐不动的室内状态。",
+        "collocation": "stay inside all day"
+      },
+      "inside": {
+        "posInSentence": "副词 (adv.)",
+        "meaningInSentence": "在室内",
+        "formStatus": "地点副词修饰 stay，与前文 outside 呼应对比",
+        "grammarNote": "简洁一词交代“足不出户”。",
+        "collocation": "stay inside all day"
+      },
+      "all": {
+        "posInSentence": "限定词 (det.)",
+        "meaningInSentence": "整整；全部",
+        "formStatus": "修饰 day，构成时间状语 all day",
+        "grammarNote": "all day = 整整一天（不加 the 或 a）。",
+        "collocation": "all day"
+      },
+      "day": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "一天",
+        "formStatus": "与 all 构成时间状语放句尾",
+        "grammarNote": "all day 强调持续时间之长，加重对比反差。",
+        "collocation": "stay inside all day"
+      }
+    },
+    "s10": {
+      "actually": {
+        "posInSentence": "副词 (adv.)",
+        "meaningInSentence": "事实上；其实",
+        "formStatus": "位于句首修饰全句，自然引出深层观察",
+        "grammarNote": "口语与文章中都很常用的自然过渡词。",
+        "collocation": "Actually, ..."
+      },
+      "a": {
+        "posInSentence": "不定冠词 (art.)",
+        "meaningInSentence": "一种 / 一点 / 一次",
+        "formStatus": "出现三次：a lack of、a little、a quick move",
+        "grammarNote": "分别构成三个地道固定搭配，读起来节奏非常轻快。",
+        "collocation": "a lack of / a little / a quick move"
+      },
+      "lack": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "缺乏；不足",
+        "formStatus": "前半句核心主语（a lack of rest and care）",
+        "grammarNote": "名词用法必加 of：a lack of + 名词。",
+        "collocation": "a lack of rest and care"
+      },
+      "of": {
+        "posInSentence": "介词 (prep.)",
+        "meaningInSentence": "……的",
+        "formStatus": "连接 lack 与 rest and care",
+        "grammarNote": "说明缺乏的具体对象是“休息与照料”。",
+        "collocation": "a lack of rest and care"
+      },
+      "rest": {
+        "posInSentence": "不可数名词 (n.)",
+        "meaningInSentence": "休息",
+        "formStatus": "与 care 并列作介词 of 的宾语",
+        "grammarNote": "这里指身心休整所需的休息。",
+        "collocation": "a lack of rest and care"
+      },
+      "and": {
+        "posInSentence": "并列连词 (conj.)",
+        "meaningInSentence": "和；与",
+        "formStatus": "出现两次：连接 rest 与 care，以及连接 outdoor play 与 quick move",
+        "grammarNote": "后半句连接两个主语（play 和 move）构成复数主语，因此后面的动词用原形 help。",
+        "collocation": "play and a quick move help ..."
+      },
+      "care": {
+        "posInSentence": "不可数名词 (n.)",
+        "meaningInSentence": "照料；关怀",
+        "formStatus": "与 rest 并列作 of 的宾语",
+        "grammarNote": "既包括对身体的照料，也包括情绪上的自我关怀。",
+        "collocation": "rest and care"
+      },
+      "may": {
+        "posInSentence": "情态动词 (modal v.)",
+        "meaningInSentence": "可能；也许会",
+        "formStatus": "后接动词原形 cause，表达客观可能性（不把话说死）",
+        "grammarNote": "英文科普写作常用 may 表示“有可能导致”，比绝对断言更严谨。",
+        "collocation": "may cause people to fall"
+      },
+      "cause": {
+        "posInSentence": "动词 (vt.)",
+        "meaningInSentence": "导致；促使",
+        "formStatus": "动词原形，构成 cause + 人 + to do 结构",
+        "grammarNote": "牢记搭配：cause sb to do sth（导致某人做某事）。",
+        "collocation": "cause people to fall into bad habits"
+      },
+      "people": {
+        "posInSentence": "名词 (n. 复数)",
+        "meaningInSentence": "人们",
+        "formStatus": "作 cause 的宾语，也是后面不定式 to fall 的执行者",
+        "grammarNote": "泛指普通大众。",
+        "collocation": "cause people to fall"
+      },
+      "to": {
+        "posInSentence": "不定式符号",
+        "meaningInSentence": "引出结果动作（陷入）",
+        "formStatus": "接原形动词 fall，作 cause people 的宾语补足语",
+        "grammarNote": "cause sb to do 里的 to 不可省略。",
+        "collocation": "cause people to fall into ..."
+      },
+      "fall": {
+        "posInSentence": "动词 (vi.)",
+        "meaningInSentence": "陷入；滑入",
+        "formStatus": "动词原形，与 into 构成短语 fall into",
+        "grammarNote": "形象表达不知不觉“掉进、陷入”某种坏习惯。",
+        "collocation": "fall into bad habits"
+      },
+      "into": {
+        "posInSentence": "介词 (prep.)",
+        "meaningInSentence": "进入；陷入",
+        "formStatus": "与 fall 搭配，后接宾语 bad habits",
+        "grammarNote": "动态介词 into 凸显由正常状态滑向坏习惯的过程。",
+        "collocation": "fall into bad habits"
+      },
+      "bad": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "不良的；坏的",
+        "formStatus": "作定语修饰复数名词 habits",
+        "grammarNote": "bad habits = 不良习惯（如熬夜、暴饮暴食等）。",
+        "collocation": "bad habits"
+      },
+      "habits": {
+        "posInSentence": "名词 (n. 复数)",
+        "meaningInSentence": "习惯",
+        "formStatus": "复数名词，作介词 into 的宾语",
+        "grammarNote": "复数泛指各类常见的不良生活习惯。",
+        "collocation": "fall into bad habits"
+      },
+      "while": {
+        "posInSentence": "连词 (conj.)",
+        "meaningInSentence": "而；然而（表鲜明对比）",
+        "formStatus": "放逗号后引导并列对比分句",
+        "grammarNote": "前半句讲“缺乏休息的坏处”，while 一转讲“简单户外活动的好处”，对比极鲜明。",
+        "collocation": "..., while even a little ..."
+      },
+      "even": {
+        "posInSentence": "副词 (adv.)",
+        "meaningInSentence": "甚至；哪怕",
+        "formStatus": "修饰 a little outdoor play，强调门槛极低、一点点就管用",
+        "grammarNote": "even a little = 哪怕一点点。",
+        "collocation": "even a little outdoor play"
+      },
+      "little": {
+        "posInSentence": "限定词 (det.)",
+        "meaningInSentence": "一点儿（与 a 连用表肯定）",
+        "formStatus": "构成 a little，修饰不可数名词 outdoor play",
+        "grammarNote": "注意前面有 a：a little 是正向肯定“有一点点就够了”。",
+        "collocation": "a little outdoor play"
+      },
+      "outdoor": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "户外的",
+        "formStatus": "作定语修饰 play",
+        "grammarNote": "outdoor 专门放名词前当形容词。",
+        "collocation": "outdoor play"
+      },
+      "play": {
+        "posInSentence": "不可数名词 (n.)",
+        "meaningInSentence": "玩耍；休闲活动",
+        "formStatus": "与 a quick move 并列作后半句主语",
+        "grammarNote": "这里 play 作不可数名词，泛指轻松的户外娱乐活动。",
+        "collocation": "a little outdoor play"
+      },
+      "quick": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "轻快的；短暂的",
+        "formStatus": "作定语修饰名词 move",
+        "grammarNote": "强调不需要大块时间，抽空走一小圈就行。",
+        "collocation": "a quick move"
+      },
+      "move": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "走动；活动一下",
+        "formStatus": "单数可数名词，与 outdoor play 并列作主语",
+        "grammarNote": "这里 move 用作名词，后接 around the park 说明活动范围。",
+        "collocation": "a quick move around the park"
+      },
+      "around": {
+        "posInSentence": "介词 (prep.)",
+        "meaningInSentence": "绕着；在……周围",
+        "formStatus": "引导地点定语修饰 move",
+        "grammarNote": "画面感很轻松：“绕着公园走走活动活动”。",
+        "collocation": "around the park"
+      },
+      "the": {
+        "posInSentence": "定冠词 (art.)",
+        "meaningInSentence": "这（特指）",
+        "formStatus": "出现两次：the park（身边的公园）与 the mind（头脑心智）",
+        "grammarNote": "指代人体的普遍部位/心智（the mind / the brain）时英语习惯加 the。",
+        "collocation": "the park / keep the mind calm"
+      },
+      "park": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "公园",
+        "formStatus": "单数名词，作介词 around 的宾语",
+        "grammarNote": "常见又亲切的户外放松场景。",
+        "collocation": "around the park"
+      },
+      "help": {
+        "posInSentence": "动词 (vt.)",
+        "meaningInSentence": "有助于；帮助",
+        "formStatus": "一般现在时原形（配合 play and a quick move 复数主语）",
+        "grammarNote": "后面直接省略了 to，接动词原形 keep（help keep = 有助于保持）。",
+        "collocation": "help keep the mind calm"
+      },
+      "keep": {
+        "posInSentence": "动词 (vt.)",
+        "meaningInSentence": "保持",
+        "formStatus": "动词原形，构成 keep + 宾语 + 形容词（keep the mind calm）",
+        "grammarNote": "非常实用的句型：keep sth + 形容词（让某物保持某种状态）。",
+        "collocation": "keep the mind calm"
+      },
+      "mind": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "头脑；心境",
+        "formStatus": "单数名词，作 keep 的宾语",
+        "grammarNote": "指情绪与思绪层面的头脑。",
+        "collocation": "keep the mind calm"
+      },
+      "calm": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "平静的",
+        "formStatus": "作宾语补足语，说明 the mind 保持的状态",
+        "grammarNote": "keep the mind calm 凝练收尾，意境很舒服。",
+        "collocation": "keep the mind calm"
+      }
+    },
+    "s11": {
+      "whether": {
+        "posInSentence": "连词 (conj.)",
+        "meaningInSentence": "无论；不管",
+        "formStatus": "位于句首，与 or 呼应引导让步状语从句（Whether ... or ...）",
+        "grammarNote": "不管居住条件大还是小，后面的主句结论都成立。",
+        "collocation": "Whether you live in ... or ..."
+      },
+      "you": {
+        "posInSentence": "人称代词 (pron.)",
+        "meaningInSentence": "你（泛指读者）",
+        "formStatus": "作让步从句的主语",
+        "grammarNote": "拉近语气温情收束健康这一大段。",
+        "collocation": "Whether you live in ..."
+      },
+      "live": {
+        "posInSentence": "动词 (vi.)",
+        "meaningInSentence": "居住",
+        "formStatus": "一般现在时原形，后接介词 in 引出居住地点",
+        "grammarNote": "live in + 房屋类型（a small house / a large building）。",
+        "collocation": "live in a small house"
+      },
+      "in": {
+        "posInSentence": "介词 (prep.)",
+        "meaningInSentence": "在……里",
+        "formStatus": "与 live 搭配表示“住在……里面”",
+        "grammarNote": "同时管辖 a small house 和 a large building 两个并列地点。",
+        "collocation": "live in a small house or a large building"
+      },
+      "a": {
+        "posInSentence": "不定冠词 (art.)",
+        "meaningInSentence": "一栋 / 一座 / 一种",
+        "formStatus": "出现三次：a small house、a large building、a deep sense of peace",
+        "grammarNote": "注意抽象名词 sense 前有修饰语 deep 时也要加 a（a deep sense of...）。",
+        "collocation": "a small house / a large building / a deep sense of peace"
+      },
+      "small": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "小的",
+        "formStatus": "作定语修饰 house，与后文 large 形成大小对比",
+        "grammarNote": "小房子 vs 大楼，突出“幸福与房子大小无关”。",
+        "collocation": "a small house"
+      },
+      "house": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "房子；住宅",
+        "formStatus": "单数可数名词，作 live in 的宾语第 1 项",
+        "grammarNote": "与句中后面的 home（有温度的家）正好形成经典辨析。",
+        "collocation": "a small house"
+      },
+      "or": {
+        "posInSentence": "连词 (conj.)",
+        "meaningInSentence": "还是",
+        "formStatus": "与句首 whether 固定呼应（whether A or B）",
+        "grammarNote": "连接两种对比居住环境。",
+        "collocation": "Whether ... a small house or a large building"
+      },
+      "large": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "大型的；高大的",
+        "formStatus": "作定语修饰 building，与 small 呼应",
+        "grammarNote": "形容建筑物规模大常用 large。",
+        "collocation": "a large building"
+      },
+      "building": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "大楼；建筑物",
+        "formStatus": "单数可数名词，作 live in 的宾语第 2 项",
+        "grammarNote": "泛指城市里的大型公寓楼或住宅楼。",
+        "collocation": "a large building"
+      },
+      "taking": {
+        "posInSentence": "动名词 (v-ing)",
+        "meaningInSentence": "照顾（与 care of 连用）",
+        "formStatus": "动名词短语作主句主语（视为单数，所以谓语动词用 brings！）",
+        "grammarNote": "核心语法点：动词短语作主语必须变 -ing 形式（Taking care of...），且永远按单数主语算！",
+        "collocation": "taking care of ..."
+      },
+      "care": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "照顾；照料",
+        "formStatus": "与 taking、of 构成固定短语 taking care of",
+        "grammarNote": "前面是 taking，这里是名词 care，整体意思是“照料好……这件事”。",
+        "collocation": "taking care of your inner self"
+      },
+      "of": {
+        "posInSentence": "介词 (prep.)",
+        "meaningInSentence": "对…… / ……的",
+        "formStatus": "出现两次：taking care of（照顾的对象）与 a deep sense of peace（……的感觉）",
+        "grammarNote": "两次都是高频固定短语的核心介词。",
+        "collocation": "taking care of / a sense of peace"
+      },
+      "your": {
+        "posInSentence": "物主代词 (pron.)",
+        "meaningInSentence": "你的",
+        "formStatus": "修饰 inner self，与从句主语 you 保持一致",
+        "grammarNote": "指读者自己的内心世界。",
+        "collocation": "your inner self"
+      },
+      "inner": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "内在的；内心的",
+        "formStatus": "作定语修饰 self",
+        "grammarNote": "从身体健康自然升华到内在心灵的关照。",
+        "collocation": "your inner self"
+      },
+      "self": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "自我",
+        "formStatus": "单数名词，作 taking care of 的宾语第 1 项",
+        "grammarNote": "your inner self 很有温度地表达“内在的自己”。",
+        "collocation": "your inner self"
+      },
+      "and": {
+        "posInSentence": "并列连词 (conj.)",
+        "meaningInSentence": "和；以及",
+        "formStatus": "出现两次：连接照顾的两个对象（inner self 与 animal），以及带来的两份收获（love 与 peace）",
+        "grammarNote": "结构工整对称：照顾好两样（自己 + 家中小动物），收获两样（爱 + 宁静感）。",
+        "collocation": "real love and a deep sense of peace"
+      },
+      "every": {
+        "posInSentence": "限定词 (det.)",
+        "meaningInSentence": "每一只",
+        "formStatus": "修饰单数名词 animal",
+        "grammarNote": "every 后接单数 animal，表达细腻的善意。",
+        "collocation": "every animal at home"
+      },
+      "animal": {
+        "posInSentence": "名词 (n. 单数)",
+        "meaningInSentence": "动物（如家中宠物）",
+        "formStatus": "单数名词，作 taking care of 的宾语第 2 项",
+        "grammarNote": "与后面的 at home 结合，温暖指代家里的宠物小动物。",
+        "collocation": "every animal at home"
+      },
+      "at": {
+        "posInSentence": "介词 (prep.)",
+        "meaningInSentence": "在（家里）",
+        "formStatus": "与 home 构成后置定语修饰 every animal",
+        "grammarNote": "at home 是固定短语：“在家里的”。",
+        "collocation": "at home"
+      },
+      "home": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "家",
+        "formStatus": "与 at 构成固定短语 at home（不加 the）",
+        "grammarNote": "与前半句的 house 对比：house 是建筑，home 是有爱的地方。",
+        "collocation": "at home"
+      },
+      "brings": {
+        "posInSentence": "动词 (vt.)",
+        "meaningInSentence": "带来",
+        "formStatus": "bring 的第三人称单数（配合前面的动名词主语 taking care of...）",
+        "grammarNote": "很多人会误写成 bring——记住主语是 taking care（一件事，单数），所以必须用 brings！",
+        "collocation": "taking care ... brings real love"
+      },
+      "real": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "真挚的；真正的",
+        "formStatus": "作定语修饰不可数名词 love",
+        "grammarNote": "real love = 真挚的爱。",
+        "collocation": "real love"
+      },
+      "love": {
+        "posInSentence": "不可数名词 (n.)",
+        "meaningInSentence": "爱",
+        "formStatus": "不可数名词，作 brings 的宾语第 1 项",
+        "grammarNote": "与后面的 a deep sense of peace 并列，温暖收尾第 2 段。",
+        "collocation": "real love"
+      },
+      "deep": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "深深的；深沉的",
+        "formStatus": "作定语修饰 sense",
+        "grammarNote": "a deep sense of peace = 深深的宁静感。",
+        "collocation": "a deep sense of peace"
+      },
+      "sense": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "感觉；……感",
+        "formStatus": "单数名词，作 brings 的宾语第 2 项",
+        "grammarNote": "a sense of + 抽象名词是极地道的英文表达方式。",
+        "collocation": "a deep sense of peace"
+      },
+      "peace": {
+        "posInSentence": "不可数名词 (n.)",
+        "meaningInSentence": "宁静；安宁",
+        "formStatus": "不可数名词，作介词 of 的宾语",
+        "grammarNote": "为第 2 段“健康与生活”画上一个沉静温暖的句号。",
+        "collocation": "a deep sense of peace"
       }
     }
   }

@@ -338,7 +338,7 @@ export function EssayWordPanel({
             <section className={`rounded-xl p-3.5 border border-dashed ${tCfg.borderClass}`}>
               <div className="text-xs font-semibold mb-1">精析内容待补充</div>
               <p className={`text-xs leading-relaxed ${tCfg.mutedTextClass}`}>
-                当前已完成<strong>第 1 段</strong>全部单词的完整精析，可先点击下方示例词语或第 1 段任意词查看：
+                当前词语精析内容待补充，可先点击短文中带下划线的词语或下方示例查看完整精析：
               </p>
               <div className="mt-2.5 flex flex-wrap gap-1.5">
                 {detailedWords.map((w) => (

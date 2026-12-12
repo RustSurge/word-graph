@@ -4,8 +4,8 @@
     "titleZh": "现代人的健康、学习与工作之旅（351词全覆盖精读）",
     "coveredWords": 351,
     "totalTargetWords": 351,
-    "detailedSentences": 11,
-    "detailedWords": 209,
+    "detailedSentences": 16,
+    "detailedWords": 285,
     "totalSentences": 35
   },
   "paragraphs": [
@@ -97,27 +97,32 @@
         {
           "id": "s12",
           "en": "Second, education plays an important part in helping each child, kid, and student grow from school to college and university.",
-          "zh": "其次，教育在帮助每个儿童、孩子和学生从中学成长到学院和大学的过程中起着重要作用。"
+          "zh": "其次，教育在帮助每个儿童、孩子和学生从中学成长到学院和大学的过程中起着重要作用。",
+          "detailed": true
         },
         {
           "id": "s13",
           "en": "In class, a kind teacher can guide students to read a book or passage, ask a smart question, write down each new word, and understand the true reason behind every result.",
-          "zh": "在课堂上，一位友善的老师能引导学生阅读书本或文章段落、提出巧妙的问题、写下每一个新词，并理解每个结果背后的真正原因。"
+          "zh": "在课堂上，一位友善的老师能引导学生阅读书本或文章段落、提出巧妙的问题、写下每一个新词，并理解每个结果背后的真正原因。",
+          "detailed": true
         },
         {
           "id": "s14",
           "en": "Learning does not end after the last course; in fact, great learning is a lifelong process of getting new information and building useful skill.",
-          "zh": "学习并不会在最后一门课程之后结束；事实上，优秀的学习是一个不断获取新信息与培养实用技能的终身过程。"
+          "zh": "学习并不会在最后一门课程之后结束；事实上，优秀的学习是一个不断获取新信息与培养实用技能的终身过程。",
+          "detailed": true
         },
         {
           "id": "s15",
           "en": "For example, when an author or scientist shares a finding in science news, we should consider what the data really mean before we say yes or no.",
-          "zh": "例如，当一位作者或科学家在科技新闻中分享一项发现时，我们在说“是”或“否”之前应当思考这些数据真正意味着什么。"
+          "zh": "例如，当一位作者或科学家在科技新闻中分享一项发现时，我们在说“是”或“否”之前应当思考这些数据真正意味着什么。",
+          "detailed": true
         },
         {
           "id": "s16",
           "en": "People who know how to learn tend to see more than one side of a thing, and such experience gives them a high level of confidence.",
-          "zh": "懂得如何学习的人往往能看到事物的多个方面，而这样的经验会赋予他们高度的自信。"
+          "zh": "懂得如何学习的人往往能看到事物的多个方面，而这样的经验会赋予他们高度的自信。",
+          "detailed": true
         }
       ]
     },
@@ -589,6 +594,39 @@
         }
       ]
     },
+    "after": {
+      "word": "after",
+      "phonetic": "/ˈæftər/",
+      "meaning": "在……之后",
+      "pos": "介词 / 连词",
+      "mnemonic": "after：与 before（之前）正相反——记住 after school（放学后）、after all（毕竟）",
+      "scenarios": [
+        {
+          "phrase": "after + 名词/动名词",
+          "meaning": "在……之后",
+          "en": "Learning does not stop after class.",
+          "zh": "学习并不会在课后停止。"
+        },
+        {
+          "phrase": "after all",
+          "meaning": "毕竟；终究",
+          "en": "After all, practice makes progress.",
+          "zh": "毕竟，练习才能带来进步。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "after + 名词 / 动词-ing",
+          "example": "after finishing the course",
+          "zh": "完成课程之后"
+        },
+        {
+          "pattern": "after + 从句",
+          "example": "after we check the data",
+          "zh": "在我们核对数据之后"
+        }
+      ]
+    },
     "age": {
       "word": "age",
       "phonetic": "/eɪdʒ/",
@@ -973,6 +1011,40 @@
         }
       ]
     },
+    "ask": {
+      "word": "ask",
+      "phonetic": "/æsk/",
+      "meaning": "询问；提问；请求",
+      "pos": "动词",
+      "mnemonic": "ask：开口问就是 ask——问问题 ask a question，请人帮忙 ask for help",
+      "scenarios": [
+        {
+          "phrase": "ask a question",
+          "meaning": "提一个问题",
+          "en": "Feel free to ask a smart question in class.",
+          "zh": "在课堂上请随时提出好问题。"
+        },
+        {
+          "phrase": "ask sb. to do sth.",
+          "meaning": "请/要求某人做某事",
+          "en": "The teacher asked us to write down key words.",
+          "zh": "老师让我们记下关键词。"
+        },
+        {
+          "phrase": "ask for help",
+          "meaning": "寻求帮助",
+          "en": "Do not be afraid to ask for help.",
+          "zh": "不要害怕寻求帮助。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "ask + 问题 / ask sb. to do",
+          "example": "ask a question / ask him to read",
+          "zh": "提问题 / 请他朗读"
+        }
+      ]
+    },
     "at": {
       "word": "at",
       "phonetic": "/æt/",
@@ -1009,6 +1081,34 @@
           "pattern": "at + 小地点",
           "example": "at the door / at work",
           "zh": "在门口 / 在上班"
+        }
+      ]
+    },
+    "author": {
+      "word": "author",
+      "phonetic": "/ˈɔːθər/",
+      "meaning": "作者；作家；创始人",
+      "pos": "名词",
+      "mnemonic": "author：和 authority（权威）同源——写出作品的人就是“作者”，元音开头前用 an author",
+      "scenarios": [
+        {
+          "phrase": "the author of the book",
+          "meaning": "这本书的作者",
+          "en": "The author explains complex ideas clearly.",
+          "zh": "作者把复杂的观点解释得很清楚。"
+        },
+        {
+          "phrase": "an author or scientist",
+          "meaning": "作家或科学家",
+          "en": "Check who the author is before trusting a post.",
+          "zh": "相信一篇文章前先看看作者是谁。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "an author of + 作品",
+          "example": "the author of this passage",
+          "zh": "这篇文章的作者"
         }
       ]
     },
@@ -1228,6 +1328,62 @@
         }
       ]
     },
+    "before": {
+      "word": "before",
+      "phonetic": "/bɪˈfɔːr/",
+      "meaning": "在……之前；以前",
+      "pos": "介词 / 连词 / 副词",
+      "mnemonic": "before：be + fore（前面，如 forehead 额头）→ 在……前面/之前",
+      "scenarios": [
+        {
+          "phrase": "before + 从句",
+          "meaning": "在……之前",
+          "en": "Think carefully before you say yes or no.",
+          "zh": "在说“是”或“否”之前要仔细思考。"
+        },
+        {
+          "phrase": "before + 动名词",
+          "meaning": "做……之前",
+          "en": "Review your notes before taking the exam.",
+          "zh": "考试前先复习笔记。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "主句 + before + 从句 / 动词-ing",
+          "example": "think before speaking",
+          "zh": "三思而后言"
+        }
+      ]
+    },
+    "behind": {
+      "word": "behind",
+      "phonetic": "/bɪˈhaɪnd/",
+      "meaning": "在……后面；在……背后",
+      "pos": "介词 / 副词",
+      "mnemonic": "behind：既可指空间“在身后”，在阅读中更常指“某结果背后的原因/真相”",
+      "scenarios": [
+        {
+          "phrase": "the reason behind + 结果",
+          "meaning": "……背后的原因",
+          "en": "Try to understand the true reason behind every result.",
+          "zh": "试着理解每个结果背后的真正原因。"
+        },
+        {
+          "phrase": "fall behind",
+          "meaning": "落后；掉队",
+          "en": "Keep reviewing so you do not fall behind.",
+          "zh": "坚持复习，这样才不会掉队。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "the reason / story + behind + 名词",
+          "example": "the reason behind the result",
+          "zh": "结果背后的原因"
+        }
+      ]
+    },
     "believe": {
       "word": "believe",
       "phonetic": "/bɪˈliːv/",
@@ -1393,6 +1549,34 @@
           "pattern": "形容词 + body",
           "example": "a strong body",
           "zh": "强健的身体"
+        }
+      ]
+    },
+    "book": {
+      "word": "book",
+      "phonetic": "/bʊk/",
+      "meaning": "书；书籍；预订（作动词）",
+      "pos": "名词 / 动词",
+      "mnemonic": "book：名词是“书”，动词是“记进本子里 → 预订”（如 book a ticket 订票）",
+      "scenarios": [
+        {
+          "phrase": "read a book",
+          "meaning": "读一本书",
+          "en": "Reading a good book opens a new world.",
+          "zh": "读一本好书会打开一个新世界。"
+        },
+        {
+          "phrase": "book a seat / ticket",
+          "meaning": "预订座位/票",
+          "en": "We booked our train tickets online.",
+          "zh": "我们在网上订好了火车票。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "a book about / on + 主题",
+          "example": "a book about science",
+          "zh": "一本关于科学的书"
         }
       ]
     },
@@ -1731,6 +1915,34 @@
         }
       ]
     },
+    "child": {
+      "word": "child",
+      "phonetic": "/tʃaɪld/",
+      "meaning": "儿童；小孩；子女",
+      "pos": "名词",
+      "mnemonic": "child：单数是 child，注意复数是不规则变化 children（/ˈtʃɪldrən/）！",
+      "scenarios": [
+        {
+          "phrase": "each child",
+          "meaning": "每个孩子",
+          "en": "Education helps each child grow with confidence.",
+          "zh": "教育帮助每个孩子自信地成长。"
+        },
+        {
+          "phrase": "as a child",
+          "meaning": "小时候",
+          "en": "As a child, she loved reading science books.",
+          "zh": "小时候，她非常喜欢读科学书。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "单数 child / 复数 children",
+          "example": "every child / young children",
+          "zh": "每个孩子 / 幼儿"
+        }
+      ]
+    },
     "city": {
       "word": "city",
       "phonetic": "/ˈsɪti/",
@@ -1767,6 +1979,34 @@
           "pattern": "city + 名词",
           "example": "city life / city map",
           "zh": "城市生活 / 城市地图"
+        }
+      ]
+    },
+    "class": {
+      "word": "class",
+      "phonetic": "/klæs/",
+      "meaning": "课；课堂；班级；等级",
+      "pos": "名词",
+      "mnemonic": "class：in class = 在课堂上（不加冠词 the），和 classmate（同班同学）、classroom（教室）一家人",
+      "scenarios": [
+        {
+          "phrase": "in class",
+          "meaning": "在课堂上；上课时",
+          "en": "Take active notes in class.",
+          "zh": "上课时要积极记笔记。"
+        },
+        {
+          "phrase": "after class",
+          "meaning": "下课后",
+          "en": "Students discussed the question after class.",
+          "zh": "学生们下课后讨论了这个问题。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "in class / take a class",
+          "example": "in class / take an online class",
+          "zh": "在课堂上 / 上网课"
         }
       ]
     },
@@ -1837,6 +2077,90 @@
         }
       ]
     },
+    "college": {
+      "word": "college",
+      "phonetic": "/ˈkɑːlɪdʒ/",
+      "meaning": "学院；大学（美语常指本科大学）",
+      "pos": "名词",
+      "mnemonic": "college：在美国口语里 go to college 就是“上大学”，比 university 更偏日常本科",
+      "scenarios": [
+        {
+          "phrase": "go to college",
+          "meaning": "上大学",
+          "en": "Many high school students plan to go to college.",
+          "zh": "许多高中生计划上大学。"
+        },
+        {
+          "phrase": "college student",
+          "meaning": "大学生",
+          "en": "College life teaches you how to learn independently.",
+          "zh": "大学生活教会你如何独立学习。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "from school to college",
+          "example": "grow from school to college",
+          "zh": "从中学成长到大学"
+        }
+      ]
+    },
+    "confidence": {
+      "word": "confidence",
+      "phonetic": "/ˈkɑːnfɪdəns/",
+      "meaning": "信心；自信；信任",
+      "pos": "名词（不可数）",
+      "mnemonic": "confidence：con（共同）+ fid（相信）+ ence → 心里笃定相信自己 = 自信（形容词 confident）",
+      "scenarios": [
+        {
+          "phrase": "a high level of confidence",
+          "meaning": "高度的自信",
+          "en": "Real experience gives you a high level of confidence.",
+          "zh": "真实经验会给你高度的自信。"
+        },
+        {
+          "phrase": "build confidence",
+          "meaning": "建立信心",
+          "en": "Small daily wins help build confidence.",
+          "zh": "每天的小胜利有助于建立信心。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "have confidence in + 名词",
+          "example": "have confidence in your ability",
+          "zh": "对自己的能力有信心"
+        }
+      ]
+    },
+    "consider": {
+      "word": "consider",
+      "phonetic": "/kənˈsɪdər/",
+      "meaning": "仔细考虑；认为",
+      "pos": "动词",
+      "mnemonic": "consider：比 think 更正式慎重——后接动词必须用 -ing（consider doing）！",
+      "scenarios": [
+        {
+          "phrase": "consider + what 从句",
+          "meaning": "思考/考量……",
+          "en": "We should consider what the data really mean.",
+          "zh": "我们应当思考这些数据真正意味着什么。"
+        },
+        {
+          "phrase": "consider doing sth.",
+          "meaning": "考虑做某事",
+          "en": "Have you considered taking a science course?",
+          "zh": "你考虑过选一门科学课吗？"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "consider + 名词 / 动词-ing / 从句",
+          "example": "consider both sides carefully",
+          "zh": "仔细权衡两方面"
+        }
+      ]
+    },
     "could": {
       "word": "could",
       "phonetic": "/kʊd/",
@@ -1904,6 +2228,34 @@
         }
       ]
     },
+    "course": {
+      "word": "course",
+      "phonetic": "/kɔːrs/",
+      "meaning": "课程；过程；航线",
+      "pos": "名词",
+      "mnemonic": "course：在学校是“一门课程”（take a course），口语 of course = 当然！",
+      "scenarios": [
+        {
+          "phrase": "take a course",
+          "meaning": "修一门课",
+          "en": "She took an online course on data science.",
+          "zh": "她修了一门数据科学网课。"
+        },
+        {
+          "phrase": "of course",
+          "meaning": "当然",
+          "en": "Of course, learning continues after school.",
+          "zh": "当然，学习在毕业后依然继续。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "take / finish a course (in/on ...)",
+          "example": "after the last course",
+          "zh": "在最后一门课之后"
+        }
+      ]
+    },
     "create": {
       "word": "create",
       "phonetic": "/kriˈeɪt/",
@@ -1957,6 +2309,34 @@
           "pattern": "daily + 名词",
           "example": "daily food / daily routine",
           "zh": "日常饮食 / 每日作息"
+        }
+      ]
+    },
+    "data": {
+      "word": "data",
+      "phonetic": "/ˈdeɪtə/",
+      "meaning": "数据；资料",
+      "pos": "名词",
+      "mnemonic": "data：科学新闻与职场最高频词——在学术英语里常作复数（the data mean），日常也可用作不可数单数",
+      "scenarios": [
+        {
+          "phrase": "what the data mean",
+          "meaning": "数据意味着什么",
+          "en": "Scientists always check what the data really mean.",
+          "zh": "科学家总是核查数据真正意味着什么。"
+        },
+        {
+          "phrase": "collect / analyze data",
+          "meaning": "收集/分析数据",
+          "en": "The team collected data from 500 students.",
+          "zh": "团队从 500 名学生那里收集了数据。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "the data + 动词（学术常用复数）",
+          "example": "the data show / mean",
+          "zh": "数据显示 / 意味着"
         }
       ]
     },
@@ -2178,6 +2558,34 @@
         }
       ]
     },
+    "down": {
+      "word": "down",
+      "phonetic": "/daʊn/",
+      "meaning": "向下；写下；沿着",
+      "pos": "副词 / 介词",
+      "mnemonic": "down：和 up 相反——记笔记落到纸上就是 write down，坐下 sit down，放慢 slow down",
+      "scenarios": [
+        {
+          "phrase": "write down",
+          "meaning": "写下；记下",
+          "en": "Write down each new word in your notebook.",
+          "zh": "把每个新词写进笔记本里。"
+        },
+        {
+          "phrase": "calm down / slow down",
+          "meaning": "冷静下来 / 慢下来",
+          "en": "Slow down and read the passage carefully.",
+          "zh": "慢下来，仔细读这段文章。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "动词 + down（副词小品词）",
+          "example": "write down a word / note down",
+          "zh": "记下一个词 / 做笔记"
+        }
+      ]
+    },
     "each": {
       "word": "each",
       "phonetic": "/iːtʃ/",
@@ -2301,6 +2709,34 @@
         }
       ]
     },
+    "education": {
+      "word": "education",
+      "phonetic": "/ˌedʒuˈkeɪʃn/",
+      "meaning": "教育；培养；教育背景",
+      "pos": "名词（不可数）",
+      "mnemonic": "education：e（出）+ duc（引导，如 introduce）+ ation → 把潜能“引导出来”就是教育",
+      "scenarios": [
+        {
+          "phrase": "higher education",
+          "meaning": "高等教育",
+          "en": "Higher education expands your view of the world.",
+          "zh": "高等教育会拓宽你对世界的视野。"
+        },
+        {
+          "phrase": "play an important part in education",
+          "meaning": "在教育中起重要作用",
+          "en": "Good teachers play an important part in education.",
+          "zh": "好老师在教育中起着重要作用。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "receive / get a good education",
+          "example": "education plays an important part",
+          "zh": "教育起着重要作用"
+        }
+      ]
+    },
     "effect": {
       "word": "effect",
       "phonetic": "/ɪˈfekt/",
@@ -2376,6 +2812,34 @@
           "pattern": "this / great + effort",
           "example": "show the result of this effort",
           "zh": "展现这份努力的成果"
+        }
+      ]
+    },
+    "end": {
+      "word": "end",
+      "phonetic": "/end/",
+      "meaning": "结束；终点；末端",
+      "pos": "动词 / 名词",
+      "mnemonic": "end：名词“尽头/结尾”（in the end 最终），动词“结束”（Learning does not end）",
+      "scenarios": [
+        {
+          "phrase": "in the end",
+          "meaning": "最终；终于",
+          "en": "In the end, steady effort pays off.",
+          "zh": "最终，持续的努力会有回报。"
+        },
+        {
+          "phrase": "at the end of ...",
+          "meaning": "在……末尾",
+          "en": "There is a short review at the end of each unit.",
+          "zh": "每个单元末尾都有一次简短复习。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "主语 + end (after/with ...)",
+          "example": "Learning does not end after school.",
+          "zh": "学习不会在毕业后结束。"
         }
       ]
     },
@@ -2552,6 +3016,62 @@
         }
       ]
     },
+    "example": {
+      "word": "example",
+      "phonetic": "/ɪɡˈzæmpl/",
+      "meaning": "例子；范例；榜样",
+      "pos": "名词",
+      "mnemonic": "example：写作必备连接短语 for example（例如），以及 set an example（树立榜样）",
+      "scenarios": [
+        {
+          "phrase": "for example",
+          "meaning": "例如",
+          "en": "For example, reading daily builds vocabulary fast.",
+          "zh": "例如，每天阅读能快速积累词汇。"
+        },
+        {
+          "phrase": "give an example",
+          "meaning": "举个例子",
+          "en": "Could you give a clear example of this rule?",
+          "zh": "你能为这条规则举个清晰的例子吗？"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "For example, + 完整句子",
+          "example": "For example, when a scientist...",
+          "zh": "例如，当一位科学家……"
+        }
+      ]
+    },
+    "experience": {
+      "word": "experience",
+      "phonetic": "/ɪkˈspɪriəns/",
+      "meaning": "经验（不可数）；经历（可数）；体验",
+      "pos": "名词 / 动词",
+      "mnemonic": "experience：记住“经验不可数，经历可数”——work experience（工作经验），an unforgettable experience（一次难忘经历）",
+      "scenarios": [
+        {
+          "phrase": "such experience",
+          "meaning": "这样的经验",
+          "en": "Such experience gives learners real confidence.",
+          "zh": "这样的经验赋予学习者真正的自信。"
+        },
+        {
+          "phrase": "learn from experience",
+          "meaning": "从经验中学习",
+          "en": "We grow faster when we learn from experience.",
+          "zh": "从经验中学习时，我们成长得更快。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "gain / have experience (in ...)",
+          "example": "gain practical experience",
+          "zh": "获得实践经验"
+        }
+      ]
+    },
     "faced": {
       "word": "faced",
       "phonetic": "/feɪst/",
@@ -2588,6 +3108,34 @@
           "pattern": "be faced with + 名词",
           "example": "be faced with risk",
           "zh": "面临风险"
+        }
+      ]
+    },
+    "fact": {
+      "word": "fact",
+      "phonetic": "/fækt/",
+      "meaning": "事实；真相；实际情况",
+      "pos": "名词",
+      "mnemonic": "fact：和 factory（工厂，做出来的东西）同源 → 真实发生的事就是“事实”；最常用 in fact（事实上）",
+      "scenarios": [
+        {
+          "phrase": "in fact",
+          "meaning": "事实上；其实",
+          "en": "In fact, great learning is a lifelong process.",
+          "zh": "事实上，优秀的学习是一个终身过程。"
+        },
+        {
+          "phrase": "based on facts",
+          "meaning": "基于事实",
+          "en": "Good judgments are based on clear facts.",
+          "zh": "好的判断建立在清晰事实之上。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "in fact, + 句子",
+          "example": "in fact, it is a lifelong process",
+          "zh": "事实上，这是一个终身过程"
         }
       ]
     },
@@ -2711,6 +3259,34 @@
           "pattern": "find out + 疑问词/事实",
           "example": "find out how it works",
           "zh": "弄清它是怎么运转的"
+        }
+      ]
+    },
+    "finding": {
+      "word": "finding",
+      "phonetic": "/ˈfaɪndɪŋ/",
+      "meaning": "（研究/调查）发现；结果",
+      "pos": "名词",
+      "mnemonic": "finding：find（发现）加 -ing 变名词，专门指科研论文、新闻报告里的“研究发现”，常用复数 findings",
+      "scenarios": [
+        {
+          "phrase": "share a finding",
+          "meaning": "分享一项研究发现",
+          "en": "The scientist shared a new finding in the news.",
+          "zh": "科学家在新闻中分享了一项新发现。"
+        },
+        {
+          "phrase": "research findings",
+          "meaning": "研究成果/发现",
+          "en": "The research findings surprised many experts.",
+          "zh": "这些研究发现令许多专家感到惊讶。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "key / new / research + finding(s)",
+          "example": "share a finding in science news",
+          "zh": "在科学新闻中分享一项发现"
         }
       ]
     },
@@ -2915,6 +3491,34 @@
         }
       ]
     },
+    "from": {
+      "word": "from",
+      "phonetic": "/frʌm/",
+      "meaning": "从；来自；由……起",
+      "pos": "介词",
+      "mnemonic": "from：表“起点/来源”，黄金搭档是 from A to B（从 A 到 B）",
+      "scenarios": [
+        {
+          "phrase": "from A to B",
+          "meaning": "从 A 到 B",
+          "en": "Students grow from school to college and university.",
+          "zh": "学生从中学一路成长到学院和大学。"
+        },
+        {
+          "phrase": "learn from ...",
+          "meaning": "向……学习；从……中学到",
+          "en": "We can learn a lot from mistakes.",
+          "zh": "我们能从错误中学到很多。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "from + 起点 + to + 终点",
+          "example": "from school to university",
+          "zh": "从中学到大学"
+        }
+      ]
+    },
     "future": {
       "word": "future",
       "phonetic": "/ˈfjuːtʃər/",
@@ -2965,6 +3569,62 @@
         }
       ]
     },
+    "getting": {
+      "word": "getting",
+      "phonetic": "/ˈɡetɪŋ/",
+      "meaning": "获取；得到；变得（get 的动名词/现在分词）",
+      "pos": "动名词 (v-ing)",
+      "mnemonic": "getting：get 是重读闭音节词，加 -ing 要双写 t → getting！在介词 of 后作宾语表“获取”",
+      "scenarios": [
+        {
+          "phrase": "a process of getting ...",
+          "meaning": "获取……的过程",
+          "en": "Learning is a process of getting new information.",
+          "zh": "学习是获取新信息的过程。"
+        },
+        {
+          "phrase": "be getting better",
+          "meaning": "正在变得更好",
+          "en": "Your reading speed is getting better every week.",
+          "zh": "你的阅读速度每周都在变快。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "介词 of + getting + 名词",
+          "example": "of getting new information",
+          "zh": "获取新信息的（过程）"
+        }
+      ]
+    },
+    "gives": {
+      "word": "gives",
+      "phonetic": "/ɡɪvz/",
+      "meaning": "给予；赋予；提供（give 的第三人称单数）",
+      "pos": "动词（第三人称单数）",
+      "mnemonic": "gives：give 的三单形式，黄金双宾结构 give sb. sth. = 给某人某物",
+      "scenarios": [
+        {
+          "phrase": "give sb. confidence",
+          "meaning": "赋予某人信心",
+          "en": "Such experience gives them a high level of confidence.",
+          "zh": "这样的经验赋予他们高度的自信。"
+        },
+        {
+          "phrase": "give an example",
+          "meaning": "举一个例子",
+          "en": "This passage gives a very clear example.",
+          "zh": "这段文字举了一个非常清晰的例子。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "主语(单数) + gives + 间接宾语 + 直接宾语",
+          "example": "gives them confidence",
+          "zh": "给予他们信心"
+        }
+      ]
+    },
     "good": {
       "word": "good",
       "phonetic": "/ɡʊd/",
@@ -2990,6 +3650,90 @@
           "pattern": "good + 名词",
           "example": "good health / good news",
           "zh": "良好的健康 / 好消息"
+        }
+      ]
+    },
+    "great": {
+      "word": "great",
+      "phonetic": "/ɡreɪt/",
+      "meaning": "极好的；伟大的；重大的",
+      "pos": "形容词",
+      "mnemonic": "great：比 good 更上一层楼——既可夸人/事物“很棒”（great learning），也表程度“巨大”",
+      "scenarios": [
+        {
+          "phrase": "great learning",
+          "meaning": "优秀的学习；高水平学习",
+          "en": "Great learning turns information into real skill.",
+          "zh": "优秀的学习能把信息转化为真正的技能。"
+        },
+        {
+          "phrase": "a great deal of",
+          "meaning": "大量的",
+          "en": "Writing well takes a great deal of practice.",
+          "zh": "写好文章需要大量练习。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "great + 名词",
+          "example": "great learning / a great teacher",
+          "zh": "优秀的学习 / 一位好老师"
+        }
+      ]
+    },
+    "grow": {
+      "word": "grow",
+      "phonetic": "/ɡroʊ/",
+      "meaning": "成长；增长；种植；逐渐变得",
+      "pos": "动词",
+      "mnemonic": "grow：过去式 grew，过去分词 grown——人“成长”grow up，能力/数据“增长”grow fast",
+      "scenarios": [
+        {
+          "phrase": "help sb. grow",
+          "meaning": "帮助某人成长",
+          "en": "Education helps each student grow step by step.",
+          "zh": "教育帮助每位学生一步步成长。"
+        },
+        {
+          "phrase": "grow up",
+          "meaning": "长大；成长",
+          "en": "Kids grow up faster than we expect.",
+          "zh": "孩子们长大得比我们预想的更快。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "help + 宾语 + grow (from ... to ...)",
+          "example": "help each child grow",
+          "zh": "帮助每个孩子成长"
+        }
+      ]
+    },
+    "guide": {
+      "word": "guide",
+      "phonetic": "/ɡaɪd/",
+      "meaning": "引导；指导；向导；指南",
+      "pos": "动词 / 名词",
+      "mnemonic": "guide：像导游（tour guide）一样带路，动词常用 guide sb. to do sth. = 引导某人做某事",
+      "scenarios": [
+        {
+          "phrase": "guide sb. to do sth.",
+          "meaning": "引导某人做某事",
+          "en": "A kind teacher can guide students to read deeply.",
+          "zh": "一位友善的老师能引导学生深入阅读。"
+        },
+        {
+          "phrase": "a study guide",
+          "meaning": "学习指南",
+          "en": "This graph works like a visual study guide.",
+          "zh": "这张图谱就像一本可视化学习指南。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "guide + 宾语 + to do sth.",
+          "example": "guide students to read",
+          "zh": "引导学生阅读"
         }
       ]
     },
@@ -3249,6 +3993,62 @@
         }
       ]
     },
+    "helping": {
+      "word": "helping",
+      "phonetic": "/ˈhelpɪŋ/",
+      "meaning": "帮助；促进（help 的动名词/现在分词）",
+      "pos": "动名词 (v-ing)",
+      "mnemonic": "helping：放在介词 in 后面必须变 -ing，构成 play a part in helping...（在帮助……方面发挥作用）",
+      "scenarios": [
+        {
+          "phrase": "play a part in helping ...",
+          "meaning": "在帮助……中起作用",
+          "en": "Reading plays an important part in helping kids grow.",
+          "zh": "阅读在帮助孩子成长中起着重要作用。"
+        },
+        {
+          "phrase": "thank you for helping",
+          "meaning": "谢谢你的帮助",
+          "en": "Thank you for helping me understand this word.",
+          "zh": "谢谢你帮我理解这个词。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "in + helping + 宾语 + 动词原形",
+          "example": "in helping each child grow",
+          "zh": "在帮助每个孩子成长方面"
+        }
+      ]
+    },
+    "high": {
+      "word": "high",
+      "phonetic": "/haɪ/",
+      "meaning": "高的；高水平的；高度地",
+      "pos": "形容词 / 副词",
+      "mnemonic": "high：不仅指物理高度，在学术和表达中极常搭配 level/quality/standard（a high level of...）",
+      "scenarios": [
+        {
+          "phrase": "a high level of ...",
+          "meaning": "高水平的……；高度的……",
+          "en": "Practice brings a high level of confidence.",
+          "zh": "练习会带来高度的自信。"
+        },
+        {
+          "phrase": "high school",
+          "meaning": "高中",
+          "en": "She joined the science club in high school.",
+          "zh": "她高中时加入了科学社团。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "a high level of + 抽象名词",
+          "example": "a high level of confidence",
+          "zh": "高度的自信"
+        }
+      ]
+    },
     "home": {
       "word": "home",
       "phonetic": "/hoʊm/",
@@ -3494,6 +4294,34 @@
         }
       ]
     },
+    "important": {
+      "word": "important",
+      "phonetic": "/ɪmˈpɔːrtnt/",
+      "meaning": "重要的；重大的；有影响力的",
+      "pos": "形容词",
+      "mnemonic": "important：im（进入）+ port（港口，运进来）→ 值得运进港口的东西一定“很重要”，元音开头用 an important...",
+      "scenarios": [
+        {
+          "phrase": "play an important part in ...",
+          "meaning": "在……中起重要作用",
+          "en": "Education plays an important part in personal growth.",
+          "zh": "教育在个人成长中起着重要作用。"
+        },
+        {
+          "phrase": "It is important to do sth.",
+          "meaning": "做某事很重要",
+          "en": "It is important to check the facts first.",
+          "zh": "先核实事实非常重要。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "an important + 名词",
+          "example": "an important part / question",
+          "zh": "重要的一部分 / 重要问题"
+        }
+      ]
+    },
     "improve": {
       "word": "improve",
       "phonetic": "/ɪmˈpruːv/",
@@ -3580,6 +4408,34 @@
           "pattern": "动词 + in + 名词",
           "example": "believe in / live in",
           "zh": "相信 / 居住在"
+        }
+      ]
+    },
+    "information": {
+      "word": "information",
+      "phonetic": "/ˌɪnfərˈmeɪʃn/",
+      "meaning": "信息；资料；情报",
+      "pos": "名词（不可数）",
+      "mnemonic": "information：绝对不可数名词！不能加 s 也不能说 an information，一条信息要说 a piece of information",
+      "scenarios": [
+        {
+          "phrase": "get new information",
+          "meaning": "获取新信息",
+          "en": "Reading science news helps us get new information.",
+          "zh": "阅读科学新闻有助于我们获取新信息。"
+        },
+        {
+          "phrase": "a piece of information",
+          "meaning": "一条信息",
+          "en": "That single piece of information solved the puzzle.",
+          "zh": "就那一条信息解开了谜题。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "new / useful / key + information（无复数）",
+          "example": "getting new information",
+          "zh": "获取新信息"
         }
       ]
     },
@@ -3801,6 +4657,90 @@
         }
       ]
     },
+    "kid": {
+      "word": "kid",
+      "phonetic": "/kɪd/",
+      "meaning": "小孩；孩子；年轻人（口语）；开玩笑（作动词）",
+      "pos": "名词 / 动词",
+      "mnemonic": "kid：比 child 更口语、更亲切；作动词口语常说 Are you kidding?（你在开玩笑吧？）",
+      "scenarios": [
+        {
+          "phrase": "every child and kid",
+          "meaning": "每个孩子",
+          "en": "Good stories inspire every kid to ask questions.",
+          "zh": "好故事能激发每个孩子去提问。"
+        },
+        {
+          "phrase": "just kidding",
+          "meaning": "开个玩笑",
+          "en": "Don't worry, I was just kidding.",
+          "zh": "别担心，我只是开个玩笑。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "kid(s)（可数名词）",
+          "example": "each child, kid, and student",
+          "zh": "每个儿童、孩子和学生"
+        }
+      ]
+    },
+    "kind": {
+      "word": "kind",
+      "phonetic": "/kaɪnd/",
+      "meaning": "友善的；体贴的（形容词）；种类（名词）",
+      "pos": "形容词 / 名词",
+      "mnemonic": "kind：一词两用超高频——a kind teacher（友善的老师），a kind of...（一种……）",
+      "scenarios": [
+        {
+          "phrase": "a kind teacher",
+          "meaning": "一位友善的老师",
+          "en": "A kind teacher makes students feel safe to ask.",
+          "zh": "一位友善的老师让学生敢于安心提问。"
+        },
+        {
+          "phrase": "all kinds of",
+          "meaning": "各种各样的",
+          "en": "Libraries hold all kinds of useful books.",
+          "zh": "图书馆藏有各种各样有用的书籍。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "kind + 名词（友善的） / a kind of + 名词（一种）",
+          "example": "a kind teacher / a kind of skill",
+          "zh": "友善的老师 / 一种技能"
+        }
+      ]
+    },
+    "know": {
+      "word": "know",
+      "phonetic": "/noʊ/",
+      "meaning": "知道；懂得；认识",
+      "pos": "动词",
+      "mnemonic": "know：k 不发音！过去式 knew，过去分词 known；最强搭配 know how to do（懂得如何做）",
+      "scenarios": [
+        {
+          "phrase": "know how to learn",
+          "meaning": "懂得如何学习",
+          "en": "People who know how to learn adapt much faster.",
+          "zh": "懂得如何学习的人适应得快得多。"
+        },
+        {
+          "phrase": "get to know",
+          "meaning": "逐渐了解；认识",
+          "en": "Read examples to get to know a word deeply.",
+          "zh": "通过读例句深入认识一个单词。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "know + how/what + to do",
+          "example": "know how to learn",
+          "zh": "懂得如何学习"
+        }
+      ]
+    },
     "lack": {
       "word": "lack",
       "phonetic": "/læk/",
@@ -3857,6 +4797,34 @@
         }
       ]
     },
+    "last": {
+      "word": "last",
+      "phonetic": "/læst/",
+      "meaning": "最后的；上一个的（形容词）；持续（动词）",
+      "pos": "形容词 / 动词",
+      "mnemonic": "last：the last course = 最后一门课，last year = 去年，作动词表“持续”（lasting energy 持久精力）",
+      "scenarios": [
+        {
+          "phrase": "the last course",
+          "meaning": "最后一门课",
+          "en": "Learning does not end after the last course.",
+          "zh": "学习并不会在最后一门课之后结束。"
+        },
+        {
+          "phrase": "at last",
+          "meaning": "终于；最终",
+          "en": "At last, we understood the true reason.",
+          "zh": "我们终于理解了真正的原因。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "the last + 名词（最后的）",
+          "example": "after the last course",
+          "zh": "在最后一门课程之后"
+        }
+      ]
+    },
     "lasting": {
       "word": "lasting",
       "phonetic": "/ˈlæstɪŋ/",
@@ -3882,6 +4850,90 @@
           "pattern": "lasting + 抽象名词",
           "example": "lasting energy / lasting effect",
           "zh": "持久精力 / 深远影响"
+        }
+      ]
+    },
+    "learn": {
+      "word": "learn",
+      "phonetic": "/lɜːrn/",
+      "meaning": "学习；学会；得知",
+      "pos": "动词",
+      "mnemonic": "learn：和 study 的区别——study 偏“用功研读过程”，learn 偏“学会掌握结果”（learn how to do）",
+      "scenarios": [
+        {
+          "phrase": "how to learn",
+          "meaning": "如何学习",
+          "en": "School teaches us not just facts, but how to learn.",
+          "zh": "学校教我们的不只是知识，还有如何学习。"
+        },
+        {
+          "phrase": "learn from ...",
+          "meaning": "从……中学到",
+          "en": "You can learn a lot from a short passage.",
+          "zh": "你能从一小段文章里学到很多。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "learn (how) to do sth.",
+          "example": "know how to learn",
+          "zh": "懂得如何学习"
+        }
+      ]
+    },
+    "learning": {
+      "word": "learning",
+      "phonetic": "/ˈlɜːrnɪŋ/",
+      "meaning": "学习；学问；习得",
+      "pos": "名词（不可数）",
+      "mnemonic": "learning：learn 变名词/动名词，指抽象的“学习这件事”，作主语时谓语用单数（Learning does not...）",
+      "scenarios": [
+        {
+          "phrase": "lifelong learning",
+          "meaning": "终身学习",
+          "en": "Lifelong learning keeps the mind sharp.",
+          "zh": "终身学习让头脑保持敏锐。"
+        },
+        {
+          "phrase": "great learning",
+          "meaning": "高效/优秀的学习",
+          "en": "Great learning connects new words to real life.",
+          "zh": "优秀的学习会把新词和真实生活连起来。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "Learning + 单数动词",
+          "example": "Learning does not end...",
+          "zh": "学习不会结束……"
+        }
+      ]
+    },
+    "level": {
+      "word": "level",
+      "phonetic": "/ˈlevl/",
+      "meaning": "水平；程度；层级；等级",
+      "pos": "名词",
+      "mnemonic": "level：正着拼反着拼都一样（回文词 l-e-v-e-l），记住 a high level of + 抽象名词 = 高水平的……",
+      "scenarios": [
+        {
+          "phrase": "a high level of confidence",
+          "meaning": "高度的自信",
+          "en": "Steady practice brings a high level of confidence.",
+          "zh": "踏实练习会带来高度的自信。"
+        },
+        {
+          "phrase": "at every level",
+          "meaning": "在各个层面/级别",
+          "en": "This tool helps learners at every level.",
+          "zh": "这个工具能帮助各个水平的学习者。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "a high / low level of + 名词",
+          "example": "a high level of skill",
+          "zh": "高水平的技能"
         }
       ]
     },
@@ -3932,6 +4984,34 @@
           "pattern": "live a + 形容词 + life",
           "example": "live a happy life",
           "zh": "过幸福的生活"
+        }
+      ]
+    },
+    "lifelong": {
+      "word": "lifelong",
+      "phonetic": "/ˈlaɪflɔːŋ/",
+      "meaning": "终身的；毕生的",
+      "pos": "形容词",
+      "mnemonic": "lifelong：life（一生）+ long（漫长的）→ 伴随一生的 = 终身的（lifelong learning 终身学习）",
+      "scenarios": [
+        {
+          "phrase": "a lifelong process",
+          "meaning": "一个终身过程",
+          "en": "Great learning is a lifelong process.",
+          "zh": "优秀的学习是一个终身过程。"
+        },
+        {
+          "phrase": "lifelong habit",
+          "meaning": "终身习惯",
+          "en": "Reading every day is a wonderful lifelong habit.",
+          "zh": "每天阅读是一个很棒的终身习惯。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "a lifelong + 名词",
+          "example": "a lifelong process / learner",
+          "zh": "终身过程 / 终身学习者"
         }
       ]
     },
@@ -4314,6 +5394,34 @@
         }
       ]
     },
+    "mean": {
+      "word": "mean",
+      "phonetic": "/miːn/",
+      "meaning": "意味着；意思是；打算；吝啬的",
+      "pos": "动词 / 形容词",
+      "mnemonic": "mean：最常用“意味着/什么意思”（What does it mean?），过去式/分词都是 meant（/ment/）",
+      "scenarios": [
+        {
+          "phrase": "what ... really mean",
+          "meaning": "……真正意味着什么",
+          "en": "Consider what the data really mean before deciding.",
+          "zh": "做决定前先思考数据真正意味着什么。"
+        },
+        {
+          "phrase": "mean to do sth.",
+          "meaning": "打算做某事",
+          "en": "I did not mean to miss your question.",
+          "zh": "我不是故意漏掉你的问题的。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "主语 + mean + 名词 / 从句",
+          "example": "what the data really mean",
+          "zh": "这些数据真正意味着什么"
+        }
+      ]
+    },
     "million": {
       "word": "million",
       "phonetic": "/ˈmɪljən/",
@@ -4415,6 +5523,34 @@
         }
       ]
     },
+    "more": {
+      "word": "more",
+      "phonetic": "/mɔːr/",
+      "meaning": "更多的；更（much/many 的比较级）",
+      "pos": "形容词 / 副词 / 限定词",
+      "mnemonic": "more：和 than 组黄金短语 more than（超过/不止），如 more than one side（不止一面）",
+      "scenarios": [
+        {
+          "phrase": "more than one ...",
+          "meaning": "不止一个……",
+          "en": "Good learners see more than one side of a thing.",
+          "zh": "优秀的学习者能看到事物的多个方面。"
+        },
+        {
+          "phrase": "more and more",
+          "meaning": "越来越多",
+          "en": "More and more people enjoy online courses.",
+          "zh": "越来越多人喜欢在线课程。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "more than + 数量/名词",
+          "example": "more than one side",
+          "zh": "不止一面"
+        }
+      ]
+    },
     "move": {
       "word": "move",
       "phonetic": "/muːv/",
@@ -4501,6 +5637,90 @@
           "pattern": "much + 形容词/副词比较级",
           "example": "much better / much stronger",
           "zh": "好得多 / 强得多"
+        }
+      ]
+    },
+    "new": {
+      "word": "new",
+      "phonetic": "/nuː/",
+      "meaning": "新的；崭新的；新出现的",
+      "pos": "形容词",
+      "mnemonic": "new：加 s 就是 news（新闻 = 新鲜事），搭配 new word（新词）、new information（新信息）",
+      "scenarios": [
+        {
+          "phrase": "each new word",
+          "meaning": "每一个新词",
+          "en": "Write down each new word with a short example.",
+          "zh": "配一句简短例句记下每一个新词。"
+        },
+        {
+          "phrase": "new information",
+          "meaning": "新信息",
+          "en": "Stay open to getting new information.",
+          "zh": "对获取新信息保持开放心态。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "new + 名词",
+          "example": "new word / new information",
+          "zh": "新词 / 新信息"
+        }
+      ]
+    },
+    "news": {
+      "word": "news",
+      "phonetic": "/nuːz/",
+      "meaning": "新闻；消息",
+      "pos": "名词（不可数）",
+      "mnemonic": "news：虽然以 s 结尾却是**不可数单数**！记作 N-E-W-S（北东南西四方传来的消息），一条新闻叫 a piece of news",
+      "scenarios": [
+        {
+          "phrase": "science news",
+          "meaning": "科技/科学新闻",
+          "en": "Scientists often share new findings in science news.",
+          "zh": "科学家常在科学新闻中分享新发现。"
+        },
+        {
+          "phrase": "good news",
+          "meaning": "好消息",
+          "en": "That is great news for all students.",
+          "zh": "对所有学生来说这都是好消息。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "science / good / latest + news（不可数）",
+          "example": "in science news",
+          "zh": "在科学新闻中"
+        }
+      ]
+    },
+    "no": {
+      "word": "no",
+      "phonetic": "/noʊ/",
+      "meaning": "不；否；没有",
+      "pos": "副词 / 限定词",
+      "mnemonic": "no：既可单独回答“不”（say yes or no），也可直接放在名词前表“没有”（no problem 没问题）",
+      "scenarios": [
+        {
+          "phrase": "say yes or no",
+          "meaning": "表态赞成或反对",
+          "en": "Check the facts before you say yes or no.",
+          "zh": "在说“是”或“否”之前先核实事实。"
+        },
+        {
+          "phrase": "no doubt",
+          "meaning": "毫无疑问",
+          "en": "There is no doubt that practice helps.",
+          "zh": "毫无疑问，练习是有帮助的。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "say yes or no / no + 名词",
+          "example": "before we say yes or no",
+          "zh": "在我们表态“是”或“否”之前"
         }
       ]
     },
@@ -4962,6 +6182,34 @@
         }
       ]
     },
+    "part": {
+      "word": "part",
+      "phonetic": "/pɑːrt/",
+      "meaning": "部分；角色；作用",
+      "pos": "名词",
+      "mnemonic": "part：写作王牌短语 play an important part in... = 在……中扮演重要角色/起重要作用",
+      "scenarios": [
+        {
+          "phrase": "play an important part in ...",
+          "meaning": "在……中起重要作用",
+          "en": "Education plays an important part in our lives.",
+          "zh": "教育在我们的生活中起着重要作用。"
+        },
+        {
+          "phrase": "take part in",
+          "meaning": "参加；参与",
+          "en": "Every student took part in the class discussion.",
+          "zh": "每位学生都参与了课堂讨论。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "play a(n) + 形容词 + part in ...",
+          "example": "plays an important part in helping",
+          "zh": "在帮助……中起重要作用"
+        }
+      ]
+    },
     "participant": {
       "word": "participant",
       "phonetic": "/pɑːrˈtɪsɪpənt/",
@@ -4987,6 +6235,34 @@
           "pattern": "each / a + participant",
           "example": "each participant who ...",
           "zh": "每一位……的参与者"
+        }
+      ]
+    },
+    "passage": {
+      "word": "passage",
+      "phonetic": "/ˈpæsɪdʒ/",
+      "meaning": "文章段落；选段；通道",
+      "pos": "名词",
+      "mnemonic": "passage：pass（通过）+ age → 书里的一段文字（阅读理解最常说 read the passage）或走廊通道",
+      "scenarios": [
+        {
+          "phrase": "read a passage",
+          "meaning": "阅读一段文章",
+          "en": "Read this short passage and find the main idea.",
+          "zh": "读这段短文并找出主旨。"
+        },
+        {
+          "phrase": "in the passage",
+          "meaning": "在文章中",
+          "en": "Click any word in the passage to inspect it.",
+          "zh": "点击文章中的任意单词即可查看解析。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "a short / clear + passage",
+          "example": "read a book or passage",
+          "zh": "读一本书或一段文章"
         }
       ]
     },
@@ -5202,6 +6478,34 @@
         }
       ]
     },
+    "plays": {
+      "word": "plays",
+      "phonetic": "/pleɪz/",
+      "meaning": "起作用；扮演；玩耍；演奏（play 的第三人称单数）",
+      "pos": "动词（第三人称单数）",
+      "mnemonic": "plays：在书面语里 play 最常不是“玩”，而是 play a part/role（起作用、扮演角色）",
+      "scenarios": [
+        {
+          "phrase": "plays an important part",
+          "meaning": "起重要作用",
+          "en": "Education plays an important part in helping kids grow.",
+          "zh": "教育在帮助孩子成长方面起重要作用。"
+        },
+        {
+          "phrase": "play a key role",
+          "meaning": "起关键作用",
+          "en": "Curiosity plays a key role in lifelong learning.",
+          "zh": "好奇心在终身学习中起关键作用。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "单数主语 + plays a part/role in ...",
+          "example": "education plays an important part",
+          "zh": "教育起着重要作用"
+        }
+      ]
+    },
     "problem": {
       "word": "problem",
       "phonetic": "/ˈprɑːbləm/",
@@ -5238,6 +6542,34 @@
           "pattern": "have a problem with + 名词",
           "example": "have a problem with sleep",
           "zh": "有睡眠问题"
+        }
+      ]
+    },
+    "process": {
+      "word": "process",
+      "phonetic": "/ˈprɑːses/",
+      "meaning": "过程；流程；步骤；处理（作动词）",
+      "pos": "名词 / 动词",
+      "mnemonic": "process：pro（向前）+ cess（走）→ 一步步往前走就是“过程”；搭配 in the process of（在……过程中）",
+      "scenarios": [
+        {
+          "phrase": "a lifelong process",
+          "meaning": "一个终身过程",
+          "en": "Learning is a lifelong process, not a short race.",
+          "zh": "学习是一个终身过程，而不是一场短跑。"
+        },
+        {
+          "phrase": "in the process of",
+          "meaning": "在……的过程中",
+          "en": "We are in the process of building new skills.",
+          "zh": "我们正处于培养新技能的过程中。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "a process of + 动词-ing",
+          "example": "a lifelong process of getting new information",
+          "zh": "获取新信息的终身过程"
         }
       ]
     },
@@ -5308,6 +6640,34 @@
         }
       ]
     },
+    "question": {
+      "word": "question",
+      "phonetic": "/ˈkwestʃən/",
+      "meaning": "问题；疑问；质疑（作动词）",
+      "pos": "名词 / 动词",
+      "mnemonic": "question：与 problem 区分——question 是待回答的“疑问/考题”（ask/answer），problem 是待解决的“难题”（solve）",
+      "scenarios": [
+        {
+          "phrase": "ask a smart question",
+          "meaning": "提出一个巧妙的问题",
+          "en": "Asking a smart question is half of the answer.",
+          "zh": "提出一个好问题就等于找到了一半答案。"
+        },
+        {
+          "phrase": "out of the question",
+          "meaning": "不可能的",
+          "en": "Giving up early is out of the question.",
+          "zh": "过早放弃是绝不可能的。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "ask / answer a question",
+          "example": "ask a smart question",
+          "zh": "提出一个巧妙的问题"
+        }
+      ]
+    },
     "quick": {
       "word": "quick",
       "phonetic": "/kwɪk/",
@@ -5333,6 +6693,34 @@
           "pattern": "a quick + 单数名词",
           "example": "a quick move / a quick check",
           "zh": "轻快走动 / 快速检查"
+        }
+      ]
+    },
+    "read": {
+      "word": "read",
+      "phonetic": "/riːd/",
+      "meaning": "阅读；朗读；读懂",
+      "pos": "动词",
+      "mnemonic": "read：拼写三态都叫 read，但读音变了——原形 /riːd/，过去式和过去分词读 /red/（像红色 red）！",
+      "scenarios": [
+        {
+          "phrase": "read a book or passage",
+          "meaning": "读书或文章段落",
+          "en": "Teachers guide students to read a book carefully.",
+          "zh": "老师引导学生认真读一本书。"
+        },
+        {
+          "phrase": "read aloud",
+          "meaning": "大声朗读",
+          "en": "Reading sentences aloud improves fluency.",
+          "zh": "大声朗读句子能提高流利度。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "read + 书/文章/新闻",
+          "example": "to read a book or passage",
+          "zh": "阅读书本或文章段落"
         }
       ]
     },
@@ -5372,6 +6760,62 @@
           "pattern": "in real life",
           "example": "useful in real life",
           "zh": "在现实中有用"
+        }
+      ]
+    },
+    "really": {
+      "word": "really",
+      "phonetic": "/ˈriːəli/",
+      "meaning": "真正地；实际上；非常",
+      "pos": "副词",
+      "mnemonic": "really：real（真实的）+ ly → 修饰动词表“真正地”（really mean），修饰形容词表“非常”（really useful）",
+      "scenarios": [
+        {
+          "phrase": "really mean",
+          "meaning": "真正意味着",
+          "en": "Think about what these numbers really mean.",
+          "zh": "想一想这些数字真正意味着什么。"
+        },
+        {
+          "phrase": "really useful",
+          "meaning": "非常有用",
+          "en": "This review method is really useful.",
+          "zh": "这个复习方法非常有用。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "really + 动词 / 形容词",
+          "example": "what the data really mean",
+          "zh": "数据真正意味着什么"
+        }
+      ]
+    },
+    "reason": {
+      "word": "reason",
+      "phonetic": "/ˈriːzn/",
+      "meaning": "原因；理由；理性；推理",
+      "pos": "名词 / 动词",
+      "mnemonic": "reason：和 result（结果）成对记忆——reason 是“因”，result 是“果”；常用 the reason behind / for...",
+      "scenarios": [
+        {
+          "phrase": "the true reason behind ...",
+          "meaning": "……背后的真正原因",
+          "en": "Look for the true reason behind every result.",
+          "zh": "去寻找每个结果背后的真正原因。"
+        },
+        {
+          "phrase": "for this reason",
+          "meaning": "出于这个原因",
+          "en": "For this reason, we review words in context.",
+          "zh": "出于这个原因，我们在语境中复习单词。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "the reason behind / for + 名词",
+          "example": "the true reason behind every result",
+          "zh": "每个结果背后的真正原因"
         }
       ]
     },
@@ -5548,6 +6992,34 @@
         }
       ]
     },
+    "result": {
+      "word": "result",
+      "phonetic": "/rɪˈzʌlt/",
+      "meaning": "结果；成果；导致（result in）",
+      "pos": "名词 / 动词",
+      "mnemonic": "result：写作超高频短语 as a result（因此），result in（导致结果），result from（起因于）",
+      "scenarios": [
+        {
+          "phrase": "behind every result",
+          "meaning": "在每个结果背后",
+          "en": "Understand the reason behind every result.",
+          "zh": "理解每个结果背后的原因。"
+        },
+        {
+          "phrase": "as a result",
+          "meaning": "结果；因此",
+          "en": "She practiced daily; as a result, her English soared.",
+          "zh": "她每天练习，因此英语突飞猛进。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "as a result / result in + 结果",
+          "example": "every result",
+          "zh": "每一个结果"
+        }
+      ]
+    },
     "risk": {
       "word": "risk",
       "phonetic": "/rɪsk/",
@@ -5576,6 +7048,90 @@
         }
       ]
     },
+    "say": {
+      "word": "say",
+      "phonetic": "/seɪ/",
+      "meaning": "说；讲；表示；表明",
+      "pos": "动词",
+      "mnemonic": "say：强调“说出的具体内容”（say yes / say hello），过去式 said 读 /sed/；而 speak 偏“说某语言”",
+      "scenarios": [
+        {
+          "phrase": "say yes or no",
+          "meaning": "说“是”或“否”",
+          "en": "Think twice before you say yes or no.",
+          "zh": "在答应或拒绝前要三思。"
+        },
+        {
+          "phrase": "as the saying goes",
+          "meaning": "俗话说",
+          "en": "As the saying goes, it is never too late to learn.",
+          "zh": "俗话说，活到老学到老。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "say + 内容 / that 从句",
+          "example": "before we say yes or no",
+          "zh": "在我们说“是”或“否”之前"
+        }
+      ]
+    },
+    "school": {
+      "word": "school",
+      "phonetic": "/skuːl/",
+      "meaning": "学校；中小学；学派",
+      "pos": "名词",
+      "mnemonic": "school：from school to college（从中学到大学），go to school（去上学，不加 the）",
+      "scenarios": [
+        {
+          "phrase": "from school to college",
+          "meaning": "从中学到大学",
+          "en": "Students build strong habits from school to college.",
+          "zh": "学生从中学到大学养成好习惯。"
+        },
+        {
+          "phrase": "at school",
+          "meaning": "在学校（上学）",
+          "en": "Children learn teamwork at school.",
+          "zh": "孩子们在学校学习团队合作。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "at school / from school to ...",
+          "example": "from school to college and university",
+          "zh": "从中学到学院和大学"
+        }
+      ]
+    },
+    "science": {
+      "word": "science",
+      "phonetic": "/ˈsaɪəns/",
+      "meaning": "科学；学科；理科",
+      "pos": "名词",
+      "mnemonic": "science：词根 sci = 知道（conscience 良知），加 -ist 变 scientist（科学家），加 -tific 变 scientific（科学的）",
+      "scenarios": [
+        {
+          "phrase": "science news",
+          "meaning": "科学/科技新闻",
+          "en": "Reading science news keeps your mind curious.",
+          "zh": "读科学新闻能让头脑保持好奇心。"
+        },
+        {
+          "phrase": "computer / data science",
+          "meaning": "计算机/数据科学",
+          "en": "She studies computer science at university.",
+          "zh": "她在大学主修计算机科学。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "science + 名词（作定语）",
+          "example": "science news / science course",
+          "zh": "科学新闻 / 科学课"
+        }
+      ]
+    },
     "scientist": {
       "word": "scientist",
       "phonetic": "/ˈsaɪəntɪst/",
@@ -5601,6 +7157,34 @@
           "pattern": "a / every + scientist",
           "example": "every scientist and researcher",
           "zh": "每位科学家和研究员"
+        }
+      ]
+    },
+    "second": {
+      "word": "second",
+      "phonetic": "/ˈsekənd/",
+      "meaning": "第二；其次（序数词/副词）；秒（名词）",
+      "pos": "副词 / 序数词 / 名词",
+      "mnemonic": "second：承接第 2 段的 First（首先），放段首作过渡词“其次”；作时间名词则是“秒”",
+      "scenarios": [
+        {
+          "phrase": "Second, + 句子",
+          "meaning": "其次，……",
+          "en": "Second, education plays an important part in growth.",
+          "zh": "其次，教育在成长中起着重要作用。"
+        },
+        {
+          "phrase": "wait a second",
+          "meaning": "等一下；稍等片刻",
+          "en": "Wait a second—let me check that word.",
+          "zh": "等一下，我查一下那个词。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "First, ... Second, ... Third, ...",
+          "example": "Second, education plays...",
+          "zh": "其次，教育起着……"
         }
       ]
     },
@@ -5755,6 +7339,62 @@
         }
       ]
     },
+    "shares": {
+      "word": "shares",
+      "phonetic": "/ʃerz/",
+      "meaning": "分享；共享；分担（share 的第三人称单数）",
+      "pos": "动词（第三人称单数）",
+      "mnemonic": "shares：share 的三单形式，常见搭配 share sth. with sb.（与某人分享某物）",
+      "scenarios": [
+        {
+          "phrase": "share a finding",
+          "meaning": "分享一项发现",
+          "en": "When a scientist shares a finding, check the evidence.",
+          "zh": "当科学家分享一项发现时，要看证据。"
+        },
+        {
+          "phrase": "share ideas with ...",
+          "meaning": "与……分享想法",
+          "en": "Students share ideas openly in class.",
+          "zh": "学生们在课堂上坦诚分享想法。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "单数主语 + shares + 宾语 (in/with ...)",
+          "example": "shares a finding in science news",
+          "zh": "在科学新闻中分享一项发现"
+        }
+      ]
+    },
+    "should": {
+      "word": "should",
+      "phonetic": "/ʃʊd/",
+      "meaning": "应该；应当",
+      "pos": "情态动词",
+      "mnemonic": "should：提建议、讲道理的头号情态动词，后面永远接动词原形（should consider），l 不发音！",
+      "scenarios": [
+        {
+          "phrase": "we should consider ...",
+          "meaning": "我们应当思考……",
+          "en": "We should consider both sides before judging.",
+          "zh": "评判前我们应当考虑两方面。"
+        },
+        {
+          "phrase": "should not",
+          "meaning": "不应该",
+          "en": "We should not believe every headline blindly.",
+          "zh": "我们不应该盲信每一条标题。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "主语 + should + 动词原形",
+          "example": "we should consider what...",
+          "zh": "我们应当思考……"
+        }
+      ]
+    },
     "show": {
       "word": "show",
       "phonetic": "/ʃoʊ/",
@@ -5791,6 +7431,62 @@
           "pattern": "show + 人 + 物",
           "example": "show him the way",
           "zh": "给他指路"
+        }
+      ]
+    },
+    "side": {
+      "word": "side",
+      "phonetic": "/saɪd/",
+      "meaning": "方面；侧面；一边；立场",
+      "pos": "名词",
+      "mnemonic": "side：不只是“旁边”（by my side），在思辨表达里极常用“事物的另一面”（more than one side）",
+      "scenarios": [
+        {
+          "phrase": "more than one side of a thing",
+          "meaning": "事物的多个方面",
+          "en": "Critical thinkers see more than one side of a thing.",
+          "zh": "善于思辨的人能看到事物的多个方面。"
+        },
+        {
+          "phrase": "on the other side",
+          "meaning": "在另一边/另一方面",
+          "en": "Look at the problem from the other side.",
+          "zh": "从另一面看看这个问题。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "one / both / every + side(s) of ...",
+          "example": "more than one side of a thing",
+          "zh": "事物不止一面"
+        }
+      ]
+    },
+    "skill": {
+      "word": "skill",
+      "phonetic": "/skɪl/",
+      "meaning": "技能；技巧；本领",
+      "pos": "名词",
+      "mnemonic": "skill：常和 build / develop / improve 搭配——build useful skill（培养实用技能）",
+      "scenarios": [
+        {
+          "phrase": "build useful skill",
+          "meaning": "培养实用技能",
+          "en": "Lifelong learning is about building useful skill.",
+          "zh": "终身学习在于培养实用技能。"
+        },
+        {
+          "phrase": "reading / writing skills",
+          "meaning": "读写技能",
+          "en": "Daily reading sharpens your language skills.",
+          "zh": "每天阅读能磨砺你的语言技能。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "build / learn / improve + skill(s)",
+          "example": "building useful skill",
+          "zh": "培养实用技能"
         }
       ]
     },
@@ -5847,6 +7543,34 @@
           "pattern": "a small + 名词",
           "example": "a small house",
           "zh": "一栋小房子"
+        }
+      ]
+    },
+    "smart": {
+      "word": "smart",
+      "phonetic": "/smɑːrt/",
+      "meaning": "聪明的；巧妙的；智能的",
+      "pos": "形容词",
+      "mnemonic": "smart：夸人机灵、夸问题巧妙（a smart question）、也指智能设备（smartphone 智能手机）",
+      "scenarios": [
+        {
+          "phrase": "ask a smart question",
+          "meaning": "提一个巧妙的问题",
+          "en": "A smart question moves the whole class forward.",
+          "zh": "一个巧妙的问题能带动全班思考。"
+        },
+        {
+          "phrase": "a smart choice",
+          "meaning": "明智的选择",
+          "en": "Learning words in context is a smart choice.",
+          "zh": "在语境里学单词是个明智的选择。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "a smart + 名词",
+          "example": "a smart question / choice",
+          "zh": "巧妙的问题 / 明智的选择"
         }
       ]
     },
@@ -6056,6 +7780,62 @@
         }
       ]
     },
+    "student": {
+      "word": "student",
+      "phonetic": "/ˈstuːdnt/",
+      "meaning": "学生；学员；研究者",
+      "pos": "名词",
+      "mnemonic": "student：和 study（学习）同源——正在学习的人就是 student，泛指所有求学者",
+      "scenarios": [
+        {
+          "phrase": "each student",
+          "meaning": "每位学生",
+          "en": "Each student learns at a slightly different pace.",
+          "zh": "每位学生的学习节奏略有不同。"
+        },
+        {
+          "phrase": "university student",
+          "meaning": "大学生",
+          "en": "University students need strong self-study habits.",
+          "zh": "大学生需要良好的自学习惯。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "each / every + student（单数）",
+          "example": "each child, kid, and student",
+          "zh": "每个儿童、孩子和学生"
+        }
+      ]
+    },
+    "students": {
+      "word": "students",
+      "phonetic": "/ˈstuːdnts/",
+      "meaning": "学生们（student 的复数）",
+      "pos": "名词（复数）",
+      "mnemonic": "students：student 的复数形式，表泛指“学生群体”时直接用复数，不需要加 the",
+      "scenarios": [
+        {
+          "phrase": "guide students to ...",
+          "meaning": "引导学生去……",
+          "en": "A kind teacher can guide students to think deeply.",
+          "zh": "友善的老师能引导学生深入思考。"
+        },
+        {
+          "phrase": "students around the world",
+          "meaning": "世界各地的学生",
+          "en": "Students around the world use digital tools to learn.",
+          "zh": "世界各地的学生都在用数字工具学习。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "guide / help / teach + students + to do",
+          "example": "guide students to read",
+          "zh": "引导学生阅读"
+        }
+      ]
+    },
     "study": {
       "word": "study",
       "phonetic": "/ˈstʌdi/",
@@ -6081,6 +7861,34 @@
           "pattern": "study + 名词 / how 从句",
           "example": "study the link between A and B",
           "zh": "研究 A 与 B 之间的联系"
+        }
+      ]
+    },
+    "such": {
+      "word": "such",
+      "phonetic": "/sʌtʃ/",
+      "meaning": "这样的；如此的",
+      "pos": "限定词 / 代词",
+      "mnemonic": "such：记住黄金口诀「such 修饰名词，so 修饰形副」——such experience（这样的经验）、such a good book",
+      "scenarios": [
+        {
+          "phrase": "such experience",
+          "meaning": "这样的经验",
+          "en": "Such experience gives learners lasting confidence.",
+          "zh": "这样的经验给学习者带来持久的自信。"
+        },
+        {
+          "phrase": "such as",
+          "meaning": "例如；诸如",
+          "en": "Core skills, such as reading and writing, always matter.",
+          "zh": "阅读和写作等核心技能始终重要。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "such + (a/an) + 名词",
+          "example": "such experience / such a book",
+          "zh": "这样的经验 / 这样一本书"
         }
       ]
     },
@@ -6204,6 +8012,62 @@
           "pattern": "few / daily / hard + tasks",
           "example": "few tasks seem easy",
           "zh": "几乎没有任务显得容易"
+        }
+      ]
+    },
+    "teacher": {
+      "word": "teacher",
+      "phonetic": "/ˈtiːtʃər/",
+      "meaning": "教师；老师；导师",
+      "pos": "名词",
+      "mnemonic": "teacher：teach（教）+ er（人）→ 教书育人的人就是老师",
+      "scenarios": [
+        {
+          "phrase": "a kind teacher",
+          "meaning": "一位友善的老师",
+          "en": "A kind teacher inspires curiosity in class.",
+          "zh": "一位友善的老师能在课堂上激发好奇心。"
+        },
+        {
+          "phrase": "experience is the best teacher",
+          "meaning": "经验是最好的老师",
+          "en": "In many ways, real experience is the best teacher.",
+          "zh": "在许多方面，真实经验是最好的老师。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "a + 形容词 + teacher",
+          "example": "a kind teacher",
+          "zh": "一位友善的老师"
+        }
+      ]
+    },
+    "tend": {
+      "word": "tend",
+      "phonetic": "/tend/",
+      "meaning": "往往；倾向于；照料",
+      "pos": "动词",
+      "mnemonic": "tend：地道学术高频词！tend to do = 往往会……/倾向于……，比 always 更客观严谨",
+      "scenarios": [
+        {
+          "phrase": "tend to do sth.",
+          "meaning": "往往会；倾向于做某事",
+          "en": "Active learners tend to see more than one side.",
+          "zh": "主动学习者往往能看到不止一面。"
+        },
+        {
+          "phrase": "tend to agree",
+          "meaning": "倾向于同意",
+          "en": "Most scientists tend to agree with the new data.",
+          "zh": "大多数科学家倾向于认同这组新数据。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "主语 + tend to + 动词原形",
+          "example": "tend to see more than one side",
+          "zh": "往往会看到不止一面"
         }
       ]
     },
@@ -6380,6 +8244,34 @@
         }
       ]
     },
+    "them": {
+      "word": "them",
+      "phonetic": "/ðem/",
+      "meaning": "他们；它们（they 的宾格）",
+      "pos": "人称代词",
+      "mnemonic": "them：they 做主语，放在动词或介词后面做宾语就要变 them（gives them confidence）",
+      "scenarios": [
+        {
+          "phrase": "give them + 名词",
+          "meaning": "给予他们……",
+          "en": "Such experience gives them a high level of confidence.",
+          "zh": "这样的经验赋予他们高度的自信。"
+        },
+        {
+          "phrase": "help them learn",
+          "meaning": "帮助他们学习",
+          "en": "Clear examples help them remember new words.",
+          "zh": "清晰的例句帮助他们记住新词。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "动词 / 介词 + them",
+          "example": "gives them confidence / for them",
+          "zh": "给他们信心 / 对他们来说"
+        }
+      ]
+    },
     "they": {
       "word": "they",
       "phonetic": "/ðeɪ/",
@@ -6405,6 +8297,34 @@
           "pattern": "they + 动词原形",
           "example": "how they affect human living quality",
           "zh": "它们如何影响人类生活质量"
+        }
+      ]
+    },
+    "thing": {
+      "word": "thing",
+      "phonetic": "/θɪŋ/",
+      "meaning": "事情；事物；东西",
+      "pos": "名词",
+      "mnemonic": "thing：万能中性名词，既指具体“东西”，也指抽象“事物/事情”（one side of a thing）",
+      "scenarios": [
+        {
+          "phrase": "one side of a thing",
+          "meaning": "事物的一面",
+          "en": "Try to look at every side of a thing.",
+          "zh": "试着看看事物的方方面面。"
+        },
+        {
+          "phrase": "the best thing is ...",
+          "meaning": "最棒的事是……",
+          "en": "The best thing about learning is steady growth.",
+          "zh": "学习最棒的地方在于持续成长。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "a thing / things（可数名词）",
+          "example": "more than one side of a thing",
+          "zh": "事物不止一面"
         }
       ]
     },
@@ -6770,6 +8690,90 @@
         }
       ]
     },
+    "understand": {
+      "word": "understand",
+      "phonetic": "/ˌʌndərˈstænd/",
+      "meaning": "理解；明白；领会",
+      "pos": "动词",
+      "mnemonic": "understand：under（在下面）+ stand（站立）→ 站在事物底层看透根基 = 真正理解（过去式 understood）",
+      "scenarios": [
+        {
+          "phrase": "understand the true reason",
+          "meaning": "理解真正的原因",
+          "en": "Take time to understand the true reason behind it.",
+          "zh": "花点时间理解它背后的真正原因。"
+        },
+        {
+          "phrase": "easy to understand",
+          "meaning": "容易理解",
+          "en": "Good examples make grammar easy to understand.",
+          "zh": "好例句让语法变得容易理解。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "understand + 名词 / 从句",
+          "example": "understand the true reason",
+          "zh": "理解真正的原因"
+        }
+      ]
+    },
+    "university": {
+      "word": "university",
+      "phonetic": "/ˌjuːnɪˈvɜːrsəti/",
+      "meaning": "（综合性）大学",
+      "pos": "名词",
+      "mnemonic": "university：uni（统一）+ vers（旋转/宇宙 universe）→ 包罗万象的学府 = 大学；注意开头读 /juː/，前面用 a university！",
+      "scenarios": [
+        {
+          "phrase": "college and university",
+          "meaning": "学院和大学",
+          "en": "Students grow from school to college and university.",
+          "zh": "学生从中学成长到学院和大学。"
+        },
+        {
+          "phrase": "at university",
+          "meaning": "在读大学",
+          "en": "He studied science and education at university.",
+          "zh": "他在大学攻读科学与教育。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "a university（辅音音素 /j/ 开头用 a）",
+          "example": "to college and university",
+          "zh": "到学院和大学"
+        }
+      ]
+    },
+    "useful": {
+      "word": "useful",
+      "phonetic": "/ˈjuːsfl/",
+      "meaning": "有用的；实用的",
+      "pos": "形容词",
+      "mnemonic": "useful：use（使用）+ ful（充满）→ 很有用处的 = 实用的；和 university 一样开头读 /juː/，用 a useful skill！",
+      "scenarios": [
+        {
+          "phrase": "build useful skill",
+          "meaning": "培养实用技能",
+          "en": "Every course helps you build useful skill.",
+          "zh": "每门课程都能帮你培养实用技能。"
+        },
+        {
+          "phrase": "be useful for ...",
+          "meaning": "对……有用",
+          "en": "Notes are very useful for quick review.",
+          "zh": "笔记对快速复习非常有用。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "useful + 名词 / be useful for ...",
+          "example": "building useful skill",
+          "zh": "培养实用技能"
+        }
+      ]
+    },
     "walk": {
       "word": "walk",
       "phonetic": "/wɔːk/",
@@ -6971,6 +8975,62 @@
         }
       ]
     },
+    "what": {
+      "word": "what",
+      "phonetic": "/wɑːt/",
+      "meaning": "什么；所……的事物",
+      "pos": "代词 / 限定词",
+      "mnemonic": "what：不仅在问句表“什么”，在陈述句引导宾语从句时自带先行词，意思是“……的东西/所……的”（what the data mean）",
+      "scenarios": [
+        {
+          "phrase": "consider what ... mean",
+          "meaning": "思考……意味着什么",
+          "en": "Consider what the data really mean.",
+          "zh": "思考这些数据真正意味着什么。"
+        },
+        {
+          "phrase": "what matters most",
+          "meaning": "最重要的是",
+          "en": "What matters most is how you keep learning.",
+          "zh": "最重要的是你如何持续学习。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "动词 + what + 从句（宾语从句）",
+          "example": "consider what the data really mean",
+          "zh": "思考数据真正意味着什么"
+        }
+      ]
+    },
+    "when": {
+      "word": "when",
+      "phonetic": "/wen/",
+      "meaning": "当……时候（连词）；什么时候（副词）",
+      "pos": "连词 / 副词",
+      "mnemonic": "when：句首问时间是“何时”，放在句中/句首引导状语从句就是“当……时”（when an author shares...）",
+      "scenarios": [
+        {
+          "phrase": "when + 从句, 主句",
+          "meaning": "当……时，……",
+          "en": "When a scientist shares a finding, check the data.",
+          "zh": "当科学家分享发现时，先核对数据。"
+        },
+        {
+          "phrase": "know when to pause",
+          "meaning": "知道何时停下来",
+          "en": "Good readers know when to slow down.",
+          "zh": "优秀的读者知道什么时候该放慢速度。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "when + 主语 + 动词, 主句",
+          "example": "when an author or scientist shares...",
+          "zh": "当作者或科学家分享……时"
+        }
+      ]
+    },
     "whether": {
       "word": "whether",
       "phonetic": "/ˈweðər/",
@@ -7151,6 +9211,34 @@
         }
       ]
     },
+    "word": {
+      "word": "word",
+      "phonetic": "/wɜːrd/",
+      "meaning": "单词；词；话语",
+      "pos": "名词",
+      "mnemonic": "word：和 world（世界）只差一个 l——记住每个 new word，就是打开新 world 的钥匙！",
+      "scenarios": [
+        {
+          "phrase": "write down each new word",
+          "meaning": "写下每个新单词",
+          "en": "Write down each new word you meet in reading.",
+          "zh": "写下你在阅读中遇到的每个新词。"
+        },
+        {
+          "phrase": "in other words",
+          "meaning": "换句话说",
+          "en": "In other words, learning never truly stops.",
+          "zh": "换句话说，学习永远不会真正停止。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "each / every + new word",
+          "example": "write down each new word",
+          "zh": "写下每一个新词"
+        }
+      ]
+    },
     "work": {
       "word": "work",
       "phonetic": "/wɜːrk/",
@@ -7268,6 +9356,34 @@
         }
       ]
     },
+    "write": {
+      "word": "write",
+      "phonetic": "/raɪt/",
+      "meaning": "写；撰写；记下",
+      "pos": "动词",
+      "mnemonic": "write：w 不发音！过去式 wrote，过去分词 written；搭配 write down = 落笔写下",
+      "scenarios": [
+        {
+          "phrase": "write down",
+          "meaning": "写下；记录",
+          "en": "Students write down key points during class.",
+          "zh": "学生们在课堂上记下要点。"
+        },
+        {
+          "phrase": "write a passage",
+          "meaning": "写一段文章",
+          "en": "Try to write a short passage using five new words.",
+          "zh": "试着用五个新词写一小段文章。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "write down + 宾语",
+          "example": "write down each new word",
+          "zh": "写下每一个新词"
+        }
+      ]
+    },
     "year": {
       "word": "year",
       "phonetic": "/jɪr/",
@@ -7304,6 +9420,34 @@
           "pattern": "数字 + years old / ago",
           "example": "three years ago",
           "zh": "三年前"
+        }
+      ]
+    },
+    "yes": {
+      "word": "yes",
+      "phonetic": "/jes/",
+      "meaning": "是；好的；赞成",
+      "pos": "副词 / 名词",
+      "mnemonic": "yes：最直白的肯定词，和 no 成对出现构成 say yes or no（表态赞成或反对）",
+      "scenarios": [
+        {
+          "phrase": "say yes or no",
+          "meaning": "说“是”或“否”",
+          "en": "Review the evidence before you say yes or no.",
+          "zh": "在表态同意或反对前先核查证据。"
+        },
+        {
+          "phrase": "say yes to ...",
+          "meaning": "接受/答应……",
+          "en": "Say yes to opportunities that help you grow.",
+          "zh": "欣然接受那些能帮你成长的机会。"
+        }
+      ],
+      "structures": [
+        {
+          "pattern": "say yes (to ...) / say yes or no",
+          "example": "before we say yes or no",
+          "zh": "在我们说“是”或“否”之前"
         }
       ]
     },
@@ -9334,6 +11478,849 @@
         "formStatus": "不可数名词，作介词 of 的宾语",
         "grammarNote": "为第 2 段“健康与生活”画上一个沉静温暖的句号。",
         "collocation": "a deep sense of peace"
+      }
+    },
+    "s12": {
+      "second": {
+        "posInSentence": "副词 (adv.)",
+        "meaningInSentence": "其次",
+        "formStatus": "句首序数过渡副词，承接第 2 段的 First",
+        "grammarNote": "引出全文第二个核心主题——教育与学习。",
+        "collocation": "Second, education plays..."
+      },
+      "education": {
+        "posInSentence": "不可数名词 (n.)",
+        "meaningInSentence": "教育",
+        "formStatus": "单数概念作主句主语，谓语动词用第三人称单数 plays",
+        "grammarNote": "抽象不可数名词泛指时无需加冠词。",
+        "collocation": "education plays an important part"
+      },
+      "plays": {
+        "posInSentence": "动词 (vt.)",
+        "meaningInSentence": "起（作用）；扮演",
+        "formStatus": "play 的第三人称单数，一般现在时",
+        "grammarNote": "与 an important part in 构成固定高分表达“在……中起重要作用”。",
+        "collocation": "plays an important part in ..."
+      },
+      "an": {
+        "posInSentence": "不定冠词 (art.)",
+        "meaningInSentence": "一个",
+        "formStatus": "修饰单数可数名词 part，因紧跟的 important 以元音音素 /ɪ/ 开头故用 an",
+        "grammarNote": "a/an 由紧随单词的发音决定，而非后面的中心名词 part。",
+        "collocation": "an important part"
+      },
+      "important": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "重要的",
+        "formStatus": "作前置定语修饰名词 part",
+        "grammarNote": "强调教育在个人成长中的关键分量。",
+        "collocation": "an important part"
+      },
+      "part": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "作用；角色；部分",
+        "formStatus": "单数可数名词，作 plays 的宾语",
+        "grammarNote": "play a part in ... 可与 play a role in ... 互换使用。",
+        "collocation": "play an important part in"
+      },
+      "in": {
+        "posInSentence": "介词 (prep.)",
+        "meaningInSentence": "在……方面",
+        "formStatus": "引出 play a part 的作用领域，后接动名词 helping",
+        "grammarNote": "介词后接动词必须用 -ing 形式（in helping）。",
+        "collocation": "part in helping ..."
+      },
+      "helping": {
+        "posInSentence": "动名词 (v-ing)",
+        "meaningInSentence": "帮助",
+        "formStatus": "作介词 in 的宾语，自带宾语 each child, kid, and student 和宾补 grow",
+        "grammarNote": "help sb. (to) do sth. 中 to 可省略，这里直接用裸不定式 grow。",
+        "collocation": "helping each child ... grow"
+      },
+      "each": {
+        "posInSentence": "限定词 (det.)",
+        "meaningInSentence": "每一个",
+        "formStatus": "修饰并列单数名词 child, kid, and student",
+        "grammarNote": "each 后接单数可数名词，强调关注到每一个个体。",
+        "collocation": "each child, kid, and student"
+      },
+      "child": {
+        "posInSentence": "名词 (n. 单数)",
+        "meaningInSentence": "儿童",
+        "formStatus": "并列宾语第一项，受 each 修饰用单数",
+        "grammarNote": "与 kid、student 递进覆盖从幼童到求学者的全年龄段。",
+        "collocation": "each child, kid, and student"
+      },
+      "kid": {
+        "posInSentence": "名词 (n. 单数)",
+        "meaningInSentence": "孩子；少年",
+        "formStatus": "并列宾语第二项，单数形式",
+        "grammarNote": "比 child 更口语亲切，承接儿童到在校学生的过渡。",
+        "collocation": "each child, kid, and student"
+      },
+      "and": {
+        "posInSentence": "并列连词 (conj.)",
+        "meaningInSentence": "和；以及",
+        "formStatus": "句中出现两次，分别连接三个学习者名词与 college / university",
+        "grammarNote": "A, B, and C 并列结构清晰紧凑。",
+        "collocation": "college and university"
+      },
+      "student": {
+        "posInSentence": "名词 (n. 单数)",
+        "meaningInSentence": "学生",
+        "formStatus": "并列宾语第三项，单数形式",
+        "grammarNote": "自然衔接到后半句的 school、college 和 university。",
+        "collocation": "each child, kid, and student"
+      },
+      "grow": {
+        "posInSentence": "动词 (vi.)",
+        "meaningInSentence": "成长",
+        "formStatus": "不带 to 的不定式，作 helping 的宾语补足语",
+        "grammarNote": "构成 help sb. grow from A to B 结构，画面感十足。",
+        "collocation": "helping ... grow from school to college"
+      },
+      "from": {
+        "posInSentence": "介词 (prep.)",
+        "meaningInSentence": "从",
+        "formStatus": "与 to 搭配构成范围/阶段短语 from A to B",
+        "grammarNote": "表示求学成长的起点。",
+        "collocation": "from school to college and university"
+      },
+      "school": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "中小学；学校",
+        "formStatus": "作介词 from 的宾语，泛指求学阶段故不加冠词",
+        "grammarNote": "与后文 college、university 构成由浅入深的升学阶梯。",
+        "collocation": "from school to college"
+      },
+      "to": {
+        "posInSentence": "介词 (prep.)",
+        "meaningInSentence": "到；直至",
+        "formStatus": "与 from 呼应，引出成长阶段终点 college and university",
+        "grammarNote": "这里是表终点的介词 to，后接名词而非动词。",
+        "collocation": "from school to college and university"
+      },
+      "college": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "学院；大学",
+        "formStatus": "与 university 并列作介词 to 的宾语",
+        "grammarNote": "泛指高等教育阶段，不加冠词。",
+        "collocation": "college and university"
+      },
+      "university": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "综合性大学",
+        "formStatus": "并列宾语最后一项",
+        "grammarNote": "作为正规校园教育的最高阶代表，顺势铺垫下句课堂场景。",
+        "collocation": "college and university"
+      }
+    },
+    "s13": {
+      "in": {
+        "posInSentence": "介词 (prep.)",
+        "meaningInSentence": "在……里",
+        "formStatus": "与 class 构成句首地点状语 In class",
+        "grammarNote": "in class 为固定短语“在课堂上”，不加 the。",
+        "collocation": "In class, ..."
+      },
+      "class": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "课堂",
+        "formStatus": "作介词 in 的宾语，点明本句场景",
+        "grammarNote": "聚焦到具体课堂内的师生互动。",
+        "collocation": "In class"
+      },
+      "a": {
+        "posInSentence": "不定冠词 (art.)",
+        "meaningInSentence": "一位；一本；一个",
+        "formStatus": "句中出现三次，分别修饰 kind teacher、book or passage 与 smart question",
+        "grammarNote": "三个被修饰词开头均为辅音音素，均使用 a。",
+        "collocation": "a kind teacher / a smart question"
+      },
+      "kind": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "友善的；和蔼的",
+        "formStatus": "作定语修饰名词 teacher",
+        "grammarNote": "注意本句中 kind 是形容词“友善的”，不是名词“种类”。",
+        "collocation": "a kind teacher"
+      },
+      "teacher": {
+        "posInSentence": "名词 (n. 单数)",
+        "meaningInSentence": "老师；教师",
+        "formStatus": "作主句主语",
+        "grammarNote": "动作发出者，引出 can guide students to do 的四项并列动作。",
+        "collocation": "a kind teacher can guide students"
+      },
+      "can": {
+        "posInSentence": "情态动词 (modal v.)",
+        "meaningInSentence": "能够；可以",
+        "formStatus": "后接动词原形 guide，表示老师的能力与积极作用",
+        "grammarNote": "情态动词无人称变化，直接加动词原形。",
+        "collocation": "can guide students to ..."
+      },
+      "guide": {
+        "posInSentence": "动词 (vt.)",
+        "meaningInSentence": "引导；指导",
+        "formStatus": "跟在 can 后的动词原形，构成 guide sb. to do sth.",
+        "grammarNote": "一个 guide 统领后面 read、ask、write down、understand 四个并列动作。",
+        "collocation": "guide students to read ..., ask ..., write down ..., and understand ..."
+      },
+      "students": {
+        "posInSentence": "名词 (n. 复数)",
+        "meaningInSentence": "学生们",
+        "formStatus": "作动词 guide 的宾语，复数表泛指",
+        "grammarNote": "同时是后面四个不定式动作的逻辑主语。",
+        "collocation": "guide students to read"
+      },
+      "to": {
+        "posInSentence": "不定式符号 (infinitive marker)",
+        "meaningInSentence": "去（引导不定式）",
+        "formStatus": "引导四个并列不定式（read / ask / write down / understand）作宾补",
+        "grammarNote": "多个并列不定式只需在第一个动词 read 前写一次 to，后面全部共享。",
+        "collocation": "guide students to read ..., ask ..., write down ..., and understand ..."
+      },
+      "read": {
+        "posInSentence": "动词 (vt.)",
+        "meaningInSentence": "阅读",
+        "formStatus": "第一个并列不定式动词原形，宾语为 a book or passage",
+        "grammarNote": "课堂学习第一步：输入阅读。",
+        "collocation": "read a book or passage"
+      },
+      "book": {
+        "posInSentence": "名词 (n. 单数)",
+        "meaningInSentence": "书本",
+        "formStatus": "与 passage 并列作 read 的宾语",
+        "grammarNote": "a book or passage 共享前面的不定冠词 a。",
+        "collocation": "read a book or passage"
+      },
+      "or": {
+        "posInSentence": "并列连词 (conj.)",
+        "meaningInSentence": "或者",
+        "formStatus": "连接选择关系的两个阅读材料 book 与 passage",
+        "grammarNote": "表示读整本书或读短文选段皆可。",
+        "collocation": "a book or passage"
+      },
+      "passage": {
+        "posInSentence": "名词 (n. 单数)",
+        "meaningInSentence": "文章段落",
+        "formStatus": "与 book 并列作 read 的宾语",
+        "grammarNote": "指英语阅读中常见的短文或节选段落。",
+        "collocation": "read a book or passage"
+      },
+      "ask": {
+        "posInSentence": "动词 (vt.)",
+        "meaningInSentence": "提出（问题）",
+        "formStatus": "第二个并列不定式动词原形（省略重复的 to）",
+        "grammarNote": "与 read、write、understand 严格平行，构成四连动结构。",
+        "collocation": "ask a smart question"
+      },
+      "smart": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "巧妙的；聪明的",
+        "formStatus": "作定语修饰名词 question",
+        "grammarNote": "形容能直击要害的好问题。",
+        "collocation": "a smart question"
+      },
+      "question": {
+        "posInSentence": "名词 (n. 单数)",
+        "meaningInSentence": "问题",
+        "formStatus": "作动词 ask 的宾语",
+        "grammarNote": "ask a question 是最基础的动宾搭配。",
+        "collocation": "ask a smart question"
+      },
+      "write": {
+        "posInSentence": "动词 (vt.)",
+        "meaningInSentence": "写（下）",
+        "formStatus": "第三个并列不定式动词原形，与 down 组成短语动词 write down",
+        "grammarNote": "课堂学习的第三步：动笔记录。",
+        "collocation": "write down each new word"
+      },
+      "down": {
+        "posInSentence": "副词 (adv.)",
+        "meaningInSentence": "下来（表落笔记录）",
+        "formStatus": "副词小品词，与 write 构成固定短语 write down",
+        "grammarNote": "宾语是名词短语 each new word 时，放在 down 后面最自然。",
+        "collocation": "write down each new word"
+      },
+      "each": {
+        "posInSentence": "限定词 (det.)",
+        "meaningInSentence": "每一个",
+        "formStatus": "修饰单数名词词组 new word",
+        "grammarNote": "强调不漏掉任何一个新单词。",
+        "collocation": "each new word"
+      },
+      "new": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "新的",
+        "formStatus": "作前置定语修饰 word",
+        "grammarNote": "与 each 组合表示“每一个新词”。",
+        "collocation": "each new word"
+      },
+      "word": {
+        "posInSentence": "名词 (n. 单数)",
+        "meaningInSentence": "单词",
+        "formStatus": "作短语动词 write down 的宾语",
+        "grammarNote": "受 each 修饰必须用单数。",
+        "collocation": "write down each new word"
+      },
+      "and": {
+        "posInSentence": "并列连词 (conj.)",
+        "meaningInSentence": "并且",
+        "formStatus": "连接最后一项并列动作 understand",
+        "grammarNote": "A, B, C, and D 四项平行，逻辑层层递进：读→问→写→懂。",
+        "collocation": "..., and understand the true reason"
+      },
+      "understand": {
+        "posInSentence": "动词 (vt.)",
+        "meaningInSentence": "理解",
+        "formStatus": "第四个并列不定式动词原形（共享前面的 to）",
+        "grammarNote": "落脚在深层理解，而非机械死记。",
+        "collocation": "understand the true reason behind every result"
+      },
+      "the": {
+        "posInSentence": "定冠词 (art.)",
+        "meaningInSentence": "那个（特指真正原因）",
+        "formStatus": "修饰 true reason，因后有 behind every result 限定故特指",
+        "grammarNote": "“the + 名词 + 介词短语”是英语里极典型的特指结构。",
+        "collocation": "the true reason behind every result"
+      },
+      "true": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "真正的",
+        "formStatus": "作定语修饰名词 reason",
+        "grammarNote": "强调穿透表象看到本质原因。",
+        "collocation": "the true reason"
+      },
+      "reason": {
+        "posInSentence": "名词 (n. 单数)",
+        "meaningInSentence": "原因",
+        "formStatus": "作 understand 的核心宾语",
+        "grammarNote": "后接介词短语 behind every result 作后置定语。",
+        "collocation": "the true reason behind every result"
+      },
+      "behind": {
+        "posInSentence": "介词 (prep.)",
+        "meaningInSentence": "在……背后",
+        "formStatus": "引导介词短语修饰前面的 reason",
+        "grammarNote": "比喻用法，指隐藏在表面结果之下的深层成因。",
+        "collocation": "reason behind every result"
+      },
+      "every": {
+        "posInSentence": "限定词 (det.)",
+        "meaningInSentence": "每一个",
+        "formStatus": "修饰单数可数名词 result",
+        "grammarNote": "与前文 each 交替使用，避免用词重复。",
+        "collocation": "every result"
+      },
+      "result": {
+        "posInSentence": "名词 (n. 单数)",
+        "meaningInSentence": "结果",
+        "formStatus": "作介词 behind 的宾语",
+        "grammarNote": "与 reason 形成“因与果”呼应。",
+        "collocation": "behind every result"
+      }
+    },
+    "s14": {
+      "learning": {
+        "posInSentence": "不可数名词 (n.)",
+        "meaningInSentence": "学习",
+        "formStatus": "句中出现两次，分别作前后两个分句的主语（单数概念）",
+        "grammarNote": "前后均配单数动词 does 和 is，强调学习的抽象持续性。",
+        "collocation": "Learning does not end / great learning is ..."
+      },
+      "does": {
+        "posInSentence": "助动词 (aux.)",
+        "meaningInSentence": "（构成一般现在时否定）",
+        "formStatus": "do 的第三人称单数助动词，配合 not end 构成否定谓语",
+        "grammarNote": "实义动词 end 变否定时须借用助动词 does，主语 learning 为不可数单数。",
+        "collocation": "does not end"
+      },
+      "not": {
+        "posInSentence": "副词 (adv.)",
+        "meaningInSentence": "不；并非",
+        "formStatus": "否定副词，位于助动词 does 与实义动词 end 之间",
+        "grammarNote": "否定“毕业/结课就停止学习”的误区。",
+        "collocation": "does not end"
+      },
+      "end": {
+        "posInSentence": "动词 (vi.)",
+        "meaningInSentence": "结束",
+        "formStatus": "跟在 does not 后的动词原形，作前分句谓语",
+        "grammarNote": "不及物动词，后面用介词短语 after the last course 说明时间。",
+        "collocation": "does not end after the last course"
+      },
+      "after": {
+        "posInSentence": "介词 (prep.)",
+        "meaningInSentence": "在……之后",
+        "formStatus": "引导时间状语短语 after the last course",
+        "grammarNote": "后接名词短语 the last course。",
+        "collocation": "after the last course"
+      },
+      "the": {
+        "posInSentence": "定冠词 (art.)",
+        "meaningInSentence": "这（特指最后一门）",
+        "formStatus": "序数/终极含义词 last 前通常加定冠词 the",
+        "grammarNote": "the last course 特指学校里的最后一门课程。",
+        "collocation": "the last course"
+      },
+      "last": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "最后的",
+        "formStatus": "作前置定语修饰名词 course",
+        "grammarNote": "意指正式学业的尾声。",
+        "collocation": "the last course"
+      },
+      "course": {
+        "posInSentence": "名词 (n. 单数)",
+        "meaningInSentence": "课程",
+        "formStatus": "作介词 after 的宾语",
+        "grammarNote": "代表校园里的阶段性课程。",
+        "collocation": "after the last course"
+      },
+      "in": {
+        "posInSentence": "介词 (prep.)",
+        "meaningInSentence": "在（固定短语 in fact）",
+        "formStatus": "与 fact 组成插入语短语 in fact",
+        "grammarNote": "分号后接 in fact, 用来进一步强化并正面阐述观点。",
+        "collocation": "in fact"
+      },
+      "fact": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "事实（in fact 事实上）",
+        "formStatus": "与介词 in 构成高频过渡短语 in fact",
+        "grammarNote": "相当于 actually，写作中极其自然地道。",
+        "collocation": "in fact, great learning is ..."
+      },
+      "great": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "优秀的；高水平的",
+        "formStatus": "作定语修饰名词 learning",
+        "grammarNote": "突出真正有价值的深度学习。",
+        "collocation": "great learning"
+      },
+      "is": {
+        "posInSentence": "系动词 (v.)",
+        "meaningInSentence": "是",
+        "formStatus": "be 动词三单，连接主语 great learning 与表语 a lifelong process...",
+        "grammarNote": "构成下定义句型“A is a lifelong process of ...”。",
+        "collocation": "great learning is a lifelong process"
+      },
+      "a": {
+        "posInSentence": "不定冠词 (art.)",
+        "meaningInSentence": "一个",
+        "formStatus": "修饰单数可数名词 process",
+        "grammarNote": "lifelong 以辅音音素 /l/ 开头，用 a。",
+        "collocation": "a lifelong process"
+      },
+      "lifelong": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "终身的",
+        "formStatus": "复合形容词（life + long），作前置定语修饰 process",
+        "grammarNote": "点明本段核心理念“终身学习”。",
+        "collocation": "a lifelong process"
+      },
+      "process": {
+        "posInSentence": "名词 (n. 单数)",
+        "meaningInSentence": "过程",
+        "formStatus": "作后分句表语，后接 of 引导的两个并列动名词短语说明具体内容",
+        "grammarNote": "a process of doing A and doing B 是非常工整的英语定义结构。",
+        "collocation": "a lifelong process of getting ... and building ..."
+      },
+      "of": {
+        "posInSentence": "介词 (prep.)",
+        "meaningInSentence": "……的（解释内容）",
+        "formStatus": "同位/限定介词，引出 process 的具体内容 getting ... and building ...",
+        "grammarNote": "介词 of 后面的两个动词必须都用 -ing（getting / building）。",
+        "collocation": "process of getting ... and building ..."
+      },
+      "getting": {
+        "posInSentence": "动名词 (v-ing)",
+        "meaningInSentence": "获取",
+        "formStatus": "作介词 of 的第一个宾语，自带宾语 new information",
+        "grammarNote": "双写 t 加 -ing，表示输入新知。",
+        "collocation": "getting new information"
+      },
+      "new": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "新的",
+        "formStatus": "作定语修饰不可数名词 information",
+        "grammarNote": "强调知识持续更新。",
+        "collocation": "new information"
+      },
+      "information": {
+        "posInSentence": "不可数名词 (n.)",
+        "meaningInSentence": "信息",
+        "formStatus": "作动名词 getting 的宾语，无复数变化",
+        "grammarNote": "切忌写成 informations。",
+        "collocation": "getting new information"
+      },
+      "and": {
+        "posInSentence": "并列连词 (conj.)",
+        "meaningInSentence": "和；以及",
+        "formStatus": "连接两个对称的动名词短语 getting new information 与 building useful skill",
+        "grammarNote": "形成“输入信息 + 输出技能”的完整闭环。",
+        "collocation": "getting new information and building useful skill"
+      },
+      "building": {
+        "posInSentence": "动名词 (v-ing)",
+        "meaningInSentence": "培养；建立",
+        "formStatus": "与 getting 并列作介词 of 的第二个宾语",
+        "grammarNote": "build 搭配抽象名词 skill 表示“一步步打造培养能力”。",
+        "collocation": "building useful skill"
+      },
+      "useful": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "实用的；有用的",
+        "formStatus": "作定语修饰名词 skill",
+        "grammarNote": "强调学以致用。",
+        "collocation": "useful skill"
+      },
+      "skill": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "技能",
+        "formStatus": "作动名词 building 的宾语，这里作不可数概念指整体技能素养",
+        "grammarNote": "skill 既可作可数名词（skills），也可泛指抽象的“技能/本领”作不可数使用。",
+        "collocation": "building useful skill"
+      }
+    },
+    "s15": {
+      "for": {
+        "posInSentence": "介词 (prep.)",
+        "meaningInSentence": "（固定短语 For example）",
+        "formStatus": "与 example 组成句首举例过渡短语",
+        "grammarNote": "用来引出具体场景，支撑前一句的“终身学习”论点。",
+        "collocation": "For example, ..."
+      },
+      "example": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "例子（For example 例如）",
+        "formStatus": "固定短语 For example 的核心名词",
+        "grammarNote": "放句首时后面用逗号与主句隔开。",
+        "collocation": "For example, ..."
+      },
+      "when": {
+        "posInSentence": "连词 (conj.)",
+        "meaningInSentence": "当……时",
+        "formStatus": "引导时间状语从句 when an author or scientist shares ...",
+        "grammarNote": "设定具体阅读科学新闻的情境。",
+        "collocation": "when an author or scientist shares ..."
+      },
+      "an": {
+        "posInSentence": "不定冠词 (art.)",
+        "meaningInSentence": "一位",
+        "formStatus": "修饰 author，因 author 以元音音素 /ɔː/ 开头所以用 an",
+        "grammarNote": "an author or scientist 共享同一个不定冠词。",
+        "collocation": "an author or scientist"
+      },
+      "author": {
+        "posInSentence": "名词 (n. 单数)",
+        "meaningInSentence": "作者；作家",
+        "formStatus": "与 scientist 并列作 when 从句主语",
+        "grammarNote": "用 or 连接两个单数主语时，谓语按就近原则用单数 shares。",
+        "collocation": "an author or scientist shares"
+      },
+      "or": {
+        "posInSentence": "并列连词 (conj.)",
+        "meaningInSentence": "或；或者",
+        "formStatus": "句中出现两次，分别连接 author or scientist 与 yes or no",
+        "grammarNote": "连接两个可选对象。",
+        "collocation": "author or scientist / yes or no"
+      },
+      "scientist": {
+        "posInSentence": "名词 (n. 单数)",
+        "meaningInSentence": "科学家",
+        "formStatus": "与 author 并列作从句主语",
+        "grammarNote": "决定紧随其后的谓语动词用第三人称单数 shares。",
+        "collocation": "an author or scientist shares"
+      },
+      "shares": {
+        "posInSentence": "动词 (vt.)",
+        "meaningInSentence": "分享；发布",
+        "formStatus": "share 的第三人称单数，作 when 从句谓语",
+        "grammarNote": "因主语是 A or B（均为单数），所以用三单 shares。",
+        "collocation": "shares a finding in science news"
+      },
+      "a": {
+        "posInSentence": "不定冠词 (art.)",
+        "meaningInSentence": "一项",
+        "formStatus": "修饰单数可数名词 finding",
+        "grammarNote": "泛指某一篇新闻里的某项研究发现。",
+        "collocation": "a finding"
+      },
+      "finding": {
+        "posInSentence": "名词 (n. 单数)",
+        "meaningInSentence": "研究发现",
+        "formStatus": "作动词 shares 的宾语",
+        "grammarNote": "学术与新闻英语中指调查或实验得出的结论。",
+        "collocation": "shares a finding"
+      },
+      "in": {
+        "posInSentence": "介词 (prep.)",
+        "meaningInSentence": "在……中",
+        "formStatus": "引导介词短语 in science news 说明发布媒介",
+        "grammarNote": "新闻媒体里出现的内容习惯用介词 in（in the news）。",
+        "collocation": "in science news"
+      },
+      "science": {
+        "posInSentence": "名词作定语 (n.)",
+        "meaningInSentence": "科学（的）；科技（的）",
+        "formStatus": "名词作前置定语修饰 news，构成复合名词短语 science news",
+        "grammarNote": "英语中极常用名词直接修饰名词表示类别，如 science news。",
+        "collocation": "science news"
+      },
+      "news": {
+        "posInSentence": "不可数名词 (n.)",
+        "meaningInSentence": "新闻",
+        "formStatus": "作介词 in 的宾语，不可数名词",
+        "grammarNote": "虽然带 -s，但不是复数。",
+        "collocation": "in science news"
+      },
+      "we": {
+        "posInSentence": "人称代词 (pron. 主格)",
+        "meaningInSentence": "我们",
+        "formStatus": "句中出现两次，分别作主句主语和 before 从句主语",
+        "grammarNote": "拉近与读者的距离，提出理性思考的共同倡议。",
+        "collocation": "we should consider ... before we say ..."
+      },
+      "should": {
+        "posInSentence": "情态动词 (modal v.)",
+        "meaningInSentence": "应当；应该",
+        "formStatus": "与动词原形 consider 组成主句谓语，表达理性建议",
+        "grammarNote": "语气比 must 更温和、更具说服力。",
+        "collocation": "we should consider"
+      },
+      "consider": {
+        "posInSentence": "动词 (vt.)",
+        "meaningInSentence": "思考；仔细考量",
+        "formStatus": "主句核心谓语动词，后接 what 引导的宾语从句",
+        "grammarNote": "宾语从句必须用陈述语序（what the data really mean，不能倒装）。",
+        "collocation": "consider what the data really mean"
+      },
+      "what": {
+        "posInSentence": "代词 (pron.)",
+        "meaningInSentence": "什么；所……的意思",
+        "formStatus": "引导宾语从句，同时在从句中作动词 mean 的宾语",
+        "grammarNote": "what = the thing that，一词兼任引导词与从句宾语。",
+        "collocation": "what the data really mean"
+      },
+      "the": {
+        "posInSentence": "定冠词 (art.)",
+        "meaningInSentence": "这些（特指该项发现的数据）",
+        "formStatus": "特指前文提到的 finding 背后对应的那组 data",
+        "grammarNote": "承前指代，使上下文衔接紧密。",
+        "collocation": "the data"
+      },
+      "data": {
+        "posInSentence": "名词 (n. 复数)",
+        "meaningInSentence": "数据",
+        "formStatus": "作 what 宾语从句的主语，按学术规范作复数配动词原形 mean",
+        "grammarNote": "data 原为拉丁语 datum 的复数，在严谨科技英语里常配复数动词。",
+        "collocation": "the data really mean"
+      },
+      "really": {
+        "posInSentence": "副词 (adv.)",
+        "meaningInSentence": "真正地",
+        "formStatus": "作状语修饰动词 mean，强调深层含义",
+        "grammarNote": "位于实义动词 mean 之前。",
+        "collocation": "really mean"
+      },
+      "mean": {
+        "posInSentence": "动词 (vt.)",
+        "meaningInSentence": "意味着",
+        "formStatus": "作 what 从句的谓语动词，一般现在时复数原形",
+        "grammarNote": "其宾语就是句首提前的引导词 what。",
+        "collocation": "what the data really mean"
+      },
+      "before": {
+        "posInSentence": "连词 (conj.)",
+        "meaningInSentence": "在……之前",
+        "formStatus": "引导时间状语从句 before we say yes or no",
+        "grammarNote": "强调“先思考数据，再下结论”的先后顺序。",
+        "collocation": "before we say yes or no"
+      },
+      "say": {
+        "posInSentence": "动词 (vt.)",
+        "meaningInSentence": "说；表态",
+        "formStatus": "作 before 时间从句的谓语，一般现在时",
+        "grammarNote": "say yes or no 形象表达“做出赞成或反对的判断”。",
+        "collocation": "say yes or no"
+      },
+      "yes": {
+        "posInSentence": "副词 (adv.)",
+        "meaningInSentence": "是；赞成",
+        "formStatus": "与 no 并列作 say 的引述内容宾语",
+        "grammarNote": "口语与书面都极常见的简洁表态。",
+        "collocation": "say yes or no"
+      },
+      "no": {
+        "posInSentence": "副词 (adv.)",
+        "meaningInSentence": "否；反对",
+        "formStatus": "与 yes 构成对称并列",
+        "grammarNote": "与前文 should consider 呼应，体现批判性思维。",
+        "collocation": "say yes or no"
+      }
+    },
+    "s16": {
+      "people": {
+        "posInSentence": "名词 (n. 复数)",
+        "meaningInSentence": "人；人们",
+        "formStatus": "作前分句主语（本身为复数，后配动词 tend），受定语从句 who know how to learn 修饰",
+        "grammarNote": "People who ... 是议论文里极高频的“……的人”经典开头。",
+        "collocation": "People who know how to learn tend to ..."
+      },
+      "who": {
+        "posInSentence": "关系代词 (pron.)",
+        "meaningInSentence": "（引导定语从句，指代 people）",
+        "formStatus": "引导限制性定语从句修饰先行词 People，并在从句中作主语",
+        "grammarNote": "先行词指人且在从句作主语时，用 who 最地道。",
+        "collocation": "People who know how to learn"
+      },
+      "know": {
+        "posInSentence": "动词 (vt.)",
+        "meaningInSentence": "懂得；知道",
+        "formStatus": "作 who 定语从句的谓语，因先行词 people 为复数故用原形",
+        "grammarNote": "后接“疑问词 + 不定式”结构 how to learn 作宾语。",
+        "collocation": "know how to learn"
+      },
+      "how": {
+        "posInSentence": "疑问副词 (adv.)",
+        "meaningInSentence": "如何；怎样",
+        "formStatus": "与不定式 to learn 构成“疑问词 + to do”短语作 know 的宾语",
+        "grammarNote": "know how to learn 意为“掌握学习方法/懂得如何学习”。",
+        "collocation": "know how to learn"
+      },
+      "to": {
+        "posInSentence": "不定式符号 (infinitive marker)",
+        "meaningInSentence": "（构成不定式）",
+        "formStatus": "句中出现两次：how to learn 与 tend to see",
+        "grammarNote": "两次均为不定式符号，后接动词原形 learn 和 see。",
+        "collocation": "how to learn / tend to see"
+      },
+      "learn": {
+        "posInSentence": "动词 (vi.)",
+        "meaningInSentence": "学习",
+        "formStatus": "构成不定式 to learn，指“学会/掌握方法”",
+        "grammarNote": "与前文 education、learning 呼应收束全段。",
+        "collocation": "know how to learn"
+      },
+      "tend": {
+        "posInSentence": "动词 (vi.)",
+        "meaningInSentence": "往往；倾向于",
+        "formStatus": "作前分句主句谓语（主语 People 为复数），搭配不定式 to see",
+        "grammarNote": "tend to do sth. 让论述显得客观有分寸，避免绝对化。",
+        "collocation": "tend to see more than one side"
+      },
+      "see": {
+        "posInSentence": "动词 (vt.)",
+        "meaningInSentence": "看到；理解到",
+        "formStatus": "跟在 tend to 后的动词原形，宾语为 more than one side of a thing",
+        "grammarNote": "这里指思想层面的“看清/洞察”。",
+        "collocation": "see more than one side of a thing"
+      },
+      "more": {
+        "posInSentence": "副词 (adv.)",
+        "meaningInSentence": "多于；不止",
+        "formStatus": "与 than 组成固定搭配 more than（超过/不止）",
+        "grammarNote": "more than one + 单数名词（side）意为“不止一个/多个”。",
+        "collocation": "more than one side"
+      },
+      "than": {
+        "posInSentence": "介词 (prep.)",
+        "meaningInSentence": "比；超过（与 more 连用）",
+        "formStatus": "与 more 构成比较/数量修饰短语 more than",
+        "grammarNote": "more than one 是英语中表达“多个”的地道说法。",
+        "collocation": "more than one side"
+      },
+      "one": {
+        "posInSentence": "数词 (num.)",
+        "meaningInSentence": "一；一个",
+        "formStatus": "修饰单数名词 side",
+        "grammarNote": "注意 more than one 后面虽然含义是“多个”，但紧跟的名词 side 仍用单数。",
+        "collocation": "more than one side"
+      },
+      "side": {
+        "posInSentence": "名词 (n. 单数)",
+        "meaningInSentence": "方面；侧面",
+        "formStatus": "作动词 see 的核心宾语，后接 of a thing 修饰",
+        "grammarNote": "比喻看问题能多角度思考，不局限于单一视角。",
+        "collocation": "one side of a thing"
+      },
+      "of": {
+        "posInSentence": "介词 (prep.)",
+        "meaningInSentence": "……的",
+        "formStatus": "句中出现两次：one side of a thing 与 a high level of confidence",
+        "grammarNote": "分别构成所属定语与程度量词短语。",
+        "collocation": "side of a thing / level of confidence"
+      },
+      "a": {
+        "posInSentence": "不定冠词 (art.)",
+        "meaningInSentence": "一个；一种",
+        "formStatus": "句中出现两次：修饰泛指单数 thing 与短语 a high level of",
+        "grammarNote": "a high level of + 不可数名词是极为标准的表达。",
+        "collocation": "a thing / a high level of confidence"
+      },
+      "thing": {
+        "posInSentence": "名词 (n. 单数)",
+        "meaningInSentence": "事物；事情",
+        "formStatus": "作介词 of 的宾语",
+        "grammarNote": "泛指生活中遇到的任何事物或议题。",
+        "collocation": "one side of a thing"
+      },
+      "and": {
+        "posInSentence": "并列连词 (conj.)",
+        "meaningInSentence": "而；并且",
+        "formStatus": "连接前后两个完整并列分句，引出多角度思考带来的积极结果",
+        "grammarNote": "前分句讲思维习惯，后分句讲心理收获。",
+        "collocation": "..., and such experience gives them ..."
+      },
+      "such": {
+        "posInSentence": "限定词 (det.)",
+        "meaningInSentence": "这样的",
+        "formStatus": "修饰不可数名词 experience，回指前文“会学习、能看多面”的经历",
+        "grammarNote": "因 experience 此处指不可数的“经验”，直接用 such experience，不加 a。",
+        "collocation": "such experience"
+      },
+      "experience": {
+        "posInSentence": "不可数名词 (n.)",
+        "meaningInSentence": "经验",
+        "formStatus": "作后分句主语（单数概念，配合动词 gives）",
+        "grammarNote": "承前总结学习与思辨积累下来的经验。",
+        "collocation": "such experience gives them ..."
+      },
+      "gives": {
+        "posInSentence": "动词 (vt.)",
+        "meaningInSentence": "给予；赋予",
+        "formStatus": "give 的第三人称单数，构成双宾结构 give + 间接宾语(them) + 直接宾语(a high level of confidence)",
+        "grammarNote": "简洁有力地收尾第 3 段。",
+        "collocation": "gives them a high level of confidence"
+      },
+      "them": {
+        "posInSentence": "人称代词 (pron.)",
+        "meaningInSentence": "他们",
+        "formStatus": "they 的宾格，作 gives 的间接宾语，指代句首的 People who know how to learn",
+        "grammarNote": "动词后必须使用宾格 them。",
+        "collocation": "gives them ..."
+      },
+      "high": {
+        "posInSentence": "形容词 (adj.)",
+        "meaningInSentence": "高的；高度的",
+        "formStatus": "作定语修饰名词 level",
+        "grammarNote": "与 level 组成高频搭配 high level。",
+        "collocation": "a high level of confidence"
+      },
+      "level": {
+        "posInSentence": "名词 (n. 单数)",
+        "meaningInSentence": "水平；程度",
+        "formStatus": "构成 a high level of confidence，作 gives 的直接宾语中心词",
+        "grammarNote": "比直接说 much confidence 更书面、更有质感。",
+        "collocation": "a high level of confidence"
+      },
+      "confidence": {
+        "posInSentence": "不可数名词 (n.)",
+        "meaningInSentence": "自信；信心",
+        "formStatus": "作介词 of 的宾语，点明终身学习带来的最终内在力量",
+        "grammarNote": "不可数名词，自然衔接下一段关于工作与事业的发展。",
+        "collocation": "a high level of confidence"
       }
     }
   }

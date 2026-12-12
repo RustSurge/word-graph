@@ -210,12 +210,22 @@ export function resolveGroupColor(groupId: string, defaultColor: string, theme: 
 
 export type PosCategory = 'noun' | 'verb' | 'adj' | 'adv' | 'func'
 
-export const POS_LEGEND_ITEMS: ReadonlyArray<{ key: PosCategory; label: string; abbr: string }> = [
-  { key: 'noun', label: '名词', abbr: 'n.' },
-  { key: 'verb', label: '动词', abbr: 'v.' },
-  { key: 'adj', label: '形容词', abbr: 'adj.' },
-  { key: 'adv', label: '副词', abbr: 'adv.' },
-  { key: 'func', label: '虚词', abbr: 'prep./conj.' },
+export const POS_LEGEND_ITEMS: ReadonlyArray<{
+  key: PosCategory
+  label: string
+  abbr: string
+  detail: string
+}> = [
+  { key: 'noun', label: '名词', abbr: 'n.', detail: '名词、不可数名词、动名词 (n.)' },
+  { key: 'verb', label: '动词', abbr: 'v.', detail: '动词、系动词、助动词、情态动词 (v. / aux. / modal v.)' },
+  { key: 'adj', label: '形容词', abbr: 'adj.', detail: '形容词、比较级、最高级 (adj.)' },
+  { key: 'adv', label: '副词', abbr: 'adv.', detail: '副词、频率副词、疑问副词 (adv.)' },
+  {
+    key: 'func',
+    label: '虚词',
+    abbr: 'prep./conj./pron./art./det.',
+    detail: '介词、连词、代词、冠词、限定词 (prep. / conj. / pron. / art. / det.)',
+  },
 ]
 
 export function formatPosAbbr(posText: string): string {

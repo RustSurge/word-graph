@@ -459,7 +459,11 @@ export function EssayModule({
                   const color = resolvePosColor(item.key, theme)
                   const isFunc = item.key === 'func'
                   return (
-                    <span key={item.key} className="inline-flex items-center gap-1.5">
+                    <span
+                      key={item.key}
+                      className="inline-flex items-center gap-1.5 cursor-default"
+                      title={item.detail}
+                    >
                       <span
                         className="inline-block w-3.5 rounded-full"
                         style={{

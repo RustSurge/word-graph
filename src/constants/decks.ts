@@ -38,9 +38,9 @@ export const VOCAB_DECKS: VocabDeck[] = [
     subtitle: '进阶拓展高频',
     wordCount: 507,
     groupCount: 12,
-    sentenceCount: null,
+    sentenceCount: 52,
     vocabUrl: `${BASE}data/words-507.json`,
-    essayUrl: null,
+    essayUrl: `${BASE}data/essay-507.json`,
   },
 ]
 

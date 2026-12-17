@@ -1,3 +1,5 @@
+import type { PosMeaningItem } from './vocab'
+
 export type AppModule = 'graph' | 'essay'
 
 export interface EssaySentence {
@@ -39,7 +41,10 @@ export interface WordStructure {
 export interface EssayWordDetail {
   word: string
   phonetic: string
+  phoneticUs?: string
+  phoneticUk?: string
   meaning: string
+  meanings?: PosMeaningItem[]
   pos: string
   mnemonic: string
   /** Optional legacy fallback role if sentenceRoles doesn't have an override */

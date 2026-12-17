@@ -43,12 +43,14 @@ export const vocabService: VocabDataProvider = new JsonVocabProvider(DEFAULT_VOC
 
 // ==================== Enhanced Pronunciation Controller ====================
 
+export type SpeechAccent = 'us' | 'uk'
+
 let activeSpeechKey: string | null = null
 let activeAudio: HTMLAudioElement | null = null
 let activeUtterance: SpeechSynthesisUtterance | null = null
 let pendingTimer: number | null = null
 let speechSessionId = 0
-let cachedPreferredVoice: SpeechSynthesisVoice | null = null
+const cachedPreferredVoice: Partial<Record<SpeechAccent, SpeechSynthesisVoice | null>> = {}
 const speechListeners = new Set<() => void>()
 
 function emitSpeechState(nextKey: string | null) {
@@ -75,39 +77,50 @@ export function useActiveSpeechKey(): string | null {
   return useSyncExternalStore(subscribeSpeech, getSpeechSnapshot, () => null)
 }
 
-function pickBestEnglishVoice(): SpeechSynthesisVoice | null {
+function pickBestEnglishVoice(accent: SpeechAccent = 'us'): SpeechSynthesisVoice | null {
   if (typeof window === 'undefined' || !('speechSynthesis' in window)) return null
   const voices = window.speechSynthesis.getVoices()
-  if (voices.length === 0) return cachedPreferredVoice
+  if (voices.length === 0) return cachedPreferredVoice[accent] ?? null
 
   const enVoices = voices.filter((v) => v.lang.toLowerCase().startsWith('en'))
   if (enVoices.length === 0) return null
 
-  const preferredPatterns = [
-    /microsoft\s+(aria|jenny|guy|ana).*online/i,
-    /google\s+us\s+english/i,
-    /samantha/i,
-    /alex/i,
-    /aria|jenny|zira/i,
-  ]
+  const targetLang = accent === 'uk' ? 'en-gb' : 'en-us'
+  const preferredPatterns =
+    accent === 'uk'
+      ? [
+          /microsoft\s+(sonia|libby|ryan|maisie).*online/i,
+          /google\s+uk\s+english/i,
+          /daniel|martha|serena|kate/i,
+          /george|hazel|susan/i,
+        ]
+      : [
+          /microsoft\s+(aria|jenny|guy|ana).*online/i,
+          /google\s+us\s+english/i,
+          /samantha/i,
+          /alex/i,
+          /aria|jenny|zira/i,
+        ]
 
   for (const pattern of preferredPatterns) {
     const match = enVoices.find((v) => pattern.test(v.name))
     if (match) {
-      cachedPreferredVoice = match
+      cachedPreferredVoice[accent] = match
       return match
     }
   }
 
-  const usVoice = enVoices.find((v) => v.lang.toLowerCase() === 'en-us') ?? enVoices[0]
-  cachedPreferredVoice = usVoice
-  return usVoice
+  const regional = enVoices.find((v) => v.lang.toLowerCase() === targetLang) ?? enVoices[0]
+  cachedPreferredVoice[accent] = regional
+  return regional
 }
 
 if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-  pickBestEnglishVoice()
+  pickBestEnglishVoice('us')
+  pickBestEnglishVoice('uk')
   window.speechSynthesis.addEventListener?.('voiceschanged', () => {
-    pickBestEnglishVoice()
+    pickBestEnglishVoice('us')
+    pickBestEnglishVoice('uk')
   })
 }
 
@@ -139,7 +152,11 @@ export function stopSpeaking(): void {
   emitSpeechState(null)
 }
 
-function speakViaWebSpeech(text: string, session: number): boolean {
+function speakViaWebSpeech(
+  text: string,
+  session: number,
+  accent: SpeechAccent = 'us'
+): boolean {
   if (typeof window === 'undefined' || !('speechSynthesis' in window)) {
     if (session === speechSessionId) emitSpeechState(null)
     return false
@@ -157,9 +174,9 @@ function speakViaWebSpeech(text: string, session: number): boolean {
     if (session !== speechSessionId) return
     try {
       const utterance = new SpeechSynthesisUtterance(text)
-      utterance.lang = 'en-US'
+      utterance.lang = accent === 'uk' ? 'en-GB' : 'en-US'
       utterance.rate = 0.94
-      const voice = pickBestEnglishVoice()
+      const voice = pickBestEnglishVoice(accent)
       if (voice) utterance.voice = voice
 
       // Keep strong reference so Chromium doesn't GC long utterances mid-playback
@@ -213,15 +230,15 @@ const SINGLE_WORD_RE = /^[A-Za-z]+(?:[-'][A-Za-z]+)*$/
 
 /**
  * Play English pronunciation:
- * - Single words try real human US dictionary audio first, falling back seamlessly to Web Speech API.
- * - Sentences/paragraphs use upgraded Web Speech API with best available en-US voice.
+ * - Single words try real human dictionary audio (US type=2 / UK type=1) first, falling back seamlessly to Web Speech API.
+ * - Sentences/paragraphs use upgraded Web Speech API with best available en-US / en-GB voice.
  * - Clicking the same playing key again toggles playback off.
  */
-export function speakWord(text: string, key?: string): boolean {
+export function speakWord(text: string, key?: string, accent: SpeechAccent = 'us'): boolean {
   const clean = text.trim()
   if (!clean || typeof window === 'undefined') return false
 
-  const targetKey = key ?? clean
+  const targetKey = key ?? `${accent}:${clean}`
   if (activeSpeechKey === targetKey) {
     stopSpeaking()
     return false
@@ -232,8 +249,9 @@ export function speakWord(text: string, key?: string): boolean {
   emitSpeechState(targetKey)
 
   if (SINGLE_WORD_RE.test(clean) && typeof Audio !== 'undefined') {
+    const youdaoType = accent === 'uk' ? 1 : 2
     const audio = new Audio(
-      `https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(clean.toLowerCase())}&type=2`
+      `https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(clean.toLowerCase())}&type=${youdaoType}`
     )
     activeAudio = audio
     let settled = false
@@ -251,7 +269,7 @@ export function speakWord(text: string, key?: string): boolean {
         activeAudio.pause()
         activeAudio = null
       }
-      speakViaWebSpeech(clean, session)
+      speakViaWebSpeech(clean, session, accent)
     }
 
     // Fast fallback if remote audio hangs on restricted networks
@@ -279,5 +297,5 @@ export function speakWord(text: string, key?: string): boolean {
     return true
   }
 
-  return speakViaWebSpeech(clean, session)
+  return speakViaWebSpeech(clean, session, accent)
 }

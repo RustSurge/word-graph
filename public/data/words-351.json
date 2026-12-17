@@ -98,7 +98,15 @@
       "groupId": "g_mind",
       "isCenter": false,
       "x": -1374.9,
-      "y": -331.6
+      "y": -331.6,
+      "phoneticUs": "/əˈbɪləti/",
+      "phoneticUk": "/əˈbɪləti/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "能力；才能；本领"
+        }
+      ]
     },
     {
       "id": "able",
@@ -109,7 +117,15 @@
       "groupId": "g_mind",
       "isCenter": false,
       "x": -1229,
-      "y": -341.9
+      "y": -341.9,
+      "phoneticUs": "/ˈeɪbl/",
+      "phoneticUk": "/ˈeɪbl/",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "能够的；有能力的"
+        }
+      ]
     },
     {
       "id": "about",
@@ -120,7 +136,19 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1396.3,
-      "y": 586
+      "y": 586,
+      "phoneticUs": "/əˈbaʊt/",
+      "phoneticUk": "/əˈbaʊt/",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "关于；对于；在……周围"
+        },
+        {
+          "pos": "adv.",
+          "def": "大约；左右；到处"
+        }
+      ]
     },
     {
       "id": "according",
@@ -131,7 +159,15 @@
       "groupId": "g_mind",
       "isCenter": false,
       "x": -1513.5,
-      "y": -364
+      "y": -364,
+      "phoneticUs": "/əˈkɔːrdɪŋ/",
+      "phoneticUk": "/əˈkɔːdɪŋ/",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "依照；根据（常与 to 连用）"
+        }
+      ]
     },
     {
       "id": "activity",
@@ -142,7 +178,15 @@
       "groupId": "g_work",
       "isCenter": false,
       "x": -369,
-      "y": -921.2
+      "y": -921.2,
+      "phoneticUs": "/ækˈtɪvəti/",
+      "phoneticUk": "/ækˈtɪvəti/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "活动；运动；活跃"
+        }
+      ]
     },
     {
       "id": "actually",
@@ -153,7 +197,15 @@
       "groupId": "g_mind",
       "isCenter": false,
       "x": -1577.2,
-      "y": -437.4
+      "y": -437.4,
+      "phoneticUs": "/ˈæktʃuəli/",
+      "phoneticUk": "/ˈæktʃuəli/",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "实际上；事实上"
+        }
+      ]
     },
     {
       "id": "adult",
@@ -164,7 +216,19 @@
       "groupId": "g_people",
       "isCenter": false,
       "x": -227.6,
-      "y": 109.1
+      "y": 109.1,
+      "phoneticUs": "/ˈædʌlt/",
+      "phoneticUk": "/ˈædʌlt/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "成年人"
+        },
+        {
+          "pos": "adj.",
+          "def": "成年的；成熟的"
+        }
+      ]
     },
     {
       "id": "affect",
@@ -175,7 +239,15 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 728,
-      "y": 1519
+      "y": 1519,
+      "phoneticUs": "/əˈfekt/",
+      "phoneticUk": "/əˈfekt/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "影响；打动"
+        }
+      ]
     },
     {
       "id": "after",
@@ -186,7 +258,19 @@
       "groupId": "g_time",
       "isCenter": false,
       "x": 801,
-      "y": -173.5
+      "y": -173.5,
+      "phoneticUs": "/ˈæftər/",
+      "phoneticUk": "/ˈɑːftə/",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "在……之后；追随"
+        },
+        {
+          "pos": "conj.",
+          "def": "在……之后"
+        }
+      ]
     },
     {
       "id": "age",
@@ -197,7 +281,19 @@
       "groupId": "g_time",
       "isCenter": false,
       "x": 767.7,
-      "y": -223.6
+      "y": -223.6,
+      "phoneticUs": "/eɪdʒ/",
+      "phoneticUk": "/eɪdʒ/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "年龄；时代；时期"
+        },
+        {
+          "pos": "v.",
+          "def": "变老；使成熟"
+        }
+      ]
     },
     {
       "id": "all",
@@ -208,7 +304,19 @@
       "groupId": "g_pronoun",
       "isCenter": false,
       "x": 760.9,
-      "y": -1014.9
+      "y": -1014.9,
+      "phoneticUs": "/ɔːl/",
+      "phoneticUk": "/ɔːl/",
+      "meanings": [
+        {
+          "pos": "det.",
+          "def": "全部的；所有的；整整"
+        },
+        {
+          "pos": "pron.",
+          "def": "全部；全体；一切"
+        }
+      ]
     },
     {
       "id": "allow",
@@ -219,7 +327,15 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 688,
-      "y": 1469.3
+      "y": 1469.3,
+      "phoneticUs": "/əˈlaʊ/",
+      "phoneticUk": "/əˈlaʊ/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "允许；使能够；让"
+        }
+      ]
     },
     {
       "id": "also",
@@ -230,7 +346,15 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1286.8,
-      "y": 553.4
+      "y": 553.4,
+      "phoneticUs": "/ˈɔːlsoʊ/",
+      "phoneticUk": "/ˈɔːlsəʊ/",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "也；同样；而且"
+        }
+      ]
     },
     {
       "id": "american",
@@ -241,7 +365,19 @@
       "groupId": "g_people",
       "isCenter": false,
       "x": -355.4,
-      "y": 93.3
+      "y": 93.3,
+      "phoneticUs": "/əˈmerɪkən/",
+      "phoneticUk": "/əˈmerɪkən/",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "美国的；美洲的；美国人的"
+        },
+        {
+          "pos": "n.",
+          "def": "美国人；美洲人"
+        }
+      ]
     },
     {
       "id": "among",
@@ -252,7 +388,15 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1584.7,
-      "y": 502.1
+      "y": 502.1,
+      "phoneticUs": "/əˈmʌŋ/",
+      "phoneticUk": "/əˈmʌŋ/",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "在……之中（三者及以上）"
+        }
+      ]
     },
     {
       "id": "and",
@@ -263,7 +407,15 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1359.5,
-      "y": 502.8
+      "y": 502.8,
+      "phoneticUs": "/ænd/",
+      "phoneticUk": "/ænd/",
+      "meanings": [
+        {
+          "pos": "conj.",
+          "def": "和；并且；然后"
+        }
+      ]
     },
     {
       "id": "animal",
@@ -274,7 +426,15 @@
       "groupId": "g_health",
       "isCenter": false,
       "x": -273.1,
-      "y": 971.2
+      "y": 971.2,
+      "phoneticUs": "/ˈænɪml/",
+      "phoneticUk": "/ˈænɪml/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "动物"
+        }
+      ]
     },
     {
       "id": "another",
@@ -285,7 +445,19 @@
       "groupId": "g_pronoun",
       "isCenter": false,
       "x": 875.8,
-      "y": -1050.1
+      "y": -1050.1,
+      "phoneticUs": "/əˈnʌðər/",
+      "phoneticUk": "/əˈnʌðə/",
+      "meanings": [
+        {
+          "pos": "det.",
+          "def": "另一个；又一个；另一批"
+        },
+        {
+          "pos": "pron.",
+          "def": "另一个；又一个"
+        }
+      ]
     },
     {
       "id": "any",
@@ -296,7 +468,19 @@
       "groupId": "g_pronoun",
       "isCenter": false,
       "x": 996.5,
-      "y": -1072.1
+      "y": -1072.1,
+      "phoneticUs": "/ˈeni/",
+      "phoneticUk": "/ˈeni/",
+      "meanings": [
+        {
+          "pos": "det.",
+          "def": "任何的；一些（多用于疑问或否定句）"
+        },
+        {
+          "pos": "pron.",
+          "def": "任何；任一；一些"
+        }
+      ]
     },
     {
       "id": "are",
@@ -307,7 +491,19 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1404.3,
-      "y": 452.8
+      "y": 452.8,
+      "phoneticUs": "/ɑːr/",
+      "phoneticUk": "/ɑː/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "是（be 的复数及第二人称现在时）"
+        },
+        {
+          "pos": "aux.",
+          "def": "构成进行时或被动语态"
+        }
+      ]
     },
     {
       "id": "area",
@@ -318,7 +514,15 @@
       "groupId": "g_people",
       "isCenter": false,
       "x": -335,
-      "y": 169.5
+      "y": 169.5,
+      "phoneticUs": "/ˈeriə/",
+      "phoneticUk": "/ˈeəriə/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "地区；片区；领域；面积"
+        }
+      ]
     },
     {
       "id": "around",
@@ -329,7 +533,19 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1616.6,
-      "y": 553
+      "y": 553,
+      "phoneticUs": "/əˈraʊnd/",
+      "phoneticUk": "/əˈraʊnd/",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "在……周围；遍及；大约"
+        },
+        {
+          "pos": "adv.",
+          "def": "在周围；到处；大约"
+        }
+      ]
     },
     {
       "id": "as",
@@ -340,7 +556,19 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1306.6,
-      "y": 420.2
+      "y": 420.2,
+      "phoneticUs": "/æz/",
+      "phoneticUk": "/æz/",
+      "meanings": [
+        {
+          "pos": "conj.",
+          "def": "当……时；因为；正如"
+        },
+        {
+          "pos": "prep.",
+          "def": "作为；如同；像……一样"
+        }
+      ]
     },
     {
       "id": "ask",
@@ -351,7 +579,15 @@
       "groupId": "g_mind",
       "isCenter": false,
       "x": -1265,
-      "y": -397.1
+      "y": -397.1,
+      "phoneticUs": "/æsk/",
+      "phoneticUk": "/ɑːsk/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "询问；提问；请求"
+        }
+      ]
     },
     {
       "id": "at",
@@ -362,7 +598,15 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1479.5,
-      "y": 402.5
+      "y": 402.5,
+      "phoneticUs": "/æt/",
+      "phoneticUk": "/æt/",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "在（某点/某时刻/某年龄）"
+        }
+      ]
     },
     {
       "id": "author",
@@ -373,7 +617,15 @@
       "groupId": "g_people",
       "isCenter": false,
       "x": -441.7,
-      "y": 159.1
+      "y": 159.1,
+      "phoneticUs": "/ˈɔːθər/",
+      "phoneticUk": "/ˈɔːθə/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "作者；作家；创始人"
+        }
+      ]
     },
     {
       "id": "away",
@@ -384,7 +636,15 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1497.1,
-      "y": 485.9
+      "y": 485.9,
+      "phoneticUs": "/əˈweɪ/",
+      "phoneticUk": "/əˈweɪ/",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "在远处；离开；远离"
+        }
+      ]
     },
     {
       "id": "back",
@@ -395,7 +655,19 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1650.9,
-      "y": 384.9
+      "y": 384.9,
+      "phoneticUs": "/bæk/",
+      "phoneticUk": "/bæk/",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "向后；回原处；回报"
+        },
+        {
+          "pos": "n.",
+          "def": "背部；后面；背面"
+        }
+      ]
     },
     {
       "id": "base",
@@ -406,7 +678,19 @@
       "groupId": "g_work",
       "isCenter": false,
       "x": -254,
-      "y": -947.6
+      "y": -947.6,
+      "phoneticUs": "/beɪs/",
+      "phoneticUk": "/beɪs/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "基础；底座；基地"
+        },
+        {
+          "pos": "v.",
+          "def": "以……为基础；把基地设在"
+        }
+      ]
     },
     {
       "id": "be",
@@ -417,7 +701,15 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1466,
-      "y": 536
+      "y": 536,
+      "phoneticUs": "/biː/",
+      "phoneticUk": "/biː/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "是；成为；处于（某种状态）"
+        }
+      ]
     },
     {
       "id": "because",
@@ -428,7 +720,15 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1750.9,
-      "y": 528
+      "y": 528,
+      "phoneticUs": "/bɪˈkɔːz/",
+      "phoneticUk": "/bɪˈkɔːz/",
+      "meanings": [
+        {
+          "pos": "conj.",
+          "def": "因为"
+        }
+      ]
     },
     {
       "id": "become",
@@ -439,7 +739,15 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 570.2,
-      "y": 1504.5
+      "y": 1504.5,
+      "phoneticUs": "/bɪˈkʌm/",
+      "phoneticUk": "/bɪˈkʌm/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "变成；成为"
+        }
+      ]
     },
     {
       "id": "before",
@@ -450,7 +758,23 @@
       "groupId": "g_time",
       "isCenter": false,
       "x": 650.1,
-      "y": -179.9
+      "y": -179.9,
+      "phoneticUs": "/bɪˈfɔːr/",
+      "phoneticUk": "/bɪˈfɔː/",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "在……之前；在……面前"
+        },
+        {
+          "pos": "conj.",
+          "def": "在……之前；以免"
+        },
+        {
+          "pos": "adv.",
+          "def": "以前；从前"
+        }
+      ]
     },
     {
       "id": "begin",
@@ -461,7 +785,15 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 461.8,
-      "y": 1475.1
+      "y": 1475.1,
+      "phoneticUs": "/bɪˈɡɪn/",
+      "phoneticUk": "/bɪˈɡɪn/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "开始；着手"
+        }
+      ]
     },
     {
       "id": "being",
@@ -472,7 +804,19 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1712.1,
-      "y": 478.1
+      "y": 478.1,
+      "phoneticUs": "/ˈbiːɪŋ/",
+      "phoneticUk": "/ˈbiːɪŋ/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "生物；存在；生命"
+        },
+        {
+          "pos": "v-ing",
+          "def": "保持；作为（be 的动名词或现在分词）"
+        }
+      ]
     },
     {
       "id": "believe",
@@ -483,7 +827,15 @@
       "groupId": "g_mind",
       "isCenter": false,
       "x": -1682.5,
-      "y": -500.2
+      "y": -500.2,
+      "phoneticUs": "/bɪˈliːv/",
+      "phoneticUk": "/bɪˈliːv/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "相信；信任；认为"
+        }
+      ]
     },
     {
       "id": "benefit",
@@ -494,7 +846,19 @@
       "groupId": "g_work",
       "isCenter": false,
       "x": -339.8,
-      "y": -1005.9
+      "y": -1005.9,
+      "phoneticUs": "/ˈbenɪfɪt/",
+      "phoneticUk": "/ˈbenɪfɪt/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "益处；好处；福利"
+        },
+        {
+          "pos": "v.",
+          "def": "有益于；受益"
+        }
+      ]
     },
     {
       "id": "best",
@@ -505,7 +869,23 @@
       "groupId": "g_quality",
       "isCenter": false,
       "x": 1375.5,
-      "y": -141.5
+      "y": -141.5,
+      "phoneticUs": "/best/",
+      "phoneticUk": "/best/",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "最好的；最优秀的（good 的最高级）"
+        },
+        {
+          "pos": "adv.",
+          "def": "最好地；最（well 的最高级）"
+        },
+        {
+          "pos": "n.",
+          "def": "最好的人或事物；最大努力"
+        }
+      ]
     },
     {
       "id": "better",
@@ -516,7 +896,19 @@
       "groupId": "g_quality",
       "isCenter": false,
       "x": 1632.1,
-      "y": -151.6
+      "y": -151.6,
+      "phoneticUs": "/ˈbetər/",
+      "phoneticUk": "/ˈbetə/",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "更好的；更优质的（good 的比较级）"
+        },
+        {
+          "pos": "adv.",
+          "def": "更好地；更（well 的比较级）"
+        }
+      ]
     },
     {
       "id": "between",
@@ -527,7 +919,15 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1788.6,
-      "y": 398.6
+      "y": 398.6,
+      "phoneticUs": "/bɪˈtwiːn/",
+      "phoneticUk": "/bɪˈtwiːn/",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "在……之间（常指两者）"
+        }
+      ]
     },
     {
       "id": "big",
@@ -538,7 +938,15 @@
       "groupId": "g_quality",
       "isCenter": false,
       "x": 1510.3,
-      "y": -138.2
+      "y": -138.2,
+      "phoneticUs": "/bɪɡ/",
+      "phoneticUk": "/bɪɡ/",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "大的；大量的；重大的"
+        }
+      ]
     },
     {
       "id": "body",
@@ -549,7 +957,15 @@
       "groupId": "g_health",
       "isCenter": false,
       "x": -366,
-      "y": 925.3
+      "y": 925.3,
+      "phoneticUs": "/ˈbɑːdi/",
+      "phoneticUk": "/ˈbɒdi/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "身体；主体"
+        }
+      ]
     },
     {
       "id": "book",
@@ -560,7 +976,19 @@
       "groupId": "g_study",
       "isCenter": false,
       "x": 449.7,
-      "y": 593.9
+      "y": 593.9,
+      "phoneticUs": "/bʊk/",
+      "phoneticUk": "/bʊk/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "书；书籍；卷"
+        },
+        {
+          "pos": "v.",
+          "def": "预订；预约"
+        }
+      ]
     },
     {
       "id": "both",
@@ -571,7 +999,23 @@
       "groupId": "g_pronoun",
       "isCenter": false,
       "x": 937.7,
-      "y": -1122.1
+      "y": -1122.1,
+      "phoneticUs": "/boʊθ/",
+      "phoneticUk": "/bəʊθ/",
+      "meanings": [
+        {
+          "pos": "det.",
+          "def": "两者的；双方的"
+        },
+        {
+          "pos": "pron.",
+          "def": "两者；双方"
+        },
+        {
+          "pos": "conj.",
+          "def": "既……又……（both ... and ...）"
+        }
+      ]
     },
     {
       "id": "brain",
@@ -582,7 +1026,15 @@
       "groupId": "g_health",
       "isCenter": false,
       "x": -401.5,
-      "y": 999.6
+      "y": 999.6,
+      "phoneticUs": "/breɪn/",
+      "phoneticUk": "/breɪn/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "大脑；智力"
+        }
+      ]
     },
     {
       "id": "bring",
@@ -593,7 +1045,15 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 612.5,
-      "y": 1425.6
+      "y": 1425.6,
+      "phoneticUs": "/brɪŋ/",
+      "phoneticUk": "/brɪŋ/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "带来；引起；拿来"
+        }
+      ]
     },
     {
       "id": "building",
@@ -604,7 +1064,15 @@
       "groupId": "g_health",
       "isCenter": false,
       "x": -156.1,
-      "y": 833.1
+      "y": 833.1,
+      "phoneticUs": "/ˈbɪldɪŋ/",
+      "phoneticUk": "/ˈbɪldɪŋ/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "建筑物；大楼"
+        }
+      ]
     },
     {
       "id": "business",
@@ -615,7 +1083,15 @@
       "groupId": "g_work",
       "isCenter": false,
       "x": -93.8,
-      "y": -1180.2
+      "y": -1180.2,
+      "phoneticUs": "/ˈbɪznəs/",
+      "phoneticUk": "/ˈbɪznəs/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "企业；商业；生意；事务"
+        }
+      ]
     },
     {
       "id": "but",
@@ -626,7 +1102,19 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1368.6,
-      "y": 370.6
+      "y": 370.6,
+      "phoneticUs": "/bʌt/",
+      "phoneticUk": "/bʌt/",
+      "meanings": [
+        {
+          "pos": "conj.",
+          "def": "但是；而是；然而"
+        },
+        {
+          "pos": "prep.",
+          "def": "除……之外"
+        }
+      ]
     },
     {
       "id": "buy",
@@ -637,7 +1125,15 @@
       "groupId": "g_work",
       "isCenter": false,
       "x": -165.5,
-      "y": -1006.3
+      "y": -1006.3,
+      "phoneticUs": "/baɪ/",
+      "phoneticUk": "/baɪ/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "购买；买；相信（口语）"
+        }
+      ]
     },
     {
       "id": "by",
@@ -648,7 +1144,15 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1211.9,
-      "y": 396.2
+      "y": 396.2,
+      "phoneticUs": "/baɪ/",
+      "phoneticUk": "/baɪ/",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "通过；在……旁；逐一；被"
+        }
+      ]
     },
     {
       "id": "call",
@@ -659,7 +1163,19 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 835.2,
-      "y": 1265.3
+      "y": 1265.3,
+      "phoneticUs": "/kɔːl/",
+      "phoneticUk": "/kɔːl/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "打电话；呼叫；称作"
+        },
+        {
+          "pos": "n.",
+          "def": "通话；呼唤；呼吁"
+        }
+      ]
     },
     {
       "id": "can",
@@ -670,7 +1186,15 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1578.9,
-      "y": 335.5
+      "y": 335.5,
+      "phoneticUs": "/kæn/",
+      "phoneticUk": "/kæn/",
+      "meanings": [
+        {
+          "pos": "modal",
+          "def": "能；可以；可能"
+        }
+      ]
     },
     {
       "id": "car",
@@ -681,7 +1205,15 @@
       "groupId": "g_health",
       "isCenter": false,
       "x": -414.2,
-      "y": 874.9
+      "y": 874.9,
+      "phoneticUs": "/kɑːr/",
+      "phoneticUk": "/kɑː/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "汽车；小轿车"
+        }
+      ]
     },
     {
       "id": "care",
@@ -692,7 +1224,19 @@
       "groupId": "g_health",
       "isCenter": false,
       "x": -502.1,
-      "y": 943.8
+      "y": 943.8,
+      "phoneticUs": "/ker/",
+      "phoneticUk": "/keə/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "照顾；照料；小心"
+        },
+        {
+          "pos": "v.",
+          "def": "关心；在乎；照料"
+        }
+      ]
     },
     {
       "id": "cause",
@@ -703,7 +1247,19 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 787.4,
-      "y": 1328.7
+      "y": 1328.7,
+      "phoneticUs": "/kɔːz/",
+      "phoneticUk": "/kɔːz/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "导致；引起；使发生"
+        },
+        {
+          "pos": "n.",
+          "def": "原因；起因；事业"
+        }
+      ]
     },
     {
       "id": "change",
@@ -714,7 +1270,19 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 678,
-      "y": 1358.9
+      "y": 1358.9,
+      "phoneticUs": "/tʃeɪndʒ/",
+      "phoneticUk": "/tʃeɪndʒ/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "改变；变化；零钱"
+        },
+        {
+          "pos": "v.",
+          "def": "改变；变化；更换"
+        }
+      ]
     },
     {
       "id": "child",
@@ -725,7 +1293,15 @@
       "groupId": "g_people",
       "isCenter": false,
       "x": -543.4,
-      "y": 129.3
+      "y": 129.3,
+      "phoneticUs": "/tʃaɪld/",
+      "phoneticUk": "/tʃaɪld/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "儿童；小孩；子女"
+        }
+      ]
     },
     {
       "id": "city",
@@ -736,7 +1312,15 @@
       "groupId": "g_people",
       "isCenter": false,
       "x": -602,
-      "y": 76.3
+      "y": 76.3,
+      "phoneticUs": "/ˈsɪti/",
+      "phoneticUk": "/ˈsɪti/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "城市；都市"
+        }
+      ]
     },
     {
       "id": "class",
@@ -747,7 +1331,15 @@
       "groupId": "g_study",
       "isCenter": false,
       "x": 555.8,
-      "y": 646.4
+      "y": 646.4,
+      "phoneticUs": "/klæs/",
+      "phoneticUk": "/klɑːs/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "课；课堂；班级；等级"
+        }
+      ]
     },
     {
       "id": "college",
@@ -758,7 +1350,15 @@
       "groupId": "g_study",
       "isCenter": false,
       "x": 717.8,
-      "y": 645.5
+      "y": 645.5,
+      "phoneticUs": "/ˈkɑːlɪdʒ/",
+      "phoneticUk": "/ˈkɒlɪdʒ/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "学院；大学（美语常指本科大学）"
+        }
+      ]
     },
     {
       "id": "come",
@@ -769,7 +1369,15 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 697.9,
-      "y": 1265.8
+      "y": 1265.8,
+      "phoneticUs": "/kʌm/",
+      "phoneticUk": "/kʌm/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "来；来到；过来"
+        }
+      ]
     },
     {
       "id": "company",
@@ -780,7 +1388,15 @@
       "groupId": "g_work",
       "isCenter": false,
       "x": -461.7,
-      "y": -981.1
+      "y": -981.1,
+      "phoneticUs": "/ˈkʌmpəni/",
+      "phoneticUk": "/ˈkʌmpəni/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "公司；企业；陪伴"
+        }
+      ]
     },
     {
       "id": "consider",
@@ -791,7 +1407,15 @@
       "groupId": "g_mind",
       "isCenter": false,
       "x": -1660.1,
-      "y": -386.6
+      "y": -386.6,
+      "phoneticUs": "/kənˈsɪdər/",
+      "phoneticUk": "/kənˈsɪdə/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "仔细考虑；认为"
+        }
+      ]
     },
     {
       "id": "cost",
@@ -802,7 +1426,19 @@
       "groupId": "g_work",
       "isCenter": false,
       "x": -122.5,
-      "y": -1284.7
+      "y": -1284.7,
+      "phoneticUs": "/kɔːst/",
+      "phoneticUk": "/kɒst/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "成本；费用；代价"
+        },
+        {
+          "pos": "v.",
+          "def": "花费；使付出代价"
+        }
+      ]
     },
     {
       "id": "could",
@@ -813,7 +1449,15 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1735.8,
-      "y": 334.2
+      "y": 334.2,
+      "phoneticUs": "/kʊd/",
+      "phoneticUk": "/kʊd/",
+      "meanings": [
+        {
+          "pos": "modal",
+          "def": "能够；可以（can 的过去式/委婉语气）"
+        }
+      ]
     },
     {
       "id": "country",
@@ -824,7 +1468,15 @@
       "groupId": "g_people",
       "isCenter": false,
       "x": -141.9,
-      "y": 42.7
+      "y": 42.7,
+      "phoneticUs": "/ˈkʌntri/",
+      "phoneticUk": "/ˈkʌntri/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "国家；乡村"
+        }
+      ]
     },
     {
       "id": "course",
@@ -835,7 +1487,15 @@
       "groupId": "g_study",
       "isCenter": false,
       "x": 512.5,
-      "y": 529.8
+      "y": 529.8,
+      "phoneticUs": "/kɔːrs/",
+      "phoneticUk": "/kɔːs/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "课程；过程；航线"
+        }
+      ]
     },
     {
       "id": "create",
@@ -846,7 +1506,15 @@
       "groupId": "g_work",
       "isCenter": false,
       "x": -564,
-      "y": -1039.4
+      "y": -1039.4,
+      "phoneticUs": "/kriˈeɪt/",
+      "phoneticUk": "/kriˈeɪt/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "创造；产生；创建"
+        }
+      ]
     },
     {
       "id": "day",
@@ -857,7 +1525,15 @@
       "groupId": "g_time",
       "isCenter": false,
       "x": 729.9,
-      "y": -270.6
+      "y": -270.6,
+      "phoneticUs": "/deɪ/",
+      "phoneticUk": "/deɪ/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "一天；白天；日子"
+        }
+      ]
     },
     {
       "id": "design",
@@ -868,7 +1544,19 @@
       "groupId": "g_work",
       "isCenter": false,
       "x": -450.4,
-      "y": -1062.9
+      "y": -1062.9,
+      "phoneticUs": "/dɪˈzaɪn/",
+      "phoneticUk": "/dɪˈzaɪn/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "设计；构思；规划"
+        },
+        {
+          "pos": "n.",
+          "def": "设计；图案；方案"
+        }
+      ]
     },
     {
       "id": "develop",
@@ -879,7 +1567,15 @@
       "groupId": "g_work",
       "isCenter": false,
       "x": -633.2,
-      "y": -978.9
+      "y": -978.9,
+      "phoneticUs": "/dɪˈveləp/",
+      "phoneticUk": "/dɪˈveləp/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "开发；发展；培养"
+        }
+      ]
     },
     {
       "id": "diet",
@@ -890,7 +1586,19 @@
       "groupId": "g_health",
       "isCenter": false,
       "x": -262.1,
-      "y": 890.8
+      "y": 890.8,
+      "phoneticUs": "/ˈdaɪət/",
+      "phoneticUk": "/ˈdaɪət/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "日常饮食；节食"
+        },
+        {
+          "pos": "v.",
+          "def": "节食；控制饮食"
+        }
+      ]
     },
     {
       "id": "different",
@@ -901,7 +1609,15 @@
       "groupId": "g_quality",
       "isCenter": false,
       "x": 1770,
-      "y": -196.2
+      "y": -196.2,
+      "phoneticUs": "/ˈdɪfrənt/",
+      "phoneticUk": "/ˈdɪfrənt/",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "不同的；各种各样的"
+        }
+      ]
     },
     {
       "id": "disease",
@@ -912,7 +1628,15 @@
       "groupId": "g_health",
       "isCenter": false,
       "x": -528.8,
-      "y": 857.3
+      "y": 857.3,
+      "phoneticUs": "/dɪˈziːz/",
+      "phoneticUk": "/dɪˈziːz/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "疾病；病症"
+        }
+      ]
     },
     {
       "id": "do",
@@ -923,7 +1647,19 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 294.7,
-      "y": 1235.5
+      "y": 1235.5,
+      "phoneticUs": "/duː/",
+      "phoneticUk": "/duː/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "做；干；办理"
+        },
+        {
+          "pos": "aux.",
+          "def": "构成疑问、否定或强调"
+        }
+      ]
     },
     {
       "id": "dog",
@@ -934,7 +1670,15 @@
       "groupId": "g_health",
       "isCenter": false,
       "x": -197.7,
-      "y": 668.5
+      "y": 668.5,
+      "phoneticUs": "/dɔːɡ/",
+      "phoneticUk": "/dɒɡ/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "狗"
+        }
+      ]
     },
     {
       "id": "doing",
@@ -945,7 +1689,15 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 408.6,
-      "y": 1423.4
+      "y": 1423.4,
+      "phoneticUs": "/ˈduːɪŋ/",
+      "phoneticUk": "/ˈduːɪŋ/",
+      "meanings": [
+        {
+          "pos": "v-ing",
+          "def": "做；干（do 的动名词/现在分词）"
+        }
+      ]
     },
     {
       "id": "down",
@@ -956,7 +1708,19 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1172.1,
-      "y": 519
+      "y": 519,
+      "phoneticUs": "/daʊn/",
+      "phoneticUk": "/daʊn/",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "向下；落笔写下；降低"
+        },
+        {
+          "pos": "prep.",
+          "def": "沿着……向下"
+        }
+      ]
     },
     {
       "id": "drive",
@@ -967,7 +1731,19 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 547,
-      "y": 1411.1
+      "y": 1411.1,
+      "phoneticUs": "/draɪv/",
+      "phoneticUk": "/draɪv/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "驾驶；开车；驱动；促使"
+        },
+        {
+          "pos": "n.",
+          "def": "驱车旅行；干劲；驱动力"
+        }
+      ]
     },
     {
       "id": "during",
@@ -978,7 +1754,15 @@
       "groupId": "g_time",
       "isCenter": false,
       "x": 607.6,
-      "y": -240
+      "y": -240,
+      "phoneticUs": "/ˈdʊrɪŋ/",
+      "phoneticUk": "/ˈdjʊərɪŋ/",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "在……期间"
+        }
+      ]
     },
     {
       "id": "each",
@@ -989,7 +1773,19 @@
       "groupId": "g_pronoun",
       "isCenter": false,
       "x": 894.2,
-      "y": -1172.2
+      "y": -1172.2,
+      "phoneticUs": "/iːtʃ/",
+      "phoneticUk": "/iːtʃ/",
+      "meanings": [
+        {
+          "pos": "det.",
+          "def": "每个的；各自的"
+        },
+        {
+          "pos": "pron.",
+          "def": "每个；各自"
+        }
+      ]
     },
     {
       "id": "early",
@@ -1000,7 +1796,19 @@
       "groupId": "g_time",
       "isCenter": false,
       "x": 850,
-      "y": -295.9
+      "y": -295.9,
+      "phoneticUs": "/ˈɜːrli/",
+      "phoneticUk": "/ˈɜːli/",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "早地；提早；在初期"
+        },
+        {
+          "pos": "adj.",
+          "def": "早期的；早到的；初期的"
+        }
+      ]
     },
     {
       "id": "easy",
@@ -1011,7 +1819,15 @@
       "groupId": "g_quality",
       "isCenter": false,
       "x": 1418.8,
-      "y": -201.6
+      "y": -201.6,
+      "phoneticUs": "/ˈiːzi/",
+      "phoneticUk": "/ˈiːzi/",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "容易的；轻松的"
+        }
+      ]
     },
     {
       "id": "eat",
@@ -1022,7 +1838,15 @@
       "groupId": "g_health",
       "isCenter": false,
       "x": -182.4,
-      "y": 754
+      "y": 754,
+      "phoneticUs": "/iːt/",
+      "phoneticUk": "/iːt/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "吃；进食"
+        }
+      ]
     },
     {
       "id": "education",
@@ -1033,7 +1857,15 @@
       "groupId": "g_study",
       "isCenter": false,
       "x": 857.9,
-      "y": 605.9
+      "y": 605.9,
+      "phoneticUs": "/ˌedʒuˈkeɪʃn/",
+      "phoneticUk": "/ˌedʒuˈkeɪʃn/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "教育；培养；教育背景"
+        }
+      ]
     },
     {
       "id": "effect",
@@ -1044,7 +1876,15 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 830.4,
-      "y": 1454
+      "y": 1454,
+      "phoneticUs": "/ɪˈfekt/",
+      "phoneticUk": "/ɪˈfekt/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "效果；影响；结果"
+        }
+      ]
     },
     {
       "id": "employee",
@@ -1055,7 +1895,15 @@
       "groupId": "g_work",
       "isCenter": false,
       "x": -517.9,
-      "y": -919.7
+      "y": -919.7,
+      "phoneticUs": "/ɪmˈplɔɪiː/",
+      "phoneticUk": "/ɪmˈplɔɪiː/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "雇员；员工"
+        }
+      ]
     },
     {
       "id": "end",
@@ -1066,7 +1914,19 @@
       "groupId": "g_time",
       "isCenter": false,
       "x": 512.8,
-      "y": -263.7
+      "y": -263.7,
+      "phoneticUs": "/end/",
+      "phoneticUk": "/end/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "结束；终止"
+        },
+        {
+          "pos": "n.",
+          "def": "终点；末端；结局"
+        }
+      ]
     },
     {
       "id": "enough",
@@ -1077,7 +1937,19 @@
       "groupId": "g_quality",
       "isCenter": false,
       "x": 1650.5,
-      "y": -236.5
+      "y": -236.5,
+      "phoneticUs": "/ɪˈnʌf/",
+      "phoneticUk": "/ɪˈnʌf/",
+      "meanings": [
+        {
+          "pos": "det.",
+          "def": "足够的；充足的"
+        },
+        {
+          "pos": "adv.",
+          "def": "足够地；充分地"
+        }
+      ]
     },
     {
       "id": "even",
@@ -1088,7 +1960,15 @@
       "groupId": "g_mind",
       "isCenter": false,
       "x": -1348.1,
-      "y": -414.8
+      "y": -414.8,
+      "phoneticUs": "/ˈiːvn/",
+      "phoneticUk": "/ˈiːvn/",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "甚至；即使；更加"
+        }
+      ]
     },
     {
       "id": "every",
@@ -1099,7 +1979,15 @@
       "groupId": "g_pronoun",
       "isCenter": false,
       "x": 670,
-      "y": -1065.3
+      "y": -1065.3,
+      "phoneticUs": "/ˈevri/",
+      "phoneticUk": "/ˈevri/",
+      "meanings": [
+        {
+          "pos": "det.",
+          "def": "每一个；全部的"
+        }
+      ]
     },
     {
       "id": "example",
@@ -1110,7 +1998,15 @@
       "groupId": "g_study",
       "isCenter": false,
       "x": 633.7,
-      "y": 585.9
+      "y": 585.9,
+      "phoneticUs": "/ɪɡˈzæmpl/",
+      "phoneticUk": "/ɪɡˈzɑːmpl/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "例子；范例；榜样"
+        }
+      ]
     },
     {
       "id": "experience",
@@ -1121,7 +2017,19 @@
       "groupId": "g_mind",
       "isCenter": false,
       "x": -1719.7,
-      "y": -578
+      "y": -578,
+      "phoneticUs": "/ɪkˈspɪriəns/",
+      "phoneticUk": "/ɪkˈspɪriəns/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "经验；经历；体验"
+        },
+        {
+          "pos": "v.",
+          "def": "经历；体验；感受"
+        }
+      ]
     },
     {
       "id": "face",
@@ -1132,7 +2040,19 @@
       "groupId": "g_health",
       "isCenter": false,
       "x": -602.1,
-      "y": 914.9
+      "y": 914.9,
+      "phoneticUs": "/feɪs/",
+      "phoneticUk": "/feɪs/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "面对；直面；朝向"
+        },
+        {
+          "pos": "n.",
+          "def": "脸；面容；表面"
+        }
+      ]
     },
     {
       "id": "fall",
@@ -1143,7 +2063,19 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 474,
-      "y": 1365
+      "y": 1365,
+      "phoneticUs": "/fɔːl/",
+      "phoneticUk": "/fɔːl/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "落下；跌倒；陷入"
+        },
+        {
+          "pos": "n.",
+          "def": "秋季；下降；跌落"
+        }
+      ]
     },
     {
       "id": "family",
@@ -1154,7 +2086,15 @@
       "groupId": "g_people",
       "isCenter": false,
       "x": -208.2,
-      "y": -33.1
+      "y": -33.1,
+      "phoneticUs": "/ˈfæməli/",
+      "phoneticUk": "/ˈfæməli/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "家庭；家人；家属"
+        }
+      ]
     },
     {
       "id": "feel",
@@ -1165,7 +2105,15 @@
       "groupId": "g_mind",
       "isCenter": false,
       "x": -1445.4,
-      "y": -430.3
+      "y": -430.3,
+      "phoneticUs": "/fiːl/",
+      "phoneticUk": "/fiːl/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "感觉；觉得；摸起来；触摸"
+        }
+      ]
     },
     {
       "id": "few",
@@ -1176,7 +2124,19 @@
       "groupId": "g_quality",
       "isCenter": false,
       "x": 1331.1,
-      "y": -279.6
+      "y": -279.6,
+      "phoneticUs": "/fjuː/",
+      "phoneticUk": "/fjuː/",
+      "meanings": [
+        {
+          "pos": "det.",
+          "def": "很少的；几乎没有的（修饰可数复数）"
+        },
+        {
+          "pos": "pron.",
+          "def": "很少数；几乎没有"
+        }
+      ]
     },
     {
       "id": "find",
@@ -1187,7 +2147,15 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 755,
-      "y": 1403.6
+      "y": 1403.6,
+      "phoneticUs": "/faɪnd/",
+      "phoneticUk": "/faɪnd/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "找到；发现；觉得"
+        }
+      ]
     },
     {
       "id": "finding",
@@ -1198,7 +2166,15 @@
       "groupId": "g_study",
       "isCenter": false,
       "x": 389,
-      "y": 478.5
+      "y": 478.5,
+      "phoneticUs": "/ˈfaɪndɪŋ/",
+      "phoneticUk": "/ˈfaɪndɪŋ/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "（研究/调查）发现；结果"
+        }
+      ]
     },
     {
       "id": "first",
@@ -1209,7 +2185,19 @@
       "groupId": "g_time",
       "isCenter": false,
       "x": 498.4,
-      "y": -181.8
+      "y": -181.8,
+      "phoneticUs": "/fɜːrst/",
+      "phoneticUk": "/fɜːst/",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "首先；最初；第一次"
+        },
+        {
+          "pos": "num.",
+          "def": "第一；首要的"
+        }
+      ]
     },
     {
       "id": "focus",
@@ -1220,7 +2208,19 @@
       "groupId": "g_mind",
       "isCenter": false,
       "x": -1233.4,
-      "y": -535
+      "y": -535,
+      "phoneticUs": "/ˈfoʊkəs/",
+      "phoneticUk": "/ˈfəʊkəs/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "专注；焦点；中心"
+        },
+        {
+          "pos": "v.",
+          "def": "集中；聚焦"
+        }
+      ]
     },
     {
       "id": "food",
@@ -1231,7 +2231,15 @@
       "groupId": "g_health",
       "isCenter": false,
       "x": -615.8,
-      "y": 977.5
+      "y": 977.5,
+      "phoneticUs": "/fuːd/",
+      "phoneticUk": "/fuːd/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "食物；食品"
+        }
+      ]
     },
     {
       "id": "for",
@@ -1242,7 +2250,15 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1122,
-      "y": 358.1
+      "y": 358.1,
+      "phoneticUs": "/fɔːr/",
+      "phoneticUk": "/fɔː/",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "为了；对于；持续（一段时间）"
+        }
+      ]
     },
     {
       "id": "friend",
@@ -1253,7 +2269,15 @@
       "groupId": "g_people",
       "isCenter": false,
       "x": -705.4,
-      "y": 26.1
+      "y": 26.1,
+      "phoneticUs": "/frend/",
+      "phoneticUk": "/frend/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "朋友；友人"
+        }
+      ]
     },
     {
       "id": "from",
@@ -1264,7 +2288,15 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1627.2,
-      "y": 192.3
+      "y": 192.3,
+      "phoneticUs": "/frʌm/",
+      "phoneticUk": "/frʌm/",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "从；来自；由……起"
+        }
+      ]
     },
     {
       "id": "future",
@@ -1275,7 +2307,19 @@
       "groupId": "g_time",
       "isCenter": false,
       "x": 686.1,
-      "y": -308.7
+      "y": -308.7,
+      "phoneticUs": "/ˈfjuːtʃər/",
+      "phoneticUk": "/ˈfjuːtʃə/",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "未来的；将来的"
+        },
+        {
+          "pos": "n.",
+          "def": "未来；将来；前途"
+        }
+      ]
     },
     {
       "id": "get",
@@ -1286,7 +2330,15 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 392.7,
-      "y": 1329.4
+      "y": 1329.4,
+      "phoneticUs": "/ɡet/",
+      "phoneticUk": "/ɡet/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "得到；找到；获得；变得；到达"
+        }
+      ]
     },
     {
       "id": "give",
@@ -1297,7 +2349,15 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 717.7,
-      "y": 1151.2
+      "y": 1151.2,
+      "phoneticUs": "/ɡɪv/",
+      "phoneticUk": "/ɡɪv/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "放弃（give up）；给予；提供"
+        }
+      ]
     },
     {
       "id": "go",
@@ -1308,7 +2368,15 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 345.6,
-      "y": 1280.3
+      "y": 1280.3,
+      "phoneticUs": "/ɡoʊ/",
+      "phoneticUk": "/ɡəʊ/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "经历；度过（go through）；去；进展"
+        }
+      ]
     },
     {
       "id": "goal",
@@ -1319,7 +2387,15 @@
       "groupId": "g_work",
       "isCenter": false,
       "x": -269.1,
-      "y": -1170.6
+      "y": -1170.6,
+      "phoneticUs": "/ɡoʊl/",
+      "phoneticUk": "/ɡəʊl/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "目标；目的；球门/进球"
+        }
+      ]
     },
     {
       "id": "going",
@@ -1330,7 +2406,19 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 242.9,
-      "y": 1328.5
+      "y": 1328.5,
+      "phoneticUs": "/ˈɡoʊɪŋ/",
+      "phoneticUk": "/ˈɡəʊɪŋ/",
+      "meanings": [
+        {
+          "pos": "aux.",
+          "def": "将要；打算（be going to）"
+        },
+        {
+          "pos": "v-ing",
+          "def": "去；进行（go 的现在分词）"
+        }
+      ]
     },
     {
       "id": "good",
@@ -1341,7 +2429,15 @@
       "groupId": "g_quality",
       "isCenter": true,
       "x": 1501.7,
-      "y": -375.7
+      "y": -375.7,
+      "phoneticUs": "/ɡʊd/",
+      "phoneticUk": "/ɡʊd/",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "好的；有益的；良好的"
+        }
+      ]
     },
     {
       "id": "government",
@@ -1352,7 +2448,15 @@
       "groupId": "g_people",
       "isCenter": false,
       "x": -87.3,
-      "y": -84.2
+      "y": -84.2,
+      "phoneticUs": "/ˈɡʌvərnmənt/",
+      "phoneticUk": "/ˈɡʌvənmənt/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "政府；政体；治理"
+        }
+      ]
     },
     {
       "id": "great",
@@ -1363,7 +2467,15 @@
       "groupId": "g_quality",
       "isCenter": false,
       "x": 1530.4,
-      "y": -208.7
+      "y": -208.7,
+      "phoneticUs": "/ɡreɪt/",
+      "phoneticUk": "/ɡreɪt/",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "极好的；伟大的；重大的"
+        }
+      ]
     },
     {
       "id": "group",
@@ -1374,7 +2486,19 @@
       "groupId": "g_people",
       "isCenter": false,
       "x": -260.5,
-      "y": 31.7
+      "y": 31.7,
+      "phoneticUs": "/ɡruːp/",
+      "phoneticUk": "/ɡruːp/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "群体；小组；组织"
+        },
+        {
+          "pos": "v.",
+          "def": "分组；归类；聚集"
+        }
+      ]
     },
     {
       "id": "grow",
@@ -1385,7 +2509,15 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 315.7,
-      "y": 1381
+      "y": 1381,
+      "phoneticUs": "/ɡroʊ/",
+      "phoneticUk": "/ɡrəʊ/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "成长；增长；种植；逐渐变得"
+        }
+      ]
     },
     {
       "id": "had",
@@ -1396,7 +2528,15 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 488,
-      "y": 1133.2
+      "y": 1133.2,
+      "phoneticUs": "/hæd/",
+      "phoneticUk": "/hæd/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "有；拥有（have 的过去式/过去分词）"
+        }
+      ]
     },
     {
       "id": "hand",
@@ -1407,7 +2547,19 @@
       "groupId": "g_health",
       "isCenter": false,
       "x": -283.1,
-      "y": 732
+      "y": 732,
+      "phoneticUs": "/hænd/",
+      "phoneticUk": "/hænd/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "手；帮助；人手"
+        },
+        {
+          "pos": "v.",
+          "def": "递给；交出"
+        }
+      ]
     },
     {
       "id": "happen",
@@ -1418,7 +2570,15 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 333.8,
-      "y": 1121.1
+      "y": 1121.1,
+      "phoneticUs": "/ˈhæpən/",
+      "phoneticUk": "/ˈhæpən/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "发生；碰巧"
+        }
+      ]
     },
     {
       "id": "hard",
@@ -1429,7 +2589,19 @@
       "groupId": "g_quality",
       "isCenter": false,
       "x": 1430.8,
-      "y": -266.1
+      "y": -266.1,
+      "phoneticUs": "/hɑːrd/",
+      "phoneticUk": "/hɑːd/",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "困难的；坚硬的；艰难的"
+        },
+        {
+          "pos": "adv.",
+          "def": "努力地；猛烈地"
+        }
+      ]
     },
     {
       "id": "have",
@@ -1440,7 +2612,19 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 588.3,
-      "y": 1314.7
+      "y": 1314.7,
+      "phoneticUs": "/hæv/",
+      "phoneticUk": "/hæv/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "拥有；具备；吃喝；必须（have to）"
+        },
+        {
+          "pos": "aux.",
+          "def": "构成完成时态"
+        }
+      ]
     },
     {
       "id": "he",
@@ -1451,7 +2635,15 @@
       "groupId": "g_pronoun",
       "isCenter": false,
       "x": 1008.9,
-      "y": -1193.7
+      "y": -1193.7,
+      "phoneticUs": "/hiː/",
+      "phoneticUk": "/hiː/",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "他（主格）"
+        }
+      ]
     },
     {
       "id": "health",
@@ -1462,7 +2654,15 @@
       "groupId": "g_health",
       "isCenter": true,
       "x": -469,
-      "y": 759.5
+      "y": 759.5,
+      "phoneticUs": "/helθ/",
+      "phoneticUk": "/helθ/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "健康；卫生；健康状况"
+        }
+      ]
     },
     {
       "id": "healthy",
@@ -1473,7 +2673,15 @@
       "groupId": "g_health",
       "isCenter": false,
       "x": -288.8,
-      "y": 813.6
+      "y": 813.6,
+      "phoneticUs": "/ˈhelθi/",
+      "phoneticUk": "/ˈhelθi/",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "健康的；有益健康的"
+        }
+      ]
     },
     {
       "id": "help",
@@ -1484,7 +2692,19 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 778.9,
-      "y": 1203
+      "y": 1203,
+      "phoneticUs": "/help/",
+      "phoneticUk": "/help/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "帮助；有助于；改善"
+        },
+        {
+          "pos": "n.",
+          "def": "帮助；援助"
+        }
+      ]
     },
     {
       "id": "her",
@@ -1495,7 +2715,15 @@
       "groupId": "g_pronoun",
       "isCenter": false,
       "x": 840.2,
-      "y": -1222.3
+      "y": -1222.3,
+      "phoneticUs": "/hɜːr/",
+      "phoneticUk": "/hɜː/",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "她的（形容词性物主代词）；她（宾格）"
+        }
+      ]
     },
     {
       "id": "high",
@@ -1506,7 +2734,19 @@
       "groupId": "g_quality",
       "isCenter": false,
       "x": 1313.4,
-      "y": -210.5
+      "y": -210.5,
+      "phoneticUs": "/haɪ/",
+      "phoneticUk": "/haɪ/",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "高的；高水平的；高度的"
+        },
+        {
+          "pos": "adv.",
+          "def": "高高地；高度地"
+        }
+      ]
     },
     {
       "id": "him",
@@ -1517,7 +2757,15 @@
       "groupId": "g_pronoun",
       "isCenter": false,
       "x": 572.8,
-      "y": -1073.8
+      "y": -1073.8,
+      "phoneticUs": "/hɪm/",
+      "phoneticUk": "/hɪm/",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "他（he 的宾格）"
+        }
+      ]
     },
     {
       "id": "his",
@@ -1528,7 +2776,15 @@
       "groupId": "g_pronoun",
       "isCenter": false,
       "x": 937.1,
-      "y": -1255.2
+      "y": -1255.2,
+      "phoneticUs": "/hɪz/",
+      "phoneticUk": "/hɪz/",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "他的"
+        }
+      ]
     },
     {
       "id": "home",
@@ -1539,7 +2795,19 @@
       "groupId": "g_health",
       "isCenter": false,
       "x": -300.8,
-      "y": 658.1
+      "y": 658.1,
+      "phoneticUs": "/hoʊm/",
+      "phoneticUk": "/həʊm/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "家；家园；住所"
+        },
+        {
+          "pos": "adv.",
+          "def": "在家；回家；到家"
+        }
+      ]
     },
     {
       "id": "hour",
@@ -1550,7 +2818,15 @@
       "groupId": "g_time",
       "isCenter": false,
       "x": 618,
-      "y": -358.3
+      "y": -358.3,
+      "phoneticUs": "/ˈaʊər/",
+      "phoneticUk": "/ˈaʊə/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "小时；时刻"
+        }
+      ]
     },
     {
       "id": "house",
@@ -1561,7 +2837,15 @@
       "groupId": "g_health",
       "isCenter": false,
       "x": -275.2,
-      "y": 588.9
+      "y": 588.9,
+      "phoneticUs": "/haʊs/",
+      "phoneticUk": "/haʊs/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "房子；住宅"
+        }
+      ]
     },
     {
       "id": "how",
@@ -1572,7 +2856,19 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1674.6,
-      "y": 428.3
+      "y": 428.3,
+      "phoneticUs": "/haʊ/",
+      "phoneticUk": "/haʊ/",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "如何；怎样；多么"
+        },
+        {
+          "pos": "conj.",
+          "def": "如何；……的方式"
+        }
+      ]
     },
     {
       "id": "however",
@@ -1583,7 +2879,15 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1827.9,
-      "y": 283.9
+      "y": 283.9,
+      "phoneticUs": "/haʊˈevər/",
+      "phoneticUk": "/haʊˈevə/",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "然而；但是；无论如何"
+        }
+      ]
     },
     {
       "id": "human",
@@ -1594,7 +2898,19 @@
       "groupId": "g_people",
       "isCenter": false,
       "x": -240.6,
-      "y": -260.3
+      "y": -260.3,
+      "phoneticUs": "/ˈhjuːmən/",
+      "phoneticUk": "/ˈhjuːmən/",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "人类的；人的；有人情味的"
+        },
+        {
+          "pos": "n.",
+          "def": "人；人类"
+        }
+      ]
     },
     {
       "id": "idea",
@@ -1605,7 +2921,15 @@
       "groupId": "g_mind",
       "isCenter": false,
       "x": -1553.4,
-      "y": -492
+      "y": -492,
+      "phoneticUs": "/aɪˈdiːə/",
+      "phoneticUk": "/aɪˈdiːə/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "想法；主意；创意；概念"
+        }
+      ]
     },
     {
       "id": "if",
@@ -1616,7 +2940,15 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1550.5,
-      "y": 242.2
+      "y": 242.2,
+      "phoneticUs": "/ɪf/",
+      "phoneticUk": "/ɪf/",
+      "meanings": [
+        {
+          "pos": "conj.",
+          "def": "如果；是否"
+        }
+      ]
     },
     {
       "id": "important",
@@ -1627,7 +2959,15 @@
       "groupId": "g_quality",
       "isCenter": false,
       "x": 1818.4,
-      "y": -342.9
+      "y": -342.9,
+      "phoneticUs": "/ɪmˈpɔːrtnt/",
+      "phoneticUk": "/ɪmˈpɔːtnt/",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "重要的；重大的；有影响力的"
+        }
+      ]
     },
     {
       "id": "improve",
@@ -1638,7 +2978,15 @@
       "groupId": "g_work",
       "isCenter": false,
       "x": -177.8,
-      "y": -1120.2
+      "y": -1120.2,
+      "phoneticUs": "/ɪmˈpruːv/",
+      "phoneticUk": "/ɪmˈpruːv/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "改善；提高；进步"
+        }
+      ]
     },
     {
       "id": "in",
@@ -1649,7 +2997,15 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1156.7,
-      "y": 242.1
+      "y": 242.1,
+      "phoneticUs": "/ɪn/",
+      "phoneticUk": "/ɪn/",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "在……里面；在（某时间段）内；在……方面"
+        }
+      ]
     },
     {
       "id": "include",
@@ -1660,7 +3016,15 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 616.4,
-      "y": 1179.9
+      "y": 1179.9,
+      "phoneticUs": "/ɪnˈkluːd/",
+      "phoneticUk": "/ɪnˈkluːd/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "包容；包括；包含"
+        }
+      ]
     },
     {
       "id": "increase",
@@ -1671,7 +3035,19 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 215.3,
-      "y": 1418.7
+      "y": 1418.7,
+      "phoneticUs": "/ɪnˈkriːs/",
+      "phoneticUk": "/ɪnˈkriːs/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "增加；提升；增长"
+        },
+        {
+          "pos": "n.",
+          "def": "增长；增加；涨幅"
+        }
+      ]
     },
     {
       "id": "information",
@@ -1682,7 +3058,15 @@
       "groupId": "g_study",
       "isCenter": false,
       "x": 932.3,
-      "y": 537.7
+      "y": 537.7,
+      "phoneticUs": "/ˌɪnfərˈmeɪʃn/",
+      "phoneticUk": "/ˌɪnfəˈmeɪʃn/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "信息；资料；情报"
+        }
+      ]
     },
     {
       "id": "into",
@@ -1693,7 +3077,15 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1192.3,
-      "y": 307.2
+      "y": 307.2,
+      "phoneticUs": "/ˈɪntuː/",
+      "phoneticUk": "/ˈɪntuː/",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "进入；陷入；变成"
+        }
+      ]
     },
     {
       "id": "is",
@@ -1704,7 +3096,15 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1276.5,
-      "y": 328.9
+      "y": 328.9,
+      "phoneticUs": "/ɪz/",
+      "phoneticUk": "/ɪz/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "是（be 的第三人称单数现在时）"
+        }
+      ]
     },
     {
       "id": "it",
@@ -1715,7 +3115,15 @@
       "groupId": "g_pronoun",
       "isCenter": false,
       "x": 802.5,
-      "y": -1100.8
+      "y": -1100.8,
+      "phoneticUs": "/ɪt/",
+      "phoneticUk": "/ɪt/",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "它；这（形式主语）"
+        }
+      ]
     },
     {
       "id": "its",
@@ -1726,7 +3134,15 @@
       "groupId": "g_pronoun",
       "isCenter": false,
       "x": 715.4,
-      "y": -1151.2
+      "y": -1151.2,
+      "phoneticUs": "/ɪts/",
+      "phoneticUk": "/ɪts/",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "它的（无撇号！）"
+        }
+      ]
     },
     {
       "id": "job",
@@ -1737,7 +3153,15 @@
       "groupId": "g_work",
       "isCenter": false,
       "x": -261.1,
-      "y": -1065
+      "y": -1065,
+      "phoneticUs": "/dʒɑːb/",
+      "phoneticUk": "/dʒɒb/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "工作；职位；一项任务"
+        }
+      ]
     },
     {
       "id": "just",
@@ -1748,7 +3172,19 @@
       "groupId": "g_mind",
       "isCenter": false,
       "x": -1122.6,
-      "y": -407.8
+      "y": -407.8,
+      "phoneticUs": "/dʒʌst/",
+      "phoneticUk": "/dʒʌst/",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "只是；仅仅；刚刚；正好"
+        },
+        {
+          "pos": "adj.",
+          "def": "公正的；合理的"
+        }
+      ]
     },
     {
       "id": "keep",
@@ -1759,7 +3195,15 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 336.7,
-      "y": 1473.7
+      "y": 1473.7,
+      "phoneticUs": "/kiːp/",
+      "phoneticUk": "/kiːp/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "保持；继续；保存"
+        }
+      ]
     },
     {
       "id": "kid",
@@ -1770,7 +3214,19 @@
       "groupId": "g_people",
       "isCenter": false,
       "x": -157.1,
-      "y": -188.1
+      "y": -188.1,
+      "phoneticUs": "/kɪd/",
+      "phoneticUk": "/kɪd/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "小孩；孩子；年轻人"
+        },
+        {
+          "pos": "v.",
+          "def": "开玩笑；哄骗"
+        }
+      ]
     },
     {
       "id": "kind",
@@ -1781,7 +3237,19 @@
       "groupId": "g_quality",
       "isCenter": false,
       "x": 1236.8,
-      "y": -334.6
+      "y": -334.6,
+      "phoneticUs": "/kaɪnd/",
+      "phoneticUk": "/kaɪnd/",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "友善的；体贴的；和蔼的"
+        },
+        {
+          "pos": "n.",
+          "def": "种类；类型"
+        }
+      ]
     },
     {
       "id": "know",
@@ -1792,7 +3260,15 @@
       "groupId": "g_study",
       "isCenter": false,
       "x": 346.5,
-      "y": 542
+      "y": 542,
+      "phoneticUs": "/noʊ/",
+      "phoneticUk": "/nəʊ/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "知道；懂得；认识"
+        }
+      ]
     },
     {
       "id": "lack",
@@ -1803,7 +3279,19 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 720,
-      "y": 1061.4
+      "y": 1061.4,
+      "phoneticUs": "/læk/",
+      "phoneticUk": "/læk/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "缺乏；不足；短缺"
+        },
+        {
+          "pos": "v.",
+          "def": "缺乏；没有；缺少"
+        }
+      ]
     },
     {
       "id": "large",
@@ -1814,7 +3302,15 @@
       "groupId": "g_quality",
       "isCenter": false,
       "x": 1767.2,
-      "y": -271
+      "y": -271,
+      "phoneticUs": "/lɑːrdʒ/",
+      "phoneticUk": "/lɑːdʒ/",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "大的；大规模的；宽敞的"
+        }
+      ]
     },
     {
       "id": "last",
@@ -1825,7 +3321,19 @@
       "groupId": "g_time",
       "isCenter": false,
       "x": 417.5,
-      "y": -301.4
+      "y": -301.4,
+      "phoneticUs": "/læst/",
+      "phoneticUk": "/lɑːst/",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "最后的；上一个的；最近的"
+        },
+        {
+          "pos": "v.",
+          "def": "持续；维持"
+        }
+      ]
     },
     {
       "id": "lead",
@@ -1836,7 +3344,19 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 196.6,
-      "y": 1263.8
+      "y": 1263.8,
+      "phoneticUs": "/liːd/",
+      "phoneticUk": "/liːd/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "主持；领导；带领；导致（lead to）"
+        },
+        {
+          "pos": "n.",
+          "def": "领先地位；榜样；线索"
+        }
+      ]
     },
     {
       "id": "learn",
@@ -1847,7 +3367,15 @@
       "groupId": "g_study",
       "isCenter": false,
       "x": 466.1,
-      "y": 417.6
+      "y": 417.6,
+      "phoneticUs": "/lɜːrn/",
+      "phoneticUk": "/lɜːn/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "学习；学会；得知"
+        }
+      ]
     },
     {
       "id": "learning",
@@ -1858,7 +3386,15 @@
       "groupId": "g_study",
       "isCenter": false,
       "x": 811.6,
-      "y": 480.6
+      "y": 480.6,
+      "phoneticUs": "/ˈlɜːrnɪŋ/",
+      "phoneticUk": "/ˈlɜːnɪŋ/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "学习；学问；习得"
+        }
+      ]
     },
     {
       "id": "least",
@@ -1869,7 +3405,23 @@
       "groupId": "g_quality",
       "isCenter": false,
       "x": 1670.6,
-      "y": -329.5
+      "y": -329.5,
+      "phoneticUs": "/liːst/",
+      "phoneticUk": "/liːst/",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "最少；至少（at least）"
+        },
+        {
+          "pos": "adj.",
+          "def": "最少的；最小的（little 的最高级）"
+        },
+        {
+          "pos": "adv.",
+          "def": "最少；最不"
+        }
+      ]
     },
     {
       "id": "leave",
@@ -1880,7 +3432,19 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 377.4,
-      "y": 1172.6
+      "y": 1172.6,
+      "phoneticUs": "/liːv/",
+      "phoneticUk": "/liːv/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "抛下（leave behind）；离开；留下"
+        },
+        {
+          "pos": "n.",
+          "def": "休假；许可"
+        }
+      ]
     },
     {
       "id": "less",
@@ -1891,7 +3455,19 @@
       "groupId": "g_quality",
       "isCenter": false,
       "x": 1214.9,
-      "y": -265.6
+      "y": -265.6,
+      "phoneticUs": "/les/",
+      "phoneticUk": "/les/",
+      "meanings": [
+        {
+          "pos": "det.",
+          "def": "更少的；少一分（little 的比较级）"
+        },
+        {
+          "pos": "adv.",
+          "def": "较少地；更少地"
+        }
+      ]
     },
     {
       "id": "level",
@@ -1902,7 +3478,15 @@
       "groupId": "g_time",
       "isCenter": false,
       "x": 388.9,
-      "y": -232.4
+      "y": -232.4,
+      "phoneticUs": "/ˈlevl/",
+      "phoneticUk": "/ˈlevl/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "水平；程度；层级；等级"
+        }
+      ]
     },
     {
       "id": "life",
@@ -1913,7 +3497,15 @@
       "groupId": "g_health",
       "isCenter": false,
       "x": -648.2,
-      "y": 841.6
+      "y": 841.6,
+      "phoneticUs": "/laɪf/",
+      "phoneticUk": "/laɪf/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "生活；生命；一生"
+        }
+      ]
     },
     {
       "id": "like",
@@ -1924,7 +3516,19 @@
       "groupId": "g_mind",
       "isCenter": false,
       "x": -1176.2,
-      "y": -470.5
+      "y": -470.5,
+      "phoneticUs": "/laɪk/",
+      "phoneticUk": "/laɪk/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "喜欢；喜爱；想要"
+        },
+        {
+          "pos": "prep.",
+          "def": "像；如同；例如"
+        }
+      ]
     },
     {
       "id": "likely",
@@ -1935,7 +3539,19 @@
       "groupId": "g_mind",
       "isCenter": false,
       "x": -1580.6,
-      "y": -563.6
+      "y": -563.6,
+      "phoneticUs": "/ˈlaɪkli/",
+      "phoneticUk": "/ˈlaɪkli/",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "很可能的；有希望的"
+        },
+        {
+          "pos": "adv.",
+          "def": "很可能；大概"
+        }
+      ]
     },
     {
       "id": "little",
@@ -1946,7 +3562,23 @@
       "groupId": "g_quality",
       "isCenter": false,
       "x": 1802,
-      "y": -456.4
+      "y": -456.4,
+      "phoneticUs": "/ˈlɪtl/",
+      "phoneticUk": "/ˈlɪtl/",
+      "meanings": [
+        {
+          "pos": "det.",
+          "def": "一点儿（a little）；几乎没有"
+        },
+        {
+          "pos": "adj.",
+          "def": "小的；幼小的；短暂的"
+        },
+        {
+          "pos": "adv.",
+          "def": "稍微；很少"
+        }
+      ]
     },
     {
       "id": "live",
@@ -1957,7 +3589,19 @@
       "groupId": "g_health",
       "isCenter": false,
       "x": -645.8,
-      "y": 746.8
+      "y": 746.8,
+      "phoneticUs": "/lɪv/",
+      "phoneticUk": "/lɪv/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "生活；居住；活着"
+        },
+        {
+          "pos": "adj.",
+          "def": "现场直播的；活的"
+        }
+      ]
     },
     {
       "id": "living",
@@ -1968,7 +3612,19 @@
       "groupId": "g_health",
       "isCenter": false,
       "x": -394.7,
-      "y": 537.8
+      "y": 537.8,
+      "phoneticUs": "/ˈlɪvɪŋ/",
+      "phoneticUk": "/ˈlɪvɪŋ/",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "生活的；活着的；现存的"
+        },
+        {
+          "pos": "n.",
+          "def": "生计；生活方式"
+        }
+      ]
     },
     {
       "id": "local",
@@ -1979,7 +3635,19 @@
       "groupId": "g_people",
       "isCenter": false,
       "x": -608.9,
-      "y": -34.2
+      "y": -34.2,
+      "phoneticUs": "/ˈloʊkl/",
+      "phoneticUk": "/ˈləʊkl/",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "本地的；当地的；局部的"
+        },
+        {
+          "pos": "n.",
+          "def": "当地人；本地居民"
+        }
+      ]
     },
     {
       "id": "long",
@@ -1990,7 +3658,19 @@
       "groupId": "g_quality",
       "isCenter": false,
       "x": 1208.3,
-      "y": -400
+      "y": -400,
+      "phoneticUs": "/lɔːŋ/",
+      "phoneticUk": "/lɒŋ/",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "长的；长期的；漫长的"
+        },
+        {
+          "pos": "adv.",
+          "def": "长久地；长期地"
+        }
+      ]
     },
     {
       "id": "look",
@@ -2001,7 +3681,19 @@
       "groupId": "g_mind",
       "isCenter": false,
       "x": -1123,
-      "y": -545.8
+      "y": -545.8,
+      "phoneticUs": "/lʊk/",
+      "phoneticUk": "/lʊk/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "看；看起来；寻找"
+        },
+        {
+          "pos": "n.",
+          "def": "看；外表；神情"
+        }
+      ]
     },
     {
       "id": "lot",
@@ -2012,7 +3704,19 @@
       "groupId": "g_quality",
       "isCenter": false,
       "x": 1334.9,
-      "y": -381.5
+      "y": -381.5,
+      "phoneticUs": "/lɑːt/",
+      "phoneticUk": "/lɒt/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "大量；许多（a lot of）"
+        },
+        {
+          "pos": "adv.",
+          "def": "很；非常（a lot）"
+        }
+      ]
     },
     {
       "id": "love",
@@ -2023,7 +3727,19 @@
       "groupId": "g_health",
       "isCenter": false,
       "x": -760.5,
-      "y": 740.4
+      "y": 740.4,
+      "phoneticUs": "/lʌv/",
+      "phoneticUk": "/lʌv/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "爱；热爱；亲情"
+        },
+        {
+          "pos": "v.",
+          "def": "爱；热爱；非常喜欢"
+        }
+      ]
     },
     {
       "id": "make",
@@ -2034,7 +3750,15 @@
       "groupId": "g_action",
       "isCenter": true,
       "x": 514.4,
-      "y": 1253.6
+      "y": 1253.6,
+      "phoneticUs": "/meɪk/",
+      "phoneticUk": "/meɪk/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "制造；取得；使成为"
+        }
+      ]
     },
     {
       "id": "man",
@@ -2045,7 +3769,15 @@
       "groupId": "g_people",
       "isCenter": false,
       "x": -379.3,
-      "y": -156.6
+      "y": -156.6,
+      "phoneticUs": "/mæn/",
+      "phoneticUk": "/mæn/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "男人；男子；人类（泛指）"
+        }
+      ]
     },
     {
       "id": "many",
@@ -2056,7 +3788,19 @@
       "groupId": "g_quality",
       "isCenter": false,
       "x": 1714.3,
-      "y": -396.5
+      "y": -396.5,
+      "phoneticUs": "/ˈmeni/",
+      "phoneticUk": "/ˈmeni/",
+      "meanings": [
+        {
+          "pos": "det.",
+          "def": "许多的；大量的（修饰可数复数）"
+        },
+        {
+          "pos": "pron.",
+          "def": "许多人；许多事物"
+        }
+      ]
     },
     {
       "id": "may",
@@ -2067,7 +3811,15 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1252,
-      "y": 469.4
+      "y": 469.4,
+      "phoneticUs": "/meɪ/",
+      "phoneticUk": "/meɪ/",
+      "meanings": [
+        {
+          "pos": "modal",
+          "def": "可能；也许；可以"
+        }
+      ]
     },
     {
       "id": "me",
@@ -2078,7 +3830,15 @@
       "groupId": "g_pronoun",
       "isCenter": false,
       "x": 614.6,
-      "y": -1142
+      "y": -1142,
+      "phoneticUs": "/miː/",
+      "phoneticUk": "/miː/",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "我（I 的宾格）"
+        }
+      ]
     },
     {
       "id": "mean",
@@ -2089,7 +3849,19 @@
       "groupId": "g_mind",
       "isCenter": false,
       "x": -1482.4,
-      "y": -669.3
+      "y": -669.3,
+      "phoneticUs": "/miːn/",
+      "phoneticUk": "/miːn/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "意味着；意思是；打算"
+        },
+        {
+          "pos": "adj.",
+          "def": "吝啬的；刻薄的"
+        }
+      ]
     },
     {
       "id": "might",
@@ -2100,7 +3872,15 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1719.1,
-      "y": 232.9
+      "y": 232.9,
+      "phoneticUs": "/maɪt/",
+      "phoneticUk": "/maɪt/",
+      "meanings": [
+        {
+          "pos": "modal",
+          "def": "也许；可能（情态动词，语气比 may 更委婉不确定）"
+        }
+      ]
     },
     {
       "id": "million",
@@ -2111,7 +3891,15 @@
       "groupId": "g_time",
       "isCenter": false,
       "x": 819.4,
-      "y": -354.2
+      "y": -354.2,
+      "phoneticUs": "/ˈmɪljən/",
+      "phoneticUk": "/ˈmɪljən/",
+      "meanings": [
+        {
+          "pos": "num.",
+          "def": "百万"
+        }
+      ]
     },
     {
       "id": "minute",
@@ -2122,7 +3910,15 @@
       "groupId": "g_time",
       "isCenter": false,
       "x": 746.4,
-      "y": -404.5
+      "y": -404.5,
+      "phoneticUs": "/ˈmɪnɪt/",
+      "phoneticUk": "/ˈmɪnɪt/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "分钟；一会儿；片刻"
+        }
+      ]
     },
     {
       "id": "money",
@@ -2133,7 +3929,15 @@
       "groupId": "g_work",
       "isCenter": false,
       "x": -359.5,
-      "y": -1231.8
+      "y": -1231.8,
+      "phoneticUs": "/ˈmʌni/",
+      "phoneticUk": "/ˈmʌni/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "钱；资金；货币"
+        }
+      ]
     },
     {
       "id": "month",
@@ -2144,7 +3948,15 @@
       "groupId": "g_time",
       "isCenter": false,
       "x": 856.4,
-      "y": -446
+      "y": -446,
+      "phoneticUs": "/mʌnθ/",
+      "phoneticUk": "/mʌnθ/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "月；月份"
+        }
+      ]
     },
     {
       "id": "more",
@@ -2155,7 +3967,19 @@
       "groupId": "g_quality",
       "isCenter": false,
       "x": 1691.4,
-      "y": -502.9
+      "y": -502.9,
+      "phoneticUs": "/mɔːr/",
+      "phoneticUk": "/mɔː/",
+      "meanings": [
+        {
+          "pos": "det.",
+          "def": "更多的（much/many 的比较级）"
+        },
+        {
+          "pos": "adv.",
+          "def": "更；更加；超过（more than）"
+        }
+      ]
     },
     {
       "id": "most",
@@ -2166,7 +3990,19 @@
       "groupId": "g_quality",
       "isCenter": false,
       "x": 1618.8,
-      "y": -452
+      "y": -452,
+      "phoneticUs": "/moʊst/",
+      "phoneticUk": "/məʊst/",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "最；非常（构成最高级）"
+        },
+        {
+          "pos": "det.",
+          "def": "大多数的；最多的"
+        }
+      ]
     },
     {
       "id": "move",
@@ -2177,7 +4013,19 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 258.1,
-      "y": 1190
+      "y": 1190,
+      "phoneticUs": "/muːv/",
+      "phoneticUk": "/muːv/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "移动；活动；搬家；感动"
+        },
+        {
+          "pos": "n.",
+          "def": "举动；步骤；搬家"
+        }
+      ]
     },
     {
       "id": "much",
@@ -2188,7 +4036,19 @@
       "groupId": "g_quality",
       "isCenter": false,
       "x": 1410,
-      "y": -484.9
+      "y": -484.9,
+      "phoneticUs": "/mʌtʃ/",
+      "phoneticUk": "/mʌtʃ/",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "……得多（修饰比较级）；非常"
+        },
+        {
+          "pos": "det.",
+          "def": "许多；大量（修饰不可数名词）"
+        }
+      ]
     },
     {
       "id": "my",
@@ -2199,7 +4059,15 @@
       "groupId": "g_pronoun",
       "isCenter": false,
       "x": 933.5,
-      "y": -1367.5
+      "y": -1367.5,
+      "phoneticUs": "/maɪ/",
+      "phoneticUk": "/maɪ/",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "我的"
+        }
+      ]
     },
     {
       "id": "name",
@@ -2210,7 +4078,19 @@
       "groupId": "g_people",
       "isCenter": false,
       "x": -476.3,
-      "y": 63.7
+      "y": 63.7,
+      "phoneticUs": "/neɪm/",
+      "phoneticUk": "/neɪm/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "名字；姓名；名声"
+        },
+        {
+          "pos": "v.",
+          "def": "命名；说出……的名字"
+        }
+      ]
     },
     {
       "id": "need",
@@ -2221,7 +4101,19 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 624.3,
-      "y": 1109.1
+      "y": 1109.1,
+      "phoneticUs": "/niːd/",
+      "phoneticUk": "/niːd/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "需要；必需"
+        },
+        {
+          "pos": "n.",
+          "def": "需要；需求；困境"
+        }
+      ]
     },
     {
       "id": "new",
@@ -2232,7 +4124,15 @@
       "groupId": "g_quality",
       "isCenter": false,
       "x": 1556.5,
-      "y": -279.1
+      "y": -279.1,
+      "phoneticUs": "/nuː/",
+      "phoneticUk": "/njuː/",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "新的；崭新的；新出现的"
+        }
+      ]
     },
     {
       "id": "news",
@@ -2243,7 +4143,15 @@
       "groupId": "g_health",
       "isCenter": false,
       "x": -720,
-      "y": 905.4
+      "y": 905.4,
+      "phoneticUs": "/nuːz/",
+      "phoneticUk": "/njuːz/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "新闻；消息"
+        }
+      ]
     },
     {
       "id": "no",
@@ -2254,7 +4162,19 @@
       "groupId": "g_mind",
       "isCenter": false,
       "x": -1382.8,
-      "y": -662.6
+      "y": -662.6,
+      "phoneticUs": "/noʊ/",
+      "phoneticUk": "/nəʊ/",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "不；否；毫不"
+        },
+        {
+          "pos": "det.",
+          "def": "没有；毫无"
+        }
+      ]
     },
     {
       "id": "not",
@@ -2265,7 +4185,15 @@
       "groupId": "g_mind",
       "isCenter": false,
       "x": -1169.7,
-      "y": -613.8
+      "y": -613.8,
+      "phoneticUs": "/nɑːt/",
+      "phoneticUk": "/nɒt/",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "不；没有"
+        }
+      ]
     },
     {
       "id": "now",
@@ -2276,7 +4204,15 @@
       "groupId": "g_time",
       "isCenter": false,
       "x": 666.4,
-      "y": -544.9
+      "y": -544.9,
+      "phoneticUs": "/naʊ/",
+      "phoneticUk": "/naʊ/",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "现在；如今；此时"
+        }
+      ]
     },
     {
       "id": "number",
@@ -2287,7 +4223,15 @@
       "groupId": "g_time",
       "isCenter": false,
       "x": 779.2,
-      "y": -510.9
+      "y": -510.9,
+      "phoneticUs": "/ˈnʌmbər/",
+      "phoneticUk": "/ˈnʌmbə/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "数量；数字；编号"
+        }
+      ]
     },
     {
       "id": "of",
@@ -2298,7 +4242,15 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1255.9,
-      "y": 186.9
+      "y": 186.9,
+      "phoneticUs": "/ʌv/",
+      "phoneticUk": "/ɒv/",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "……的；属于；表示数量（a lot of）"
+        }
+      ]
     },
     {
       "id": "off",
@@ -2309,7 +4261,19 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1268.8,
-      "y": 257.3
+      "y": 257.3,
+      "phoneticUs": "/ɔːf/",
+      "phoneticUk": "/ɒf/",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "偏离；脱离；离开"
+        },
+        {
+          "pos": "adv.",
+          "def": "离开；关闭；停止"
+        }
+      ]
     },
     {
       "id": "offer",
@@ -2320,7 +4284,19 @@
       "groupId": "g_work",
       "isCenter": false,
       "x": -693.4,
-      "y": -1046
+      "y": -1046,
+      "phoneticUs": "/ˈɔːfər/",
+      "phoneticUk": "/ˈɒfə/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "提供；给予；主动提出"
+        },
+        {
+          "pos": "n.",
+          "def": "提议；报价；录用通知"
+        }
+      ]
     },
     {
       "id": "often",
@@ -2331,7 +4307,15 @@
       "groupId": "g_time",
       "isCenter": false,
       "x": 435.8,
-      "y": -493.2
+      "y": -493.2,
+      "phoneticUs": "/ˈɔːfn/",
+      "phoneticUk": "/ˈɒfn/",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "经常；常常"
+        }
+      ]
     },
     {
       "id": "old",
@@ -2342,7 +4326,15 @@
       "groupId": "g_time",
       "isCenter": false,
       "x": 406.6,
-      "y": -387.8
+      "y": -387.8,
+      "phoneticUs": "/oʊld/",
+      "phoneticUk": "/əʊld/",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "年长的；老的；旧的；……岁的"
+        }
+      ]
     },
     {
       "id": "on",
@@ -2353,7 +4345,19 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1172.4,
-      "y": 154.2
+      "y": 154.2,
+      "phoneticUs": "/ɑːn/",
+      "phoneticUk": "/ɒn/",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "在……上；关于；在（具体某天）"
+        },
+        {
+          "pos": "adv.",
+          "def": "继续；向前；开着"
+        }
+      ]
     },
     {
       "id": "one",
@@ -2364,7 +4368,19 @@
       "groupId": "g_time",
       "isCenter": false,
       "x": 688.4,
-      "y": -468.3
+      "y": -468.3,
+      "phoneticUs": "/wʌn/",
+      "phoneticUk": "/wʌn/",
+      "meanings": [
+        {
+          "pos": "num.",
+          "def": "一；一个"
+        },
+        {
+          "pos": "pron.",
+          "def": "一个人；某人；泛指的那个"
+        }
+      ]
     },
     {
       "id": "online",
@@ -2375,7 +4391,19 @@
       "groupId": "g_work",
       "isCenter": false,
       "x": -157.1,
-      "y": -1381.2
+      "y": -1381.2,
+      "phoneticUs": "/ˌɔːnˈlaɪn/",
+      "phoneticUk": "/ˌɒnˈlaɪn/",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "在线的；联网的"
+        },
+        {
+          "pos": "adv.",
+          "def": "在网上；在线地"
+        }
+      ]
     },
     {
       "id": "only",
@@ -2386,7 +4414,19 @@
       "groupId": "g_quality",
       "isCenter": false,
       "x": 1308.2,
-      "y": -449.7
+      "y": -449.7,
+      "phoneticUs": "/ˈoʊnli/",
+      "phoneticUk": "/ˈəʊnli/",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "只需；仅仅；不过"
+        },
+        {
+          "pos": "adj.",
+          "def": "唯一的；仅有的"
+        }
+      ]
     },
     {
       "id": "or",
@@ -2397,7 +4437,15 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1272.2,
-      "y": 112.5
+      "y": 112.5,
+      "phoneticUs": "/ɔːr/",
+      "phoneticUk": "/ɔː/",
+      "meanings": [
+        {
+          "pos": "conj.",
+          "def": "或者；还是；否则"
+        }
+      ]
     },
     {
       "id": "other",
@@ -2408,7 +4456,19 @@
       "groupId": "g_quality",
       "isCenter": false,
       "x": 1770.8,
-      "y": -553
+      "y": -553,
+      "phoneticUs": "/ˈʌðər/",
+      "phoneticUk": "/ˈʌðə/",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "彼此（each other）；另一个"
+        },
+        {
+          "pos": "adj.",
+          "def": "其他的；另外的"
+        }
+      ]
     },
     {
       "id": "our",
@@ -2419,7 +4479,15 @@
       "groupId": "g_pronoun",
       "isCenter": false,
       "x": 508.3,
-      "y": -1131.4
+      "y": -1131.4,
+      "phoneticUs": "/ˈaʊər/",
+      "phoneticUk": "/ˈaʊə/",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "我们的"
+        }
+      ]
     },
     {
       "id": "out",
@@ -2430,7 +4498,19 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1351.8,
-      "y": 60.9
+      "y": 60.9,
+      "phoneticUs": "/aʊt/",
+      "phoneticUk": "/aʊt/",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "在外；出来；被排除在外"
+        },
+        {
+          "pos": "prep.",
+          "def": "从……出来；在……之外"
+        }
+      ]
     },
     {
       "id": "over",
@@ -2441,7 +4521,19 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1350.8,
-      "y": 212.9
+      "y": 212.9,
+      "phoneticUs": "/ˈoʊvər/",
+      "phoneticUk": "/ˈəʊvə/",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "超过；在……期间；翻越；在上方"
+        },
+        {
+          "pos": "adv.",
+          "def": "过来；结束；越过"
+        }
+      ]
     },
     {
       "id": "own",
@@ -2452,7 +4544,19 @@
       "groupId": "g_quality",
       "isCenter": false,
       "x": 1506.6,
-      "y": -471.7
+      "y": -471.7,
+      "phoneticUs": "/oʊn/",
+      "phoneticUk": "/əʊn/",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "自己的；特有的"
+        },
+        {
+          "pos": "v.",
+          "def": "拥有；承认"
+        }
+      ]
     },
     {
       "id": "parent",
@@ -2463,7 +4567,15 @@
       "groupId": "g_people",
       "isCenter": false,
       "x": -282.2,
-      "y": -201.7
+      "y": -201.7,
+      "phoneticUs": "/ˈperənt/",
+      "phoneticUk": "/ˈpeərənt/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "父亲或母亲；双亲（复数 parents）"
+        }
+      ]
     },
     {
       "id": "part",
@@ -2474,7 +4586,15 @@
       "groupId": "g_time",
       "isCenter": false,
       "x": 863.7,
-      "y": -561.1
+      "y": -561.1,
+      "phoneticUs": "/pɑːrt/",
+      "phoneticUk": "/pɑːt/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "部分；角色；作用"
+        }
+      ]
     },
     {
       "id": "participant",
@@ -2485,7 +4605,15 @@
       "groupId": "g_people",
       "isCenter": false,
       "x": -241.2,
-      "y": -128.8
+      "y": -128.8,
+      "phoneticUs": "/pɑːrˈtɪsɪpənt/",
+      "phoneticUk": "/pɑːˈtɪsɪpənt/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "参与者；参加者"
+        }
+      ]
     },
     {
       "id": "passage",
@@ -2496,7 +4624,15 @@
       "groupId": "g_study",
       "isCenter": false,
       "x": 646.9,
-      "y": 515.8
+      "y": 515.8,
+      "phoneticUs": "/ˈpæsɪdʒ/",
+      "phoneticUk": "/ˈpæsɪdʒ/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "文章段落；选段；通道"
+        }
+      ]
     },
     {
       "id": "pay",
@@ -2507,7 +4643,19 @@
       "groupId": "g_work",
       "isCenter": false,
       "x": -204.6,
-      "y": -1231
+      "y": -1231,
+      "phoneticUs": "/peɪ/",
+      "phoneticUk": "/peɪ/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "支付；付款；付出代价"
+        },
+        {
+          "pos": "n.",
+          "def": "薪水；报酬"
+        }
+      ]
     },
     {
       "id": "people",
@@ -2518,7 +4666,15 @@
       "groupId": "g_people",
       "isCenter": true,
       "x": -429.7,
-      "y": -61.5
+      "y": -61.5,
+      "phoneticUs": "/ˈpiːpl/",
+      "phoneticUk": "/ˈpiːpl/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "人；人们；民族"
+        }
+      ]
     },
     {
       "id": "person",
@@ -2529,7 +4685,15 @@
       "groupId": "g_people",
       "isCenter": false,
       "x": -368.2,
-      "y": -263.1
+      "y": -263.1,
+      "phoneticUs": "/ˈpɜːrsn/",
+      "phoneticUk": "/ˈpɜːsn/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "人；个人"
+        }
+      ]
     },
     {
       "id": "phone",
@@ -2540,7 +4704,19 @@
       "groupId": "g_work",
       "isCenter": false,
       "x": -228.3,
-      "y": -1331.3
+      "y": -1331.3,
+      "phoneticUs": "/foʊn/",
+      "phoneticUk": "/fəʊn/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "电话；手机"
+        },
+        {
+          "pos": "v.",
+          "def": "给……打电话"
+        }
+      ]
     },
     {
       "id": "place",
@@ -2551,7 +4727,19 @@
       "groupId": "g_health",
       "isCenter": false,
       "x": -557.9,
-      "y": 665.4
+      "y": 665.4,
+      "phoneticUs": "/pleɪs/",
+      "phoneticUk": "/pleɪs/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "地方；去处；位置"
+        },
+        {
+          "pos": "v.",
+          "def": "放置；安置"
+        }
+      ]
     },
     {
       "id": "plan",
@@ -2562,7 +4750,19 @@
       "groupId": "g_work",
       "isCenter": false,
       "x": -303.1,
-      "y": -1281.2
+      "y": -1281.2,
+      "phoneticUs": "/plæn/",
+      "phoneticUk": "/plæn/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "规划；计划；打算"
+        },
+        {
+          "pos": "n.",
+          "def": "计划；方案；蓝图"
+        }
+      ]
     },
     {
       "id": "play",
@@ -2573,7 +4773,19 @@
       "groupId": "g_health",
       "isCenter": false,
       "x": -744.7,
-      "y": 809.7
+      "y": 809.7,
+      "phoneticUs": "/pleɪ/",
+      "phoneticUk": "/pleɪ/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "玩耍；演奏；起（作用）"
+        },
+        {
+          "pos": "n.",
+          "def": "游戏；戏剧；比赛"
+        }
+      ]
     },
     {
       "id": "price",
@@ -2584,7 +4796,15 @@
       "groupId": "g_work",
       "isCenter": false,
       "x": -461.2,
-      "y": -1280.1
+      "y": -1280.1,
+      "phoneticUs": "/praɪs/",
+      "phoneticUk": "/praɪs/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "价格；价钱；代价"
+        }
+      ]
     },
     {
       "id": "problem",
@@ -2595,7 +4815,15 @@
       "groupId": "g_work",
       "isCenter": false,
       "x": -600.1,
-      "y": -1106.9
+      "y": -1106.9,
+      "phoneticUs": "/ˈprɑːbləm/",
+      "phoneticUk": "/ˈprɒbləm/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "问题；难题"
+        }
+      ]
     },
     {
       "id": "process",
@@ -2606,7 +4834,19 @@
       "groupId": "g_work",
       "isCenter": false,
       "x": -736.3,
-      "y": -1115.8
+      "y": -1115.8,
+      "phoneticUs": "/ˈprɑːses/",
+      "phoneticUk": "/ˈprəʊses/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "过程；流程；步骤"
+        },
+        {
+          "pos": "v.",
+          "def": "处理；加工"
+        }
+      ]
     },
     {
       "id": "product",
@@ -2617,7 +4857,15 @@
       "groupId": "g_work",
       "isCenter": false,
       "x": -92.6,
-      "y": -1069
+      "y": -1069,
+      "phoneticUs": "/ˈprɑːdʌkt/",
+      "phoneticUk": "/ˈprɒdʌkt/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "产品；制品；产物"
+        }
+      ]
     },
     {
       "id": "program",
@@ -2628,7 +4876,19 @@
       "groupId": "g_work",
       "isCenter": false,
       "x": -627.9,
-      "y": -1172.4
+      "y": -1172.4,
+      "phoneticUs": "/ˈproʊɡræm/",
+      "phoneticUk": "/ˈprəʊɡræm/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "程序；软件；项目；节目"
+        },
+        {
+          "pos": "v.",
+          "def": "编写程序；安排计划"
+        }
+      ]
     },
     {
       "id": "provide",
@@ -2639,7 +4899,15 @@
       "groupId": "g_work",
       "isCenter": false,
       "x": -589.2,
-      "y": -1238.9
+      "y": -1238.9,
+      "phoneticUs": "/prəˈvaɪd/",
+      "phoneticUk": "/prəˈvaɪd/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "提供；供应；给予"
+        }
+      ]
     },
     {
       "id": "public",
@@ -2650,7 +4918,19 @@
       "groupId": "g_people",
       "isCenter": false,
       "x": -583.4,
-      "y": -122.8
+      "y": -122.8,
+      "phoneticUs": "/ˈpʌblɪk/",
+      "phoneticUk": "/ˈpʌblɪk/",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "公共的；公开的；大众的"
+        },
+        {
+          "pos": "n.",
+          "def": "公众；民众"
+        }
+      ]
     },
     {
       "id": "put",
@@ -2661,7 +4941,15 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 198.2,
-      "y": 1090.1
+      "y": 1090.1,
+      "phoneticUs": "/pʊt/",
+      "phoneticUk": "/pʊt/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "放；投入；放置；表达"
+        }
+      ]
     },
     {
       "id": "quality",
@@ -2672,7 +4960,15 @@
       "groupId": "g_work",
       "isCenter": false,
       "x": -291,
-      "y": -1396.9
+      "y": -1396.9,
+      "phoneticUs": "/ˈkwɑːləti/",
+      "phoneticUk": "/ˈkwɒləti/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "质量；品质"
+        }
+      ]
     },
     {
       "id": "question",
@@ -2683,7 +4979,19 @@
       "groupId": "g_study",
       "isCenter": false,
       "x": 830.5,
-      "y": 406.9
+      "y": 406.9,
+      "phoneticUs": "/ˈkwestʃən/",
+      "phoneticUk": "/ˈkwestʃən/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "问题；疑问；考题"
+        },
+        {
+          "pos": "v.",
+          "def": "质疑；询问"
+        }
+      ]
     },
     {
       "id": "really",
@@ -2694,7 +5002,15 @@
       "groupId": "g_mind",
       "isCenter": false,
       "x": -1597.7,
-      "y": -634
+      "y": -634,
+      "phoneticUs": "/ˈriːəli/",
+      "phoneticUk": "/ˈrɪəli/",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "真正地；实际上；非常"
+        }
+      ]
     },
     {
       "id": "reason",
@@ -2705,7 +5021,19 @@
       "groupId": "g_study",
       "isCenter": false,
       "x": 724.2,
-      "y": 346.7
+      "y": 346.7,
+      "phoneticUs": "/ˈriːzn/",
+      "phoneticUk": "/ˈriːzn/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "原因；理由；理性"
+        },
+        {
+          "pos": "v.",
+          "def": "推理；思考；劝说"
+        }
+      ]
     },
     {
       "id": "recent",
@@ -2716,7 +5044,15 @@
       "groupId": "g_time",
       "isCenter": false,
       "x": 753.3,
-      "y": -603.3
+      "y": -603.3,
+      "phoneticUs": "/ˈriːsnt/",
+      "phoneticUk": "/ˈriːsnt/",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "最近的；近来的"
+        }
+      ]
     },
     {
       "id": "relationship",
@@ -2727,7 +5063,15 @@
       "groupId": "g_people",
       "isCenter": false,
       "x": -499.5,
-      "y": -208
+      "y": -208,
+      "phoneticUs": "/rɪˈleɪʃnʃɪp/",
+      "phoneticUk": "/rɪˈleɪʃnʃɪp/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "关系；人际关系；关联"
+        }
+      ]
     },
     {
       "id": "report",
@@ -2738,7 +5082,19 @@
       "groupId": "g_study",
       "isCenter": false,
       "x": 463.6,
-      "y": 269.6
+      "y": 269.6,
+      "phoneticUs": "/rɪˈpɔːrt/",
+      "phoneticUk": "/rɪˈpɔːt/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "报告；报道；成绩单"
+        },
+        {
+          "pos": "v.",
+          "def": "汇报；报道；举报"
+        }
+      ]
     },
     {
       "id": "research",
@@ -2749,7 +5105,19 @@
       "groupId": "g_study",
       "isCenter": false,
       "x": 770.2,
-      "y": 555.5
+      "y": 555.5,
+      "phoneticUs": "/rɪˈsɜːrtʃ/",
+      "phoneticUk": "/rɪˈsɜːtʃ/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "研究；调查；探索"
+        },
+        {
+          "pos": "v.",
+          "def": "研究；调研"
+        }
+      ]
     },
     {
       "id": "researcher",
@@ -2760,7 +5128,15 @@
       "groupId": "g_study",
       "isCenter": false,
       "x": 962.4,
-      "y": 461.5
+      "y": 461.5,
+      "phoneticUs": "/rɪˈsɜːrtʃər/",
+      "phoneticUk": "/rɪˈsɜːtʃə/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "研究员；调查人员"
+        }
+      ]
     },
     {
       "id": "result",
@@ -2771,7 +5147,19 @@
       "groupId": "g_study",
       "isCenter": false,
       "x": 564.2,
-      "y": 319.8
+      "y": 319.8,
+      "phoneticUs": "/rɪˈzʌlt/",
+      "phoneticUk": "/rɪˈzʌlt/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "结果；成果；成绩"
+        },
+        {
+          "pos": "v.",
+          "def": "导致（result in）；起因于（result from）"
+        }
+      ]
     },
     {
       "id": "right",
@@ -2782,7 +5170,23 @@
       "groupId": "g_quality",
       "isCenter": false,
       "x": 1658.1,
-      "y": -590.7
+      "y": -590.7,
+      "phoneticUs": "/raɪt/",
+      "phoneticUk": "/raɪt/",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "正确地；妥当地；正好"
+        },
+        {
+          "pos": "adj.",
+          "def": "正确的；右边的；恰当的"
+        },
+        {
+          "pos": "n.",
+          "def": "权利；右边"
+        }
+      ]
     },
     {
       "id": "risk",
@@ -2793,7 +5197,19 @@
       "groupId": "g_health",
       "isCenter": false,
       "x": -705.8,
-      "y": 674.3
+      "y": 674.3,
+      "phoneticUs": "/rɪsk/",
+      "phoneticUk": "/rɪsk/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "风险；危险；隐患"
+        },
+        {
+          "pos": "v.",
+          "def": "冒……的风险"
+        }
+      ]
     },
     {
       "id": "same",
@@ -2804,7 +5220,19 @@
       "groupId": "g_quality",
       "isCenter": false,
       "x": 1587.6,
-      "y": -531.2
+      "y": -531.2,
+      "phoneticUs": "/seɪm/",
+      "phoneticUk": "/seɪm/",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "相同的；同一个的"
+        },
+        {
+          "pos": "pron.",
+          "def": "同样的事物"
+        }
+      ]
     },
     {
       "id": "say",
@@ -2815,7 +5243,15 @@
       "groupId": "g_mind",
       "isCenter": false,
       "x": -1147.6,
-      "y": -687.1
+      "y": -687.1,
+      "phoneticUs": "/seɪ/",
+      "phoneticUk": "/seɪ/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "说；讲；表示；表明"
+        }
+      ]
     },
     {
       "id": "school",
@@ -2826,7 +5262,15 @@
       "groupId": "g_study",
       "isCenter": false,
       "x": 431,
-      "y": 349.2
+      "y": 349.2,
+      "phoneticUs": "/skuːl/",
+      "phoneticUk": "/skuːl/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "学校；中小学；学派"
+        }
+      ]
     },
     {
       "id": "science",
@@ -2837,7 +5281,15 @@
       "groupId": "g_study",
       "isCenter": false,
       "x": 827.8,
-      "y": 310
+      "y": 310,
+      "phoneticUs": "/ˈsaɪəns/",
+      "phoneticUk": "/ˈsaɪəns/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "科学；学科；理科"
+        }
+      ]
     },
     {
       "id": "scientist",
@@ -2848,7 +5300,15 @@
       "groupId": "g_study",
       "isCenter": false,
       "x": 962.2,
-      "y": 352
+      "y": 352,
+      "phoneticUs": "/ˈsaɪəntɪst/",
+      "phoneticUk": "/ˈsaɪəntɪst/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "科学家"
+        }
+      ]
     },
     {
       "id": "see",
@@ -2859,7 +5319,15 @@
       "groupId": "g_mind",
       "isCenter": false,
       "x": -1251.9,
-      "y": -745.9
+      "y": -745.9,
+      "phoneticUs": "/siː/",
+      "phoneticUk": "/siː/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "看见；明白；会面"
+        }
+      ]
     },
     {
       "id": "seem",
@@ -2870,7 +5338,15 @@
       "groupId": "g_mind",
       "isCenter": false,
       "x": -1355.4,
-      "y": -794.4
+      "y": -794.4,
+      "phoneticUs": "/siːm/",
+      "phoneticUk": "/siːm/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "似乎；看起来；显得"
+        }
+      ]
     },
     {
       "id": "self",
@@ -2881,7 +5357,15 @@
       "groupId": "g_people",
       "isCenter": false,
       "x": -638,
-      "y": -174.1
+      "y": -174.1,
+      "phoneticUs": "/self/",
+      "phoneticUk": "/self/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "自己；自我"
+        }
+      ]
     },
     {
       "id": "sense",
@@ -2892,7 +5376,19 @@
       "groupId": "g_health",
       "isCenter": false,
       "x": -621.2,
-      "y": 613.9
+      "y": 613.9,
+      "phoneticUs": "/sens/",
+      "phoneticUk": "/sens/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "感觉；意识；意义"
+        },
+        {
+          "pos": "v.",
+          "def": "感觉到；察觉到"
+        }
+      ]
     },
     {
       "id": "service",
@@ -2903,7 +5399,15 @@
       "groupId": "g_work",
       "isCenter": false,
       "x": -379.6,
-      "y": -1341.9
+      "y": -1341.9,
+      "phoneticUs": "/ˈsɜːrvɪs/",
+      "phoneticUk": "/ˈsɜːvɪs/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "服务；业务；公共服务"
+        }
+      ]
     },
     {
       "id": "set",
@@ -2914,7 +5418,19 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 811.6,
-      "y": 1122.6
+      "y": 1122.6,
+      "phoneticUs": "/set/",
+      "phoneticUk": "/set/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "设定；设置；放置"
+        },
+        {
+          "pos": "n.",
+          "def": "一套；一组；集合"
+        }
+      ]
     },
     {
       "id": "she",
@@ -2925,7 +5441,15 @@
       "groupId": "g_pronoun",
       "isCenter": false,
       "x": 497.3,
-      "y": -1206
+      "y": -1206,
+      "phoneticUs": "/ʃiː/",
+      "phoneticUk": "/ʃiː/",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "她（主格）"
+        }
+      ]
     },
     {
       "id": "should",
@@ -2936,7 +5460,15 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1658.3,
-      "y": 283.7
+      "y": 283.7,
+      "phoneticUs": "/ʃʊd/",
+      "phoneticUk": "/ʃʊd/",
+      "meanings": [
+        {
+          "pos": "modal",
+          "def": "应该；应当"
+        }
+      ]
     },
     {
       "id": "show",
@@ -2947,7 +5479,19 @@
       "groupId": "g_mind",
       "isCenter": false,
       "x": -1267.4,
-      "y": -675.2
+      "y": -675.2,
+      "phoneticUs": "/ʃoʊ/",
+      "phoneticUk": "/ʃəʊ/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "展示；显现；表明；带看"
+        },
+        {
+          "pos": "n.",
+          "def": "节目；演出；展览"
+        }
+      ]
     },
     {
       "id": "since",
@@ -2958,7 +5502,19 @@
       "groupId": "g_time",
       "isCenter": false,
       "x": 561.9,
-      "y": -522.4
+      "y": -522.4,
+      "phoneticUs": "/sɪns/",
+      "phoneticUk": "/sɪns/",
+      "meanings": [
+        {
+          "pos": "conj.",
+          "def": "因为；既然；自从……以来"
+        },
+        {
+          "pos": "prep.",
+          "def": "自……以来"
+        }
+      ]
     },
     {
       "id": "skill",
@@ -2969,7 +5525,15 @@
       "groupId": "g_study",
       "isCenter": false,
       "x": 334.5,
-      "y": 410.1
+      "y": 410.1,
+      "phoneticUs": "/skɪl/",
+      "phoneticUk": "/skɪl/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "技能；技巧；本领"
+        }
+      ]
     },
     {
       "id": "sleep",
@@ -2980,7 +5544,19 @@
       "groupId": "g_health",
       "isCenter": false,
       "x": -721.2,
-      "y": 584.7
+      "y": 584.7,
+      "phoneticUs": "/sliːp/",
+      "phoneticUk": "/sliːp/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "睡眠；睡觉"
+        },
+        {
+          "pos": "v.",
+          "def": "睡觉；入睡"
+        }
+      ]
     },
     {
       "id": "small",
@@ -2991,7 +5567,15 @@
       "groupId": "g_quality",
       "isCenter": false,
       "x": 1543.1,
-      "y": -613.7
+      "y": -613.7,
+      "phoneticUs": "/smɔːl/",
+      "phoneticUk": "/smɔːl/",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "小的；少量的"
+        }
+      ]
     },
     {
       "id": "so",
@@ -3002,7 +5586,19 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1449.6,
-      "y": 27.1
+      "y": 27.1,
+      "phoneticUs": "/soʊ/",
+      "phoneticUk": "/səʊ/",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "如此；这么；非常"
+        },
+        {
+          "pos": "conj.",
+          "def": "所以；因此；以便（so that）"
+        }
+      ]
     },
     {
       "id": "social",
@@ -3013,7 +5609,15 @@
       "groupId": "g_people",
       "isCenter": false,
       "x": -717,
-      "y": -224.6
+      "y": -224.6,
+      "phoneticUs": "/ˈsoʊʃl/",
+      "phoneticUk": "/ˈsəʊʃl/",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "社会的；群居的；社交的"
+        }
+      ]
     },
     {
       "id": "some",
@@ -3024,7 +5628,19 @@
       "groupId": "g_quality",
       "isCenter": false,
       "x": 1486.7,
-      "y": -548.7
+      "y": -548.7,
+      "phoneticUs": "/sʌm/",
+      "phoneticUk": "/sʌm/",
+      "meanings": [
+        {
+          "pos": "det.",
+          "def": "一些；某些；大约"
+        },
+        {
+          "pos": "pron.",
+          "def": "一些；部分人或物"
+        }
+      ]
     },
     {
       "id": "something",
@@ -3035,7 +5651,15 @@
       "groupId": "g_pronoun",
       "isCenter": false,
       "x": 889.8,
-      "y": -1483.1
+      "y": -1483.1,
+      "phoneticUs": "/ˈsʌmθɪŋ/",
+      "phoneticUk": "/ˈsʌmθɪŋ/",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "某事；某物；某种东西"
+        }
+      ]
     },
     {
       "id": "space",
@@ -3046,7 +5670,15 @@
       "groupId": "g_health",
       "isCenter": false,
       "x": -402.4,
-      "y": 623.5
+      "y": 623.5,
+      "phoneticUs": "/speɪs/",
+      "phoneticUk": "/speɪs/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "空间；空地；太空"
+        }
+      ]
     },
     {
       "id": "spend",
@@ -3057,7 +5689,15 @@
       "groupId": "g_work",
       "isCenter": false,
       "x": -737.5,
-      "y": -1206
+      "y": -1206,
+      "phoneticUs": "/spend/",
+      "phoneticUk": "/spend/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "花费（钱/时间）；度过"
+        }
+      ]
     },
     {
       "id": "start",
@@ -3068,7 +5708,19 @@
       "groupId": "g_time",
       "isCenter": false,
       "x": 330.7,
-      "y": -448.6
+      "y": -448.6,
+      "phoneticUs": "/stɑːrt/",
+      "phoneticUk": "/stɑːt/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "出发；开始；启动"
+        },
+        {
+          "pos": "n.",
+          "def": "起点；开端"
+        }
+      ]
     },
     {
       "id": "state",
@@ -3079,7 +5731,19 @@
       "groupId": "g_people",
       "isCenter": false,
       "x": -731.2,
-      "y": -42.3
+      "y": -42.3,
+      "phoneticUs": "/steɪt/",
+      "phoneticUk": "/steɪt/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "州；国家；状态"
+        },
+        {
+          "pos": "v.",
+          "def": "陈述；说明"
+        }
+      ]
     },
     {
       "id": "stay",
@@ -3090,7 +5754,19 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 215.8,
-      "y": 1140.9
+      "y": 1140.9,
+      "phoneticUs": "/steɪ/",
+      "phoneticUk": "/steɪ/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "停留；待在；保持"
+        },
+        {
+          "pos": "n.",
+          "def": "停留；逗留"
+        }
+      ]
     },
     {
       "id": "still",
@@ -3101,7 +5777,19 @@
       "groupId": "g_time",
       "isCenter": false,
       "x": 276.1,
-      "y": -266.8
+      "y": -266.8,
+      "phoneticUs": "/stɪl/",
+      "phoneticUk": "/stɪl/",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "即便如此；仍然；还是"
+        },
+        {
+          "pos": "adj.",
+          "def": "静止的；平静的"
+        }
+      ]
     },
     {
       "id": "stress",
@@ -3112,7 +5800,19 @@
       "groupId": "g_health",
       "isCenter": false,
       "x": -509.4,
-      "y": 580.2
+      "y": 580.2,
+      "phoneticUs": "/stres/",
+      "phoneticUk": "/stres/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "压力；紧张；重音"
+        },
+        {
+          "pos": "v.",
+          "def": "强调；重读"
+        }
+      ]
     },
     {
       "id": "student",
@@ -3123,7 +5823,15 @@
       "groupId": "g_study",
       "isCenter": false,
       "x": 854.5,
-      "y": 259.8
+      "y": 259.8,
+      "phoneticUs": "/ˈstuːdnt/",
+      "phoneticUk": "/ˈstjuːdnt/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "学生；学员；研究者"
+        }
+      ]
     },
     {
       "id": "study",
@@ -3134,7 +5842,19 @@
       "groupId": "g_study",
       "isCenter": true,
       "x": 631.1,
-      "y": 414.1
+      "y": 414.1,
+      "phoneticUs": "/ˈstʌdi/",
+      "phoneticUk": "/ˈstʌdi/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "研究；学习；攻读"
+        },
+        {
+          "pos": "n.",
+          "def": "研究；学习；书房"
+        }
+      ]
     },
     {
       "id": "success",
@@ -3145,7 +5865,15 @@
       "groupId": "g_work",
       "isCenter": false,
       "x": -418,
-      "y": -1422.6
+      "y": -1422.6,
+      "phoneticUs": "/səkˈses/",
+      "phoneticUk": "/səkˈses/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "成功；成就；成功的人或事"
+        }
+      ]
     },
     {
       "id": "such",
@@ -3156,7 +5884,19 @@
       "groupId": "g_quality",
       "isCenter": false,
       "x": 1406.2,
-      "y": -608.6
+      "y": -608.6,
+      "phoneticUs": "/sʌtʃ/",
+      "phoneticUk": "/sʌtʃ/",
+      "meanings": [
+        {
+          "pos": "det.",
+          "def": "这样的；如此的"
+        },
+        {
+          "pos": "pron.",
+          "def": "这样的人或事物"
+        }
+      ]
     },
     {
       "id": "suggest",
@@ -3167,7 +5907,15 @@
       "groupId": "g_mind",
       "isCenter": false,
       "x": -1691,
-      "y": -692.6
+      "y": -692.6,
+      "phoneticUs": "/səɡˈdʒest/",
+      "phoneticUk": "/səɡˈdʒest/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "建议；提出；表明；暗示"
+        }
+      ]
     },
     {
       "id": "support",
@@ -3178,7 +5926,19 @@
       "groupId": "g_work",
       "isCenter": false,
       "x": -710.8,
-      "y": -1272.8
+      "y": -1272.8,
+      "phoneticUs": "/səˈpɔːrt/",
+      "phoneticUk": "/səˈpɔːt/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "支持；帮助；支撑"
+        },
+        {
+          "pos": "v.",
+          "def": "支持；资助；支撑"
+        }
+      ]
     },
     {
       "id": "survey",
@@ -3189,7 +5949,19 @@
       "groupId": "g_study",
       "isCenter": false,
       "x": 585.9,
-      "y": 235.3
+      "y": 235.3,
+      "phoneticUs": "/ˈsɜːrveɪ/",
+      "phoneticUk": "/ˈsɜːveɪ/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "调查；问卷调查；概览"
+        },
+        {
+          "pos": "v.",
+          "def": "调查；审视；勘测"
+        }
+      ]
     },
     {
       "id": "system",
@@ -3200,7 +5972,15 @@
       "groupId": "g_work",
       "isCenter": false,
       "x": -501,
-      "y": -1370.2
+      "y": -1370.2,
+      "phoneticUs": "/ˈsɪstəm/",
+      "phoneticUk": "/ˈsɪstəm/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "系统；体系；制度"
+        }
+      ]
     },
     {
       "id": "take",
@@ -3211,7 +5991,15 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 302.6,
-      "y": 1065.8
+      "y": 1065.8,
+      "phoneticUs": "/teɪk/",
+      "phoneticUk": "/teɪk/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "吸（一口气）；采取；拿；花费"
+        }
+      ]
     },
     {
       "id": "teacher",
@@ -3222,7 +6010,15 @@
       "groupId": "g_study",
       "isCenter": false,
       "x": 702.8,
-      "y": 267.1
+      "y": 267.1,
+      "phoneticUs": "/ˈtiːtʃər/",
+      "phoneticUk": "/ˈtiːtʃə/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "教师；老师；导师"
+        }
+      ]
     },
     {
       "id": "team",
@@ -3233,7 +6029,15 @@
       "groupId": "g_people",
       "isCenter": false,
       "x": -693.9,
-      "y": -106.7
+      "y": -106.7,
+      "phoneticUs": "/tiːm/",
+      "phoneticUk": "/tiːm/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "团队；小组；队"
+        }
+      ]
     },
     {
       "id": "technology",
@@ -3244,7 +6048,15 @@
       "groupId": "g_work",
       "isCenter": false,
       "x": -575.3,
-      "y": -1319.7
+      "y": -1319.7,
+      "phoneticUs": "/tekˈnɑːlədʒi/",
+      "phoneticUk": "/tekˈnɑːlədʒi/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "科技；技术；工艺"
+        }
+      ]
     },
     {
       "id": "tell",
@@ -3255,7 +6067,15 @@
       "groupId": "g_mind",
       "isCenter": false,
       "x": -1369,
-      "y": -728.6
+      "y": -728.6,
+      "phoneticUs": "/tel/",
+      "phoneticUk": "/tel/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "告诉；叮嘱；讲述；分辨"
+        }
+      ]
     },
     {
       "id": "tend",
@@ -3266,7 +6086,15 @@
       "groupId": "g_mind",
       "isCenter": false,
       "x": -1565,
-      "y": -714.9
+      "y": -714.9,
+      "phoneticUs": "/tend/",
+      "phoneticUk": "/tend/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "往往；倾向于；照料"
+        }
+      ]
     },
     {
       "id": "term",
@@ -3277,7 +6105,15 @@
       "groupId": "g_study",
       "isCenter": false,
       "x": 341.9,
-      "y": 291.2
+      "y": 291.2,
+      "phoneticUs": "/tɜːrm/",
+      "phoneticUk": "/tɜːm/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "期限；时期；术语；学期"
+        }
+      ]
     },
     {
       "id": "than",
@@ -3288,7 +6124,19 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1447,
-      "y": 112.1
+      "y": 112.1,
+      "phoneticUs": "/ðæn/",
+      "phoneticUk": "/ðæn/",
+      "meanings": [
+        {
+          "pos": "conj.",
+          "def": "比（引导比较对象）"
+        },
+        {
+          "pos": "prep.",
+          "def": "比；超过"
+        }
+      ]
     },
     {
       "id": "that",
@@ -3299,7 +6147,19 @@
       "groupId": "g_pronoun",
       "isCenter": false,
       "x": 1028.6,
-      "y": -1309.8
+      "y": -1309.8,
+      "phoneticUs": "/ðæt/",
+      "phoneticUk": "/ðæt/",
+      "meanings": [
+        {
+          "pos": "conj.",
+          "def": "引导宾语、定语或同位语从句"
+        },
+        {
+          "pos": "pron.",
+          "def": "那；那个"
+        }
+      ]
     },
     {
       "id": "the",
@@ -3310,7 +6170,15 @@
       "groupId": "g_pronoun",
       "isCenter": false,
       "x": 608.5,
-      "y": -1348.1
+      "y": -1348.1,
+      "phoneticUs": "/ðə/",
+      "phoneticUk": "/ðə/",
+      "meanings": [
+        {
+          "pos": "art.",
+          "def": "这；那（定冠词，表特指或独一无二）"
+        }
+      ]
     },
     {
       "id": "their",
@@ -3321,7 +6189,15 @@
       "groupId": "g_pronoun",
       "isCenter": false,
       "x": 858.1,
-      "y": -1316.9
+      "y": -1316.9,
+      "phoneticUs": "/ðer/",
+      "phoneticUk": "/ðeə/",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "他们的；她们的；它们的"
+        }
+      ]
     },
     {
       "id": "them",
@@ -3332,7 +6208,15 @@
       "groupId": "g_pronoun",
       "isCenter": false,
       "x": 572.3,
-      "y": -1257
+      "y": -1257,
+      "phoneticUs": "/ðem/",
+      "phoneticUk": "/ðem/",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "他们；它们（they 的宾格）"
+        }
+      ]
     },
     {
       "id": "themselves",
@@ -3343,7 +6227,15 @@
       "groupId": "g_pronoun",
       "isCenter": false,
       "x": 390.8,
-      "y": -1263.5
+      "y": -1263.5,
+      "phoneticUs": "/ðəmˈselvz/",
+      "phoneticUk": "/ðəmˈselvz/",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "他们自己（反身代词）"
+        }
+      ]
     },
     {
       "id": "then",
@@ -3354,7 +6246,15 @@
       "groupId": "g_time",
       "isCenter": false,
       "x": 643.8,
-      "y": -652.7
+      "y": -652.7,
+      "phoneticUs": "/ðen/",
+      "phoneticUk": "/ðen/",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "随后；然后；那时；那么"
+        }
+      ]
     },
     {
       "id": "there",
@@ -3365,7 +6265,19 @@
       "groupId": "g_pronoun",
       "isCenter": false,
       "x": 845,
-      "y": -1416.8
+      "y": -1416.8,
+      "phoneticUs": "/ðer/",
+      "phoneticUk": "/ðeə/",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "那里；在那里；存在（there be）"
+        },
+        {
+          "pos": "pron.",
+          "def": "引导存在句（无实义）"
+        }
+      ]
     },
     {
       "id": "these",
@@ -3376,7 +6288,19 @@
       "groupId": "g_pronoun",
       "isCenter": false,
       "x": 999.7,
-      "y": -1420.5
+      "y": -1420.5,
+      "phoneticUs": "/ðiːz/",
+      "phoneticUk": "/ðiːz/",
+      "meanings": [
+        {
+          "pos": "det.",
+          "def": "这些的（this 的复数）"
+        },
+        {
+          "pos": "pron.",
+          "def": "这些"
+        }
+      ]
     },
     {
       "id": "they",
@@ -3387,7 +6311,15 @@
       "groupId": "g_pronoun",
       "isCenter": true,
       "x": 715.6,
-      "y": -1267.4
+      "y": -1267.4,
+      "phoneticUs": "/ðeɪ/",
+      "phoneticUk": "/ðeɪ/",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "他们；她们；它们（主格）"
+        }
+      ]
     },
     {
       "id": "thing",
@@ -3398,7 +6330,15 @@
       "groupId": "g_pronoun",
       "isCenter": false,
       "x": 406.8,
-      "y": -1157.9
+      "y": -1157.9,
+      "phoneticUs": "/θɪŋ/",
+      "phoneticUk": "/θɪŋ/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "事情；事物；东西"
+        }
+      ]
     },
     {
       "id": "think",
@@ -3409,7 +6349,15 @@
       "groupId": "g_mind",
       "isCenter": true,
       "x": -1398.7,
-      "y": -556.7
+      "y": -556.7,
+      "phoneticUs": "/θɪŋk/",
+      "phoneticUk": "/θɪŋk/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "思考；认为；想"
+        }
+      ]
     },
     {
       "id": "this",
@@ -3420,7 +6368,19 @@
       "groupId": "g_pronoun",
       "isCenter": false,
       "x": 499.9,
-      "y": -1318
+      "y": -1318,
+      "phoneticUs": "/ðɪs/",
+      "phoneticUk": "/ðɪs/",
+      "meanings": [
+        {
+          "pos": "det.",
+          "def": "这；这个（近指单数）"
+        },
+        {
+          "pos": "pron.",
+          "def": "这；这个"
+        }
+      ]
     },
     {
       "id": "those",
@@ -3431,7 +6391,15 @@
       "groupId": "g_pronoun",
       "isCenter": false,
       "x": 758,
-      "y": -1468
+      "y": -1468,
+      "phoneticUs": "/ðoʊz/",
+      "phoneticUk": "/ðəʊz/",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "那些；那些人（that 的复数）"
+        }
+      ]
     },
     {
       "id": "three",
@@ -3442,7 +6410,15 @@
       "groupId": "g_time",
       "isCenter": false,
       "x": 563.5,
-      "y": -593.5
+      "y": -593.5,
+      "phoneticUs": "/θriː/",
+      "phoneticUk": "/θriː/",
+      "meanings": [
+        {
+          "pos": "num.",
+          "def": "三；三个"
+        }
+      ]
     },
     {
       "id": "through",
@@ -3453,7 +6429,19 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1715.3,
-      "y": 143.8
+      "y": 143.8,
+      "phoneticUs": "/θruː/",
+      "phoneticUk": "/θruː/",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "穿过；熬过；通过"
+        },
+        {
+          "pos": "adv.",
+          "def": "自始至终；彻底；穿过"
+        }
+      ]
     },
     {
       "id": "time",
@@ -3464,7 +6452,15 @@
       "groupId": "g_time",
       "isCenter": true,
       "x": 553.6,
-      "y": -415
+      "y": -415,
+      "phoneticUs": "/taɪm/",
+      "phoneticUk": "/taɪm/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "时间；次数；时代"
+        }
+      ]
     },
     {
       "id": "to",
@@ -3475,7 +6471,19 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1527.6,
-      "y": 163.2
+      "y": 163.2,
+      "phoneticUs": "/tuː/",
+      "phoneticUk": "/tuː/",
+      "meanings": [
+        {
+          "pos": "inf.",
+          "def": "构成动词不定式（to do）"
+        },
+        {
+          "pos": "prep.",
+          "def": "去；向；到；对于"
+        }
+      ]
     },
     {
       "id": "today",
@@ -3486,7 +6494,19 @@
       "groupId": "g_time",
       "isCenter": false,
       "x": 317.6,
-      "y": -330.4
+      "y": -330.4,
+      "phoneticUs": "/təˈdeɪ/",
+      "phoneticUk": "/təˈdeɪ/",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "今天；如今；现今"
+        },
+        {
+          "pos": "n.",
+          "def": "今天；当今；现代"
+        }
+      ]
     },
     {
       "id": "too",
@@ -3497,7 +6517,15 @@
       "groupId": "g_quality",
       "isCenter": false,
       "x": 1343.6,
-      "y": -535.7
+      "y": -535.7,
+      "phoneticUs": "/tuː/",
+      "phoneticUk": "/tuː/",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "也（放句尾）；太；过于"
+        }
+      ]
     },
     {
       "id": "try",
@@ -3508,7 +6536,19 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 620.5,
-      "y": 1010.1
+      "y": 1010.1,
+      "phoneticUs": "/traɪ/",
+      "phoneticUk": "/traɪ/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "尝试；努力；试图"
+        },
+        {
+          "pos": "n.",
+          "def": "尝试；努力"
+        }
+      ]
     },
     {
       "id": "turn",
@@ -3519,7 +6559,19 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 541.8,
-      "y": 1065.6
+      "y": 1065.6,
+      "phoneticUs": "/tɜːrn/",
+      "phoneticUk": "/tɜːn/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "转变；转化；转动"
+        },
+        {
+          "pos": "n.",
+          "def": "轮次；转弯；变化"
+        }
+      ]
     },
     {
       "id": "two",
@@ -3530,7 +6582,15 @@
       "groupId": "g_time",
       "isCenter": false,
       "x": 249.8,
-      "y": -506.7
+      "y": -506.7,
+      "phoneticUs": "/tuː/",
+      "phoneticUk": "/tuː/",
+      "meanings": [
+        {
+          "pos": "num.",
+          "def": "二；两个"
+        }
+      ]
     },
     {
       "id": "understand",
@@ -3541,7 +6601,15 @@
       "groupId": "g_study",
       "isCenter": false,
       "x": 891.6,
-      "y": 210.1
+      "y": 210.1,
+      "phoneticUs": "/ˌʌndərˈstænd/",
+      "phoneticUk": "/ˌʌndəˈstænd/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "理解；明白；领会"
+        }
+      ]
     },
     {
       "id": "university",
@@ -3552,7 +6620,15 @@
       "groupId": "g_study",
       "isCenter": false,
       "x": 721.9,
-      "y": 191.8
+      "y": 191.8,
+      "phoneticUs": "/ˌjuːnɪˈvɜːrsəti/",
+      "phoneticUk": "/ˌjuːnɪˈvɜːsəti/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "（综合性）大学"
+        }
+      ]
     },
     {
       "id": "up",
@@ -3563,7 +6639,19 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1576.7,
-      "y": 435.9
+      "y": 435.9,
+      "phoneticUs": "/ʌp/",
+      "phoneticUk": "/ʌp/",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "向上；起来；彻底"
+        },
+        {
+          "pos": "prep.",
+          "def": "沿着……向上"
+        }
+      ]
     },
     {
       "id": "us",
@@ -3574,7 +6662,15 @@
       "groupId": "g_pronoun",
       "isCenter": false,
       "x": 649.7,
-      "y": -1430.5
+      "y": -1430.5,
+      "phoneticUs": "/ʌs/",
+      "phoneticUk": "/ʌs/",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "我们（we 的宾格）"
+        }
+      ]
     },
     {
       "id": "use",
@@ -3585,7 +6681,19 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 503.6,
-      "y": 1001
+      "y": 1001,
+      "phoneticUs": "/juːz/",
+      "phoneticUk": "/juːz/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "使用；利用；运用"
+        },
+        {
+          "pos": "n.",
+          "def": "用途；使用；益处"
+        }
+      ]
     },
     {
       "id": "used",
@@ -3596,7 +6704,19 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 441.8,
-      "y": 1079.3
+      "y": 1079.3,
+      "phoneticUs": "/juːst/",
+      "phoneticUk": "/juːst/",
+      "meanings": [
+        {
+          "pos": "aux.",
+          "def": "过去常常（used to do）"
+        },
+        {
+          "pos": "adj.",
+          "def": "习惯的；二手的；用过的"
+        }
+      ]
     },
     {
       "id": "very",
@@ -3607,7 +6727,19 @@
       "groupId": "g_quality",
       "isCenter": false,
       "x": 1224.7,
-      "y": -509.3
+      "y": -509.3,
+      "phoneticUs": "/ˈveri/",
+      "phoneticUk": "/ˈveri/",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "非常；很；极其"
+        },
+        {
+          "pos": "adj.",
+          "def": "正是的；最起码的（强调）"
+        }
+      ]
     },
     {
       "id": "want",
@@ -3618,7 +6750,15 @@
       "groupId": "g_action",
       "isCenter": false,
       "x": 400.2,
-      "y": 1017.8
+      "y": 1017.8,
+      "phoneticUs": "/wɑːnt/",
+      "phoneticUk": "/wɒnt/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "想要；希望；需要"
+        }
+      ]
     },
     {
       "id": "was",
@@ -3629,7 +6769,15 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1362,
-      "y": 147
+      "y": 147,
+      "phoneticUs": "/wɑːz/",
+      "phoneticUk": "/wɒz/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "是（am/is 的过去式）"
+        }
+      ]
     },
     {
       "id": "water",
@@ -3640,7 +6788,19 @@
       "groupId": "g_health",
       "isCenter": false,
       "x": -599.5,
-      "y": 527
+      "y": 527,
+      "phoneticUs": "/ˈwɔːtər/",
+      "phoneticUk": "/ˈwɔːtə/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "水；水域；雨水"
+        },
+        {
+          "pos": "v.",
+          "def": "浇水；给……喝水"
+        }
+      ]
     },
     {
       "id": "way",
@@ -3651,7 +6811,15 @@
       "groupId": "g_mind",
       "isCenter": false,
       "x": -1468.5,
-      "y": -777.8
+      "y": -777.8,
+      "phoneticUs": "/weɪ/",
+      "phoneticUk": "/weɪ/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "方式；方法；道路"
+        }
+      ]
     },
     {
       "id": "we",
@@ -3662,7 +6830,15 @@
       "groupId": "g_pronoun",
       "isCenter": false,
       "x": 744.3,
-      "y": -1372.8
+      "y": -1372.8,
+      "phoneticUs": "/wiː/",
+      "phoneticUk": "/wiː/",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "我们（主格）"
+        }
+      ]
     },
     {
       "id": "week",
@@ -3673,7 +6849,15 @@
       "groupId": "g_time",
       "isCenter": false,
       "x": 461,
-      "y": -570
+      "y": -570,
+      "phoneticUs": "/wiːk/",
+      "phoneticUk": "/wiːk/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "周；星期"
+        }
+      ]
     },
     {
       "id": "well",
@@ -3684,7 +6868,19 @@
       "groupId": "g_quality",
       "isCenter": false,
       "x": 1291.8,
-      "y": -586.3
+      "y": -586.3,
+      "phoneticUs": "/wel/",
+      "phoneticUk": "/wel/",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "很好地；充分地；恰当地"
+        },
+        {
+          "pos": "adj.",
+          "def": "健康的；良好的"
+        }
+      ]
     },
     {
       "id": "were",
@@ -3695,7 +6891,15 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1445.7,
-      "y": 195.1
+      "y": 195.1,
+      "phoneticUs": "/wɜːr/",
+      "phoneticUk": "/wɜː/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "是；曾有（are 的过去式）"
+        }
+      ]
     },
     {
       "id": "what",
@@ -3706,7 +6910,19 @@
       "groupId": "g_pronoun",
       "isCenter": false,
       "x": 669,
-      "y": -1519
+      "y": -1519,
+      "phoneticUs": "/wɑːt/",
+      "phoneticUk": "/wɒt/",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "什么；所……的事物"
+        },
+        {
+          "pos": "det.",
+          "def": "什么；多么"
+        }
+      ]
     },
     {
       "id": "when",
@@ -3717,7 +6933,19 @@
       "groupId": "g_time",
       "isCenter": false,
       "x": 237.2,
-      "y": -390.8
+      "y": -390.8,
+      "phoneticUs": "/wen/",
+      "phoneticUk": "/wen/",
+      "meanings": [
+        {
+          "pos": "conj.",
+          "def": "当……时候；既然"
+        },
+        {
+          "pos": "adv.",
+          "def": "什么时候；在何时"
+        }
+      ]
     },
     {
       "id": "where",
@@ -3728,7 +6956,19 @@
       "groupId": "g_time",
       "isCenter": false,
       "x": 515.3,
-      "y": -658.6
+      "y": -658.6,
+      "phoneticUs": "/wer/",
+      "phoneticUk": "/weə/",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "在哪里；在……的地方"
+        },
+        {
+          "pos": "conj.",
+          "def": "在……的地方"
+        }
+      ]
     },
     {
       "id": "whether",
@@ -3739,7 +6979,15 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1819.5,
-      "y": 201.3
+      "y": 201.3,
+      "phoneticUs": "/ˈweðər/",
+      "phoneticUk": "/ˈweðə/",
+      "meanings": [
+        {
+          "pos": "conj.",
+          "def": "无论；不管；是否"
+        }
+      ]
     },
     {
       "id": "which",
@@ -3750,7 +6998,19 @@
       "groupId": "g_pronoun",
       "isCenter": false,
       "x": 537.6,
-      "y": -1398.6
+      "y": -1398.6,
+      "phoneticUs": "/wɪtʃ/",
+      "phoneticUk": "/wɪtʃ/",
+      "meanings": [
+        {
+          "pos": "det.",
+          "def": "哪一个；哪条"
+        },
+        {
+          "pos": "pron.",
+          "def": "哪一个；那个（关系代词）"
+        }
+      ]
     },
     {
       "id": "while",
@@ -3761,7 +7021,19 @@
       "groupId": "g_time",
       "isCenter": false,
       "x": 355.3,
-      "y": -544
+      "y": -544,
+      "phoneticUs": "/waɪl/",
+      "phoneticUk": "/waɪl/",
+      "meanings": [
+        {
+          "pos": "conj.",
+          "def": "而（表对比）；当……时候；虽然"
+        },
+        {
+          "pos": "n.",
+          "def": "一会儿；一段时间"
+        }
+      ]
     },
     {
       "id": "who",
@@ -3772,7 +7044,15 @@
       "groupId": "g_pronoun",
       "isCenter": false,
       "x": 465.7,
-      "y": -1450
+      "y": -1450,
+      "phoneticUs": "/huː/",
+      "phoneticUk": "/huː/",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "谁；……的人（引导定语从句指人）"
+        }
+      ]
     },
     {
       "id": "why",
@@ -3783,7 +7063,15 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1532,
-      "y": 69.4
+      "y": 69.4,
+      "phoneticUs": "/waɪ/",
+      "phoneticUk": "/waɪ/",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "为什么；……的原因"
+        }
+      ]
     },
     {
       "id": "will",
@@ -3794,7 +7082,19 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1610.3,
-      "y": 119.1
+      "y": 119.1,
+      "phoneticUs": "/wɪl/",
+      "phoneticUk": "/wɪl/",
+      "meanings": [
+        {
+          "pos": "aux.",
+          "def": "将会；将要（构成将来时）"
+        },
+        {
+          "pos": "modal",
+          "def": "愿意；总是；意志"
+        }
+      ]
     },
     {
       "id": "with",
@@ -3805,7 +7105,15 @@
       "groupId": "g_grammar",
       "isCenter": true,
       "x": -1469.3,
-      "y": 306
+      "y": 306,
+      "phoneticUs": "/wɪð/",
+      "phoneticUk": "/wɪð/",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "具有；带有；和……一起；用"
+        }
+      ]
     },
     {
       "id": "without",
@@ -3816,7 +7124,15 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1766.8,
-      "y": 94.1
+      "y": 94.1,
+      "phoneticUs": "/wɪˈðaʊt/",
+      "phoneticUk": "/wɪˈðaʊt/",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "没有；缺乏（with 的反义词）"
+        }
+      ]
     },
     {
       "id": "woman",
@@ -3827,7 +7143,15 @@
       "groupId": "g_people",
       "isCenter": false,
       "x": -479.7,
-      "y": -284.8
+      "y": -284.8,
+      "phoneticUs": "/ˈwʊmən/",
+      "phoneticUk": "/ˈwʊmən/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "女人；女性"
+        }
+      ]
     },
     {
       "id": "word",
@@ -3838,7 +7162,15 @@
       "groupId": "g_study",
       "isCenter": false,
       "x": 412.5,
-      "y": 217.5
+      "y": 217.5,
+      "phoneticUs": "/wɜːrd/",
+      "phoneticUk": "/wɜːd/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "单词；词；话语"
+        }
+      ]
     },
     {
       "id": "work",
@@ -3849,7 +7181,19 @@
       "groupId": "g_work",
       "isCenter": true,
       "x": -417.6,
-      "y": -1163.4
+      "y": -1163.4,
+      "phoneticUs": "/wɜːrk/",
+      "phoneticUk": "/wɜːk/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "工作；劳动；作品"
+        },
+        {
+          "pos": "v.",
+          "def": "工作；运转；起作用"
+        }
+      ]
     },
     {
       "id": "working",
@@ -3860,7 +7204,19 @@
       "groupId": "g_work",
       "isCenter": false,
       "x": -646.3,
-      "y": -1369.5
+      "y": -1369.5,
+      "phoneticUs": "/ˈwɜːrkɪŋ/",
+      "phoneticUk": "/ˈwɜːkɪŋ/",
+      "meanings": [
+        {
+          "pos": "v-ing",
+          "def": "工作（work 的动名词/现在分词）"
+        },
+        {
+          "pos": "adj.",
+          "def": "工作中的；运行正常的"
+        }
+      ]
     },
     {
       "id": "world",
@@ -3871,7 +7227,15 @@
       "groupId": "g_people",
       "isCenter": false,
       "x": -597.7,
-      "y": -264.9
+      "y": -264.9,
+      "phoneticUs": "/wɜːrld/",
+      "phoneticUk": "/wɜːld/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "世界；地球；领域"
+        }
+      ]
     },
     {
       "id": "would",
@@ -3882,7 +7246,15 @@
       "groupId": "g_grammar",
       "isCenter": false,
       "x": -1639.1,
-      "y": 66.1
+      "y": 66.1,
+      "phoneticUs": "/wʊd/",
+      "phoneticUk": "/wʊd/",
+      "meanings": [
+        {
+          "pos": "modal",
+          "def": "会；常常（过去习惯）；愿意（will 的过去式）"
+        }
+      ]
     },
     {
       "id": "write",
@@ -3893,7 +7265,15 @@
       "groupId": "g_study",
       "isCenter": false,
       "x": 525,
-      "y": 181.7
+      "y": 181.7,
+      "phoneticUs": "/raɪt/",
+      "phoneticUk": "/raɪt/",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "写；撰写；记下"
+        }
+      ]
     },
     {
       "id": "year",
@@ -3904,7 +7284,15 @@
       "groupId": "g_time",
       "isCenter": false,
       "x": 405.4,
-      "y": -631.9
+      "y": -631.9,
+      "phoneticUs": "/jɪr/",
+      "phoneticUk": "/jɪə/",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "年；年度"
+        }
+      ]
     },
     {
       "id": "yes",
@@ -3915,7 +7303,19 @@
       "groupId": "g_mind",
       "isCenter": false,
       "x": -1591.4,
-      "y": -766.4
+      "y": -766.4,
+      "phoneticUs": "/jes/",
+      "phoneticUk": "/jes/",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "是；好的；赞成"
+        },
+        {
+          "pos": "n.",
+          "def": "肯定回答；赞成票"
+        }
+      ]
     },
     {
       "id": "you",
@@ -3926,7 +7326,15 @@
       "groupId": "g_pronoun",
       "isCenter": false,
       "x": 567,
-      "y": -1485.6
+      "y": -1485.6,
+      "phoneticUs": "/juː/",
+      "phoneticUk": "/juː/",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "你；你们（主格/宾格同形）"
+        }
+      ]
     },
     {
       "id": "young",
@@ -3937,7 +7345,15 @@
       "groupId": "g_time",
       "isCenter": false,
       "x": 297.7,
-      "y": -594.1
+      "y": -594.1,
+      "phoneticUs": "/jʌŋ/",
+      "phoneticUk": "/jʌŋ/",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "年轻的；幼小的"
+        }
+      ]
     },
     {
       "id": "your",
@@ -3948,7 +7364,15 @@
       "groupId": "g_pronoun",
       "isCenter": false,
       "x": 420.9,
-      "y": -1374.8
+      "y": -1374.8,
+      "phoneticUs": "/jʊr/",
+      "phoneticUk": "/jɔː/",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "你的；你们的"
+        }
+      ]
     }
   ],
   "edges": [

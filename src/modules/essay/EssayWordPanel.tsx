@@ -7,9 +7,9 @@ import {
   Network,
   Sparkles,
   Volume2,
-  X,
 } from 'lucide-react'
-import { formatPosAbbr, getThemeConfig } from '../../constants/themes'
+import { WordCardHeader } from '../../components/WordCardHeader'
+import { getThemeConfig } from '../../constants/themes'
 import { speakWord, useActiveSpeechKey } from '../../services/vocabService'
 import type { EssaySentence, EssayWordDetail, WordSentenceRole } from '../../types/essay'
 import type { ThemeMode, VocabGroup, VocabNode } from '../../types/vocab'
@@ -105,11 +105,11 @@ export function EssayWordPanel({
   }
 
   const displayWord = detail?.word ?? vocabNode?.word ?? selectedWord
-  const phonetic = detail?.phonetic ?? vocabNode?.phonetic ?? ''
+  const phoneticUs = detail?.phoneticUs ?? vocabNode?.phoneticUs ?? detail?.phonetic ?? vocabNode?.phonetic ?? ''
+  const phoneticUk = detail?.phoneticUk ?? vocabNode?.phoneticUk ?? detail?.phonetic ?? vocabNode?.phonetic ?? ''
   const pos = detail?.pos ?? vocabNode?.pos ?? ''
   const meaning = detail?.meaning ?? vocabNode?.meaning ?? '语境辅助词'
-  const wordSpeechKey = `essay-word:${displayWord.toLowerCase()}`
-  const isWordSpeaking = activeSpeechKey === wordSpeechKey
+  const meanings = detail?.meanings ?? vocabNode?.meanings
 
   return (
     <>
@@ -132,65 +132,32 @@ export function EssayWordPanel({
         <div className={`w-10 h-1 rounded-full ${tCfg.isDark ? 'bg-white/20' : 'bg-black/15'}`} />
       </div>
 
-      {/* 1. 单词信息 (Fixed Header) */}
-      <div className={`px-4 sm:px-5 pt-3 lg:pt-4 pb-3.5 border-b shrink-0 ${tCfg.borderClass}`}>
-        <div className="flex items-start justify-between gap-2">
-          <h2 className="text-2xl font-extrabold tracking-tight leading-none pt-0.5 min-w-0 break-words">
-            {displayWord}
-          </h2>
-
-          <div className="flex items-center gap-1.5 shrink-0 flex-wrap justify-end">
+      {/* 1. 单词信息 (Unified Fixed Header: US/UK phonetics + POS-aligned meanings) */}
+      <WordCardHeader
+        word={displayWord}
+        phoneticUs={phoneticUs}
+        phoneticUk={phoneticUk}
+        meanings={meanings}
+        fallbackPos={pos}
+        fallbackMeaning={meaning}
+        theme={theme}
+        speechScope="essay"
+        onClose={onClose}
+        closeButtonMobileOnly
+        actionButton={
+          vocabNode ? (
             <button
               type="button"
-              onClick={() => speakWord(displayWord, wordSpeechKey)}
-              className={`inline-flex items-center gap-1 text-xs px-2.5 py-1 rounded-full font-medium transition cursor-pointer hover:opacity-85 ${
-                isWordSpeaking ? tCfg.accentBtnClass : tCfg.accentSoftClass
-              }`}
-              title={isWordSpeaking ? '点击停止朗读' : '点击朗读单词发音'}
+              onClick={() => onJumpToGraph(vocabNode.id)}
+              className={`inline-flex items-center gap-1 text-xs px-2.5 py-1 rounded-full border transition cursor-pointer ${tCfg.borderClass} ${tCfg.hoverBgClass}`}
+              title="在知识图谱中定位该词"
             >
-              <Volume2 className={`w-3.5 h-3.5 ${isWordSpeaking ? 'animate-pulse' : ''}`} />
-              {isWordSpeaking ? '停止' : '发音'}
+              <Network className="w-3 h-3" />
+              图谱定位
             </button>
-            {vocabNode && (
-              <button
-                type="button"
-                onClick={() => onJumpToGraph(vocabNode.id)}
-                className={`inline-flex items-center gap-1 text-xs px-2.5 py-1 rounded-full border transition cursor-pointer ${tCfg.borderClass} ${tCfg.hoverBgClass}`}
-                title="在知识图谱中定位该词"
-              >
-                <Network className="w-3 h-3" />
-                图谱定位
-              </button>
-            )}
-            <button
-              type="button"
-              onClick={onClose}
-              className={`p-1.5 rounded-lg transition cursor-pointer lg:hidden ${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`}
-              aria-label="关闭卡片"
-            >
-              <X className="w-4 h-4" />
-            </button>
-          </div>
-        </div>
-
-        {(phonetic || pos) && (
-          <div className="mt-2 flex items-center gap-2 flex-wrap">
-            {phonetic && (
-              <span className={`text-sm font-mono ${tCfg.mutedTextClass}`}>{phonetic}</span>
-            )}
-            {pos && (
-              <span
-                className={`text-[11px] font-mono px-2 py-0.5 rounded-md font-medium ${tCfg.subtleBgClass}`}
-                title={pos}
-              >
-                {formatPosAbbr(pos)}
-              </span>
-            )}
-          </div>
-        )}
-
-        <p className="mt-2.5 text-base font-semibold leading-snug">{meaning}</p>
-      </div>
+          ) : undefined
+        }
+      />
 
       {/* Scrollable Body */}
       <div

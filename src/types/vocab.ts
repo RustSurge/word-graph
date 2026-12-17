@@ -10,6 +10,8 @@ export interface VocabGroup {
   id: string
   name: string
   nameEn: string
+  /** Optional 2-char short Chinese label for compact GroupFilterBar pills */
+  shortName?: string
   centerWordId: string
   color: string
   wordCount: number

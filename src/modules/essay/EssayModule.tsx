@@ -1,7 +1,9 @@
 import { useEffect, useMemo, useState } from 'react'
-import { Eye, EyeOff, Highlighter, Volume2 } from 'lucide-react'
+import { BookOpenText, Eye, EyeOff, Highlighter, Network, Volume2 } from 'lucide-react'
+import { DeckPicker } from '../../components/DeckPicker'
 import { ModuleSwitcher } from '../../components/ModuleSwitcher'
 import { ThemePicker } from '../../components/ThemePicker'
+import { DEFAULT_DECK_ID, formatDeckFraction, getDeckById } from '../../constants/decks'
 import {
   classifyPosCategory,
   getThemeConfig,
@@ -16,6 +18,7 @@ import { EssayWordPanel } from './EssayWordPanel'
 
 interface EssayModuleProps {
   activeModule: AppModule
+  activeDeckId: string
   isVisible: boolean
   theme: ThemeMode
   nodeMap: Map<string, VocabNode>
@@ -23,6 +26,7 @@ interface EssayModuleProps {
   pendingFocusWordId: string | null
   onClearPendingFocus: () => void
   onChangeModule: (module: AppModule) => void
+  onChangeDeck: (deckId: string) => void
   onChangeTheme: (theme: ThemeMode) => void
   onJumpToGraph: (nodeId: string) => void
 }
@@ -36,6 +40,7 @@ interface ActiveSelection {
 
 export function EssayModule({
   activeModule,
+  activeDeckId,
   isVisible,
   theme,
   nodeMap,
@@ -43,10 +48,12 @@ export function EssayModule({
   pendingFocusWordId,
   onClearPendingFocus,
   onChangeModule,
+  onChangeDeck,
   onChangeTheme,
   onJumpToGraph,
 }: EssayModuleProps) {
-  const { essay, loading, error } = useEssayData()
+  const activeDeck = getDeckById(activeDeckId)
+  const { essay, loading, error } = useEssayData(activeDeck.essayUrl)
   const [selection, setSelection] = useState<ActiveSelection | null>(null)
   const [initialized, setInitialized] = useState(false)
   const [showTranslation, setShowTranslation] = useState(true)
@@ -230,13 +237,7 @@ export function EssayModule({
         <div className="mx-auto max-w-7xl flex flex-wrap items-center justify-between gap-2">
           <div className="flex items-center gap-2 flex-wrap">
             <ModuleSwitcher activeModule={activeModule} theme={theme} onChange={onChangeModule} />
-            {essay && (
-              <span
-                className={`hidden sm:inline-flex items-center px-3 py-1.5 rounded-xl border text-xs font-medium backdrop-blur-md ${tCfg.panelClass} ${tCfg.mutedTextClass}`}
-              >
-                {essay.meta.totalTargetWords} 词 · {essay.meta.totalSentences ?? sentenceMap.size} 句
-              </span>
-            )}
+            <DeckPicker activeDeckId={activeDeckId} theme={theme} onChangeDeck={onChangeDeck} />
           </div>
 
           <div
@@ -273,13 +274,50 @@ export function EssayModule({
 
       {/* Main Content Split: Left Essay Reader + Right Deep Word Panel */}
       <div className="flex-1 min-h-0 px-3 md:px-5 pb-4 pt-1">
-        {loading ? (
+        {!activeDeck.essayUrl ? (
+          <div className="mx-auto max-w-7xl h-full flex items-center justify-center">
+            <div
+              className={`max-w-md w-full rounded-2xl border backdrop-blur-xl p-6 sm:p-8 text-center ${tCfg.panelSolidClass}`}
+            >
+              <div
+                className={`w-12 h-12 rounded-2xl flex items-center justify-center mx-auto mb-4 ${tCfg.accentSoftClass}`}
+              >
+                <BookOpenText className="w-6 h-6" />
+              </div>
+              <h2 className="text-lg font-bold tracking-tight">
+                {activeDeck.shortSeries} · {formatDeckFraction(activeDeck)} 语境作文筹备中
+              </h2>
+              <p className={`mt-2 text-xs sm:text-sm leading-relaxed ${tCfg.mutedTextClass}`}>
+                当前 {activeDeck.wordCount} 词（{activeDeck.groupCount} 大主题分组）知识图谱已完整上线，支持美/英双音标与分项释义。你可以先浏览本组图谱，或切回 01/02 阅读完整精析作文。
+              </p>
+              <div className="mt-5 flex items-center justify-center gap-2.5 flex-wrap">
+                <button
+                  type="button"
+                  onClick={() => onChangeModule('graph')}
+                  className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-semibold transition cursor-pointer hover:opacity-90 ${tCfg.accentBtnClass}`}
+                >
+                  <Network className="w-3.5 h-3.5" />
+                  查看 {formatDeckFraction(activeDeck)} 知识图谱
+                </button>
+                <button
+                  type="button"
+                  onClick={() => onChangeDeck(DEFAULT_DECK_ID)}
+                  className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-semibold border transition cursor-pointer ${tCfg.borderClass} ${tCfg.hoverBgClass}`}
+                >
+                  切回 01/02 精读作文
+                </button>
+              </div>
+            </div>
+          </div>
+        ) : loading ? (
           <div className="w-full h-full flex flex-col items-center justify-center gap-3">
             <div
               className="w-8 h-8 rounded-full border-2 animate-spin"
               style={{ borderColor: tCfg.swatch, borderTopColor: 'transparent' }}
             />
-            <p className={`text-sm ${tCfg.mutedTextClass}`}>正在加载 351 词精读作文...</p>
+            <p className={`text-sm ${tCfg.mutedTextClass}`}>
+              正在加载 {activeDeck.wordCount} 词精读作文...
+            </p>
           </div>
         ) : error || !essay ? (
           <div className="w-full h-full flex items-center justify-center text-rose-400 text-sm">

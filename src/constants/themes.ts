@@ -79,7 +79,7 @@ export const THEME_LIST: ThemeConfig[] = [
       focusBorder: '#315DD4',
       focusUnderlay: '#315DD4',
       dimNodeOpacity: 0.2,
-      // OKLCH L=0.54, perceptual-uniform sRGB-in-gamut group accents (grammar = neutral)
+      // OKLCH L=0.54, perceptual-uniform sRGB-in-gamut group accents (grammar/time-func = neutral)
       groupColors: {
         g_people: '#366DBE',
         g_study: '#7E57B1',
@@ -91,6 +91,19 @@ export const THEME_LIST: ThemeConfig[] = [
         g_quality: '#AD5010',
         g_pronoun: '#19799B',
         g_grammar: '#66707D',
+        // Deck 02 (507 words · 12 groups)
+        g2_society: '#366DBE',
+        g2_academic: '#7E57B1',
+        g2_career: '#976202',
+        g2_economy: '#AD5010',
+        g2_digital: '#19799B',
+        g2_medical: '#2A824A',
+        g2_nature: '#647920',
+        g2_feeling: '#A44882',
+        g2_action: '#B14648',
+        g2_thinking: '#6163BB',
+        g2_quality: '#127E83',
+        g2_time: '#66707D',
       },
     },
   },
@@ -129,7 +142,7 @@ export const THEME_LIST: ThemeConfig[] = [
       focusBorder: '#86A4F7',
       focusUnderlay: '#86A4F7',
       dimNodeOpacity: 0.16,
-      // OKLCH L=0.75, perceptual-uniform sRGB-in-gamut group accents (grammar = neutral)
+      // OKLCH L=0.75, perceptual-uniform sRGB-in-gamut group accents (grammar/time-func = neutral)
       groupColors: {
         g_people: '#7BAFFC',
         g_study: '#BD9AF0',
@@ -141,6 +154,19 @@ export const THEME_LIST: ThemeConfig[] = [
         g_quality: '#EE9465',
         g_pronoun: '#5DBBE2',
         g_grammar: '#8E99A8',
+        // Deck 02 (507 words · 12 groups)
+        g2_society: '#7BAFFC',
+        g2_academic: '#BD9AF0',
+        g2_career: '#DFA04B',
+        g2_economy: '#EE9465',
+        g2_digital: '#5DBBE2',
+        g2_medical: '#6CC586',
+        g2_nature: '#A2BA64',
+        g2_feeling: '#E58DC1',
+        g2_action: '#F38C8A',
+        g2_thinking: '#9FA5F9',
+        g2_quality: '#5AC0C6',
+        g2_time: '#8E99A8',
       },
     },
   },
@@ -179,7 +205,7 @@ export const THEME_LIST: ThemeConfig[] = [
       focusBorder: '#AB572A',
       focusUnderlay: '#AB572A',
       dimNodeOpacity: 0.2,
-      // OKLCH L=0.53, low-chroma editorial ink accents (grammar = neutral warm gray)
+      // OKLCH L=0.53, low-chroma editorial ink accents (grammar/time-func = neutral warm gray)
       groupColors: {
         g_people: '#446CA8',
         g_study: '#775C9E',
@@ -191,6 +217,19 @@ export const THEME_LIST: ThemeConfig[] = [
         g_quality: '#9C5731',
         g_pronoun: '#2B7592',
         g_grammar: '#75695F',
+        // Deck 02 (507 words · 12 groups)
+        g2_society: '#446CA8',
+        g2_academic: '#775C9E',
+        g2_career: '#916016',
+        g2_economy: '#9C5731',
+        g2_digital: '#2B7592',
+        g2_medical: '#357D4D',
+        g2_nature: '#637431',
+        g2_feeling: '#95517B',
+        g2_action: '#A05150',
+        g2_thinking: '#6164A4',
+        g2_quality: '#25797E',
+        g2_time: '#75695F',
       },
     },
   },

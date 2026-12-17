@@ -55,7 +55,7 @@ export function GroupFilterBar({
             {groups.map((g) => {
               const active = activeGroupId === g.id
               const accent = resolveGroupColor(g.id, g.color, theme)
-              const shortName = SHORT_GROUP_LABELS[g.id] ?? g.name.slice(0, 2)
+              const shortName = g.shortName ?? SHORT_GROUP_LABELS[g.id] ?? g.name.slice(0, 2)
               return (
                 <button
                   key={g.id}

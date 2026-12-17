@@ -11,7 +11,7 @@ interface UseVocabDataResult {
   groupWordsMap: Map<string, VocabNode[]>
 }
 
-export function useVocabData(): UseVocabDataResult {
+export function useVocabData(vocabUrl: string): UseVocabDataResult {
   const [dataset, setDataset] = useState<VocabDataset | null>(null)
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState<string | null>(null)
@@ -19,8 +19,9 @@ export function useVocabData(): UseVocabDataResult {
   useEffect(() => {
     let active = true
     setLoading(true)
+    setError(null)
     vocabService
-      .loadDataset()
+      .loadDataset(vocabUrl)
       .then((data) => {
         if (!active) return
         setDataset(data)
@@ -28,6 +29,7 @@ export function useVocabData(): UseVocabDataResult {
       })
       .catch((err: unknown) => {
         if (!active) return
+        setDataset(null)
         setError(err instanceof Error ? err.message : '加载词库数据失败')
       })
       .finally(() => {
@@ -36,7 +38,7 @@ export function useVocabData(): UseVocabDataResult {
     return () => {
       active = false
     }
-  }, [])
+  }, [vocabUrl])
 
   const { groupMap, nodeMap, groupWordsMap } = useMemo(() => {
     const gMap = new Map<string, VocabGroup>()

@@ -8,33 +8,34 @@ import type { VocabDataset, VocabNode } from '../types/vocab'
  * without changing any graph or UI components.
  */
 export interface VocabDataProvider {
-  loadDataset(): Promise<VocabDataset>
-  getWordDetail?(id: string): Promise<VocabNode | null>
+  loadDataset(url?: string): Promise<VocabDataset>
+  getWordDetail?(id: string, url?: string): Promise<VocabNode | null>
 }
 
 const DEFAULT_VOCAB_URL = `${import.meta.env.BASE_URL}data/words-351.json`
 
 class JsonVocabProvider implements VocabDataProvider {
-  private readonly url: string
-  private cache: VocabDataset | null = null
+  private readonly defaultUrl: string
+  private readonly cache = new Map<string, VocabDataset>()
 
-  constructor(url = DEFAULT_VOCAB_URL) {
-    this.url = url
+  constructor(defaultUrl = DEFAULT_VOCAB_URL) {
+    this.defaultUrl = defaultUrl
   }
 
-  async loadDataset(): Promise<VocabDataset> {
-    if (this.cache) return this.cache
-    const res = await fetch(this.url)
+  async loadDataset(url = this.defaultUrl): Promise<VocabDataset> {
+    const cached = this.cache.get(url)
+    if (cached) return cached
+    const res = await fetch(url)
     if (!res.ok) {
       throw new Error(`加载词库数据失败 (${res.status})`)
     }
     const data = (await res.json()) as VocabDataset
-    this.cache = data
+    this.cache.set(url, data)
     return data
   }
 
-  async getWordDetail(id: string): Promise<VocabNode | null> {
-    const data = await this.loadDataset()
+  async getWordDetail(id: string, url = this.defaultUrl): Promise<VocabNode | null> {
+    const data = await this.loadDataset(url)
     return data.nodes.find((n) => n.id === id) ?? null
   }
 }

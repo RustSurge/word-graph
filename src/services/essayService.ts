@@ -1,27 +1,28 @@
 import type { EssayDataset } from '../types/essay'
 
 export interface EssayDataProvider {
-  loadEssay(): Promise<EssayDataset>
+  loadEssay(url?: string): Promise<EssayDataset>
 }
 
 const DEFAULT_ESSAY_URL = `${import.meta.env.BASE_URL}data/essay-351.json`
 
 class JsonEssayProvider implements EssayDataProvider {
-  private readonly url: string
-  private cache: EssayDataset | null = null
+  private readonly defaultUrl: string
+  private readonly cache = new Map<string, EssayDataset>()
 
-  constructor(url = DEFAULT_ESSAY_URL) {
-    this.url = url
+  constructor(defaultUrl = DEFAULT_ESSAY_URL) {
+    this.defaultUrl = defaultUrl
   }
 
-  async loadEssay(): Promise<EssayDataset> {
-    if (this.cache) return this.cache
-    const res = await fetch(this.url)
+  async loadEssay(url = this.defaultUrl): Promise<EssayDataset> {
+    const cached = this.cache.get(url)
+    if (cached) return cached
+    const res = await fetch(url)
     if (!res.ok) {
       throw new Error(`加载作文数据失败 (${res.status})`)
     }
     const data = (await res.json()) as EssayDataset
-    this.cache = data
+    this.cache.set(url, data)
     return data
   }
 }

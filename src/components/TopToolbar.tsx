@@ -3,13 +3,16 @@ import { Box, Languages, Search, X } from 'lucide-react'
 import { getThemeConfig, resolveGroupColor } from '../constants/themes'
 import type { AppModule } from '../types/essay'
 import type { ThemeMode, VocabGroup, VocabNode } from '../types/vocab'
+import { DeckPicker } from './DeckPicker'
 import { ModuleSwitcher } from './ModuleSwitcher'
 import { ThemePicker } from './ThemePicker'
 
 interface TopToolbarProps {
   activeModule: AppModule
+  activeDeckId: string
   isVisible: boolean
   onChangeModule: (module: AppModule) => void
+  onChangeDeck: (deckId: string) => void
   nodes: VocabNode[]
   groupMap: Map<string, VocabGroup>
   showMeaning: boolean
@@ -23,8 +26,10 @@ interface TopToolbarProps {
 
 export function TopToolbar({
   activeModule,
+  activeDeckId,
   isVisible,
   onChangeModule,
+  onChangeDeck,
   nodes,
   groupMap,
   showMeaning,
@@ -87,9 +92,10 @@ export function TopToolbar({
   return (
     <header className="pointer-events-none fixed top-0 inset-x-0 z-30 px-3 md:px-5 pt-3 md:pt-4">
       <div className="mx-auto max-w-7xl flex flex-wrap items-center justify-between gap-2 md:gap-3">
-        {/* Left: Module Switcher */}
+        {/* Left: Module Switcher + Deck Picker */}
         <div className="flex items-center gap-2 shrink-0">
           <ModuleSwitcher activeModule={activeModule} theme={theme} onChange={onChangeModule} />
+          <DeckPicker activeDeckId={activeDeckId} theme={theme} onChangeDeck={onChangeDeck} />
         </div>
 
         {/* Center: Search Input */}

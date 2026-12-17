@@ -14,13 +14,15 @@ interface GraphModuleProps {
   nodeMap: Map<string, VocabNode>
   groupWordsMap: Map<string, VocabNode[]>
   activeModule: AppModule
+  activeDeckId: string
   isVisible: boolean
   theme: ThemeMode
   pendingFocusWordId: string | null
   onClearPendingFocus: () => void
   onChangeModule: (module: AppModule) => void
+  onChangeDeck: (deckId: string) => void
   onChangeTheme: (theme: ThemeMode) => void
-  onJumpToEssay: (wordId: string) => void
+  onJumpToEssay?: (wordId: string) => void
 }
 
 export function GraphModule({
@@ -29,11 +31,13 @@ export function GraphModule({
   nodeMap,
   groupWordsMap,
   activeModule,
+  activeDeckId,
   isVisible,
   theme,
   pendingFocusWordId,
   onClearPendingFocus,
   onChangeModule,
+  onChangeDeck,
   onChangeTheme,
   onJumpToEssay,
 }: GraphModuleProps) {
@@ -146,8 +150,10 @@ export function GraphModule({
 
       <TopToolbar
         activeModule={activeModule}
+        activeDeckId={activeDeckId}
         isVisible={isVisible}
         onChangeModule={onChangeModule}
+        onChangeDeck={onChangeDeck}
         nodes={dataset.nodes}
         groupMap={groupMap}
         showMeaning={showMeaning}

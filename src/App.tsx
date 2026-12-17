@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from 'react'
+import { DEFAULT_DECK_ID, getDeckById, VOCAB_DECKS } from './constants/decks'
 import { DEFAULT_THEME, getThemeConfig, THEME_MAP } from './constants/themes'
 import { useVocabData } from './hooks/useVocabData'
 import { EssayModule } from './modules/essay/EssayModule'
@@ -7,6 +8,7 @@ import type { AppModule } from './types/essay'
 import type { ThemeMode } from './types/vocab'
 
 const THEME_STORAGE_KEY = 'word-graph-theme'
+const DECK_STORAGE_KEY = 'word-graph-deck'
 
 const LEGACY_THEME_MAP: Record<string, ThemeMode> = {
   onedark: 'midnight',
@@ -38,8 +40,25 @@ function getInitialTheme(): ThemeMode {
   return DEFAULT_THEME
 }
 
+function getInitialDeckId(): string {
+  try {
+    const saved = localStorage.getItem(DECK_STORAGE_KEY)
+    if (saved && VOCAB_DECKS.some((d) => d.id === saved)) {
+      return saved
+    }
+  } catch {
+    // ignore storage errors
+  }
+  return DEFAULT_DECK_ID
+}
+
 export function App() {
-  const { dataset, loading, error, groupMap, nodeMap, groupWordsMap } = useVocabData()
+  const [activeDeckId, setActiveDeckId] = useState<string>(getInitialDeckId)
+  const activeDeck = getDeckById(activeDeckId)
+
+  const { dataset, loading, error, groupMap, nodeMap, groupWordsMap } = useVocabData(
+    activeDeck.vocabUrl
+  )
   const [activeModule, setActiveModule] = useState<AppModule>('graph')
   const [theme, setTheme] = useState<ThemeMode>(getInitialTheme)
   const [pendingGraphWordId, setPendingGraphWordId] = useState<string | null>(null)
@@ -57,9 +76,23 @@ export function App() {
     document.documentElement.style.backgroundColor = cfg.swatchRing
   }, [theme])
 
+  useEffect(() => {
+    try {
+      localStorage.setItem(DECK_STORAGE_KEY, activeDeckId)
+    } catch {
+      // ignore storage errors
+    }
+  }, [activeDeckId])
+
   const handleChangeModule = useCallback((mod: AppModule) => {
     if (mod === 'essay') setEssayMounted(true)
     setActiveModule(mod)
+  }, [])
+
+  const handleChangeDeck = useCallback((nextDeckId: string) => {
+    setActiveDeckId(nextDeckId)
+    setPendingGraphWordId(null)
+    setPendingEssayWordId(null)
   }, [])
 
   const handleJumpToGraph = useCallback((nodeId: string) => {
@@ -85,19 +118,25 @@ export function App() {
 
   if (loading) {
     return (
-      <div className={`w-full h-full flex flex-col items-center justify-center gap-3 ${tCfg.canvasClass} ${tCfg.pageTextClass}`}>
+      <div
+        className={`w-full h-full flex flex-col items-center justify-center gap-3 ${tCfg.canvasClass} ${tCfg.pageTextClass}`}
+      >
         <div
           className="w-9 h-9 rounded-full border-2 animate-spin"
           style={{ borderColor: tCfg.swatch, borderTopColor: 'transparent' }}
         />
-        <p className={`text-sm ${tCfg.mutedTextClass}`}>正在加载英语单词知识图谱...</p>
+        <p className={`text-sm ${tCfg.mutedTextClass}`}>
+          正在加载 {activeDeck.shortSeries}（{activeDeck.wordCount} 词）...
+        </p>
       </div>
     )
   }
 
   if (error || !dataset) {
     return (
-      <div className={`w-full h-full flex flex-col items-center justify-center p-6 text-center ${tCfg.canvasClass} ${tCfg.pageTextClass}`}>
+      <div
+        className={`w-full h-full flex flex-col items-center justify-center p-6 text-center ${tCfg.canvasClass} ${tCfg.pageTextClass}`}
+      >
         <p className="text-base font-semibold text-rose-400">加载失败</p>
         <p className={`mt-1 text-sm ${tCfg.mutedTextClass}`}>{error ?? '未找到词库数据'}</p>
       </div>
@@ -105,30 +144,37 @@ export function App() {
   }
 
   return (
-    <main className={`relative w-full h-full overflow-hidden transition-colors duration-300 ${tCfg.canvasClass} ${tCfg.pageTextClass}`}>
-      {/* Keep GraphModule mounted so Cytoscape never rebuilds or loses viewport state */}
+    <main
+      className={`relative w-full h-full overflow-hidden transition-colors duration-300 ${tCfg.canvasClass} ${tCfg.pageTextClass}`}
+    >
+      {/* Keep GraphModule mounted per deck so Cytoscape preserves viewport state across tab switches */}
       <div className={activeModule === 'graph' ? 'w-full h-full' : 'hidden'}>
         <GraphModule
+          key={activeDeckId}
           dataset={dataset}
           groupMap={groupMap}
           nodeMap={nodeMap}
           groupWordsMap={groupWordsMap}
           activeModule={activeModule}
+          activeDeckId={activeDeckId}
           isVisible={activeModule === 'graph'}
           theme={theme}
           pendingFocusWordId={pendingGraphWordId}
           onClearPendingFocus={handleClearPendingGraphFocus}
           onChangeModule={handleChangeModule}
+          onChangeDeck={handleChangeDeck}
           onChangeTheme={setTheme}
-          onJumpToEssay={handleJumpToEssay}
+          onJumpToEssay={activeDeck.essayUrl ? handleJumpToEssay : undefined}
         />
       </div>
 
-      {/* Keep EssayModule mounted after first visit so reading position & selected word persist */}
+      {/* Keep EssayModule mounted per deck after first visit so reading position & selected word persist */}
       {essayMounted && (
         <div className={activeModule === 'essay' ? 'w-full h-full' : 'hidden'}>
           <EssayModule
+            key={activeDeckId}
             activeModule={activeModule}
+            activeDeckId={activeDeckId}
             isVisible={activeModule === 'essay'}
             theme={theme}
             nodeMap={nodeMap}
@@ -136,6 +182,7 @@ export function App() {
             pendingFocusWordId={pendingEssayWordId}
             onClearPendingFocus={handleClearPendingEssayFocus}
             onChangeModule={handleChangeModule}
+            onChangeDeck={handleChangeDeck}
             onChangeTheme={setTheme}
             onJumpToGraph={handleJumpToGraph}
           />

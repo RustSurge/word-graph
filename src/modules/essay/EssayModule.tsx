@@ -391,11 +391,7 @@ export function EssayModule({
                           <div
                             key={sentence.id}
                             id={`essay-sentence-${sentence.id}`}
-                            className={`group rounded-xl p-3.5 transition-colors border ${
-                              isDetailedSentence
-                                ? `${tCfg.subtleBgClass} ${tCfg.borderClass}`
-                                : 'border-transparent hover:border-slate-500/20'
-                            }`}
+                            className={`group rounded-xl p-3.5 transition-colors border ${tCfg.subtleBgClass} ${tCfg.borderClass}`}
                           >
                             <div className="flex items-start gap-2">
                               <p className="flex-1 min-w-0 text-[17px] sm:text-[18px] leading-[1.9] tracking-[0.01em] font-normal">

@@ -51,7 +51,7 @@ export const THEME_LIST: ThemeConfig[] = [
     desc: '日间主力 · 清澈低噪',
     isDark: false,
     swatch: '#315DD4',
-    swatchRing: '#F4F6FA',
+    swatchRing: '#EDF1F7',
     canvasClass: 'canvas-mist',
     pageTextClass: 'text-[#1A2130]',
     panelClass:
@@ -66,19 +66,19 @@ export const THEME_LIST: ThemeConfig[] = [
     accentSoftClass: 'bg-[#315DD4]/10 text-[#2850BE]',
     graph: {
       baseNodeHex: '#FFFFFF',
-      baseBorderHex: '#D8DFEB',
+      baseBorderHex: '#CBD5E1',
       nodeText: '#1A2130',
       centerText: '#FFFFFF',
-      groupBgAlpha: 0.045,
-      groupBorderAlpha: 0.32,
-      groupLabelBg: '#F4F6FA',
-      edgeNeutral: '#98A2B3',
-      edgeOpacity: 0.42,
+      groupBgAlpha: 0.065,
+      groupBorderAlpha: 0.42,
+      groupLabelBg: '#EDF1F7',
+      edgeNeutral: '#94A3B8',
+      edgeOpacity: 0.45,
       underlayOpacity: 0.14,
       underlayPadding: '5px',
       focusBorder: '#315DD4',
       focusUnderlay: '#315DD4',
-      dimNodeOpacity: 0.2,
+      dimNodeOpacity: 0.26,
       // OKLCH L=0.54, perceptual-uniform sRGB-in-gamut group accents (grammar/time-func = neutral)
       groupColors: {
         g_people: '#366DBE',
@@ -129,7 +129,7 @@ export const THEME_LIST: ThemeConfig[] = [
     desc: '夜间主力 · 深邃克制',
     isDark: true,
     swatch: '#86A4F7',
-    swatchRing: '#0F1218',
+    swatchRing: '#0B0E14',
     canvasClass: 'canvas-midnight',
     pageTextClass: 'text-[#E8ECF3]',
     panelClass:
@@ -143,20 +143,20 @@ export const THEME_LIST: ThemeConfig[] = [
     accentBtnClass: 'bg-[#86A4F7] text-[#0F1218]',
     accentSoftClass: 'bg-[#86A4F7]/15 text-[#9BB4FA]',
     graph: {
-      baseNodeHex: '#19202B',
-      baseBorderHex: '#2C3546',
+      baseNodeHex: '#1A2230',
+      baseBorderHex: '#323D52',
       nodeText: '#E8ECF3',
       centerText: '#0F1218',
-      groupBgAlpha: 0.055,
-      groupBorderAlpha: 0.32,
-      groupLabelBg: '#0F1218',
-      edgeNeutral: '#4B576B',
-      edgeOpacity: 0.48,
+      groupBgAlpha: 0.08,
+      groupBorderAlpha: 0.42,
+      groupLabelBg: '#0B0E14',
+      edgeNeutral: '#526078',
+      edgeOpacity: 0.5,
       underlayOpacity: 0.18,
       underlayPadding: '5px',
       focusBorder: '#86A4F7',
       focusUnderlay: '#86A4F7',
-      dimNodeOpacity: 0.16,
+      dimNodeOpacity: 0.22,
       // OKLCH L=0.75, perceptual-uniform sRGB-in-gamut group accents (grammar/time-func = neutral)
       groupColors: {
         g_people: '#7BAFFC',
@@ -207,7 +207,7 @@ export const THEME_LIST: ThemeConfig[] = [
     desc: '护眼阅读 · 温润纸感',
     isDark: false,
     swatch: '#AB572A',
-    swatchRing: '#F4EEE2',
+    swatchRing: '#EFE7D8',
     canvasClass: 'canvas-parchment',
     pageTextClass: 'text-[#2A241C]',
     panelClass:
@@ -221,20 +221,20 @@ export const THEME_LIST: ThemeConfig[] = [
     accentBtnClass: 'bg-[#AB572A] text-[#FBF7EE]',
     accentSoftClass: 'bg-[#AB572A]/11 text-[#964920]',
     graph: {
-      baseNodeHex: '#FBF7EE',
-      baseBorderHex: '#D9CEB8',
+      baseNodeHex: '#FCF9F2',
+      baseBorderHex: '#D4C6AD',
       nodeText: '#2A241C',
       centerText: '#FBF7EE',
-      groupBgAlpha: 0.05,
-      groupBorderAlpha: 0.32,
-      groupLabelBg: '#F4EEE2',
-      edgeNeutral: '#ADA18E',
-      edgeOpacity: 0.46,
+      groupBgAlpha: 0.07,
+      groupBorderAlpha: 0.42,
+      groupLabelBg: '#EFE7D8',
+      edgeNeutral: '#A3947E',
+      edgeOpacity: 0.48,
       underlayOpacity: 0.13,
       underlayPadding: '5px',
       focusBorder: '#AB572A',
       focusUnderlay: '#AB572A',
-      dimNodeOpacity: 0.2,
+      dimNodeOpacity: 0.26,
       // OKLCH L=0.53, low-chroma editorial ink accents (grammar/time-func = neutral warm gray)
       groupColors: {
         g_people: '#446CA8',
@@ -311,7 +311,8 @@ const SEMANTIC_SLOT_MAP: Record<string, string> = {
   health: 'slot_emerald',
 }
 
-export function resolveGroupColor(groupId: string, defaultColor: string, theme: ThemeMode): string {
+export function resolveGroupColor(groupId: string | undefined, defaultColor: string, theme: ThemeMode): string {
+  if (!groupId) return defaultColor
   const colors = getThemeConfig(theme).graph.groupColors
   if (colors[groupId]) return colors[groupId]
   const suffix = groupId.replace(/^g[a-z0-9]*_/, '')

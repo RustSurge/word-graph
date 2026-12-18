@@ -24,22 +24,22 @@
 
 /* 1. Mist (雾白 · 日间主力) */
 .canvas-mist {
-  background-color: #f4f6fa;
-  background-image: radial-gradient(rgba(26, 33, 48, 0.085) 1px, transparent 1px);
+  background-color: #edf1f7;
+  background-image: radial-gradient(rgba(26, 33, 48, 0.08) 1px, transparent 1px);
   background-size: 24px 24px;
 }
 
 /* 2. Midnight (墨夜 · 夜间主力) */
 .canvas-midnight {
-  background-color: #0f1218;
-  background-image: radial-gradient(rgba(232, 236, 243, 0.065) 1px, transparent 1px);
+  background-color: #0b0e14;
+  background-image: radial-gradient(rgba(232, 236, 243, 0.06) 1px, transparent 1px);
   background-size: 24px 24px;
 }
 
 /* 3. Parchment (暖纸 · 护眼阅读) */
 .canvas-parchment {
-  background-color: #f4eee2;
-  background-image: radial-gradient(rgba(92, 76, 56, 0.095) 1px, transparent 1px);
+  background-color: #efe7d8;
+  background-image: radial-gradient(rgba(92, 76, 56, 0.085) 1px, transparent 1px);
   background-size: 24px 24px;
 }
 

@@ -353,6 +353,15 @@ export function formatPosAbbr(posText: string): string {
   }
 
   for (const part of parts) {
+    const lowerPart = part.toLowerCase()
+    if (lowerPart === 'infinitive marker') {
+      pushUnique('inf.')
+      continue
+    }
+    if (lowerPart === 'modal') {
+      pushUnique('modal v.')
+      continue
+    }
     if (/^[A-Za-z.\s-]+$/.test(part)) {
       pushUnique(part)
       continue

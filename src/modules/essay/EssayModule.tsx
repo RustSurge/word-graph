@@ -19,6 +19,7 @@ import { ThemePicker } from '../../components/ThemePicker'
 import { DEFAULT_DECK_ID, formatDeckFraction, getDeckById } from '../../constants/decks'
 import {
   classifyPosCategory,
+  formatPosAbbr,
   getThemeConfig,
   POS_LEGEND_ITEMS,
   resolvePosColor,
@@ -49,6 +50,17 @@ interface ActiveSelection {
   sentenceId: string
   /** Optional occurrence index within the sentence for accurate ← / → stepping */
   wordIndex?: number
+}
+
+interface HoveredWordInfo {
+  word: string
+  sentenceId: string
+  wordIndex: number
+  phonetic: string
+  posLabel: string
+  meaning: string
+  accentColor: string
+  rect: { left: number; top: number; bottom: number; width: number }
 }
 
 interface TextSegment {
@@ -132,6 +144,7 @@ export function EssayModule({
   const [highlightVocab, setHighlightVocab] = useState(true)
   const [activeParaId, setActiveParaId] = useState<string | null>(null)
   const [chapterMenuOpen, setChapterMenuOpen] = useState(false)
+  const [hoveredWord, setHoveredWord] = useState<HoveredWordInfo | null>(null)
 
   // In-essay quick word search
   const [essayQuery, setEssayQuery] = useState('')
@@ -349,9 +362,14 @@ export function EssayModule({
     if (!essay) return
     programmaticLockUntilRef.current = 0
     programmaticTargetTopRef.current = null
+    setHoveredWord(null)
     setActiveParaId(essay.paragraphs[0]?.id ?? null)
     setChapterMenuOpen(false)
   }, [essay])
+
+  useEffect(() => {
+    if (!isVisible) setHoveredWord(null)
+  }, [isVisible])
 
   useEffect(() => {
     if (!chapterMenuOpen) return
@@ -398,6 +416,7 @@ export function EssayModule({
     }
 
     const updateActivePara = () => {
+      setHoveredWord(null)
       cancelAnimationFrame(raf)
       raf = requestAnimationFrame(() => {
         const scrollTop = scroller.scrollTop
@@ -681,6 +700,50 @@ export function EssayModule({
         </div>
       </header>
 
+      {/* Instant lightweight word hover popover (desktop fine pointer) */}
+      {hoveredWord && (() => {
+        const winW = typeof window !== 'undefined' ? window.innerWidth : 1280
+        const centerX = hoveredWord.rect.left + hoveredWord.rect.width / 2
+        const clampedLeft = Math.max(136, Math.min(winW - 136, centerX))
+        const placeBelow = hoveredWord.rect.top < 196
+        return (
+          <div
+            role="tooltip"
+            className={`pointer-events-none fixed z-50 min-w-[148px] max-w-[260px] px-3 py-2.5 rounded-xl border backdrop-blur-xl shadow-lg ${tCfg.panelSolidClass}`}
+            style={{
+              left: `${clampedLeft}px`,
+              top: placeBelow ? `${hoveredWord.rect.bottom + 8}px` : `${hoveredWord.rect.top - 8}px`,
+              transform: placeBelow ? 'translate(-50%, 0)' : 'translate(-50%, -100%)',
+            }}
+          >
+            <div className="text-sm font-bold leading-tight">{hoveredWord.word}</div>
+            {hoveredWord.phonetic && (
+              <div className={`mt-1.5 text-[11px] font-mono leading-tight ${tCfg.mutedTextClass}`}>
+                {hoveredWord.phonetic}
+              </div>
+            )}
+            {(hoveredWord.posLabel || hoveredWord.meaning) && (
+              <div className="mt-2 flex items-baseline gap-1.5 text-xs leading-snug">
+                {hoveredWord.posLabel && (
+                  <span
+                    className="font-mono font-semibold text-[11px] px-1.5 py-0.5 rounded shrink-0 leading-none"
+                    style={{
+                      backgroundColor: `${hoveredWord.accentColor}20`,
+                      color: hoveredWord.accentColor,
+                    }}
+                  >
+                    {hoveredWord.posLabel}
+                  </span>
+                )}
+                {hoveredWord.meaning && (
+                  <span className="font-medium break-words">{hoveredWord.meaning}</span>
+                )}
+              </div>
+            )}
+          </div>
+        )
+      })()}
+
       {/* Main Content Split: Left Essay Reader + Right Deep Word Panel */}
       <div className="flex-1 min-h-0 px-3 md:px-5 pb-4 pt-1">
         {!activeDeck.essayUrl ? (
@@ -929,47 +992,99 @@ export function EssayModule({
                                     lower in essay.wordDetails &&
                                     (isDetailedSentence || Boolean(essay.sentenceRoles?.[sentence.id]?.[lower]))
                                   const vocab = nodeMap.get(lower)
-                                  const rolePos = essay.sentenceRoles?.[sentence.id]?.[lower]?.posInSentence
-                                  const posCat = classifyPosCategory(
-                                    rolePos ?? essay.wordDetails[lower]?.pos ?? vocab?.pos
-                                  )
+                                  const detail = essay.wordDetails[lower]
+                                  const role = essay.sentenceRoles?.[sentence.id]?.[lower]
+                                  const rolePos = role?.posInSentence
+                                  const posCat = classifyPosCategory(rolePos ?? detail?.pos ?? vocab?.pos)
                                   const underlineColor = resolvePosColor(posCat, theme)
                                   const isFuncWord = posCat === 'func'
+                                  const isHovered =
+                                    hoveredWord?.sentenceId === sentence.id &&
+                                    hoveredWord.wordIndex === currentWordIdx
+                                  const hoverPhonetic =
+                                    detail?.phoneticUs ?? detail?.phonetic ?? vocab?.phoneticUs ?? vocab?.phonetic ?? ''
+                                  const rawPos = rolePos ?? detail?.meanings?.[0]?.pos ?? detail?.pos ?? vocab?.pos ?? ''
+                                  const hoverPosLabel = formatPosAbbr(rawPos)
+                                  const hoverMeaning =
+                                    role?.meaningInSentence ??
+                                    detail?.meanings?.[0]?.def ??
+                                    detail?.meaning ??
+                                    vocab?.meaning ??
+                                    ''
+
+                                  const wordStyle = isSelected
+                                    ? {
+                                        backgroundColor: tCfg.swatch,
+                                        color: tCfg.isDark ? '#0F1218' : '#FFFFFF',
+                                      }
+                                    : highlightVocab && hasDeepDetail
+                                      ? isHovered
+                                        ? {
+                                            backgroundColor: `${underlineColor}${tCfg.isDark ? '29' : '1A'}`,
+                                            boxShadow: `inset 0 -2px 0 ${underlineColor}${tCfg.isDark ? 'E0' : 'CC'}`,
+                                          }
+                                        : {
+                                            boxShadow: isFuncWord
+                                              ? `inset 0 -1px 0 ${underlineColor}${tCfg.isDark ? '34' : '2E'}`
+                                              : `inset 0 -1.5px 0 ${underlineColor}${tCfg.isDark ? '9E' : '8C'}`,
+                                          }
+                                      : isHovered
+                                        ? {
+                                            backgroundColor: tCfg.isDark
+                                              ? 'rgba(255, 255, 255, 0.1)'
+                                              : 'rgba(15, 23, 42, 0.07)',
+                                          }
+                                        : undefined
 
                                   return (
                                     <button
                                       key={idx}
                                       type="button"
-                                      onClick={() =>
+                                      onMouseEnter={(e) => {
+                                        if (
+                                          typeof window !== 'undefined' &&
+                                          window.matchMedia('(hover: hover) and (pointer: fine)').matches &&
+                                          (hoverMeaning || hoverPhonetic)
+                                        ) {
+                                          const r = e.currentTarget.getBoundingClientRect()
+                                          setHoveredWord({
+                                            word: token,
+                                            sentenceId: sentence.id,
+                                            wordIndex: currentWordIdx,
+                                            phonetic: hoverPhonetic,
+                                            posLabel: hoverPosLabel,
+                                            meaning: hoverMeaning,
+                                            accentColor: highlightVocab ? underlineColor : tCfg.swatch,
+                                            rect: {
+                                              left: r.left,
+                                              top: r.top,
+                                              bottom: r.bottom,
+                                              width: r.width,
+                                            },
+                                          })
+                                        }
+                                      }}
+                                      onMouseLeave={() => {
+                                        setHoveredWord((prev) =>
+                                          prev &&
+                                          prev.sentenceId === sentence.id &&
+                                          prev.wordIndex === currentWordIdx
+                                            ? null
+                                            : prev
+                                        )
+                                      }}
+                                      onClick={() => {
+                                        setHoveredWord(null)
                                         setSelection({
                                           word: lower,
                                           sentenceId: sentence.id,
                                           wordIndex: currentWordIdx,
                                         })
-                                      }
-                                      className={`inline rounded-md px-0.5 -mx-0.5 transition-colors cursor-pointer align-baseline font-medium ${
-                                        !isSelected && !(hasDeepDetail && highlightVocab)
-                                          ? 'hover:underline decoration-dotted underline-offset-4'
-                                          : ''
-                                      }`}
-                                      style={
-                                        isSelected
-                                          ? {
-                                              backgroundColor: tCfg.swatch,
-                                              color: tCfg.isDark ? '#0F1218' : '#FFFFFF',
-                                            }
-                                          : hasDeepDetail && highlightVocab
-                                            ? {
-                                                boxShadow: isFuncWord
-                                                  ? `inset 0 -1.5px 0 ${underlineColor}${tCfg.isDark ? '52' : '48'}`
-                                                  : `inset 0 -2px 0 ${underlineColor}${tCfg.isDark ? 'B3' : '9E'}`,
-                                              }
-                                            : undefined
-                                      }
-                                      title={
-                                        vocab
-                                          ? `${vocab.word} ${vocab.phonetic} · ${vocab.meaning}`
-                                          : token
+                                      }}
+                                      className="inline rounded-md px-0.5 pb-[2px] -mx-0.5 transition-[background-color,box-shadow,color] duration-150 cursor-pointer align-baseline font-medium"
+                                      style={wordStyle}
+                                      aria-label={
+                                        hoverMeaning ? `${token}，${hoverMeaning}` : token
                                       }
                                     >
                                       {token}

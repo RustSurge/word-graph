@@ -66,9 +66,9 @@ export const VOCAB_DECKS: VocabDeck[] = [
     subtitle: 'A2 进阶核心词',
     wordCount: 793,
     groupCount: 13,
-    sentenceCount: null,
+    sentenceCount: 80,
     vocabUrl: `${BASE}data/words-a2.json`,
-    essayUrl: null,
+    essayUrl: `${BASE}data/essay-a2.json`,
   },
 ]
 

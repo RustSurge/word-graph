@@ -57,9 +57,9 @@ export function DeckPicker({ activeDeckId, theme, onChangeDeck }: DeckPickerProp
         }`}
       >
         <div className="min-w-0 flex-1">
-          <div className="flex items-center gap-1.5">
+          <div className="flex items-center gap-2">
             <span
-              className={`font-mono text-[11px] font-bold px-1.5 py-0.5 rounded-md leading-none ${
+              className={`w-11 shrink-0 text-center font-mono text-[11px] font-bold py-0.5 rounded-md leading-none tabular-nums ${
                 active ? 'bg-current/12' : tCfg.subtleBgClass
               }`}
             >
@@ -67,7 +67,7 @@ export function DeckPicker({ activeDeckId, theme, onChangeDeck }: DeckPickerProp
             </span>
             <span className="text-xs font-semibold truncate">{deck.subtitle}</span>
           </div>
-          <div className={`mt-1 text-[11px] truncate ${tCfg.mutedTextClass}`}>
+          <div className={`mt-1 text-[11px] truncate tabular-nums ${tCfg.mutedTextClass}`}>
             {deck.wordCount} 词 · {deck.groupCount} 组 ·{' '}
             {deck.sentenceCount ? `${deck.sentenceCount} 句` : '图谱已就绪'}
           </div>
@@ -112,11 +112,15 @@ export function DeckPicker({ activeDeckId, theme, onChangeDeck }: DeckPickerProp
                 <div
                   className={`px-2.5 pt-1 pb-1 flex items-center justify-between gap-2 text-[11px] ${tCfg.mutedTextClass}`}
                 >
-                  <span className="font-semibold">{group.series}</span>
-                  <span className="font-mono text-[10px]">
-                    {group.decks.length > 1
-                      ? `${group.decks.length} 辑 · ${group.totalWords} 词`
-                      : `${group.totalWords} 词`}
+                  <span className="font-semibold truncate">{group.series}</span>
+                  <span className="font-mono text-[10px] tabular-nums inline-flex items-center shrink-0">
+                    {group.decks.length > 1 && (
+                      <>
+                        <span>{group.decks.length} 辑</span>
+                        <span className="mx-1 opacity-60">·</span>
+                      </>
+                    )}
+                    <span className="min-w-[44px] text-right">{group.totalWords} 词</span>
                   </span>
                 </div>
                 <div className="space-y-0.5">{group.decks.map(renderDeckItem)}</div>

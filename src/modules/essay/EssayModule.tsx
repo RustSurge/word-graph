@@ -19,15 +19,15 @@ import { ThemePicker } from '../../components/ThemePicker'
 import { DEFAULT_DECK_ID, formatDeckFraction, getDeckById } from '../../constants/decks'
 import {
   classifyPosCategory,
-  formatPosAbbr,
   getThemeConfig,
   POS_LEGEND_ITEMS,
+  resolveMeaningRows,
   resolvePosColor,
 } from '../../constants/themes'
 import { useEssayData } from '../../hooks/useEssayData'
 import { speakWord, useActiveSpeechKey } from '../../services/vocabService'
 import type { AppModule, EssaySentence } from '../../types/essay'
-import type { ThemeMode, VocabGroup, VocabNode } from '../../types/vocab'
+import type { PosMeaningItem, ThemeMode, VocabGroup, VocabNode } from '../../types/vocab'
 import { EssayWordPanel } from './EssayWordPanel'
 
 interface EssayModuleProps {
@@ -57,8 +57,7 @@ interface HoveredWordInfo {
   sentenceId: string
   wordIndex: number
   phonetic: string
-  posLabel: string
-  meaning: string
+  meaningRows: PosMeaningItem[]
   accentColor: string
   rect: { left: number; top: number; bottom: number; width: number }
 }
@@ -705,11 +704,11 @@ export function EssayModule({
         const winW = typeof window !== 'undefined' ? window.innerWidth : 1280
         const centerX = hoveredWord.rect.left + hoveredWord.rect.width / 2
         const clampedLeft = Math.max(136, Math.min(winW - 136, centerX))
-        const placeBelow = hoveredWord.rect.top < 196
+        const placeBelow = hoveredWord.rect.top < 215
         return (
           <div
             role="tooltip"
-            className={`pointer-events-none fixed z-50 min-w-[148px] max-w-[260px] px-3 py-2.5 rounded-xl border backdrop-blur-xl shadow-lg ${tCfg.panelSolidClass}`}
+            className={`pointer-events-none fixed z-50 min-w-[160px] max-w-[290px] px-3 py-2.5 rounded-xl border backdrop-blur-xl shadow-lg ${tCfg.panelSolidClass}`}
             style={{
               left: `${clampedLeft}px`,
               top: placeBelow ? `${hoveredWord.rect.bottom + 8}px` : `${hoveredWord.rect.top - 8}px`,
@@ -722,21 +721,30 @@ export function EssayModule({
                 {hoveredWord.phonetic}
               </div>
             )}
-            {(hoveredWord.posLabel || hoveredWord.meaning) && (
-              <div className="mt-2 flex items-baseline gap-1.5 text-xs leading-snug">
-                {hoveredWord.posLabel && (
-                  <span
-                    className="font-mono font-semibold text-[11px] px-1.5 py-0.5 rounded shrink-0 leading-none"
-                    style={{
-                      backgroundColor: `${hoveredWord.accentColor}20`,
-                      color: hoveredWord.accentColor,
-                    }}
-                  >
-                    {hoveredWord.posLabel}
-                  </span>
-                )}
-                {hoveredWord.meaning && (
-                  <span className="font-medium break-words">{hoveredWord.meaning}</span>
+            {hoveredWord.meaningRows.length > 0 && (
+              <div className="mt-2 space-y-1">
+                {hoveredWord.meaningRows.map((row, rIdx) =>
+                  row.pos ? (
+                    <div
+                      key={`${row.pos}-${rIdx}`}
+                      className="grid grid-cols-[46px_minmax(0,1fr)] items-baseline gap-1.5 text-xs leading-snug"
+                    >
+                      <span
+                        className="font-mono font-semibold text-[11px] px-1.5 py-0.5 rounded text-center leading-tight"
+                        style={{
+                          backgroundColor: `${hoveredWord.accentColor}20`,
+                          color: hoveredWord.accentColor,
+                        }}
+                      >
+                        {row.pos}
+                      </span>
+                      <span className="font-medium break-words">{row.def}</span>
+                    </div>
+                  ) : (
+                    <p key={rIdx} className="text-xs font-medium leading-snug">
+                      {row.def}
+                    </p>
+                  )
                 )}
               </div>
             )}
@@ -1001,16 +1009,15 @@ export function EssayModule({
                                   const isHovered =
                                     hoveredWord?.sentenceId === sentence.id &&
                                     hoveredWord.wordIndex === currentWordIdx
+                                  const hoverWord = detail?.word ?? vocab?.word ?? token
                                   const hoverPhonetic =
-                                    detail?.phoneticUs ?? detail?.phonetic ?? vocab?.phoneticUs ?? vocab?.phonetic ?? ''
-                                  const rawPos = rolePos ?? detail?.meanings?.[0]?.pos ?? detail?.pos ?? vocab?.pos ?? ''
-                                  const hoverPosLabel = formatPosAbbr(rawPos)
-                                  const hoverMeaning =
-                                    role?.meaningInSentence ??
-                                    detail?.meanings?.[0]?.def ??
-                                    detail?.meaning ??
-                                    vocab?.meaning ??
-                                    ''
+                                    detail?.phoneticUs ?? vocab?.phoneticUs ?? detail?.phonetic ?? vocab?.phonetic ?? ''
+                                  const hoverMeaningRows = resolveMeaningRows(
+                                    detail?.meanings ?? vocab?.meanings,
+                                    detail?.pos ?? vocab?.pos ?? rolePos,
+                                    detail?.meaning ?? vocab?.meaning ?? role?.meaningInSentence ?? ''
+                                  )
+                                  const hoverSummaryMeaning = hoverMeaningRows.map((r) => r.def).join('；')
 
                                   const wordStyle = isSelected
                                     ? {
@@ -1044,16 +1051,15 @@ export function EssayModule({
                                         if (
                                           typeof window !== 'undefined' &&
                                           window.matchMedia('(hover: hover) and (pointer: fine)').matches &&
-                                          (hoverMeaning || hoverPhonetic)
+                                          (hoverMeaningRows.length > 0 || hoverPhonetic)
                                         ) {
                                           const r = e.currentTarget.getBoundingClientRect()
                                           setHoveredWord({
-                                            word: token,
+                                            word: hoverWord,
                                             sentenceId: sentence.id,
                                             wordIndex: currentWordIdx,
                                             phonetic: hoverPhonetic,
-                                            posLabel: hoverPosLabel,
-                                            meaning: hoverMeaning,
+                                            meaningRows: hoverMeaningRows,
                                             accentColor: highlightVocab ? underlineColor : tCfg.swatch,
                                             rect: {
                                               left: r.left,
@@ -1084,7 +1090,7 @@ export function EssayModule({
                                       className="inline rounded-md px-0.5 pb-[2px] -mx-0.5 transition-[background-color,box-shadow,color] duration-150 cursor-pointer align-baseline font-medium"
                                       style={wordStyle}
                                       aria-label={
-                                        hoverMeaning ? `${token}，${hoverMeaning}` : token
+                                        hoverSummaryMeaning ? `${hoverWord}，${hoverSummaryMeaning}` : hoverWord
                                       }
                                     >
                                       {token}

@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 import { Volume2, X } from 'lucide-react'
-import { formatPosAbbr, getThemeConfig } from '../constants/themes'
+import { getThemeConfig, resolveMeaningRows } from '../constants/themes'
 import { speakWord, useActiveSpeechKey, type SpeechAccent } from '../services/vocabService'
 import type { PosMeaningItem, ThemeMode } from '../types/vocab'
 
@@ -48,17 +48,7 @@ export function WordCardHeader({
   const ukIpa = phoneticUk ?? fallbackPhonetic ?? ''
   const lowerWord = word.toLowerCase()
 
-  const meaningRows: PosMeaningItem[] =
-    meanings && meanings.length > 0
-      ? meanings
-      : fallbackMeaning
-        ? [
-            {
-              pos: fallbackPos ? formatPosAbbr(fallbackPos).split(' / ')[0] : '',
-              def: fallbackMeaning.replace(/;\s*/g, '；'),
-            },
-          ]
-        : []
+  const meaningRows: PosMeaningItem[] = resolveMeaningRows(meanings, fallbackPos, fallbackMeaning)
 
   const renderAccentPill = (accent: SpeechAccent, label: string, ipa: string) => {
     const key = `${speechScope}:${lowerWord}:${accent}`

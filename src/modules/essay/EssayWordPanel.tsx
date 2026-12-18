@@ -9,7 +9,7 @@ import {
   Volume2,
 } from 'lucide-react'
 import { WordCardHeader } from '../../components/WordCardHeader'
-import { getThemeConfig } from '../../constants/themes'
+import { formatPosAbbr, getThemeConfig } from '../../constants/themes'
 import { speakWord, useActiveSpeechKey } from '../../services/vocabService'
 import type { EssaySentence, EssayWordDetail, WordSentenceRole } from '../../types/essay'
 import type { ThemeMode, VocabGroup, VocabNode } from '../../types/vocab'
@@ -206,7 +206,9 @@ export function EssayWordPanel({
                       <div className="grid grid-cols-2 gap-2 text-xs mb-2.5">
                         <div className={`rounded-lg px-2.5 py-1.5 border ${tCfg.borderClass}`}>
                           <div className={`text-[10px] ${tCfg.mutedTextClass}`}>本句词性</div>
-                          <div className="font-semibold mt-0.5">{role.posInSentence}</div>
+                          <div className="font-semibold mt-0.5 font-mono">
+                            {formatPosAbbr(role.posInSentence)}
+                          </div>
                         </div>
                         <div className={`rounded-lg px-2.5 py-1.5 border ${tCfg.borderClass}`}>
                           <div className={`text-[10px] ${tCfg.mutedTextClass}`}>本句释义</div>

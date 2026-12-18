@@ -1,4 +1,4 @@
-import type { ThemeMode } from '../types/vocab'
+import type { PosMeaningItem, ThemeMode } from '../types/vocab'
 
 export interface ThemeConfig {
   id: ThemeMode
@@ -400,6 +400,27 @@ export function formatPosAbbr(posText: string): string {
   }
 
   return mapped.length > 0 ? mapped.join(' / ') : posText
+}
+
+/** Shared POS-aligned dictionary row resolver used by WordCardHeader and Essay hover popover */
+export function resolveMeaningRows(
+  meanings?: PosMeaningItem[],
+  fallbackPos?: string,
+  fallbackMeaning?: string
+): PosMeaningItem[] {
+  if (meanings && meanings.length > 0) {
+    return meanings.map((item) => ({
+      pos: item.pos ? formatPosAbbr(item.pos) : '',
+      def: item.def.replace(/;\s*/g, '；'),
+    }))
+  }
+  if (!fallbackMeaning) return []
+  return [
+    {
+      pos: fallbackPos ? formatPosAbbr(fallbackPos).split(' / ')[0] : '',
+      def: fallbackMeaning.replace(/;\s*/g, '；'),
+    },
+  ]
 }
 
 const POS_TO_GROUP_KEY: Record<PosCategory, string> = {

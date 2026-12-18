@@ -46,7 +46,7 @@ export const VOCAB_DECKS: VocabDeck[] = [
   },
   {
     id: 'oxford-a1',
-    series: '牛津核心 · CEFR 分级',
+    series: 'Oxford · CEFR 分级',
     shortSeries: 'Oxford',
     index: 1,
     badgeText: 'A1',
@@ -59,7 +59,7 @@ export const VOCAB_DECKS: VocabDeck[] = [
   },
   {
     id: 'oxford-a2',
-    series: '牛津核心 · CEFR 分级',
+    series: 'Oxford · CEFR 分级',
     shortSeries: 'Oxford',
     index: 2,
     badgeText: 'A2',

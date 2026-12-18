@@ -104,17 +104,17 @@ export function TopToolbar({
 
   return (
     <header className="pointer-events-none relative z-30 w-full">
-      <div className="flex flex-wrap items-center justify-between gap-2 md:gap-3">
+      <div className="flex flex-wrap items-center justify-between gap-2 md:grid md:grid-cols-[1fr_minmax(220px,480px)_1fr] md:items-center md:gap-3">
         {/* Left: Module Switcher + Deck Picker */}
-        <div className="flex items-center gap-2 shrink-0">
+        <div className="flex items-center gap-2 shrink-0 md:justify-self-start">
           <ModuleSwitcher activeModule={activeModule} theme={theme} onChange={onChangeModule} />
           <DeckPicker activeDeckId={activeDeckId} theme={theme} onChangeDeck={onChangeDeck} />
         </div>
 
         {/* Center: Search Input */}
-        <div className="pointer-events-auto relative order-3 md:order-2 basis-full md:basis-auto md:flex-1 md:max-w-lg">
+        <div className="pointer-events-auto relative order-3 md:order-2 basis-full md:basis-auto w-full md:justify-self-center">
           <div
-            className={`flex items-center gap-2 px-3 py-2 rounded-xl border backdrop-blur-md transition ${tCfg.panelClass}`}
+            className={`h-[38px] flex items-center gap-2 px-3 rounded-xl border backdrop-blur-md transition ${tCfg.panelClass}`}
           >
             <Search className={`w-4 h-4 shrink-0 ${tCfg.mutedTextClass}`} />
             <input
@@ -221,7 +221,7 @@ export function TopToolbar({
 
         {/* Right: Uniform Feature Toggles + Theme Switcher */}
         <div
-          className={`pointer-events-auto flex items-center gap-1 p-1 rounded-xl border backdrop-blur-md shrink-0 order-2 md:order-3 ${tCfg.panelClass}`}
+          className={`pointer-events-auto h-[38px] flex items-center gap-1 p-1 rounded-xl border backdrop-blur-md shrink-0 order-2 md:order-3 md:justify-self-end ${tCfg.panelClass}`}
         >
           <button
             type="button"

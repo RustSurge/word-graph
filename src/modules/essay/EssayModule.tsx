@@ -1,5 +1,18 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { BookOpenText, Eye, EyeOff, Highlighter, Network, Search, Volume2, X } from 'lucide-react'
+import {
+  BookOpenText,
+  ChevronDown,
+  ChevronLeft,
+  ChevronRight,
+  Eye,
+  EyeOff,
+  Highlighter,
+  List,
+  Network,
+  Search,
+  Volume2,
+  X,
+} from 'lucide-react'
 import { DeckPicker } from '../../components/DeckPicker'
 import { ModuleSwitcher } from '../../components/ModuleSwitcher'
 import { ThemePicker } from '../../components/ThemePicker'
@@ -118,6 +131,7 @@ export function EssayModule({
   const [revealedIds, setRevealedIds] = useState<Set<string>>(() => new Set())
   const [highlightVocab, setHighlightVocab] = useState(true)
   const [activeParaId, setActiveParaId] = useState<string | null>(null)
+  const [chapterMenuOpen, setChapterMenuOpen] = useState(false)
 
   // In-essay quick word search
   const [essayQuery, setEssayQuery] = useState('')
@@ -126,6 +140,7 @@ export function EssayModule({
   const searchInputRef = useRef<HTMLInputElement | null>(null)
   const searchItemRefs = useRef<Array<HTMLButtonElement | null>>([])
   const readerScrollRef = useRef<HTMLDivElement | null>(null)
+  const chapterMenuRef = useRef<HTMLDivElement | null>(null)
 
   const handleToggleTranslation = () => {
     setShowTranslation((prev) => {
@@ -327,11 +342,43 @@ export function EssayModule({
     })
   }
 
-  // Track active paragraph in sticky chapter bar while scrolling
+  // Track active paragraph in chapter bar while scrolling
   useEffect(() => {
     if (!essay) return
     setActiveParaId(essay.paragraphs[0]?.id ?? null)
+    setChapterMenuOpen(false)
   }, [essay])
+
+  useEffect(() => {
+    if (!chapterMenuOpen) return
+    const handleOutside = (e: MouseEvent) => {
+      if (chapterMenuRef.current && !chapterMenuRef.current.contains(e.target as Node)) {
+        setChapterMenuOpen(false)
+      }
+    }
+    const handleKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setChapterMenuOpen(false)
+    }
+    document.addEventListener('mousedown', handleOutside)
+    window.addEventListener('keydown', handleKey)
+    return () => {
+      document.removeEventListener('mousedown', handleOutside)
+      window.removeEventListener('keydown', handleKey)
+    }
+  }, [chapterMenuOpen])
+
+  const scrollToParagraph = (paraId: string) => {
+    setActiveParaId(paraId)
+    setChapterMenuOpen(false)
+    const scroller = readerScrollRef.current
+    const el = document.getElementById(`essay-para-${paraId}`)
+    if (scroller && el) {
+      const targetTop = Math.max(0, el.offsetTop - scroller.offsetTop - 16)
+      scroller.scrollTo({ top: targetTop, behavior: 'smooth' })
+    } else {
+      el?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    }
+  }
 
   useEffect(() => {
     const scroller = readerScrollRef.current
@@ -446,16 +493,16 @@ export function EssayModule({
     <div className="w-full h-full flex flex-col overflow-hidden">
       {/* Top Header */}
       <header className="shrink-0 z-30 px-3 md:px-5 pt-3 md:pt-4 pb-2">
-        <div className="mx-auto max-w-7xl flex flex-wrap items-center justify-between gap-2 md:gap-3">
-          <div className="flex items-center gap-2 shrink-0">
+        <div className="mx-auto max-w-7xl flex flex-wrap items-center justify-between gap-2 md:grid md:grid-cols-[1fr_minmax(220px,480px)_1fr] md:items-center md:gap-3">
+          <div className="flex items-center gap-2 shrink-0 md:justify-self-start">
             <ModuleSwitcher activeModule={activeModule} theme={theme} onChange={onChangeModule} />
             <DeckPicker activeDeckId={activeDeckId} theme={theme} onChangeDeck={onChangeDeck} />
           </div>
 
           {activeDeck.essayUrl && (
-            <div className="relative order-3 md:order-2 basis-full md:basis-auto md:flex-1 md:max-w-md">
+            <div className="relative order-3 md:order-2 basis-full md:basis-auto w-full md:justify-self-center">
               <div
-                className={`flex items-center gap-2 px-3 py-2 rounded-xl border backdrop-blur-md transition ${tCfg.panelClass}`}
+                className={`h-[38px] flex items-center gap-2 px-3 rounded-xl border backdrop-blur-md transition ${tCfg.panelClass}`}
               >
                 <Search className={`w-4 h-4 shrink-0 ${tCfg.mutedTextClass}`} />
                 <input
@@ -564,7 +611,7 @@ export function EssayModule({
           )}
 
           <div
-            className={`flex items-center gap-1 p-1 rounded-xl border backdrop-blur-md shrink-0 order-2 md:order-3 ${tCfg.panelClass}`}
+            className={`h-[38px] flex items-center gap-1 p-1 rounded-xl border backdrop-blur-md shrink-0 order-2 md:order-3 md:justify-self-end ${tCfg.panelClass}`}
           >
             <button
               type="button"
@@ -648,40 +695,113 @@ export function EssayModule({
           </div>
         ) : (
           <div className="mx-auto max-w-7xl h-full min-h-0 grid grid-cols-1 grid-rows-[minmax(0,1fr)] lg:grid-cols-[minmax(0,1fr)_420px] xl:grid-cols-[minmax(0,1fr)_450px] gap-4">
-            {/* Left: Sticky Chapter Nav + Scrollable Essay Reader + Fixed Bottom-Left POS Legend */}
+            {/* Left: Clean Chapter Selector Bar + Scrollable Essay Reader + Fixed Bottom-Left POS Legend */}
             <section
               className={`min-h-0 flex flex-col overflow-hidden rounded-2xl border backdrop-blur-xl ${tCfg.panelClass}`}
             >
-              {essay.paragraphs.length > 1 && (
-                <nav
-                  aria-label="章节快速跳转"
-                  className={`shrink-0 px-4 sm:px-6 md:px-7 py-2 border-b flex items-center gap-1.5 overflow-x-auto no-scrollbar ${tCfg.borderClass}`}
-                >
-                  {essay.paragraphs.map((para, idx) => {
-                    const isCurrent = activeParaId === para.id
-                    return (
-                      <button
-                        key={para.id}
-                        type="button"
-                        onClick={() => {
-                          setActiveParaId(para.id)
-                          document
-                            .getElementById(`essay-para-${para.id}`)
-                            ?.scrollIntoView({ behavior: 'smooth', block: 'start' })
-                        }}
-                        className={`shrink-0 px-2.5 py-1 rounded-lg text-[11px] font-medium border transition cursor-pointer ${
-                          isCurrent
-                            ? `${tCfg.accentSoftClass} border-transparent font-semibold`
-                            : `${tCfg.subtleBgClass} ${tCfg.borderClass} ${tCfg.hoverBgClass} ${tCfg.mutedTextClass}`
+              {essay.paragraphs.length > 1 && (() => {
+                const totalCh = essay.paragraphs.length
+                const currentIdx = Math.max(
+                  0,
+                  essay.paragraphs.findIndex((p) => p.id === activeParaId)
+                )
+                const currentPara = essay.paragraphs[currentIdx] ?? essay.paragraphs[0]
+                return (
+                  <div
+                    ref={chapterMenuRef}
+                    className={`relative shrink-0 px-4 sm:px-6 md:px-7 py-2 border-b flex items-center justify-between gap-2 z-20 ${tCfg.borderClass}`}
+                  >
+                    <button
+                      type="button"
+                      onClick={() => setChapterMenuOpen((o) => !o)}
+                      className={`inline-flex items-center gap-2 px-2.5 py-1 rounded-lg text-xs font-semibold border transition cursor-pointer min-w-0 ${
+                        chapterMenuOpen ? tCfg.accentSoftClass : `${tCfg.subtleBgClass} ${tCfg.borderClass} ${tCfg.hoverBgClass}`
+                      }`}
+                      aria-expanded={chapterMenuOpen}
+                      aria-haspopup="menu"
+                      title="点击展开全部章节目录"
+                    >
+                      <List className="w-3.5 h-3.5 shrink-0" style={{ color: tCfg.swatch }} />
+                      <span className="font-mono text-[11px] opacity-75 shrink-0">
+                        {currentIdx + 1}/{totalCh}
+                      </span>
+                      <span className="truncate">
+                        {currentPara.titleZh.replace(/^[一二三四五六七八九十百]+、/, '')}
+                      </span>
+                      <ChevronDown
+                        className={`w-3.5 h-3.5 shrink-0 transition-transform duration-150 ${tCfg.mutedTextClass} ${
+                          chapterMenuOpen ? 'rotate-180' : ''
                         }`}
-                        title={para.titleZh}
+                      />
+                    </button>
+
+                    <div className="flex items-center gap-1 shrink-0">
+                      <span className={`hidden sm:inline text-[11px] font-mono mr-1.5 ${tCfg.mutedTextClass}`}>
+                        {activeDeck.wordCount} 词 · {activeDeck.groupCount} 组 · {essay.meta.totalSentences} 句
+                      </span>
+                      <button
+                        type="button"
+                        disabled={currentIdx <= 0}
+                        onClick={() => {
+                          if (currentIdx > 0) {
+                            scrollToParagraph(essay.paragraphs[currentIdx - 1].id)
+                          }
+                        }}
+                        className={`p-1 rounded-lg border transition cursor-pointer disabled:opacity-35 disabled:cursor-not-allowed ${tCfg.borderClass} ${tCfg.hoverBgClass}`}
+                        title="上一章"
+                        aria-label="上一章"
                       >
-                        {idx + 1}. {para.titleZh.replace(/^[一二三四五六七八九十百]+、/, '').split('、')[0]}
+                        <ChevronLeft className="w-3.5 h-3.5" />
                       </button>
-                    )
-                  })}
-                </nav>
-              )}
+                      <button
+                        type="button"
+                        disabled={currentIdx >= totalCh - 1}
+                        onClick={() => {
+                          if (currentIdx < totalCh - 1) {
+                            scrollToParagraph(essay.paragraphs[currentIdx + 1].id)
+                          }
+                        }}
+                        className={`p-1 rounded-lg border transition cursor-pointer disabled:opacity-35 disabled:cursor-not-allowed ${tCfg.borderClass} ${tCfg.hoverBgClass}`}
+                        title="下一章"
+                        aria-label="下一章"
+                      >
+                        <ChevronRight className="w-3.5 h-3.5" />
+                      </button>
+                    </div>
+
+                    {chapterMenuOpen && (
+                      <div
+                        className={`absolute left-4 right-4 sm:left-6 sm:right-auto sm:w-[540px] max-w-[calc(100%-2rem)] top-full mt-1.5 p-2 rounded-2xl border backdrop-blur-xl shadow-lg z-30 grid grid-cols-1 sm:grid-cols-2 gap-1 max-h-80 overflow-y-auto thin-scrollbar ${tCfg.panelSolidClass}`}
+                      >
+                        {essay.paragraphs.map((para, idx) => {
+                          const isCurrent = idx === currentIdx
+                          return (
+                            <button
+                              key={para.id}
+                              type="button"
+                              onClick={() => scrollToParagraph(para.id)}
+                              className={`flex items-center gap-2 px-2.5 py-2 rounded-xl text-left text-xs transition cursor-pointer ${
+                                isCurrent ? `${tCfg.accentSoftClass} font-semibold` : tCfg.hoverBgClass
+                              }`}
+                            >
+                              <span
+                                className={`font-mono text-[11px] px-1.5 py-0.5 rounded-md shrink-0 ${
+                                  isCurrent ? 'bg-current/12 font-bold' : tCfg.subtleBgClass
+                                }`}
+                              >
+                                {String(idx + 1).padStart(2, '0')}
+                              </span>
+                              <span className="truncate">
+                                {para.titleZh.replace(/^[一二三四五六七八九十百]+、/, '')}
+                              </span>
+                            </button>
+                          )
+                        })}
+                      </div>
+                    )}
+                  </div>
+                )
+              })()}
 
               <div
                 ref={readerScrollRef}

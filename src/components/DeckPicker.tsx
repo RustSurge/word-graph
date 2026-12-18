@@ -82,7 +82,7 @@ export function DeckPicker({ activeDeckId, theme, onChangeDeck }: DeckPickerProp
       <button
         type="button"
         onClick={() => setOpen((o) => !o)}
-        className={`inline-flex items-center gap-1.5 px-2.5 py-2 rounded-xl border text-xs font-semibold backdrop-blur-md transition cursor-pointer ${
+        className={`h-[38px] inline-flex items-center gap-1.5 px-3 rounded-xl border text-xs font-semibold backdrop-blur-md transition cursor-pointer ${
           open ? `${tCfg.panelSolidClass}` : `${tCfg.panelClass} ${tCfg.hoverBgClass}`
         }`}
         title={`${activeDeck.series} · ${activeFraction}（${activeDeck.wordCount} 词）`}
@@ -91,9 +91,9 @@ export function DeckPicker({ activeDeckId, theme, onChangeDeck }: DeckPickerProp
         aria-haspopup="menu"
       >
         <Layers className="w-3.5 h-3.5 shrink-0" style={{ color: tCfg.swatch }} />
-        <span className="hidden sm:inline">{activeDeck.shortSeries}</span>
-        <span className="hidden sm:inline opacity-40">·</span>
-        <span className="font-mono text-[11px] font-bold">{activeFraction}</span>
+        <span className="hidden sm:inline leading-none">{activeDeck.shortSeries}</span>
+        <span className="hidden sm:inline opacity-40 leading-none">·</span>
+        <span className="font-mono text-xs font-bold leading-none">{activeFraction}</span>
         <ChevronDown
           className={`w-3.5 h-3.5 shrink-0 transition-transform duration-150 ${tCfg.mutedTextClass} ${
             open ? 'rotate-180' : ''

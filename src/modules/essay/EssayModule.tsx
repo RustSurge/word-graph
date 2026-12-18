@@ -141,6 +141,8 @@ export function EssayModule({
   const searchItemRefs = useRef<Array<HTMLButtonElement | null>>([])
   const readerScrollRef = useRef<HTMLDivElement | null>(null)
   const chapterMenuRef = useRef<HTMLDivElement | null>(null)
+  const programmaticLockUntilRef = useRef(0)
+  const programmaticTargetTopRef = useRef<number | null>(null)
 
   const handleToggleTranslation = () => {
     setShowTranslation((prev) => {
@@ -345,6 +347,8 @@ export function EssayModule({
   // Track active paragraph in chapter bar while scrolling
   useEffect(() => {
     if (!essay) return
+    programmaticLockUntilRef.current = 0
+    programmaticTargetTopRef.current = null
     setActiveParaId(essay.paragraphs[0]?.id ?? null)
     setChapterMenuOpen(false)
   }, [essay])
@@ -373,7 +377,10 @@ export function EssayModule({
     const scroller = readerScrollRef.current
     const el = document.getElementById(`essay-para-${paraId}`)
     if (scroller && el) {
-      const targetTop = Math.max(0, el.offsetTop - scroller.offsetTop - 16)
+      const maxScroll = Math.max(0, scroller.scrollHeight - scroller.clientHeight)
+      const targetTop = Math.min(maxScroll, Math.max(0, el.offsetTop - scroller.offsetTop - 16))
+      programmaticTargetTopRef.current = targetTop
+      programmaticLockUntilRef.current = Date.now() + 900
       scroller.scrollTo({ top: targetTop, behavior: 'smooth' })
     } else {
       el?.scrollIntoView({ behavior: 'smooth', block: 'start' })
@@ -384,10 +391,33 @@ export function EssayModule({
     const scroller = readerScrollRef.current
     if (!scroller || !essay) return
     let raf = 0
+
+    const clearProgrammaticLock = () => {
+      programmaticLockUntilRef.current = 0
+      programmaticTargetTopRef.current = null
+    }
+
     const updateActivePara = () => {
       cancelAnimationFrame(raf)
       raf = requestAnimationFrame(() => {
         const scrollTop = scroller.scrollTop
+        if (Date.now() < programmaticLockUntilRef.current) {
+          const targetTop = programmaticTargetTopRef.current
+          if (targetTop !== null && Math.abs(scrollTop - targetTop) <= 4) {
+            clearProgrammaticLock()
+          }
+          return
+        }
+        clearProgrammaticLock()
+
+        const atBottom =
+          scroller.scrollHeight > scroller.clientHeight &&
+          scrollTop >= scroller.scrollHeight - scroller.clientHeight - 8
+        if (atBottom && essay.paragraphs.length > 0) {
+          setActiveParaId(essay.paragraphs[essay.paragraphs.length - 1].id)
+          return
+        }
+
         let current = essay.paragraphs[0]?.id ?? null
         for (const p of essay.paragraphs) {
           const el = document.getElementById(`essay-para-${p.id}`)
@@ -401,10 +431,19 @@ export function EssayModule({
         setActiveParaId(current)
       })
     }
+
     scroller.addEventListener('scroll', updateActivePara, { passive: true })
+    scroller.addEventListener('scrollend', clearProgrammaticLock)
+    scroller.addEventListener('wheel', clearProgrammaticLock, { passive: true })
+    scroller.addEventListener('touchstart', clearProgrammaticLock, { passive: true })
+    scroller.addEventListener('pointerdown', clearProgrammaticLock)
     return () => {
       cancelAnimationFrame(raf)
       scroller.removeEventListener('scroll', updateActivePara)
+      scroller.removeEventListener('scrollend', clearProgrammaticLock)
+      scroller.removeEventListener('wheel', clearProgrammaticLock)
+      scroller.removeEventListener('touchstart', clearProgrammaticLock)
+      scroller.removeEventListener('pointerdown', clearProgrammaticLock)
     }
   }, [essay])
 

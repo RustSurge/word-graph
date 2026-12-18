@@ -19,6 +19,7 @@ import { ThemePicker } from '../../components/ThemePicker'
 import { DEFAULT_DECK_ID, formatDeckFraction, getDeckById } from '../../constants/decks'
 import {
   classifyPosCategory,
+  formatPosAbbr,
   getThemeConfig,
   POS_LEGEND_ITEMS,
   resolveMeaningRows,
@@ -311,8 +312,10 @@ export function EssayModule({
     return items
   }, [essay, compoundMatcher, nodeMap])
 
+  const normalizedEssayQuery = essayQuery.trim().replace(/^[/／、]+/, '').toLowerCase()
+
   const searchResults = useMemo(() => {
-    const q = essayQuery.trim().toLowerCase()
+    const q = normalizedEssayQuery
     if (!q) return []
     const exactPrefix: typeof searchableWords = []
     const contains: typeof searchableWords = []
@@ -326,7 +329,7 @@ export function EssayModule({
       }
     }
     return [...exactPrefix, ...contains].slice(0, 10)
-  }, [essayQuery, searchableWords])
+  }, [normalizedEssayQuery, searchableWords])
 
   useEffect(() => {
     setSearchActiveIdx(0)
@@ -340,6 +343,12 @@ export function EssayModule({
 
   const handlePickEssaySearch = (item: (typeof searchableWords)[number]) => {
     setInitialized(true)
+    const ownerPara = essay?.paragraphs.find((p) => p.sentences.some((s) => s.id === item.sentenceId))
+    if (ownerPara) {
+      programmaticTargetTopRef.current = null
+      programmaticLockUntilRef.current = Date.now() + 900
+      setActiveParaId(ownerPara.id)
+    }
     setSelection({
       word: item.word.toLowerCase(),
       sentenceId: item.sentenceId,
@@ -605,21 +614,21 @@ export function EssayModule({
                   </button>
                 ) : (
                   <kbd
-                    className={`hidden md:inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-mono border opacity-65 ${tCfg.borderClass} ${tCfg.mutedTextClass}`}
-                    title="按 / 快速搜索短文单词"
+                    className={`hidden md:inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-mono border opacity-65 shrink-0 ${tCfg.borderClass} ${tCfg.mutedTextClass}`}
+                    title="未输入时按 / 或 Ctrl+K 快速聚焦搜索"
                   >
-                    /
+                    Ctrl K
                   </kbd>
                 )}
               </div>
 
-              {searchFocused && essayQuery.trim().length > 0 && (
+              {searchFocused && normalizedEssayQuery.length > 0 && (
                 <div
                   className={`absolute left-0 right-0 mt-1.5 rounded-xl border backdrop-blur-xl overflow-hidden max-h-72 overflow-y-auto thin-scrollbar z-50 ${tCfg.panelSolidClass}`}
                 >
                   {searchResults.length === 0 ? (
                     <div className={`px-3.5 py-4 text-xs text-center ${tCfg.mutedTextClass}`}>
-                      短文中未找到匹配 “{essayQuery.trim()}” 的单词
+                      短文中未找到匹配 “{normalizedEssayQuery}” 的单词
                     </div>
                   ) : (
                     searchResults.map((item, idx) => {
@@ -644,8 +653,8 @@ export function EssayModule({
                             <div className="flex items-center gap-2">
                               <span className="font-semibold text-sm">{item.word}</span>
                               {item.pos && (
-                                <span className={`text-[11px] ${tCfg.mutedTextClass}`}>
-                                  {item.pos}
+                                <span className={`text-[11px] font-mono ${tCfg.mutedTextClass}`}>
+                                  {formatPosAbbr(item.pos)}
                                 </span>
                               )}
                             </div>

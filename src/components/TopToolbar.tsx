@@ -67,8 +67,10 @@ export function TopToolbar({
     return () => window.removeEventListener('keydown', handleKeyDown)
   }, [isVisible])
 
+  const normalizedQuery = query.trim().replace(/^[/／、]+/, '').toLowerCase()
+
   const results = useMemo(() => {
-    const q = query.trim().toLowerCase()
+    const q = normalizedQuery
     if (!q) return []
     const exactPrefix: VocabNode[] = []
     const contains: VocabNode[] = []
@@ -82,7 +84,7 @@ export function TopToolbar({
       }
     }
     return [...exactPrefix, ...contains].slice(0, 10)
-  }, [query, nodes])
+  }, [normalizedQuery, nodes])
 
   useEffect(() => {
     setActiveIdx(0)
@@ -154,21 +156,21 @@ export function TopToolbar({
               </button>
             ) : (
               <kbd
-                className={`hidden md:inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-mono border opacity-65 ${tCfg.borderClass} ${tCfg.mutedTextClass}`}
-                title="按 / 快速搜索"
+                className={`hidden md:inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-mono border opacity-65 shrink-0 ${tCfg.borderClass} ${tCfg.mutedTextClass}`}
+                title="未输入时按 / 或 Ctrl+K 快速聚焦搜索"
               >
-                /
+                Ctrl K
               </kbd>
             )}
           </div>
 
-          {isFocused && query.trim().length > 0 && (
+          {isFocused && normalizedQuery.length > 0 && (
             <div
               className={`absolute left-0 right-0 mt-1.5 rounded-xl border backdrop-blur-xl overflow-hidden max-h-72 overflow-y-auto thin-scrollbar ${tCfg.panelSolidClass}`}
             >
               {results.length === 0 ? (
                 <div className={`px-3.5 py-4 text-xs text-center ${tCfg.mutedTextClass}`}>
-                  未找到匹配 “{query.trim()}” 的单词
+                  未找到匹配 “{normalizedQuery}” 的单词
                 </div>
               ) : (
                 results.map((item, idx) => {

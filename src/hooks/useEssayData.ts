@@ -27,7 +27,7 @@ export function useEssayData(essayUrl: string | null) {
       .catch((err: unknown) => {
         if (!active) return
         setEssay(null)
-        setError(err instanceof Error ? err.message : '加载作文数据失败')
+        setError(err instanceof Error ? err.message : '加载短文数据失败')
       })
       .finally(() => {
         if (active) setLoading(false)

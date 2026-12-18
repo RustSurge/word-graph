@@ -45,7 +45,7 @@ export function ModuleSwitcher({ activeModule, theme, onChange }: ModuleSwitcher
         }`}
       >
         <BookOpenText className="w-3.5 h-3.5" />
-        <span>语境作文</span>
+        <span>语境短文</span>
       </button>
     </div>
   )

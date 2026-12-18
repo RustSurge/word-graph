@@ -19,7 +19,7 @@ class JsonEssayProvider implements EssayDataProvider {
     if (cached) return cached
     const res = await fetch(url)
     if (!res.ok) {
-      throw new Error(`加载作文数据失败 (${res.status})`)
+      throw new Error(`加载短文数据失败 (${res.status})`)
     }
     const data = (await res.json()) as EssayDataset
     this.cache.set(url, data)

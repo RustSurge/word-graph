@@ -3,8 +3,7 @@ import { Check, ChevronDown, Layers } from 'lucide-react'
 import {
   formatDeckFraction,
   getDeckById,
-  TOTAL_SERIES_WORDS,
-  VOCAB_DECKS,
+  groupDecksBySeries,
   type VocabDeck,
 } from '../constants/decks'
 import { getThemeConfig } from '../constants/themes'
@@ -22,6 +21,7 @@ export function DeckPicker({ activeDeckId, theme, onChangeDeck }: DeckPickerProp
   const tCfg = getThemeConfig(theme)
   const activeDeck = getDeckById(activeDeckId)
   const activeFraction = formatDeckFraction(activeDeck)
+  const seriesGroups = groupDecksBySeries()
 
   useEffect(() => {
     if (!open) return
@@ -62,7 +62,7 @@ export function DeckPicker({ activeDeckId, theme, onChangeDeck }: DeckPickerProp
           </div>
           <div className={`mt-1 text-[11px] truncate ${tCfg.mutedTextClass}`}>
             {deck.wordCount} 词 · {deck.groupCount} 组 ·{' '}
-            {deck.sentenceCount ? `${deck.sentenceCount} 句精析` : '图谱已就绪'}
+            {deck.sentenceCount ? `${deck.sentenceCount} 句精读` : '图谱已就绪'}
           </div>
         </div>
         {active && <Check className="w-3.5 h-3.5 shrink-0" />}
@@ -79,11 +79,11 @@ export function DeckPicker({ activeDeckId, theme, onChangeDeck }: DeckPickerProp
           open ? `${tCfg.panelSolidClass}` : `${tCfg.panelClass} ${tCfg.hoverBgClass}`
         }`}
         title={`${activeDeck.series} · ${activeFraction}（${activeDeck.wordCount} 词）`}
-        aria-label="切换高频词包"
+        aria-label="切换词库"
       >
         <Layers className="w-3.5 h-3.5 shrink-0" style={{ color: tCfg.swatch }} />
         <span className="hidden sm:inline">{activeDeck.shortSeries}</span>
-        <span className={`hidden sm:inline opacity-40`}>·</span>
+        <span className="hidden sm:inline opacity-40">·</span>
         <span className="font-mono text-[11px] font-bold">{activeFraction}</span>
         <ChevronDown
           className={`w-3.5 h-3.5 shrink-0 transition-transform duration-150 ${tCfg.mutedTextClass} ${
@@ -94,16 +94,26 @@ export function DeckPicker({ activeDeckId, theme, onChangeDeck }: DeckPickerProp
 
       {open && (
         <div
-          className={`absolute left-0 mt-2 w-68 rounded-2xl border backdrop-blur-xl p-1.5 z-50 ${tCfg.panelSolidClass}`}
+          className={`absolute left-0 mt-2 w-72 max-h-[75vh] overflow-y-auto thin-scrollbar rounded-2xl border backdrop-blur-xl p-1.5 z-50 ${tCfg.panelSolidClass}`}
         >
-          <div className={`px-2.5 pt-1.5 pb-1.5 flex items-center justify-between gap-2 text-[11px] ${tCfg.mutedTextClass}`}>
-            <span className="font-semibold">{activeDeck.series}</span>
-            <span className="font-mono text-[10px]">
-              共 {VOCAB_DECKS.length} 组 · {TOTAL_SERIES_WORDS} 词
-            </span>
+          <div className="space-y-2">
+            {seriesGroups.map((group, gIdx) => (
+              <div key={group.series}>
+                {gIdx > 0 && <div className={`my-1.5 mx-2 border-t ${tCfg.borderClass}`} />}
+                <div
+                  className={`px-2.5 pt-1 pb-1 flex items-center justify-between gap-2 text-[11px] ${tCfg.mutedTextClass}`}
+                >
+                  <span className="font-semibold">{group.series}</span>
+                  <span className="font-mono text-[10px]">
+                    {group.decks.length > 1
+                      ? `${group.decks.length} 组 · ${group.totalWords} 词`
+                      : `${group.totalWords} 词`}
+                  </span>
+                </div>
+                <div className="space-y-0.5">{group.decks.map(renderDeckItem)}</div>
+              </div>
+            ))}
           </div>
-          <div className={`mb-1 mx-2 border-t ${tCfg.borderClass}`} />
-          <div className="space-y-0.5">{VOCAB_DECKS.map(renderDeckItem)}</div>
         </div>
       )}
     </div>

@@ -38,6 +38,64 @@ interface ActiveSelection {
   wordIndex?: number
 }
 
+interface TextSegment {
+  text: string
+  isWord: boolean
+  /** Normalized lookup key (handles phrases with collapsed spaces) */
+  lookupKey?: string
+}
+
+function escapeRegExp(str: string): string {
+  return str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+}
+
+function buildTargetMatchRegex(termLower: string): RegExp {
+  const pattern = escapeRegExp(termLower).replace(/\s+/g, '\\s+')
+  return new RegExp(`(?<![A-Za-z])${pattern}(?![A-Za-z])`, 'i')
+}
+
+function tokenizeSentenceText(
+  sentenceEn: string,
+  compoundMatcher: RegExp | null
+): TextSegment[] {
+  const splitAlpha = (chunk: string): TextSegment[] => {
+    const out: TextSegment[] = []
+    for (const part of chunk.split(/([A-Za-z]+)/g)) {
+      if (!part) continue
+      const isWord = /^[A-Za-z]+$/.test(part)
+      out.push({
+        text: part,
+        isWord,
+        lookupKey: isWord ? part.toLowerCase() : undefined,
+      })
+    }
+    return out
+  }
+
+  if (!compoundMatcher) return splitAlpha(sentenceEn)
+
+  const segments: TextSegment[] = []
+  let lastIdx = 0
+  compoundMatcher.lastIndex = 0
+  let match: RegExpExecArray | null
+  while ((match = compoundMatcher.exec(sentenceEn)) !== null) {
+    if (match.index > lastIdx) {
+      segments.push(...splitAlpha(sentenceEn.slice(lastIdx, match.index)))
+    }
+    const raw = match[0]
+    segments.push({
+      text: raw,
+      isWord: true,
+      lookupKey: raw.toLowerCase().replace(/\s+/g, ' '),
+    })
+    lastIdx = match.index + raw.length
+  }
+  if (lastIdx < sentenceEn.length) {
+    segments.push(...splitAlpha(sentenceEn.slice(lastIdx)))
+  }
+  return segments
+}
+
 export function EssayModule({
   activeModule,
   activeDeckId,
@@ -83,24 +141,43 @@ export function EssayModule({
   const tCfg = getThemeConfig(theme)
   const activeSpeechKey = useActiveSpeechKey()
 
+  const compoundMatcher = useMemo(() => {
+    if (!essay) return null
+    const keys = new Set<string>()
+    for (const k of Object.keys(essay.wordDetails)) {
+      if (/[\s'-]/.test(k)) keys.add(k.toLowerCase())
+    }
+    for (const k of nodeMap.keys()) {
+      if (/[\s'-]/.test(k)) keys.add(k.toLowerCase())
+    }
+    if (keys.size === 0) return null
+    const sorted = Array.from(keys).sort((a, b) => b.length - a.length)
+    const alts = sorted.map((k) => escapeRegExp(k).replace(/\s+/g, '\\s+')).join('|')
+    return new RegExp(`(?<![A-Za-z])(?:${alts})(?![A-Za-z])`, 'gi')
+  }, [essay, nodeMap])
+
   // Only once on very first open (desktop): pre-select the very first word of Sentence 1
   useEffect(() => {
     if (!essay || !isVisible || initialized || pendingFocusWordId) return
     setInitialized(true)
     if (typeof window !== 'undefined' && window.innerWidth >= 1024) {
       const firstSentence = essay.paragraphs[0]?.sentences[0]
-      const firstWord = firstSentence?.en.match(/[A-Za-z]+/)?.[0]?.toLowerCase()
-      if (firstSentence && firstWord) {
-        setSelection({ word: firstWord, sentenceId: firstSentence.id, wordIndex: 0 })
+      if (firstSentence) {
+        const firstWord = tokenizeSentenceText(firstSentence.en, compoundMatcher).find(
+          (seg) => seg.isWord
+        )?.lookupKey
+        if (firstWord) {
+          setSelection({ word: firstWord, sentenceId: firstSentence.id, wordIndex: 0 })
+        }
       }
     }
-  }, [essay, isVisible, initialized, pendingFocusWordId])
+  }, [essay, isVisible, initialized, pendingFocusWordId, compoundMatcher])
 
   // Handle cross-module jump from Graph -> Essay: locate sentence containing the word & scroll smoothly
   useEffect(() => {
     if (!essay || !isVisible || !pendingFocusWordId) return
     const targetLower = pendingFocusWordId.toLowerCase()
-    const regex = new RegExp(`\\b${targetLower.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i')
+    const regex = buildTargetMatchRegex(targetLower)
 
     let matchedSentenceId: string | null = null
     for (const para of essay.paragraphs) {
@@ -195,9 +272,9 @@ export function EssayModule({
           : essay.paragraphs[0]?.sentences[0]
         if (!currentSentence) return
 
-        const words = Array.from(currentSentence.en.matchAll(/[A-Za-z]+/g)).map((m) =>
-          m[0].toLowerCase()
-        )
+        const words = tokenizeSentenceText(currentSentence.en, compoundMatcher)
+          .filter((seg) => seg.isWord && seg.lookupKey)
+          .map((seg) => seg.lookupKey as string)
         if (words.length === 0) return
 
         e.preventDefault()
@@ -228,7 +305,7 @@ export function EssayModule({
     }
     window.addEventListener('keydown', handleKeyDown)
     return () => window.removeEventListener('keydown', handleKeyDown)
-  }, [isVisible, essay, selection, sentenceMap])
+  }, [isVisible, essay, selection, sentenceMap, compoundMatcher])
 
   return (
     <div className="w-full h-full flex flex-col overflow-hidden">
@@ -285,10 +362,10 @@ export function EssayModule({
                 <BookOpenText className="w-6 h-6" />
               </div>
               <h2 className="text-lg font-bold tracking-tight">
-                {activeDeck.shortSeries} · {formatDeckFraction(activeDeck)} 语境作文筹备中
+                {activeDeck.shortSeries} · {formatDeckFraction(activeDeck)} 语境短文筹备中
               </h2>
               <p className={`mt-2 text-xs sm:text-sm leading-relaxed ${tCfg.mutedTextClass}`}>
-                当前 {activeDeck.wordCount} 词（{activeDeck.groupCount} 大主题分组）知识图谱已完整上线，支持美/英双音标与分项释义。你可以先浏览本组图谱，或切回 01/02 阅读完整精析作文。
+                当前 {activeDeck.wordCount} 词（{activeDeck.groupCount} 大主题分组）知识图谱已完整上线，支持美/英双音标与分项释义。你可以先浏览本组图谱，或切回 01/02 阅读完整精析短文。
               </p>
               <div className="mt-5 flex items-center justify-center gap-2.5 flex-wrap">
                 <button
@@ -304,7 +381,7 @@ export function EssayModule({
                   onClick={() => onChangeDeck(DEFAULT_DECK_ID)}
                   className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-semibold border transition cursor-pointer ${tCfg.borderClass} ${tCfg.hoverBgClass}`}
                 >
-                  切回 01/02 精读作文
+                  切回 01/02 语境短文
                 </button>
               </div>
             </div>
@@ -316,12 +393,12 @@ export function EssayModule({
               style={{ borderColor: tCfg.swatch, borderTopColor: 'transparent' }}
             />
             <p className={`text-sm ${tCfg.mutedTextClass}`}>
-              正在加载 {activeDeck.wordCount} 词精读作文...
+              正在加载 {activeDeck.wordCount} 词语境短文...
             </p>
           </div>
         ) : error || !essay ? (
           <div className="w-full h-full flex items-center justify-center text-rose-400 text-sm">
-            {error ?? '未找到作文数据'}
+            {error ?? '未找到短文数据'}
           </div>
         ) : (
           <div className="mx-auto max-w-7xl h-full min-h-0 grid grid-cols-1 grid-rows-[minmax(0,1fr)] lg:grid-cols-[minmax(0,1fr)_420px] xl:grid-cols-[minmax(0,1fr)_450px] gap-4">
@@ -347,12 +424,31 @@ export function EssayModule({
                       </span>
                     </span>
                   </div>
+                  {essay.paragraphs.length > 6 && (
+                    <nav aria-label="章节快速跳转" className="mt-3 flex items-center gap-1.5 flex-wrap">
+                      {essay.paragraphs.map((para, idx) => (
+                        <button
+                          key={para.id}
+                          type="button"
+                          onClick={() =>
+                            document
+                              .getElementById(`essay-para-${para.id}`)
+                              ?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+                          }
+                          className={`px-2 py-0.5 rounded-md text-[11px] font-medium border transition cursor-pointer ${tCfg.subtleBgClass} ${tCfg.borderClass} ${tCfg.hoverBgClass} ${tCfg.mutedTextClass}`}
+                          title={para.titleZh}
+                        >
+                          {idx + 1}. {para.titleZh.replace(/^[一二三四五六七八九十百]+、/, '').split('、')[0]}
+                        </button>
+                      ))}
+                    </nav>
+                  )}
                 </div>
 
               {/* Paragraphs */}
               <div className="space-y-6 pb-20 lg:pb-6">
                 {essay.paragraphs.map((para) => (
-                  <article key={para.id} className="space-y-3">
+                  <article key={para.id} id={`essay-para-${para.id}`} className="space-y-3 scroll-mt-3">
                     <div className="flex items-center justify-between gap-2">
                       <h2 className="text-sm font-bold tracking-tight flex items-center gap-2">
                         <span>{para.titleZh}</span>
@@ -384,7 +480,7 @@ export function EssayModule({
                     <div className="space-y-3">
                       {para.sentences.map((sentence) => {
                         const isDetailedSentence = Boolean(sentence.detailed)
-                        const tokens = sentence.en.split(/([A-Za-z]+)/g)
+                        const tokens = tokenizeSentenceText(sentence.en, compoundMatcher)
 
                         let wordCounter = -1
                         return (
@@ -395,15 +491,15 @@ export function EssayModule({
                           >
                             <div className="flex items-start gap-2">
                               <p className="flex-1 min-w-0 text-[17px] sm:text-[18px] leading-[1.9] tracking-[0.01em] font-normal">
-                                {tokens.map((token, idx) => {
-                                  const isWord = /^[A-Za-z]+$/.test(token)
-                                  if (!isWord) {
-                                    return <span key={idx}>{token}</span>
+                                {tokens.map((seg, idx) => {
+                                  if (!seg.isWord || !seg.lookupKey) {
+                                    return <span key={idx}>{seg.text}</span>
                                   }
 
                                   wordCounter += 1
                                   const currentWordIdx = wordCounter
-                                  const lower = token.toLowerCase()
+                                  const token = seg.text
+                                  const lower = seg.lookupKey
                                   const isSelected =
                                     selection?.sentenceId === sentence.id &&
                                     (typeof selection.wordIndex === 'number'

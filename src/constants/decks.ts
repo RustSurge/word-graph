@@ -6,6 +6,8 @@ export interface VocabDeck {
   shortSeries: string
   /** 1-based part index within the series */
   index: number
+  /** Optional explicit badge override for standalone series decks (e.g. 'A1', 'A2') */
+  badgeText?: string
   /** Subtitle describing the deck tier */
   subtitle: string
   wordCount: number
@@ -42,6 +44,32 @@ export const VOCAB_DECKS: VocabDeck[] = [
     vocabUrl: `${BASE}data/words-507.json`,
     essayUrl: `${BASE}data/essay-507.json`,
   },
+  {
+    id: 'oxford-a1',
+    series: '牛津核心 · CEFR 分级',
+    shortSeries: 'Oxford',
+    index: 1,
+    badgeText: 'A1',
+    subtitle: 'A1 入门核心词',
+    wordCount: 900,
+    groupCount: 14,
+    sentenceCount: 96,
+    vocabUrl: `${BASE}data/words-a1.json`,
+    essayUrl: `${BASE}data/essay-a1.json`,
+  },
+  {
+    id: 'oxford-a2',
+    series: '牛津核心 · CEFR 分级',
+    shortSeries: 'Oxford',
+    index: 2,
+    badgeText: 'A2',
+    subtitle: 'A2 进阶核心词',
+    wordCount: 793,
+    groupCount: 13,
+    sentenceCount: null,
+    vocabUrl: `${BASE}data/words-a2.json`,
+    essayUrl: null,
+  },
 ]
 
 export const DEFAULT_DECK_ID = VOCAB_DECKS[0].id
@@ -53,8 +81,22 @@ export function getDeckById(deckId: string): VocabDeck {
 }
 
 export function formatDeckFraction(deck: VocabDeck): string {
+  if (deck.badgeText) return deck.badgeText
   const sameSeries = VOCAB_DECKS.filter((d) => d.series === deck.series)
   const total = sameSeries.length
-  const padLen = total >= 10 ? 2 : 2
-  return `${String(deck.index).padStart(padLen, '0')}/${String(total).padStart(padLen, '0')}`
+  return `${String(deck.index).padStart(2, '0')}/${String(total).padStart(2, '0')}`
+}
+
+export function groupDecksBySeries(): Array<{ series: string; totalWords: number; decks: VocabDeck[] }> {
+  const groups = new Map<string, VocabDeck[]>()
+  for (const deck of VOCAB_DECKS) {
+    const list = groups.get(deck.series) ?? []
+    list.push(deck)
+    groups.set(deck.series, list)
+  }
+  return Array.from(groups.entries()).map(([series, decks]) => ({
+    series,
+    totalWords: decks.reduce((sum, d) => sum + d.wordCount, 0),
+    decks,
+  }))
 }

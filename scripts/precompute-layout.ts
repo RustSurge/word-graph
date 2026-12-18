@@ -40,6 +40,9 @@ const elements: cytoscape.ElementDefinition[] = [
   ...dataset.edges.map((e) => ({ data: { id: e.id, source: e.source, target: e.target } })),
 ]
 
+const isLargeGraph = dataset.nodes.length >= 650
+const groupPadding = isLargeGraph ? '42px' : '34px'
+
 const cy = cytoscape({
   headless: true,
   styleEnabled: true,
@@ -56,7 +59,7 @@ const cy = cytoscape({
     {
       selector: 'node[?isGroup]',
       style: {
-        padding: '34px',
+        padding: groupPadding,
       },
     },
   ],
@@ -68,17 +71,17 @@ const layout = cy.layout({
   randomize: true,
   animate: false,
   packComponents: true,
-  nodeRepulsion: () => 8200,
-  idealEdgeLength: () => 118,
+  nodeRepulsion: () => (isLargeGraph ? 10500 : 8200),
+  idealEdgeLength: () => (isLargeGraph ? 128 : 118),
   edgeElasticity: () => 0.45,
   nestingFactor: 0.12,
-  gravity: 0.22,
+  gravity: isLargeGraph ? 0.19 : 0.22,
   gravityRangeCompound: 1.5,
   gravityCompound: 1.0,
-  numIter: 2800,
+  numIter: isLargeGraph ? 3200 : 2800,
   tile: true,
-  tilingPaddingVertical: 52,
-  tilingPaddingHorizontal: 52,
+  tilingPaddingVertical: isLargeGraph ? 64 : 52,
+  tilingPaddingHorizontal: isLargeGraph ? 64 : 52,
 } as cytoscape.LayoutOptions)
 
 layout.run()

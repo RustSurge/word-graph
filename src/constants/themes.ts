@@ -104,6 +104,21 @@ export const THEME_LIST: ThemeConfig[] = [
         g2_thinking: '#6163BB',
         g2_quality: '#127E83',
         g2_time: '#66707D',
+        // 14-hue OKLCH palette slots for Oxford CEFR decks (A1 / A2 / ...)
+        slot_blue: '#366DBE',
+        slot_purple: '#7E57B1',
+        slot_amber: '#976202',
+        slot_emerald: '#2A824A',
+        slot_teal: '#127E83',
+        slot_crimson: '#B14648',
+        slot_magenta: '#A44882',
+        slot_orange: '#AD5010',
+        slot_sky: '#19799B',
+        slot_slate: '#66707D',
+        slot_olive: '#647920',
+        slot_indigo: '#6163BB',
+        slot_coral: '#B54566',
+        slot_plum: '#8F4796',
       },
     },
   },
@@ -167,6 +182,21 @@ export const THEME_LIST: ThemeConfig[] = [
         g2_thinking: '#9FA5F9',
         g2_quality: '#5AC0C6',
         g2_time: '#8E99A8',
+        // 14-hue OKLCH palette slots
+        slot_blue: '#7BAFFC',
+        slot_purple: '#BD9AF0',
+        slot_amber: '#DFA04B',
+        slot_emerald: '#6CC586',
+        slot_teal: '#5AC0C6',
+        slot_crimson: '#F38C8A',
+        slot_magenta: '#E58DC1',
+        slot_orange: '#EE9465',
+        slot_sky: '#5DBBE2',
+        slot_slate: '#8E99A8',
+        slot_olive: '#A2BA64',
+        slot_indigo: '#9FA5F9',
+        slot_coral: '#F288A4',
+        slot_plum: '#CF8FD6',
       },
     },
   },
@@ -230,6 +260,21 @@ export const THEME_LIST: ThemeConfig[] = [
         g2_thinking: '#6164A4',
         g2_quality: '#25797E',
         g2_time: '#75695F',
+        // 14-hue OKLCH palette slots
+        slot_blue: '#446CA8',
+        slot_purple: '#775C9E',
+        slot_amber: '#916016',
+        slot_emerald: '#357D4D',
+        slot_teal: '#25797E',
+        slot_crimson: '#A05150',
+        slot_magenta: '#95517B',
+        slot_orange: '#9C5731',
+        slot_sky: '#2B7592',
+        slot_slate: '#75695F',
+        slot_olive: '#637431',
+        slot_indigo: '#6164A4',
+        slot_coral: '#9F4F67',
+        slot_plum: '#844E8B',
       },
     },
   },
@@ -243,8 +288,36 @@ export function getThemeConfig(theme: ThemeMode): ThemeConfig {
   return THEME_MAP[theme] ?? THEME_MAP[DEFAULT_THEME]
 }
 
+const SEMANTIC_SLOT_MAP: Record<string, string> = {
+  people: 'slot_blue',
+  society: 'slot_indigo',
+  school: 'slot_purple',
+  culture: 'slot_plum',
+  leisure: 'slot_plum',
+  work: 'slot_amber',
+  home: 'slot_orange',
+  appearance: 'slot_coral',
+  food: 'slot_emerald',
+  nature: 'slot_olive',
+  travel: 'slot_sky',
+  sport: 'slot_teal',
+  time: 'slot_teal',
+  tech: 'slot_indigo',
+  action: 'slot_crimson',
+  quality: 'slot_magenta',
+  links: 'slot_slate',
+  feeling: 'slot_magenta',
+  thinking: 'slot_indigo',
+  health: 'slot_emerald',
+}
+
 export function resolveGroupColor(groupId: string, defaultColor: string, theme: ThemeMode): string {
-  return getThemeConfig(theme).graph.groupColors[groupId] ?? defaultColor
+  const colors = getThemeConfig(theme).graph.groupColors
+  if (colors[groupId]) return colors[groupId]
+  const suffix = groupId.replace(/^g[a-z0-9]*_/, '')
+  const slotKey = SEMANTIC_SLOT_MAP[suffix]
+  if (slotKey && colors[slotKey]) return colors[slotKey]
+  return defaultColor
 }
 
 export type PosCategory = 'noun' | 'verb' | 'adj' | 'adv' | 'func'

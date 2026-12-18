@@ -20,8 +20,15 @@ export function ThemePicker({ theme, onChangeTheme }: ThemePickerProps) {
         setOpen(false)
       }
     }
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setOpen(false)
+    }
     document.addEventListener('mousedown', handleOutsideClick)
-    return () => document.removeEventListener('mousedown', handleOutsideClick)
+    window.addEventListener('keydown', handleKeyDown)
+    return () => {
+      document.removeEventListener('mousedown', handleOutsideClick)
+      window.removeEventListener('keydown', handleKeyDown)
+    }
   }, [open])
 
   const renderItem = (item: ThemeConfig) => {
@@ -71,6 +78,8 @@ export function ThemePicker({ theme, onChangeTheme }: ThemePickerProps) {
         }`}
         title="切换配色主题"
         aria-label="切换主题"
+        aria-expanded={open}
+        aria-haspopup="menu"
       >
         <Palette className="w-3.5 h-3.5" />
         <span

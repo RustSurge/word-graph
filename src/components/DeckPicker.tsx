@@ -30,8 +30,15 @@ export function DeckPicker({ activeDeckId, theme, onChangeDeck }: DeckPickerProp
         setOpen(false)
       }
     }
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setOpen(false)
+    }
     document.addEventListener('mousedown', handleOutsideClick)
-    return () => document.removeEventListener('mousedown', handleOutsideClick)
+    window.addEventListener('keydown', handleKeyDown)
+    return () => {
+      document.removeEventListener('mousedown', handleOutsideClick)
+      window.removeEventListener('keydown', handleKeyDown)
+    }
   }, [open])
 
   const renderDeckItem = (deck: VocabDeck) => {
@@ -62,7 +69,7 @@ export function DeckPicker({ activeDeckId, theme, onChangeDeck }: DeckPickerProp
           </div>
           <div className={`mt-1 text-[11px] truncate ${tCfg.mutedTextClass}`}>
             {deck.wordCount} 词 · {deck.groupCount} 组 ·{' '}
-            {deck.sentenceCount ? `${deck.sentenceCount} 句精读` : '图谱已就绪'}
+            {deck.sentenceCount ? `${deck.sentenceCount} 句` : '图谱已就绪'}
           </div>
         </div>
         {active && <Check className="w-3.5 h-3.5 shrink-0" />}
@@ -80,6 +87,8 @@ export function DeckPicker({ activeDeckId, theme, onChangeDeck }: DeckPickerProp
         }`}
         title={`${activeDeck.series} · ${activeFraction}（${activeDeck.wordCount} 词）`}
         aria-label="切换词库"
+        aria-expanded={open}
+        aria-haspopup="menu"
       >
         <Layers className="w-3.5 h-3.5 shrink-0" style={{ color: tCfg.swatch }} />
         <span className="hidden sm:inline">{activeDeck.shortSeries}</span>
@@ -106,7 +115,7 @@ export function DeckPicker({ activeDeckId, theme, onChangeDeck }: DeckPickerProp
                   <span className="font-semibold">{group.series}</span>
                   <span className="font-mono text-[10px]">
                     {group.decks.length > 1
-                      ? `${group.decks.length} 组 · ${group.totalWords} 词`
+                      ? `${group.decks.length} 辑 · ${group.totalWords} 词`
                       : `${group.totalWords} 词`}
                   </span>
                 </div>

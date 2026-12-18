@@ -9,19 +9,6 @@ interface GroupFilterBarProps {
   onSelectGroup: (groupId: string | null) => void
 }
 
-const SHORT_GROUP_LABELS: Record<string, string> = {
-  g_people: '人物',
-  g_study: '教育',
-  g_work: '工作',
-  g_health: '健康',
-  g_time: '时间',
-  g_action: '动作',
-  g_mind: '思维',
-  g_quality: '性质',
-  g_pronoun: '指代',
-  g_grammar: '连接',
-}
-
 export function GroupFilterBar({
   groups,
   totalWords,
@@ -32,12 +19,9 @@ export function GroupFilterBar({
   const tCfg = getThemeConfig(theme)
 
   return (
-    <nav
-      aria-label="主题分组筛选"
-      className="pointer-events-none fixed top-[64px] md:top-[68px] inset-x-0 z-20 px-3 md:px-5"
-    >
-      <div className="mx-auto max-w-7xl">
-        <div className="pointer-events-auto md:pointer-events-none flex items-center md:items-start gap-2 overflow-x-auto md:overflow-visible no-scrollbar py-1">
+    <nav aria-label="主题分组筛选" className="pointer-events-none relative z-20 w-full">
+      <div className="relative">
+        <div className="pointer-events-auto md:pointer-events-none flex items-center md:items-start gap-2 overflow-x-auto md:overflow-visible no-scrollbar py-1 pr-6 md:pr-0">
           <button
             type="button"
             onClick={() => onSelectGroup(null)}
@@ -55,7 +39,7 @@ export function GroupFilterBar({
             {groups.map((g) => {
               const active = activeGroupId === g.id
               const accent = resolveGroupColor(g.id, g.color, theme)
-              const shortName = g.shortName ?? SHORT_GROUP_LABELS[g.id] ?? g.name.slice(0, 2)
+              const shortName = g.shortName ?? g.name.slice(0, 2)
               return (
                 <button
                   key={g.id}
@@ -90,6 +74,13 @@ export function GroupFilterBar({
             })}
           </div>
         </div>
+        <div
+          aria-hidden="true"
+          className="md:hidden pointer-events-none absolute inset-y-0 right-0 w-7"
+          style={{
+            background: `linear-gradient(to left, ${tCfg.swatchRing}, transparent)`,
+          }}
+        />
       </div>
     </nav>
   )

@@ -1,5 +1,5 @@
-import { useEffect, useMemo, useState } from 'react'
-import { BookOpenText, Eye, EyeOff, Highlighter, Network, Volume2 } from 'lucide-react'
+import { useEffect, useMemo, useRef, useState } from 'react'
+import { BookOpenText, Eye, EyeOff, Highlighter, Network, Search, Volume2, X } from 'lucide-react'
 import { DeckPicker } from '../../components/DeckPicker'
 import { ModuleSwitcher } from '../../components/ModuleSwitcher'
 import { ThemePicker } from '../../components/ThemePicker'
@@ -117,6 +117,15 @@ export function EssayModule({
   const [showTranslation, setShowTranslation] = useState(true)
   const [revealedIds, setRevealedIds] = useState<Set<string>>(() => new Set())
   const [highlightVocab, setHighlightVocab] = useState(true)
+  const [activeParaId, setActiveParaId] = useState<string | null>(null)
+
+  // In-essay quick word search
+  const [essayQuery, setEssayQuery] = useState('')
+  const [searchFocused, setSearchFocused] = useState(false)
+  const [searchActiveIdx, setSearchActiveIdx] = useState(0)
+  const searchInputRef = useRef<HTMLInputElement | null>(null)
+  const searchItemRefs = useRef<Array<HTMLButtonElement | null>>([])
+  const readerScrollRef = useRef<HTMLDivElement | null>(null)
 
   const handleToggleTranslation = () => {
     setShowTranslation((prev) => {
@@ -228,14 +237,128 @@ export function EssayModule({
     const s1 = essay.paragraphs[0]?.sentences[0]?.en ?? ''
     const seen = new Set<string>()
     const ordered: string[] = []
-    for (const m of s1.matchAll(/[A-Za-z]+/g)) {
-      const w = m[0].toLowerCase()
+    for (const seg of tokenizeSentenceText(s1, compoundMatcher)) {
+      if (!seg.isWord || !seg.lookupKey) continue
+      const w = seg.lookupKey
       if (w in essay.wordDetails && !seen.has(w)) {
         seen.add(w)
         ordered.push(w)
       }
     }
     return ordered
+  }, [essay, compoundMatcher])
+
+  const searchableWords = useMemo(() => {
+    if (!essay) return []
+    const seen = new Set<string>()
+    const items: Array<{
+      word: string
+      meaning: string
+      pos: string
+      sentenceId: string
+      wordIndex: number
+    }> = []
+    for (const p of essay.paragraphs) {
+      for (const s of p.sentences) {
+        let wordCounter = -1
+        for (const seg of tokenizeSentenceText(s.en, compoundMatcher)) {
+          if (!seg.isWord || !seg.lookupKey) continue
+          wordCounter += 1
+          const lower = seg.lookupKey
+          if (seen.has(lower)) continue
+          seen.add(lower)
+          const detail = essay.wordDetails[lower]
+          const vocab = nodeMap.get(lower)
+          items.push({
+            word: detail?.word ?? vocab?.word ?? lower,
+            meaning: detail?.meaning ?? vocab?.meaning ?? '',
+            pos: detail?.pos ?? vocab?.pos ?? '',
+            sentenceId: s.id,
+            wordIndex: wordCounter,
+          })
+        }
+      }
+    }
+    return items
+  }, [essay, compoundMatcher, nodeMap])
+
+  const searchResults = useMemo(() => {
+    const q = essayQuery.trim().toLowerCase()
+    if (!q) return []
+    const exactPrefix: typeof searchableWords = []
+    const contains: typeof searchableWords = []
+    for (const item of searchableWords) {
+      const w = item.word.toLowerCase()
+      const m = item.meaning.toLowerCase()
+      if (w.startsWith(q)) {
+        exactPrefix.push(item)
+      } else if (w.includes(q) || m.includes(q)) {
+        contains.push(item)
+      }
+    }
+    return [...exactPrefix, ...contains].slice(0, 10)
+  }, [essayQuery, searchableWords])
+
+  useEffect(() => {
+    setSearchActiveIdx(0)
+  }, [essayQuery])
+
+  useEffect(() => {
+    if (searchFocused && searchResults.length > 0 && searchActiveIdx >= 0) {
+      searchItemRefs.current[searchActiveIdx]?.scrollIntoView({ block: 'nearest' })
+    }
+  }, [searchActiveIdx, searchFocused, searchResults.length])
+
+  const handlePickEssaySearch = (item: (typeof searchableWords)[number]) => {
+    setInitialized(true)
+    setSelection({
+      word: item.word.toLowerCase(),
+      sentenceId: item.sentenceId,
+      wordIndex: item.wordIndex,
+    })
+    setEssayQuery('')
+    setSearchFocused(false)
+    setSearchActiveIdx(0)
+    searchInputRef.current?.blur()
+    requestAnimationFrame(() => {
+      document
+        .getElementById(`essay-sentence-${item.sentenceId}`)
+        ?.scrollIntoView({ behavior: 'smooth', block: 'center' })
+    })
+  }
+
+  // Track active paragraph in sticky chapter bar while scrolling
+  useEffect(() => {
+    if (!essay) return
+    setActiveParaId(essay.paragraphs[0]?.id ?? null)
+  }, [essay])
+
+  useEffect(() => {
+    const scroller = readerScrollRef.current
+    if (!scroller || !essay) return
+    let raf = 0
+    const updateActivePara = () => {
+      cancelAnimationFrame(raf)
+      raf = requestAnimationFrame(() => {
+        const scrollTop = scroller.scrollTop
+        let current = essay.paragraphs[0]?.id ?? null
+        for (const p of essay.paragraphs) {
+          const el = document.getElementById(`essay-para-${p.id}`)
+          if (!el) continue
+          if (el.offsetTop - scroller.offsetTop - scrollTop <= 88) {
+            current = p.id
+          } else {
+            break
+          }
+        }
+        setActiveParaId(current)
+      })
+    }
+    scroller.addEventListener('scroll', updateActivePara, { passive: true })
+    return () => {
+      cancelAnimationFrame(raf)
+      scroller.removeEventListener('scroll', updateActivePara)
+    }
   }, [essay])
 
   const selectedSentence = selection ? (sentenceMap.get(selection.sentenceId) ?? null) : null
@@ -254,12 +377,24 @@ export function EssayModule({
     setSelection({ word, sentenceId: 's1' })
   }
 
-  // Keyboard shortcuts in Essay tab: ← / → step word-by-word in current sentence, Esc clears selection
+  // Keyboard shortcuts in Essay tab: `/` or Ctrl/Cmd+K focuses search, ← / → step word-by-word, Esc clears selection
   useEffect(() => {
     if (!isVisible || !essay) return
     const handleKeyDown = (e: KeyboardEvent) => {
       const activeEl = document.activeElement
-      if (activeEl instanceof HTMLInputElement || activeEl instanceof HTMLTextAreaElement) return
+      const isTyping =
+        activeEl instanceof HTMLInputElement ||
+        activeEl instanceof HTMLTextAreaElement ||
+        (activeEl as HTMLElement | null)?.isContentEditable
+
+      if ((e.key === '/' && !isTyping) || ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k')) {
+        e.preventDefault()
+        searchInputRef.current?.focus()
+        searchInputRef.current?.select()
+        return
+      }
+
+      if (isTyping) return
 
       if (e.key === 'Escape') {
         setSelection(null)
@@ -311,14 +446,125 @@ export function EssayModule({
     <div className="w-full h-full flex flex-col overflow-hidden">
       {/* Top Header */}
       <header className="shrink-0 z-30 px-3 md:px-5 pt-3 md:pt-4 pb-2">
-        <div className="mx-auto max-w-7xl flex flex-wrap items-center justify-between gap-2">
-          <div className="flex items-center gap-2 flex-wrap">
+        <div className="mx-auto max-w-7xl flex flex-wrap items-center justify-between gap-2 md:gap-3">
+          <div className="flex items-center gap-2 shrink-0">
             <ModuleSwitcher activeModule={activeModule} theme={theme} onChange={onChangeModule} />
             <DeckPicker activeDeckId={activeDeckId} theme={theme} onChangeDeck={onChangeDeck} />
           </div>
 
+          {activeDeck.essayUrl && (
+            <div className="relative order-3 md:order-2 basis-full md:basis-auto md:flex-1 md:max-w-md">
+              <div
+                className={`flex items-center gap-2 px-3 py-2 rounded-xl border backdrop-blur-md transition ${tCfg.panelClass}`}
+              >
+                <Search className={`w-4 h-4 shrink-0 ${tCfg.mutedTextClass}`} />
+                <input
+                  ref={searchInputRef}
+                  type="text"
+                  value={essayQuery}
+                  onFocus={() => setSearchFocused(true)}
+                  onBlur={() => setTimeout(() => setSearchFocused(false), 150)}
+                  onChange={(e) => setEssayQuery(e.target.value)}
+                  onKeyDown={(e) => {
+                    if (e.key === 'ArrowDown' && searchResults.length > 0) {
+                      e.preventDefault()
+                      setSearchActiveIdx((i) => (i + 1) % searchResults.length)
+                    } else if (e.key === 'ArrowUp' && searchResults.length > 0) {
+                      e.preventDefault()
+                      setSearchActiveIdx((i) => (i - 1 + searchResults.length) % searchResults.length)
+                    } else if (e.key === 'Enter' && searchResults.length > 0) {
+                      e.preventDefault()
+                      handlePickEssaySearch(
+                        searchResults[
+                          searchActiveIdx >= 0 && searchActiveIdx < searchResults.length
+                            ? searchActiveIdx
+                            : 0
+                        ]
+                      )
+                    } else if (e.key === 'Escape') {
+                      setEssayQuery('')
+                      setSearchFocused(false)
+                      searchInputRef.current?.blur()
+                    }
+                  }}
+                  placeholder="在短文中搜词跳转..."
+                  className="w-full bg-transparent text-sm outline-none placeholder:opacity-55"
+                />
+                {essayQuery ? (
+                  <button
+                    type="button"
+                    onClick={() => setEssayQuery('')}
+                    className={`p-0.5 rounded-md transition cursor-pointer ${tCfg.mutedTextClass}`}
+                    aria-label="清空短文搜索"
+                  >
+                    <X className="w-3.5 h-3.5" />
+                  </button>
+                ) : (
+                  <kbd
+                    className={`hidden md:inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-mono border opacity-65 ${tCfg.borderClass} ${tCfg.mutedTextClass}`}
+                    title="按 / 快速搜索短文单词"
+                  >
+                    /
+                  </kbd>
+                )}
+              </div>
+
+              {searchFocused && essayQuery.trim().length > 0 && (
+                <div
+                  className={`absolute left-0 right-0 mt-1.5 rounded-xl border backdrop-blur-xl overflow-hidden max-h-72 overflow-y-auto thin-scrollbar z-50 ${tCfg.panelSolidClass}`}
+                >
+                  {searchResults.length === 0 ? (
+                    <div className={`px-3.5 py-4 text-xs text-center ${tCfg.mutedTextClass}`}>
+                      短文中未找到匹配 “{essayQuery.trim()}” 的单词
+                    </div>
+                  ) : (
+                    searchResults.map((item, idx) => {
+                      const isActive = idx === searchActiveIdx
+                      return (
+                        <button
+                          key={`${item.word}-${item.sentenceId}`}
+                          ref={(el) => {
+                            searchItemRefs.current[idx] = el
+                          }}
+                          type="button"
+                          onMouseEnter={() => setSearchActiveIdx(idx)}
+                          onMouseDown={(e) => {
+                            e.preventDefault()
+                            handlePickEssaySearch(item)
+                          }}
+                          className={`w-full px-3.5 py-2 flex items-center justify-between gap-2 text-left transition cursor-pointer ${
+                            isActive ? tCfg.accentSoftClass : tCfg.hoverBgClass
+                          }`}
+                        >
+                          <div className="min-w-0">
+                            <div className="flex items-center gap-2">
+                              <span className="font-semibold text-sm">{item.word}</span>
+                              {item.pos && (
+                                <span className={`text-[11px] ${tCfg.mutedTextClass}`}>
+                                  {item.pos}
+                                </span>
+                              )}
+                            </div>
+                            {item.meaning && (
+                              <div className={`text-xs truncate ${tCfg.mutedTextClass}`}>
+                                {item.meaning}
+                              </div>
+                            )}
+                          </div>
+                          <span className={`shrink-0 text-[10px] font-mono ${tCfg.mutedTextClass}`}>
+                            定位
+                          </span>
+                        </button>
+                      )
+                    })
+                  )}
+                </div>
+              )}
+            </div>
+          )}
+
           <div
-            className={`flex items-center gap-1 p-1 rounded-xl border backdrop-blur-md ${tCfg.panelClass}`}
+            className={`flex items-center gap-1 p-1 rounded-xl border backdrop-blur-md shrink-0 order-2 md:order-3 ${tCfg.panelClass}`}
           >
             <button
               type="button"
@@ -365,7 +611,7 @@ export function EssayModule({
                 {activeDeck.shortSeries} · {formatDeckFraction(activeDeck)} 语境短文筹备中
               </h2>
               <p className={`mt-2 text-xs sm:text-sm leading-relaxed ${tCfg.mutedTextClass}`}>
-                当前 {activeDeck.wordCount} 词（{activeDeck.groupCount} 大主题分组）词汇图谱已完整上线，支持美/英双音标与分项释义。你可以先浏览本组图谱，或切回 01/02 阅读完整精析短文。
+                当前 {activeDeck.wordCount} 词（{activeDeck.groupCount} 大主题分组）词汇图谱已完整上线，支持美/英双音标与分项释义。你可以先浏览本组图谱，或切回默认精读词库阅读完整短文。
               </p>
               <div className="mt-5 flex items-center justify-center gap-2.5 flex-wrap">
                 <button
@@ -381,7 +627,7 @@ export function EssayModule({
                   onClick={() => onChangeDeck(DEFAULT_DECK_ID)}
                   className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-semibold border transition cursor-pointer ${tCfg.borderClass} ${tCfg.hoverBgClass}`}
                 >
-                  切回 01/02 语境短文
+                  切回推荐精读短文
                 </button>
               </div>
             </div>
@@ -402,11 +648,45 @@ export function EssayModule({
           </div>
         ) : (
           <div className="mx-auto max-w-7xl h-full min-h-0 grid grid-cols-1 grid-rows-[minmax(0,1fr)] lg:grid-cols-[minmax(0,1fr)_420px] xl:grid-cols-[minmax(0,1fr)_450px] gap-4">
-            {/* Left: Scrollable Essay Reader + Fixed Bottom-Left POS Legend */}
+            {/* Left: Sticky Chapter Nav + Scrollable Essay Reader + Fixed Bottom-Left POS Legend */}
             <section
               className={`min-h-0 flex flex-col overflow-hidden rounded-2xl border backdrop-blur-xl ${tCfg.panelClass}`}
             >
-              <div className="flex-1 min-h-0 overflow-y-auto thin-scrollbar p-4 sm:p-6 md:p-7">
+              {essay.paragraphs.length > 1 && (
+                <nav
+                  aria-label="章节快速跳转"
+                  className={`shrink-0 px-4 sm:px-6 md:px-7 py-2 border-b flex items-center gap-1.5 overflow-x-auto no-scrollbar ${tCfg.borderClass}`}
+                >
+                  {essay.paragraphs.map((para, idx) => {
+                    const isCurrent = activeParaId === para.id
+                    return (
+                      <button
+                        key={para.id}
+                        type="button"
+                        onClick={() => {
+                          setActiveParaId(para.id)
+                          document
+                            .getElementById(`essay-para-${para.id}`)
+                            ?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+                        }}
+                        className={`shrink-0 px-2.5 py-1 rounded-lg text-[11px] font-medium border transition cursor-pointer ${
+                          isCurrent
+                            ? `${tCfg.accentSoftClass} border-transparent font-semibold`
+                            : `${tCfg.subtleBgClass} ${tCfg.borderClass} ${tCfg.hoverBgClass} ${tCfg.mutedTextClass}`
+                        }`}
+                        title={para.titleZh}
+                      >
+                        {idx + 1}. {para.titleZh.replace(/^[一二三四五六七八九十百]+、/, '').split('、')[0]}
+                      </button>
+                    )
+                  })}
+                </nav>
+              )}
+
+              <div
+                ref={readerScrollRef}
+                className="flex-1 min-h-0 overflow-y-auto thin-scrollbar p-4 sm:p-6 md:p-7"
+              >
                 {/* Essay Title */}
                 <div className={`pb-4 mb-5 border-b ${tCfg.borderClass}`}>
                   <h1 className="text-xl sm:text-2xl font-extrabold tracking-tight leading-snug">
@@ -424,25 +704,6 @@ export function EssayModule({
                       </span>
                     </span>
                   </div>
-                  {essay.paragraphs.length > 6 && (
-                    <nav aria-label="章节快速跳转" className="mt-3 flex items-center gap-1.5 flex-wrap">
-                      {essay.paragraphs.map((para, idx) => (
-                        <button
-                          key={para.id}
-                          type="button"
-                          onClick={() =>
-                            document
-                              .getElementById(`essay-para-${para.id}`)
-                              ?.scrollIntoView({ behavior: 'smooth', block: 'start' })
-                          }
-                          className={`px-2 py-0.5 rounded-md text-[11px] font-medium border transition cursor-pointer ${tCfg.subtleBgClass} ${tCfg.borderClass} ${tCfg.hoverBgClass} ${tCfg.mutedTextClass}`}
-                          title={para.titleZh}
-                        >
-                          {idx + 1}. {para.titleZh.replace(/^[一二三四五六七八九十百]+、/, '').split('、')[0]}
-                        </button>
-                      ))}
-                    </nav>
-                  )}
                 </div>
 
               {/* Paragraphs */}
@@ -568,7 +829,7 @@ export function EssayModule({
                                     className={`mt-1 shrink-0 p-1.5 rounded-lg transition cursor-pointer ${
                                       isSentSpeaking
                                         ? `${tCfg.accentSoftClass} opacity-100`
-                                        : `opacity-45 group-hover:opacity-100 focus:opacity-100 ${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`
+                                        : `opacity-70 md:opacity-45 md:group-hover:opacity-100 md:focus:opacity-100 ${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`
                                     }`}
                                     title={isSentSpeaking ? '停止朗读本句' : '朗读本句'}
                                     aria-label={isSentSpeaking ? '停止朗读本句' : '朗读本句'}

@@ -8,6 +8,7 @@ interface WordDetailPanelProps {
   group: VocabGroup | undefined
   groupWords: VocabNode[]
   theme: ThemeMode
+  desktopTopOffset?: number
   onClose: () => void
   onSelectWord: (node: VocabNode) => void
   onFocusGroup: (groupId: string) => void
@@ -19,6 +20,7 @@ export function WordDetailPanel({
   group,
   groupWords,
   theme,
+  desktopTopOffset = 128,
   onClose,
   onSelectWord,
   onFocusGroup,
@@ -34,9 +36,10 @@ export function WordDetailPanel({
   return (
     <aside
       aria-label="单词详情"
+      style={{ ['--graph-panel-top' as string]: `${desktopTopOffset}px` }}
       className={`fixed z-30 border backdrop-blur-xl transition-all
-        bottom-0 inset-x-0 rounded-t-2xl max-h-[58vh] flex flex-col overflow-hidden
-        md:bottom-auto md:top-[128px] md:right-4 md:left-auto md:w-[332px] md:rounded-2xl md:max-h-[calc(100vh-152px)]
+        bottom-0 inset-x-0 rounded-t-2xl max-h-[54vh] flex flex-col overflow-hidden
+        md:bottom-auto md:top-[var(--graph-panel-top,128px)] md:right-4 md:left-auto md:w-[332px] md:rounded-2xl md:max-h-[calc(100vh-var(--graph-panel-top,128px)-20px)]
         ${tCfg.panelSolidClass}`}
     >
       {/* Mobile drag indicator */}

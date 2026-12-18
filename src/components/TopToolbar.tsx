@@ -42,7 +42,9 @@ export function TopToolbar({
 }: TopToolbarProps) {
   const [query, setQuery] = useState('')
   const [isFocused, setIsFocused] = useState(false)
+  const [activeIdx, setActiveIdx] = useState(0)
   const inputRef = useRef<HTMLInputElement | null>(null)
+  const itemRefs = useRef<Array<HTMLButtonElement | null>>([])
   const tCfg = getThemeConfig(theme)
 
   // Keyboard shortcut: `/` or Ctrl/Cmd+K focuses search input when Graph tab is active
@@ -82,16 +84,27 @@ export function TopToolbar({
     return [...exactPrefix, ...contains].slice(0, 10)
   }, [query, nodes])
 
+  useEffect(() => {
+    setActiveIdx(0)
+  }, [query])
+
+  useEffect(() => {
+    if (isFocused && results.length > 0 && activeIdx >= 0) {
+      itemRefs.current[activeIdx]?.scrollIntoView({ block: 'nearest' })
+    }
+  }, [activeIdx, isFocused, results.length])
+
   const handlePick = (node: VocabNode) => {
     onSelectSearchResult(node)
     setQuery('')
     setIsFocused(false)
+    setActiveIdx(0)
     inputRef.current?.blur()
   }
 
   return (
-    <header className="pointer-events-none fixed top-0 inset-x-0 z-30 px-3 md:px-5 pt-3 md:pt-4">
-      <div className="mx-auto max-w-7xl flex flex-wrap items-center justify-between gap-2 md:gap-3">
+    <header className="pointer-events-none relative z-30 w-full">
+      <div className="flex flex-wrap items-center justify-between gap-2 md:gap-3">
         {/* Left: Module Switcher + Deck Picker */}
         <div className="flex items-center gap-2 shrink-0">
           <ModuleSwitcher activeModule={activeModule} theme={theme} onChange={onChangeModule} />
@@ -99,7 +112,7 @@ export function TopToolbar({
         </div>
 
         {/* Center: Search Input */}
-        <div className="pointer-events-auto relative flex-1 min-w-[170px] max-w-lg">
+        <div className="pointer-events-auto relative order-3 md:order-2 basis-full md:basis-auto md:flex-1 md:max-w-lg">
           <div
             className={`flex items-center gap-2 px-3 py-2 rounded-xl border backdrop-blur-md transition ${tCfg.panelClass}`}
           >
@@ -112,8 +125,15 @@ export function TopToolbar({
               onBlur={() => setTimeout(() => setIsFocused(false), 150)}
               onChange={(e) => setQuery(e.target.value)}
               onKeyDown={(e) => {
-                if (e.key === 'Enter' && results.length > 0) {
-                  handlePick(results[0])
+                if (e.key === 'ArrowDown' && results.length > 0) {
+                  e.preventDefault()
+                  setActiveIdx((i) => (i + 1) % results.length)
+                } else if (e.key === 'ArrowUp' && results.length > 0) {
+                  e.preventDefault()
+                  setActiveIdx((i) => (i - 1 + results.length) % results.length)
+                } else if (e.key === 'Enter' && results.length > 0) {
+                  e.preventDefault()
+                  handlePick(results[activeIdx >= 0 && activeIdx < results.length ? activeIdx : 0])
                 } else if (e.key === 'Escape') {
                   setQuery('')
                   setIsFocused(false)
@@ -151,18 +171,25 @@ export function TopToolbar({
                   未找到匹配 “{query.trim()}” 的单词
                 </div>
               ) : (
-                results.map((item) => {
+                results.map((item, idx) => {
                   const g = groupMap.get(item.groupId)
                   const gColor = g ? resolveGroupColor(g.id, g.color, theme) : '#6366F1'
+                  const isActive = idx === activeIdx
                   return (
                     <button
                       key={item.id}
+                      ref={(el) => {
+                        itemRefs.current[idx] = el
+                      }}
                       type="button"
+                      onMouseEnter={() => setActiveIdx(idx)}
                       onMouseDown={(e) => {
                         e.preventDefault()
                         handlePick(item)
                       }}
-                      className={`w-full px-3.5 py-2.5 flex items-center justify-between gap-2 text-left transition cursor-pointer ${tCfg.hoverBgClass}`}
+                      className={`w-full px-3.5 py-2.5 flex items-center justify-between gap-2 text-left transition cursor-pointer ${
+                        isActive ? tCfg.accentSoftClass : tCfg.hoverBgClass
+                      }`}
                     >
                       <div className="min-w-0">
                         <div className="flex items-center gap-2">
@@ -194,7 +221,7 @@ export function TopToolbar({
 
         {/* Right: Uniform Feature Toggles + Theme Switcher */}
         <div
-          className={`pointer-events-auto flex items-center gap-1 p-1 rounded-xl border backdrop-blur-md shrink-0 ${tCfg.panelClass}`}
+          className={`pointer-events-auto flex items-center gap-1 p-1 rounded-xl border backdrop-blur-md shrink-0 order-2 md:order-3 ${tCfg.panelClass}`}
         >
           <button
             type="button"

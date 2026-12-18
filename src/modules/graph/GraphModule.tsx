@@ -42,18 +42,37 @@ export function GraphModule({
   onJumpToEssay,
 }: GraphModuleProps) {
   const graphRef = useRef<WordGraphHandle | null>(null)
+  const topStackRef = useRef<HTMLDivElement | null>(null)
   const [selectedNode, setSelectedNode] = useState<VocabNode | null>(null)
   const [activeGroupId, setActiveGroupId] = useState<string | null>(
     () => dataset.groups[0]?.id ?? null
   )
   const [showMeaning, setShowMeaning] = useState(false)
   const [showGroupBoxes, setShowGroupBoxes] = useState(true)
+  const [panelTopOffset, setPanelTopOffset] = useState(128)
 
   const tCfg = getThemeConfig(theme)
 
+  // Track actual height of stacked TopToolbar + GroupFilterBar so WordDetailPanel never collides on wrap
+  useEffect(() => {
+    const el = topStackRef.current
+    if (!el || !isVisible) return
+    const measure = () => {
+      const rect = el.getBoundingClientRect()
+      if (rect.bottom > 0) {
+        setPanelTopOffset(Math.ceil(rect.bottom) + 12)
+      }
+    }
+    measure()
+    if (typeof ResizeObserver === 'undefined') return
+    const ro = new ResizeObserver(measure)
+    ro.observe(el)
+    return () => ro.disconnect()
+  }, [isVisible, activeDeckId, dataset.groups.length])
+
   // Ensure Cytoscape refreshes viewport bounds after display:none -> block reflow
   useEffect(() => {
-    if (!isVisible) return
+    if (!isVisible || pendingFocusWordId) return
     let raf2 = 0
     const raf1 = requestAnimationFrame(() => {
       raf2 = requestAnimationFrame(() => {
@@ -64,7 +83,7 @@ export function GraphModule({
       cancelAnimationFrame(raf1)
       cancelAnimationFrame(raf2)
     }
-  }, [isVisible])
+  }, [isVisible, pendingFocusWordId])
 
   // Handle cross-module jump from Essay -> Graph with exact unobstructed centering
   useEffect(() => {
@@ -148,30 +167,37 @@ export function GraphModule({
         />
       </div>
 
-      <TopToolbar
-        activeModule={activeModule}
-        activeDeckId={activeDeckId}
-        isVisible={isVisible}
-        onChangeModule={onChangeModule}
-        onChangeDeck={onChangeDeck}
-        nodes={dataset.nodes}
-        groupMap={groupMap}
-        showMeaning={showMeaning}
-        showGroupBoxes={showGroupBoxes}
-        theme={theme}
-        onToggleMeaning={() => setShowMeaning((v) => !v)}
-        onToggleGroupBoxes={() => setShowGroupBoxes((v) => !v)}
-        onChangeTheme={onChangeTheme}
-        onSelectSearchResult={handleJumpToWord}
-      />
+      <div
+        ref={topStackRef}
+        className="pointer-events-none fixed top-0 inset-x-0 z-30 px-3 md:px-5 pt-3 md:pt-4"
+      >
+        <div className="mx-auto max-w-7xl flex flex-col gap-2">
+          <TopToolbar
+            activeModule={activeModule}
+            activeDeckId={activeDeckId}
+            isVisible={isVisible}
+            onChangeModule={onChangeModule}
+            onChangeDeck={onChangeDeck}
+            nodes={dataset.nodes}
+            groupMap={groupMap}
+            showMeaning={showMeaning}
+            showGroupBoxes={showGroupBoxes}
+            theme={theme}
+            onToggleMeaning={() => setShowMeaning((v) => !v)}
+            onToggleGroupBoxes={() => setShowGroupBoxes((v) => !v)}
+            onChangeTheme={onChangeTheme}
+            onSelectSearchResult={handleJumpToWord}
+          />
 
-      <GroupFilterBar
-        groups={dataset.groups}
-        totalWords={dataset.meta.totalWords}
-        activeGroupId={activeGroupId}
-        theme={theme}
-        onSelectGroup={handleSelectGroup}
-      />
+          <GroupFilterBar
+            groups={dataset.groups}
+            totalWords={dataset.meta.totalWords}
+            activeGroupId={activeGroupId}
+            theme={theme}
+            onSelectGroup={handleSelectGroup}
+          />
+        </div>
+      </div>
 
       <GraphControls
         theme={theme}
@@ -195,6 +221,7 @@ export function GraphModule({
         group={activeGroup}
         groupWords={activeGroupWords}
         theme={theme}
+        desktopTopOffset={panelTopOffset}
         onClose={() => setSelectedNode(null)}
         onSelectWord={handleJumpToWord}
         onFocusGroup={handleSelectGroup}

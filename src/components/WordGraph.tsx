@@ -446,6 +446,7 @@ function fitElementsInSafeArea(
   if (eles.length === 0) return
   const { animate = true, duration = 380, padding = 28, maxZoom = 1.6, reserveRightPanel = false } = options
   cy.resize()
+  if (cy.width() <= 0 || cy.height() <= 0) return
 
   const bounds = getSafeViewportBounds(cy, reserveRightPanel)
   const bb = eles.boundingBox({ includeLabels: true })
@@ -494,6 +495,10 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
   callbacksRef.current = { onSelectNode, onSelectGroup }
   const activeGroupIdRef = useRef(activeGroupId)
   activeGroupIdRef.current = activeGroupId
+  const selectedNodeIdRef = useRef(selectedNodeId)
+  selectedNodeIdRef.current = selectedNodeId
+  const needsInitialFitRef = useRef(true)
+  const fitInitialRef = useRef<(() => void) | null>(null)
 
   useEffect(() => {
     const map = new Map<string, VocabNode>()
@@ -555,11 +560,19 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
 
     cyRef.current = cy
 
+    needsInitialFitRef.current = true
+
     // Fit initial target (first active group if set, otherwise full graph) inside the safe area
     let cancelled = false
     let initRaf2 = 0
     const fitInitial = () => {
       if (cancelled || !cyRef.current) return
+      if (container.clientWidth === 0 || container.clientHeight === 0) {
+        // Container is hidden (e.g. initialized while Essay tab was active); defer until visible
+        needsInitialFitRef.current = true
+        return
+      }
+      needsInitialFitRef.current = false
       const initGroup = activeGroupIdRef.current
       if (initGroup) {
         const eles = cyRef.current
@@ -572,6 +585,7 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
       }
       fitElementsInSafeArea(cyRef.current, cyRef.current.elements(), { animate: false, padding: 20 })
     }
+    fitInitialRef.current = fitInitial
 
     const initRaf1 = requestAnimationFrame(() => {
       initRaf2 = requestAnimationFrame(() => {
@@ -600,6 +614,9 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
         resizeRaf = requestAnimationFrame(() => {
           if (!cancelled && cyRef.current && container.clientWidth > 0 && container.clientHeight > 0) {
             cyRef.current.resize()
+            if (needsInitialFitRef.current && !selectedNodeIdRef.current) {
+              fitInitial()
+            }
           }
         })
       })
@@ -617,6 +634,7 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
 
     return () => {
       cancelled = true
+      fitInitialRef.current = null
       cancelAnimationFrame(initRaf1)
       cancelAnimationFrame(initRaf2)
       cancelAnimationFrame(resizeRaf)
@@ -723,8 +741,13 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
     () => ({
       resize() {
         const cy = cyRef.current
-        if (!cy) return
+        const container = containerRef.current
+        if (!cy || !container) return
+        if (container.clientWidth === 0 || container.clientHeight === 0) return
         cy.resize()
+        if (needsInitialFitRef.current && !selectedNodeIdRef.current) {
+          fitInitialRef.current?.()
+        }
       },
       focusNode(nodeId: string) {
         const cy = cyRef.current
@@ -732,6 +755,8 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
         const node = cy.getElementById(nodeId)
         if (node.length === 0) return
         cy.resize()
+        if (cy.width() <= 0 || cy.height() <= 0) return
+        needsInitialFitRef.current = false
         cy.stop(true)
 
         const bounds = getSafeViewportBounds(cy, true)
@@ -764,6 +789,7 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
       focusGroup(groupId: string | null) {
         const cy = cyRef.current
         if (!cy) return
+        needsInitialFitRef.current = false
         if (!groupId) {
           fitElementsInSafeArea(cy, cy.elements(), { animate: true, duration: 400, padding: 20 })
           return
@@ -791,6 +817,7 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
       fitAll() {
         const cy = cyRef.current
         if (!cy) return
+        needsInitialFitRef.current = false
         fitElementsInSafeArea(cy, cy.elements(), { animate: true, duration: 360, padding: 20 })
       },
       relayout() {

@@ -143,8 +143,8 @@ def main() -> None:
     headword_map = dict(conn.execute("SELECT word_key, id FROM headwords").fetchall())
 
     existing_decks = [
-        ("cet4-01", "英语四级 · 高频词库", "CET4 高频", 1, "基础核心高频", None, 351, 10, 35, "data/words-351.json", "data/essay-351.json"),
-        ("cet4-02", "英语四级 · 高频词库", "CET4 高频", 2, "进阶拓展高频", None, 507, 12, 52, "data/words-507.json", "data/essay-507.json"),
+        ("cet4-01", "CET4 · 英语四级", "CET4", 1, "基础 01", None, 351, 10, 35, "data/words-351.json", "data/essay-351.json"),
+        ("cet4-02", "CET4 · 英语四级", "CET4", 2, "基础 02", None, 507, 12, 52, "data/words-507.json", "data/essay-507.json"),
     ]
     conn.executemany(
         """INSERT INTO decks (

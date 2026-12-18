@@ -29,10 +29,14 @@ interface EssayWordPanelProps {
 }
 
 function renderHighlightedSentence(text: string, targetWord: string, accentColor: string, isDark: boolean) {
-  const tokens = text.split(/([A-Za-z]+)/g)
-  const lowerTarget = targetWord.toLowerCase()
+  const clean = targetWord.trim()
+  if (!clean) return <span>{text}</span>
+  const pattern = clean.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '\\s+')
+  const splitRe = new RegExp(`((?<![A-Za-z])${pattern}(?![A-Za-z]))`, 'gi')
+  const exactRe = new RegExp(`^(?:${pattern})$`, 'i')
+  const tokens = text.split(splitRe)
   return tokens.map((part, idx) => {
-    if (part.toLowerCase() === lowerTarget) {
+    if (part && exactRe.test(part)) {
       return (
         <mark
           key={idx}

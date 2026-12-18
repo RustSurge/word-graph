@@ -4,6 +4,7 @@ import { DEFAULT_THEME, getThemeConfig, THEME_MAP } from './constants/themes'
 import { useVocabData } from './hooks/useVocabData'
 import { EssayModule } from './modules/essay/EssayModule'
 import { GraphModule } from './modules/graph/GraphModule'
+import { stopSpeaking } from './services/vocabService'
 import type { AppModule } from './types/essay'
 import type { ThemeMode } from './types/vocab'
 
@@ -85,22 +86,26 @@ export function App() {
   }, [activeDeckId])
 
   const handleChangeModule = useCallback((mod: AppModule) => {
+    stopSpeaking()
     if (mod === 'essay') setEssayMounted(true)
     setActiveModule(mod)
   }, [])
 
   const handleChangeDeck = useCallback((nextDeckId: string) => {
+    stopSpeaking()
     setActiveDeckId(nextDeckId)
     setPendingGraphWordId(null)
     setPendingEssayWordId(null)
   }, [])
 
   const handleJumpToGraph = useCallback((nodeId: string) => {
+    stopSpeaking()
     setPendingGraphWordId(nodeId)
     setActiveModule('graph')
   }, [])
 
   const handleJumpToEssay = useCallback((nodeId: string) => {
+    stopSpeaking()
     setEssayMounted(true)
     setPendingEssayWordId(nodeId)
     setActiveModule('essay')

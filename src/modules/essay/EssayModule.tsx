@@ -365,7 +365,7 @@ export function EssayModule({
                 {activeDeck.shortSeries} · {formatDeckFraction(activeDeck)} 语境短文筹备中
               </h2>
               <p className={`mt-2 text-xs sm:text-sm leading-relaxed ${tCfg.mutedTextClass}`}>
-                当前 {activeDeck.wordCount} 词（{activeDeck.groupCount} 大主题分组）知识图谱已完整上线，支持美/英双音标与分项释义。你可以先浏览本组图谱，或切回 01/02 阅读完整精析短文。
+                当前 {activeDeck.wordCount} 词（{activeDeck.groupCount} 大主题分组）词汇图谱已完整上线，支持美/英双音标与分项释义。你可以先浏览本组图谱，或切回 01/02 阅读完整精析短文。
               </p>
               <div className="mt-5 flex items-center justify-center gap-2.5 flex-wrap">
                 <button
@@ -374,7 +374,7 @@ export function EssayModule({
                   className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-semibold transition cursor-pointer hover:opacity-90 ${tCfg.accentBtnClass}`}
                 >
                   <Network className="w-3.5 h-3.5" />
-                  查看 {formatDeckFraction(activeDeck)} 知识图谱
+                  查看 {formatDeckFraction(activeDeck)} 词汇图谱
                 </button>
                 <button
                   type="button"

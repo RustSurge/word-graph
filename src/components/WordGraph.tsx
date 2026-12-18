@@ -516,7 +516,7 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
       elements: buildElements(dataset, theme),
       style: buildStyles(theme, showMeaning, showGroupBoxes),
       layout: { name: 'preset', fit: false },
-      minZoom: 0.18,
+      minZoom: 0.06,
       maxZoom: 4,
       wheelSensitivity: 2.0,
       textureOnViewport: dataset.nodes.length > 800,
@@ -843,7 +843,7 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
     <div
       ref={containerRef}
       className="w-full h-full touch-none select-none cursor-grab active:cursor-grabbing"
-      aria-label="英语单词知识图谱画布"
+      aria-label="英语单词词汇图谱画布"
     />
   )
 })

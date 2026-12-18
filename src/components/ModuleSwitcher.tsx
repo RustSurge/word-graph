@@ -30,7 +30,7 @@ export function ModuleSwitcher({ activeModule, theme, onChange }: ModuleSwitcher
         }`}
       >
         <Network className="w-3.5 h-3.5" />
-        <span>知识图谱</span>
+        <span>词汇图谱</span>
       </button>
 
       <button

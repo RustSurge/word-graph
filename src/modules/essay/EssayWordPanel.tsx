@@ -150,7 +150,7 @@ export function EssayWordPanel({
               type="button"
               onClick={() => onJumpToGraph(vocabNode.id)}
               className={`inline-flex items-center gap-1 text-xs px-2.5 py-1 rounded-full border transition cursor-pointer ${tCfg.borderClass} ${tCfg.hoverBgClass}`}
-              title="在知识图谱中定位该词"
+              title="在词汇图谱中定位该词"
             >
               <Network className="w-3 h-3" />
               图谱定位

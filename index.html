@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>英语单词知识图谱 · Word Graph</title>
+    <title>英语词汇图谱 · Word Graph</title>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <script>
       ;(function () {
@@ -11,8 +11,8 @@
           var saved = localStorage.getItem('word-graph-theme')
           var darkKeys = ['midnight', 'onedark', 'gerry-oceanic', 'nord', 'tokyo-night', 'gruvbox-dark', 'forest', 'cyber', 'gerry-storm']
           var warmKeys = ['parchment', 'paper', 'solarized-light']
-          var bg = '#f4f6fa', fg = '#1a2130'
-          if (saved && darkKeys.indexOf(saved) !== -1) { bg = '#0f1218'; fg = '#e8ecf3' }
+          var bg = '#edf1f7', fg = '#1a2130'
+          if (saved && darkKeys.indexOf(saved) !== -1) { bg = '#0b0e14'; fg = '#e8ecf3' }
           else if (saved && warmKeys.indexOf(saved) !== -1) { bg = '#f4eee2'; fg = '#2a241c' }
           document.documentElement.style.backgroundColor = bg
           document.documentElement.style.color = fg

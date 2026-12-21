@@ -59,7 +59,7 @@ export function DeckPicker({ activeDeckId, theme, onChangeDeck }: DeckPickerProp
         <div className="min-w-0 flex-1">
           <div className="flex items-center gap-2">
             <span
-              className={`w-11 shrink-0 text-center font-mono text-[11px] font-bold py-0.5 rounded-md leading-none tabular-nums ${
+              className={`w-12 shrink-0 text-center font-mono text-[11px] font-bold py-0.5 rounded-md leading-none tabular-nums ${
                 active ? 'bg-current/12' : tCfg.subtleBgClass
               }`}
             >

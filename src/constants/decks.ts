@@ -83,6 +83,32 @@ export const VOCAB_DECKS: VocabDeck[] = [
     vocabUrl: `${BASE}data/words-b1.json`,
     essayUrl: `${BASE}data/essay-b1.json`,
   },
+  {
+    id: 'oxford-b2-1',
+    series: 'Oxford · CEFR 分级',
+    shortSeries: 'Oxford',
+    index: 4,
+    badgeText: 'B2·上',
+    subtitle: '中高级词汇（上）',
+    wordCount: 652,
+    groupCount: 12,
+    sentenceCount: 99,
+    vocabUrl: `${BASE}data/words-b2-1.json`,
+    essayUrl: `${BASE}data/essay-b2-1.json`,
+  },
+  {
+    id: 'oxford-b2-2',
+    series: 'Oxford · CEFR 分级',
+    shortSeries: 'Oxford',
+    index: 5,
+    badgeText: 'B2·下',
+    subtitle: '中高级词汇（下）',
+    wordCount: 646,
+    groupCount: 12,
+    sentenceCount: 99,
+    vocabUrl: `${BASE}data/words-b2-2.json`,
+    essayUrl: `${BASE}data/essay-b2-2.json`,
+  },
 ]
 
 export const DEFAULT_DECK_ID = VOCAB_DECKS[0].id

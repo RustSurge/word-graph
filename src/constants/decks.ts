@@ -70,6 +70,19 @@ export const VOCAB_DECKS: VocabDeck[] = [
     vocabUrl: `${BASE}data/words-a2.json`,
     essayUrl: `${BASE}data/essay-a2.json`,
   },
+  {
+    id: 'oxford-b1',
+    series: 'Oxford · CEFR 分级',
+    shortSeries: 'Oxford',
+    index: 3,
+    badgeText: 'B1',
+    subtitle: '中级词汇',
+    wordCount: 690,
+    groupCount: 12,
+    sentenceCount: 92,
+    vocabUrl: `${BASE}data/words-b1.json`,
+    essayUrl: `${BASE}data/essay-b1.json`,
+  },
 ]
 
 export const DEFAULT_DECK_ID = VOCAB_DECKS[0].id

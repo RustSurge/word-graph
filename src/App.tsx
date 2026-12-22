@@ -111,6 +111,28 @@ export function App() {
     setActiveModule('essay')
   }, [])
 
+  const handleJumpToDeckWord = useCallback(
+    (deckId: string, wordId: string, targetModule: AppModule) => {
+      stopSpeaking()
+      const targetDeck = getDeckById(deckId)
+      const resolvedModule: AppModule =
+        targetModule === 'essay' && targetDeck.essayUrl ? 'essay' : 'graph'
+      if (deckId !== activeDeckId) {
+        setActiveDeckId(deckId)
+      }
+      if (resolvedModule === 'essay') {
+        setEssayMounted(true)
+        setPendingGraphWordId(null)
+        setPendingEssayWordId(wordId)
+      } else {
+        setPendingEssayWordId(null)
+        setPendingGraphWordId(wordId)
+      }
+      setActiveModule(resolvedModule)
+    },
+    [activeDeckId]
+  )
+
   const handleClearPendingGraphFocus = useCallback(() => {
     setPendingGraphWordId(null)
   }, [])
@@ -170,6 +192,7 @@ export function App() {
           onChangeDeck={handleChangeDeck}
           onChangeTheme={setTheme}
           onJumpToEssay={activeDeck.essayUrl ? handleJumpToEssay : undefined}
+          onJumpToDeckWord={(deckId, wordId) => handleJumpToDeckWord(deckId, wordId, 'graph')}
         />
       </div>
 
@@ -190,6 +213,7 @@ export function App() {
             onChangeDeck={handleChangeDeck}
             onChangeTheme={setTheme}
             onJumpToGraph={handleJumpToGraph}
+            onJumpToDeckWord={(deckId, wordId) => handleJumpToDeckWord(deckId, wordId, 'essay')}
           />
         </div>
       )}

@@ -1,9 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Box, Languages, Search, X } from 'lucide-react'
 import { getThemeConfig, resolveGroupColor } from '../constants/themes'
+import { useGlobalDeckSearch } from '../hooks/useGlobalDeckSearch'
+import type { GlobalSearchMatch } from '../services/vocabService'
 import type { AppModule } from '../types/essay'
 import type { ThemeMode, VocabGroup, VocabNode } from '../types/vocab'
 import { DeckPicker } from './DeckPicker'
+import { GlobalSearchResults } from './GlobalSearchResults'
 import { ModuleSwitcher } from './ModuleSwitcher'
 import { ThemePicker } from './ThemePicker'
 
@@ -22,6 +25,7 @@ interface TopToolbarProps {
   onToggleGroupBoxes: () => void
   onChangeTheme: (theme: ThemeMode) => void
   onSelectSearchResult: (node: VocabNode) => void
+  onSelectGlobalResult: (match: GlobalSearchMatch) => void
 }
 
 export function TopToolbar({
@@ -39,12 +43,14 @@ export function TopToolbar({
   onToggleGroupBoxes,
   onChangeTheme,
   onSelectSearchResult,
+  onSelectGlobalResult,
 }: TopToolbarProps) {
   const [query, setQuery] = useState('')
   const [isFocused, setIsFocused] = useState(false)
   const [activeIdx, setActiveIdx] = useState(0)
   const inputRef = useRef<HTMLInputElement | null>(null)
   const itemRefs = useRef<Array<HTMLButtonElement | null>>([])
+  const blurTimerRef = useRef<number | null>(null)
   const tCfg = getThemeConfig(theme)
 
   // Keyboard shortcut: `/` or Ctrl/Cmd+K focuses search input when Graph tab is active
@@ -72,32 +78,64 @@ export function TopToolbar({
   const results = useMemo(() => {
     const q = normalizedQuery
     if (!q) return []
+    const exact: VocabNode[] = []
     const exactPrefix: VocabNode[] = []
     const contains: VocabNode[] = []
     for (const n of nodes) {
       const w = n.word.toLowerCase()
       const m = n.meaning.toLowerCase()
-      if (w.startsWith(q)) {
+      if (w === q) {
+        exact.push(n)
+      } else if (w.startsWith(q)) {
         exactPrefix.push(n)
       } else if (w.includes(q) || m.includes(q)) {
         contains.push(n)
       }
     }
-    return [...exactPrefix, ...contains].slice(0, 10)
+    return [...exact, ...exactPrefix, ...contains].slice(0, 8)
   }, [normalizedQuery, nodes])
+
+  const {
+    loading: globalLoading,
+    error: globalError,
+    globalMatches,
+  } = useGlobalDeckSearch(normalizedQuery, activeDeckId, isFocused)
+
+  const totalSelectable = results.length + globalMatches.length
 
   useEffect(() => {
     setActiveIdx(0)
   }, [query])
 
   useEffect(() => {
-    if (isFocused && results.length > 0 && activeIdx >= 0) {
+    if (activeIdx >= totalSelectable && totalSelectable > 0) {
+      setActiveIdx(0)
+    }
+  }, [activeIdx, totalSelectable])
+
+  useEffect(() => {
+    itemRefs.current.length = totalSelectable
+    if (isFocused && totalSelectable > 0 && activeIdx >= 0) {
       itemRefs.current[activeIdx]?.scrollIntoView({ block: 'nearest' })
     }
-  }, [activeIdx, isFocused, results.length])
+  }, [activeIdx, isFocused, totalSelectable])
+
+  useEffect(() => {
+    return () => {
+      if (blurTimerRef.current !== null) window.clearTimeout(blurTimerRef.current)
+    }
+  }, [])
 
   const handlePick = (node: VocabNode) => {
     onSelectSearchResult(node)
+    setQuery('')
+    setIsFocused(false)
+    setActiveIdx(0)
+    inputRef.current?.blur()
+  }
+
+  const handlePickGlobal = (match: GlobalSearchMatch) => {
+    onSelectGlobalResult(match)
     setQuery('')
     setIsFocused(false)
     setActiveIdx(0)
@@ -123,19 +161,32 @@ export function TopToolbar({
               ref={inputRef}
               type="text"
               value={query}
-              onFocus={() => setIsFocused(true)}
-              onBlur={() => setTimeout(() => setIsFocused(false), 150)}
+              onFocus={() => {
+                if (blurTimerRef.current !== null) {
+                  window.clearTimeout(blurTimerRef.current)
+                  blurTimerRef.current = null
+                }
+                setIsFocused(true)
+              }}
+              onBlur={() => {
+                blurTimerRef.current = window.setTimeout(() => setIsFocused(false), 150)
+              }}
               onChange={(e) => setQuery(e.target.value)}
               onKeyDown={(e) => {
-                if (e.key === 'ArrowDown' && results.length > 0) {
+                if (e.key === 'ArrowDown' && totalSelectable > 0) {
                   e.preventDefault()
-                  setActiveIdx((i) => (i + 1) % results.length)
-                } else if (e.key === 'ArrowUp' && results.length > 0) {
+                  setActiveIdx((i) => (i + 1) % totalSelectable)
+                } else if (e.key === 'ArrowUp' && totalSelectable > 0) {
                   e.preventDefault()
-                  setActiveIdx((i) => (i - 1 + results.length) % results.length)
-                } else if (e.key === 'Enter' && results.length > 0) {
+                  setActiveIdx((i) => (i - 1 + totalSelectable) % totalSelectable)
+                } else if (e.key === 'Enter' && totalSelectable > 0) {
                   e.preventDefault()
-                  handlePick(results[activeIdx >= 0 && activeIdx < results.length ? activeIdx : 0])
+                  const idx = activeIdx >= 0 && activeIdx < totalSelectable ? activeIdx : 0
+                  if (idx < results.length) {
+                    handlePick(results[idx])
+                  } else {
+                    handlePickGlobal(globalMatches[idx - results.length])
+                  }
                 } else if (e.key === 'Escape') {
                   setQuery('')
                   setIsFocused(false)
@@ -148,7 +199,11 @@ export function TopToolbar({
             {query ? (
               <button
                 type="button"
-                onClick={() => setQuery('')}
+                onMouseDown={(e) => e.preventDefault()}
+                onClick={() => {
+                  setQuery('')
+                  inputRef.current?.focus()
+                }}
                 className={`p-0.5 rounded-md transition cursor-pointer ${tCfg.mutedTextClass}`}
                 aria-label="清空搜索"
               >
@@ -166,57 +221,67 @@ export function TopToolbar({
 
           {isFocused && normalizedQuery.length > 0 && (
             <div
-              className={`absolute left-0 right-0 mt-1.5 rounded-xl border backdrop-blur-xl overflow-hidden max-h-72 overflow-y-auto thin-scrollbar ${tCfg.panelSolidClass}`}
+              className={`absolute left-0 right-0 mt-1.5 rounded-xl border backdrop-blur-xl overflow-hidden max-h-80 overflow-y-auto thin-scrollbar ${tCfg.panelSolidClass}`}
             >
-              {results.length === 0 ? (
-                <div className={`px-3.5 py-4 text-xs text-center ${tCfg.mutedTextClass}`}>
-                  未找到匹配 “{normalizedQuery}” 的单词
-                </div>
-              ) : (
-                results.map((item, idx) => {
-                  const g = groupMap.get(item.groupId)
-                  const gColor = g ? resolveGroupColor(g.id, g.color, theme) : '#6366F1'
-                  const isActive = idx === activeIdx
-                  return (
-                    <button
-                      key={item.id}
-                      ref={(el) => {
-                        itemRefs.current[idx] = el
-                      }}
-                      type="button"
-                      onMouseEnter={() => setActiveIdx(idx)}
-                      onMouseDown={(e) => {
-                        e.preventDefault()
-                        handlePick(item)
-                      }}
-                      className={`w-full px-3.5 py-2.5 flex items-center justify-between gap-2 text-left transition cursor-pointer ${
-                        isActive ? tCfg.accentSoftClass : tCfg.hoverBgClass
-                      }`}
-                    >
-                      <div className="min-w-0">
-                        <div className="flex items-center gap-2">
-                          <span className="font-semibold text-sm">{item.word}</span>
-                          <span className={`text-[11px] ${tCfg.mutedTextClass}`}>{item.pos}</span>
-                          {item.isCenter && (
-                            <span className={`text-[10px] px-1.5 py-0.5 rounded font-medium ${tCfg.accentSoftClass}`}>
-                              中心词
-                            </span>
-                          )}
-                        </div>
-                        <div className={`text-xs truncate ${tCfg.mutedTextClass}`}>{item.meaning}</div>
+              {results.map((item, idx) => {
+                const g = groupMap.get(item.groupId)
+                const gColor = g ? resolveGroupColor(g.id, g.color, theme) : '#6366F1'
+                const isActive = idx === activeIdx
+                return (
+                  <button
+                    key={item.id}
+                    ref={(el) => {
+                      itemRefs.current[idx] = el
+                    }}
+                    type="button"
+                    onMouseEnter={() => setActiveIdx(idx)}
+                    onMouseDown={(e) => {
+                      e.preventDefault()
+                      handlePick(item)
+                    }}
+                    className={`w-full px-3.5 py-2.5 flex items-center justify-between gap-2 text-left transition cursor-pointer ${
+                      isActive ? tCfg.accentSoftClass : tCfg.hoverBgClass
+                    }`}
+                  >
+                    <div className="min-w-0">
+                      <div className="flex items-center gap-2">
+                        <span className="font-semibold text-sm">{item.word}</span>
+                        <span className={`text-[11px] ${tCfg.mutedTextClass}`}>{item.pos}</span>
+                        {item.isCenter && (
+                          <span className={`text-[10px] px-1.5 py-0.5 rounded font-medium ${tCfg.accentSoftClass}`}>
+                            中心词
+                          </span>
+                        )}
                       </div>
-                      {g && (
-                        <span
-                          className="shrink-0 text-[10px] px-2 py-0.5 rounded-full font-medium"
-                          style={{ backgroundColor: `${gColor}24`, color: gColor }}
-                        >
-                          {g.name}
-                        </span>
-                      )}
-                    </button>
-                  )
-                })
-              )}
+                      <div className={`text-xs truncate ${tCfg.mutedTextClass}`}>{item.meaning}</div>
+                    </div>
+                    {g && (
+                      <span
+                        className="shrink-0 text-[10px] px-2 py-0.5 rounded-full font-medium"
+                        style={{ backgroundColor: `${gColor}24`, color: gColor }}
+                      >
+                        {g.name}
+                      </span>
+                    )}
+                  </button>
+                )
+              })}
+
+              <GlobalSearchResults
+                query={normalizedQuery}
+                activeDeckId={activeDeckId}
+                localCount={results.length}
+                theme={theme}
+                loading={globalLoading}
+                error={globalError}
+                matches={globalMatches}
+                activeIdx={activeIdx}
+                onHoverItem={setActiveIdx}
+                onSelectMatch={handlePickGlobal}
+                registerItemRef={(idx, el) => {
+                  itemRefs.current[idx] = el
+                }}
+              />
             </div>
           )}
         </div>

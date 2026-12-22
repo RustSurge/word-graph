@@ -14,6 +14,7 @@ import {
   X,
 } from 'lucide-react'
 import { DeckPicker } from '../../components/DeckPicker'
+import { GlobalSearchResults } from '../../components/GlobalSearchResults'
 import { ModuleSwitcher } from '../../components/ModuleSwitcher'
 import { ThemePicker } from '../../components/ThemePicker'
 import { DEFAULT_DECK_ID, formatDeckFraction, getDeckById } from '../../constants/decks'
@@ -26,7 +27,8 @@ import {
   resolvePosColor,
 } from '../../constants/themes'
 import { useEssayData } from '../../hooks/useEssayData'
-import { speakWord, useActiveSpeechKey } from '../../services/vocabService'
+import { useGlobalDeckSearch } from '../../hooks/useGlobalDeckSearch'
+import { speakWord, useActiveSpeechKey, type GlobalSearchMatch } from '../../services/vocabService'
 import type { AppModule, EssaySentence } from '../../types/essay'
 import type { PosMeaningItem, ThemeMode, VocabGroup, VocabNode } from '../../types/vocab'
 import { EssayWordPanel } from './EssayWordPanel'
@@ -44,6 +46,7 @@ interface EssayModuleProps {
   onChangeDeck: (deckId: string) => void
   onChangeTheme: (theme: ThemeMode) => void
   onJumpToGraph: (nodeId: string) => void
+  onJumpToDeckWord: (deckId: string, wordId: string) => void
 }
 
 interface ActiveSelection {
@@ -134,6 +137,7 @@ export function EssayModule({
   onChangeDeck,
   onChangeTheme,
   onJumpToGraph,
+  onJumpToDeckWord,
 }: EssayModuleProps) {
   const activeDeck = getDeckById(activeDeckId)
   const { essay, loading, error } = useEssayData(activeDeck.essayUrl)
@@ -152,6 +156,7 @@ export function EssayModule({
   const [searchActiveIdx, setSearchActiveIdx] = useState(0)
   const searchInputRef = useRef<HTMLInputElement | null>(null)
   const searchItemRefs = useRef<Array<HTMLButtonElement | null>>([])
+  const searchBlurTimerRef = useRef<number | null>(null)
   const readerScrollRef = useRef<HTMLDivElement | null>(null)
   const chapterMenuRef = useRef<HTMLDivElement | null>(null)
   const programmaticLockUntilRef = useRef(0)
@@ -195,6 +200,16 @@ export function EssayModule({
     return new RegExp(`(?<![A-Za-z])(?:${alts})(?![A-Za-z])`, 'gi')
   }, [essay, nodeMap])
 
+  // Reset chapter tracking when essay loads (must run before pendingFocusWordId jump effect)
+  useEffect(() => {
+    if (!essay) return
+    programmaticLockUntilRef.current = 0
+    programmaticTargetTopRef.current = null
+    setHoveredWord(null)
+    setActiveParaId(essay.paragraphs[0]?.id ?? null)
+    setChapterMenuOpen(false)
+  }, [essay])
+
   // Only once on very first open (desktop): pre-select the very first word of Sentence 1
   useEffect(() => {
     if (!essay || !isVisible || initialized || pendingFocusWordId) return
@@ -219,10 +234,12 @@ export function EssayModule({
     const regex = buildTargetMatchRegex(targetLower)
 
     let matchedSentenceId: string | null = null
+    let matchedParaId: string | null = null
     for (const para of essay.paragraphs) {
       for (const s of para.sentences) {
         if (regex.test(s.en)) {
           matchedSentenceId = s.id
+          matchedParaId = para.id
           break
         }
       }
@@ -235,6 +252,11 @@ export function EssayModule({
     }
 
     setInitialized(true)
+    if (matchedParaId) {
+      programmaticTargetTopRef.current = null
+      programmaticLockUntilRef.current = Date.now() + 900
+      setActiveParaId(matchedParaId)
+    }
     setSelection({ word: targetLower, sentenceId: matchedSentenceId })
     const elId = `essay-sentence-${matchedSentenceId}`
     let raf2 = 0
@@ -317,29 +339,53 @@ export function EssayModule({
   const searchResults = useMemo(() => {
     const q = normalizedEssayQuery
     if (!q) return []
+    const exact: typeof searchableWords = []
     const exactPrefix: typeof searchableWords = []
     const contains: typeof searchableWords = []
     for (const item of searchableWords) {
       const w = item.word.toLowerCase()
       const m = item.meaning.toLowerCase()
-      if (w.startsWith(q)) {
+      if (w === q) {
+        exact.push(item)
+      } else if (w.startsWith(q)) {
         exactPrefix.push(item)
       } else if (w.includes(q) || m.includes(q)) {
         contains.push(item)
       }
     }
-    return [...exactPrefix, ...contains].slice(0, 10)
+    return [...exact, ...exactPrefix, ...contains].slice(0, 8)
   }, [normalizedEssayQuery, searchableWords])
+
+  const {
+    loading: globalLoading,
+    error: globalError,
+    globalMatches,
+  } = useGlobalDeckSearch(normalizedEssayQuery, activeDeckId, searchFocused)
+
+  const totalSearchSelectable = searchResults.length + globalMatches.length
 
   useEffect(() => {
     setSearchActiveIdx(0)
   }, [essayQuery])
 
   useEffect(() => {
-    if (searchFocused && searchResults.length > 0 && searchActiveIdx >= 0) {
+    if (searchActiveIdx >= totalSearchSelectable && totalSearchSelectable > 0) {
+      setSearchActiveIdx(0)
+    }
+  }, [searchActiveIdx, totalSearchSelectable])
+
+  useEffect(() => {
+    searchItemRefs.current.length = totalSearchSelectable
+    if (searchFocused && totalSearchSelectable > 0 && searchActiveIdx >= 0) {
       searchItemRefs.current[searchActiveIdx]?.scrollIntoView({ block: 'nearest' })
     }
-  }, [searchActiveIdx, searchFocused, searchResults.length])
+  }, [searchActiveIdx, searchFocused, totalSearchSelectable])
+
+  useEffect(() => {
+    return () => {
+      if (searchBlurTimerRef.current !== null) window.clearTimeout(searchBlurTimerRef.current)
+    }
+  }, [])
 
   const handlePickEssaySearch = (item: (typeof searchableWords)[number]) => {
     setInitialized(true)
@@ -365,15 +411,13 @@ export function EssayModule({
     })
   }
 
-  // Track active paragraph in chapter bar while scrolling
-  useEffect(() => {
-    if (!essay) return
-    programmaticLockUntilRef.current = 0
-    programmaticTargetTopRef.current = null
-    setHoveredWord(null)
-    setActiveParaId(essay.paragraphs[0]?.id ?? null)
-    setChapterMenuOpen(false)
-  }, [essay])
+  const handlePickGlobalEssaySearch = (match: GlobalSearchMatch) => {
+    setEssayQuery('')
+    setSearchFocused(false)
+    setSearchActiveIdx(0)
+    searchInputRef.current?.blur()
+    onJumpToDeckWord(match.deck.id, match.node.id)
+  }
 
   useEffect(() => {
     if (!isVisible) setHoveredWord(null)
@@ -575,25 +619,37 @@ export function EssayModule({
                   ref={searchInputRef}
                   type="text"
                   value={essayQuery}
-                  onFocus={() => setSearchFocused(true)}
-                  onBlur={() => setTimeout(() => setSearchFocused(false), 150)}
+                  onFocus={() => {
+                    if (searchBlurTimerRef.current !== null) {
+                      window.clearTimeout(searchBlurTimerRef.current)
+                      searchBlurTimerRef.current = null
+                    }
+                    setSearchFocused(true)
+                  }}
+                  onBlur={() => {
+                    searchBlurTimerRef.current = window.setTimeout(() => setSearchFocused(false), 150)
+                  }}
                   onChange={(e) => setEssayQuery(e.target.value)}
                   onKeyDown={(e) => {
-                    if (e.key === 'ArrowDown' && searchResults.length > 0) {
+                    if (e.key === 'ArrowDown' && totalSearchSelectable > 0) {
                       e.preventDefault()
-                      setSearchActiveIdx((i) => (i + 1) % searchResults.length)
-                    } else if (e.key === 'ArrowUp' && searchResults.length > 0) {
+                      setSearchActiveIdx((i) => (i + 1) % totalSearchSelectable)
+                    } else if (e.key === 'ArrowUp' && totalSearchSelectable > 0) {
                       e.preventDefault()
-                      setSearchActiveIdx((i) => (i - 1 + searchResults.length) % searchResults.length)
-                    } else if (e.key === 'Enter' && searchResults.length > 0) {
-                      e.preventDefault()
-                      handlePickEssaySearch(
-                        searchResults[
-                          searchActiveIdx >= 0 && searchActiveIdx < searchResults.length
-                            ? searchActiveIdx
-                            : 0
-                        ]
+                      setSearchActiveIdx(
+                        (i) => (i - 1 + totalSearchSelectable) % totalSearchSelectable
                       )
+                    } else if (e.key === 'Enter' && totalSearchSelectable > 0) {
+                      e.preventDefault()
+                      const idx =
+                        searchActiveIdx >= 0 && searchActiveIdx < totalSearchSelectable
+                          ? searchActiveIdx
+                          : 0
+                      if (idx < searchResults.length) {
+                        handlePickEssaySearch(searchResults[idx])
+                      } else {
+                        handlePickGlobalEssaySearch(globalMatches[idx - searchResults.length])
+                      }
                     } else if (e.key === 'Escape') {
                       setEssayQuery('')
                       setSearchFocused(false)
@@ -606,7 +662,11 @@ export function EssayModule({
                 {essayQuery ? (
                   <button
                     type="button"
-                    onClick={() => setEssayQuery('')}
+                    onMouseDown={(e) => e.preventDefault()}
+                    onClick={() => {
+                      setEssayQuery('')
+                      searchInputRef.current?.focus()
+                    }}
                     className={`p-0.5 rounded-md transition cursor-pointer ${tCfg.mutedTextClass}`}
                     aria-label="清空短文搜索"
                   >
@@ -624,53 +684,63 @@ export function EssayModule({
 
               {searchFocused && normalizedEssayQuery.length > 0 && (
                 <div
-                  className={`absolute left-0 right-0 mt-1.5 rounded-xl border backdrop-blur-xl overflow-hidden max-h-72 overflow-y-auto thin-scrollbar z-50 ${tCfg.panelSolidClass}`}
+                  className={`absolute left-0 right-0 mt-1.5 rounded-xl border backdrop-blur-xl overflow-hidden max-h-80 overflow-y-auto thin-scrollbar z-50 ${tCfg.panelSolidClass}`}
                 >
-                  {searchResults.length === 0 ? (
-                    <div className={`px-3.5 py-4 text-xs text-center ${tCfg.mutedTextClass}`}>
-                      短文中未找到匹配 “{normalizedEssayQuery}” 的单词
-                    </div>
-                  ) : (
-                    searchResults.map((item, idx) => {
-                      const isActive = idx === searchActiveIdx
-                      return (
-                        <button
-                          key={`${item.word}-${item.sentenceId}`}
-                          ref={(el) => {
-                            searchItemRefs.current[idx] = el
-                          }}
-                          type="button"
-                          onMouseEnter={() => setSearchActiveIdx(idx)}
-                          onMouseDown={(e) => {
-                            e.preventDefault()
-                            handlePickEssaySearch(item)
-                          }}
-                          className={`w-full px-3.5 py-2 flex items-center justify-between gap-2 text-left transition cursor-pointer ${
-                            isActive ? tCfg.accentSoftClass : tCfg.hoverBgClass
-                          }`}
-                        >
-                          <div className="min-w-0">
-                            <div className="flex items-center gap-2">
-                              <span className="font-semibold text-sm">{item.word}</span>
-                              {item.pos && (
-                                <span className={`text-[11px] font-mono ${tCfg.mutedTextClass}`}>
-                                  {formatPosAbbr(item.pos)}
-                                </span>
-                              )}
-                            </div>
-                            {item.meaning && (
-                              <div className={`text-xs truncate ${tCfg.mutedTextClass}`}>
-                                {item.meaning}
-                              </div>
+                  {searchResults.map((item, idx) => {
+                    const isActive = idx === searchActiveIdx
+                    return (
+                      <button
+                        key={`${item.word}-${item.sentenceId}`}
+                        ref={(el) => {
+                          searchItemRefs.current[idx] = el
+                        }}
+                        type="button"
+                        onMouseEnter={() => setSearchActiveIdx(idx)}
+                        onMouseDown={(e) => {
+                          e.preventDefault()
+                          handlePickEssaySearch(item)
+                        }}
+                        className={`w-full px-3.5 py-2 flex items-center justify-between gap-2 text-left transition cursor-pointer ${
+                          isActive ? tCfg.accentSoftClass : tCfg.hoverBgClass
+                        }`}
+                      >
+                        <div className="min-w-0">
+                          <div className="flex items-center gap-2">
+                            <span className="font-semibold text-sm">{item.word}</span>
+                            {item.pos && (
+                              <span className={`text-[11px] font-mono ${tCfg.mutedTextClass}`}>
+                                {formatPosAbbr(item.pos)}
+                              </span>
                             )}
                           </div>
-                          <span className={`shrink-0 text-[10px] font-mono ${tCfg.mutedTextClass}`}>
-                            定位
-                          </span>
-                        </button>
-                      )
-                    })
-                  )}
+                          {item.meaning && (
+                            <div className={`text-xs truncate ${tCfg.mutedTextClass}`}>
+                              {item.meaning}
+                            </div>
+                          )}
+                        </div>
+                        <span className={`shrink-0 text-[10px] font-mono ${tCfg.mutedTextClass}`}>
+                          定位
+                        </span>
+                      </button>
+                    )
+                  })}
+
+                  <GlobalSearchResults
+                    query={normalizedEssayQuery}
+                    activeDeckId={activeDeckId}
+                    localCount={searchResults.length}
+                    theme={theme}
+                    loading={globalLoading}
+                    error={globalError}
+                    matches={globalMatches}
+                    activeIdx={searchActiveIdx}
+                    onHoverItem={setSearchActiveIdx}
+                    onSelectMatch={handlePickGlobalEssaySearch}
+                    registerItemRef={(idx, el) => {
+                      searchItemRefs.current[idx] = el
+                    }}
+                  />
                 </div>
               )}
             </div>

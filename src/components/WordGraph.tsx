@@ -573,6 +573,7 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
         return
       }
       needsInitialFitRef.current = false
+      if (selectedNodeIdRef.current) return
       const initGroup = activeGroupIdRef.current
       if (initGroup) {
         const eles = cyRef.current

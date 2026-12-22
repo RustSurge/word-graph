@@ -23,6 +23,7 @@ interface GraphModuleProps {
   onChangeDeck: (deckId: string) => void
   onChangeTheme: (theme: ThemeMode) => void
   onJumpToEssay?: (wordId: string) => void
+  onJumpToDeckWord: (deckId: string, wordId: string) => void
 }
 
 export function GraphModule({
@@ -40,6 +41,7 @@ export function GraphModule({
   onChangeDeck,
   onChangeTheme,
   onJumpToEssay,
+  onJumpToDeckWord,
 }: GraphModuleProps) {
   const graphRef = useRef<WordGraphHandle | null>(null)
   const topStackRef = useRef<HTMLDivElement | null>(null)
@@ -187,6 +189,7 @@ export function GraphModule({
             onToggleGroupBoxes={() => setShowGroupBoxes((v) => !v)}
             onChangeTheme={onChangeTheme}
             onSelectSearchResult={handleJumpToWord}
+            onSelectGlobalResult={(match) => onJumpToDeckWord(match.deck.id, match.node.id)}
           />
 
           <GroupFilterBar

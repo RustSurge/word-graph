@@ -1,15 +1,29 @@
 import { useSyncExternalStore } from 'react'
-import type { VocabDataset, VocabNode } from '../types/vocab'
+import { VOCAB_DECKS, type VocabDeck } from '../constants/decks'
+import type { VocabDataset, VocabGroup, VocabNode } from '../types/vocab'
+
+export interface DeckSearchEntry {
+  deck: VocabDeck
+  nodes: VocabNode[]
+  groupMap: Map<string, VocabGroup>
+}
+
+export interface GlobalSearchMatch {
+  deck: VocabDeck
+  node: VocabNode
+  group?: VocabGroup
+}
 
 /**
  * Unified data provider interface.
- * Phase 1: reads static JSON from /data/words-351.json.
+ * Phase 1: reads static JSON from /data/words-*.json.
  * Phase 2 (6000+ words): swap implementation to Bun + Hono + SQLite REST API
  * without changing any graph or UI components.
  */
 export interface VocabDataProvider {
   loadDataset(url?: string): Promise<VocabDataset>
   getWordDetail?(id: string, url?: string): Promise<VocabNode | null>
+  loadAllDecks(): Promise<DeckSearchEntry[]>
 }
 
 const DEFAULT_VOCAB_URL = `${import.meta.env.BASE_URL}data/words-351.json`
@@ -17,6 +31,8 @@ const DEFAULT_VOCAB_URL = `${import.meta.env.BASE_URL}data/words-351.json`
 class JsonVocabProvider implements VocabDataProvider {
   private readonly defaultUrl: string
   private readonly cache = new Map<string, VocabDataset>()
+  private allDecksCache: DeckSearchEntry[] | null = null
+  private allDecksPromise: Promise<DeckSearchEntry[]> | null = null
 
   constructor(defaultUrl = DEFAULT_VOCAB_URL) {
     this.defaultUrl = defaultUrl
@@ -38,6 +54,60 @@ class JsonVocabProvider implements VocabDataProvider {
     const data = await this.loadDataset(url)
     return data.nodes.find((n) => n.id === id) ?? null
   }
+
+  async loadAllDecks(): Promise<DeckSearchEntry[]> {
+    if (this.allDecksCache) return this.allDecksCache
+    if (this.allDecksPromise) return this.allDecksPromise
+
+    this.allDecksPromise = Promise.all(
+      VOCAB_DECKS.map(async (deck) => {
+        const dataset = await this.loadDataset(deck.vocabUrl)
+        const groupMap = new Map<string, VocabGroup>(dataset.groups.map((g) => [g.id, g]))
+        return { deck, nodes: dataset.nodes, groupMap }
+      })
+    )
+      .then((entries) => {
+        this.allDecksCache = entries
+        return entries
+      })
+      .catch((err) => {
+        this.allDecksPromise = null
+        throw err
+      })
+
+    return this.allDecksPromise
+  }
+}
+
+export function searchAcrossDecks(
+  entries: DeckSearchEntry[],
+  normalizedQuery: string,
+  excludeDeckId?: string,
+  limit = 20
+): GlobalSearchMatch[] {
+  const q = normalizedQuery.trim().toLowerCase()
+  if (!q) return []
+
+  const exact: GlobalSearchMatch[] = []
+  const prefix: GlobalSearchMatch[] = []
+  const contains: GlobalSearchMatch[] = []
+
+  for (const entry of entries) {
+    if (excludeDeckId && entry.deck.id === excludeDeckId) continue
+    for (const node of entry.nodes) {
+      const w = node.word.toLowerCase()
+      const m = node.meaning.toLowerCase()
+      if (w === q) {
+        exact.push({ deck: entry.deck, node, group: entry.groupMap.get(node.groupId) })
+      } else if (w.startsWith(q)) {
+        prefix.push({ deck: entry.deck, node, group: entry.groupMap.get(node.groupId) })
+      } else if (w.includes(q) || m.includes(q)) {
+        contains.push({ deck: entry.deck, node, group: entry.groupMap.get(node.groupId) })
+      }
+    }
+  }
+
+  return [...exact, ...prefix, ...contains].slice(0, limit)
 }
 
 export const vocabService: VocabDataProvider = new JsonVocabProvider(DEFAULT_VOCAB_URL)

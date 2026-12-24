@@ -53,7 +53,7 @@ export const VOCAB_DECKS: VocabDeck[] = [
     subtitle: '入门词汇',
     wordCount: 900,
     groupCount: 14,
-    sentenceCount: 96,
+    sentenceCount: 216,
     vocabUrl: `${BASE}data/words-a1.json`,
     essayUrl: `${BASE}data/essay-a1.json`,
   },

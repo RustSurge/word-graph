@@ -35,6 +35,17 @@ export const app = new Hono<{
   Variables: { user: AuthUser | null }
 }>().basePath('/api')
 
+// Fail fast with actionable JSON if Cloudflare D1 binding is missing
+app.use('*', async (c, next) => {
+  if (!c.env?.DB) {
+    return c.json(
+      { error: '云端数据库 D1 (DB) 尚未绑定，请先在 Cloudflare 控制台完成 D1 绑定与迁移' },
+      503
+    )
+  }
+  await next()
+})
+
 function validateUsername(raw: unknown): string | null {
   if (typeof raw !== 'string') return null
   const trimmed = raw.trim()

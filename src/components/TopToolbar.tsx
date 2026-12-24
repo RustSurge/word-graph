@@ -318,7 +318,7 @@ export function TopToolbar({
             title="显示或隐藏节点中文释义"
           >
             <Languages className="w-3.5 h-3.5" />
-            <span className="hidden sm:inline">释义</span>
+            <span className="hidden lg:inline">释义</span>
           </button>
 
           <button
@@ -330,7 +330,7 @@ export function TopToolbar({
             title="显示或隐藏分组边框"
           >
             <Box className="w-3.5 h-3.5" />
-            <span className="hidden sm:inline">分组框</span>
+            <span className="hidden lg:inline">分组框</span>
           </button>
 
           <ThemePicker theme={theme} onChangeTheme={onChangeTheme} />

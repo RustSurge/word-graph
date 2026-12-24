@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from 'react'
 import {
+  ApiHttpError,
   clearGuestProgress,
   fetchServerProgress,
   fetchSessionUser,
@@ -75,8 +76,18 @@ export function useAuthAndProgress() {
       })
 
       if (user) {
-        void updateServerWordProgress(key, nextStatus, now).catch(() => {
-          // Silently ignore transient offline error while keeping optimistic UI
+        void updateServerWordProgress(key, nextStatus, now).catch((err) => {
+          // If session expired on another device, seamlessly persist this change locally so it merges on next login
+          if (err instanceof ApiHttpError && err.status === 401) {
+            setUser(null)
+            const guestNext = loadGuestProgress()
+            if (nextStatus === null) {
+              delete guestNext[key]
+            } else {
+              guestNext[key] = { status: nextStatus, updatedAt: now }
+            }
+            saveGuestProgress(guestNext)
+          }
         })
       }
     },

@@ -88,6 +88,14 @@ export function summarizeDeckProgress(
   return { newCount, knownCount }
 }
 
+export class ApiHttpError extends Error {
+  readonly status: number
+  constructor(message: string, status: number) {
+    super(message)
+    this.status = status
+  }
+}
+
 async function parseJsonSafe(res: Response): Promise<Record<string, unknown> | null> {
   const ct = res.headers.get('content-type') ?? ''
   if (!ct.includes('application/json')) return null
@@ -193,6 +201,9 @@ export async function updateServerWordProgress(
   })
   if (!res.ok) {
     const data = await parseJsonSafe(res)
-    throw new Error(typeof data?.error === 'string' ? data.error : '保存学习进度失败')
+    throw new ApiHttpError(
+      typeof data?.error === 'string' ? data.error : '保存学习进度失败',
+      res.status
+    )
   }
 }

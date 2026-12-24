@@ -784,7 +784,7 @@ export function EssayModule({
               title="点击显示或隐藏译文"
             >
               {showTranslation ? <Eye className="w-3.5 h-3.5" /> : <EyeOff className="w-3.5 h-3.5" />}
-              <span className="hidden sm:inline">译文</span>
+              <span className="hidden lg:inline">译文</span>
             </button>
 
             <button
@@ -796,7 +796,7 @@ export function EssayModule({
               title="切换词性下划线标注"
             >
               <Highlighter className="w-3.5 h-3.5" />
-              <span className="hidden sm:inline">词汇标注</span>
+              <span className="hidden lg:inline">词汇标注</span>
             </button>
 
             <ThemePicker theme={theme} onChangeTheme={onChangeTheme} />

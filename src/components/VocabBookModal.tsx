@@ -23,6 +23,7 @@ import { parseProgressBackupJson } from '../services/progressService'
 import {
   resolveProgressWords,
   speakWord,
+  stopSpeaking,
   useActiveSpeechKey,
   vocabService,
   type DeckSearchEntry,
@@ -98,8 +99,12 @@ export function VocabBookModal({
   const tCfg = getThemeConfig(theme)
 
   useEffect(() => {
-    if (!open) return
+    if (!open) {
+      stopSpeaking()
+      return
+    }
     setStatusFilter(initialFilter)
+    setDeckFilter('all')
     setTab('list')
     setIoNotice(null)
     setRevealedListKeys(new Set())
@@ -196,6 +201,7 @@ export function VocabBookModal({
 
   const handleReviewDecision = (outcome: 'again' | 'mastered') => {
     if (!currentCard) return
+    stopSpeaking()
     if (outcome === 'mastered') {
       onSetWordStatus(currentCard.wordKey, 'known')
       setMasteredInRound((c) => c + 1)
@@ -272,6 +278,7 @@ export function VocabBookModal({
   }
 
   const handleJump = (deckId: string, wordId: string, targetModule: AppModule) => {
+    stopSpeaking()
     onClose()
     onJumpToDeckWord(deckId, wordId, targetModule)
   }
@@ -322,7 +329,10 @@ export function VocabBookModal({
             <div className={`flex items-center p-0.5 rounded-xl border ${tCfg.subtleBgClass} ${tCfg.borderClass}`}>
               <button
                 type="button"
-                onClick={() => setTab('list')}
+                onClick={() => {
+                  stopSpeaking()
+                  setTab('list')
+                }}
                 className={`px-2.5 py-1 rounded-lg text-xs font-medium transition cursor-pointer ${
                   tab === 'list' ? tCfg.accentBtnClass : tCfg.mutedTextClass
                 }`}
@@ -331,8 +341,11 @@ export function VocabBookModal({
               </button>
               <button
                 type="button"
-                disabled={filteredItems.length === 0}
-                onClick={() => startFlashcards(filteredItems, false)}
+                disabled={tab !== 'flashcard' && filteredItems.length === 0}
+                onClick={() => {
+                  stopSpeaking()
+                  startFlashcards(filteredItems, false)
+                }}
                 className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium transition cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed ${
                   tab === 'flashcard' ? tCfg.accentBtnClass : tCfg.mutedTextClass
                 }`}
@@ -365,7 +378,10 @@ export function VocabBookModal({
                 <button
                   key={item.key}
                   type="button"
-                  onClick={() => setStatusFilter(item.key)}
+                  onClick={() => {
+                    setStatusFilter(item.key)
+                    setDeckFilter('all')
+                  }}
                   className={`px-2.5 py-1 rounded-lg font-medium transition cursor-pointer ${
                     statusFilter === item.key ? tCfg.accentSoftClass : tCfg.mutedTextClass
                   }`}
@@ -780,7 +796,9 @@ export function VocabBookModal({
               <span
                 className={`text-[11px] px-2 ${
                   ioNotice.kind === 'ok'
-                    ? 'text-emerald-600 dark:text-emerald-400'
+                    ? tCfg.isDark
+                      ? 'text-emerald-400'
+                      : 'text-emerald-600'
                     : 'text-rose-500'
                 }`}
               >

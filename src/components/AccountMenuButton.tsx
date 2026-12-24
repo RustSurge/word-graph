@@ -219,7 +219,7 @@ export function AccountMenuButton({
             <div
               className={`mx-2 my-1 px-2.5 py-1.5 rounded-lg text-[11px] ${
                 feedback.kind === 'ok'
-                  ? 'bg-emerald-500/12 text-emerald-600 dark:text-emerald-400'
+                  ? `bg-emerald-500/12 ${tCfg.isDark ? 'text-emerald-400' : 'text-emerald-600'}`
                   : 'bg-rose-500/12 text-rose-500'
               }`}
             >

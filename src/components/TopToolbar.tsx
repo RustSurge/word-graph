@@ -62,6 +62,7 @@ export function TopToolbar({
   useEffect(() => {
     if (!isVisible) return
     const handleKeyDown = (e: KeyboardEvent) => {
+      if (document.querySelector('[role="dialog"][aria-modal="true"]')) return
       const activeEl = document.activeElement
       const isTyping =
         activeEl instanceof HTMLInputElement ||

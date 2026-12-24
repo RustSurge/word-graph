@@ -136,6 +136,7 @@ export function GraphModule({
   useEffect(() => {
     if (!isVisible) return
     const handleKeyDown = (e: KeyboardEvent) => {
+      if (document.querySelector('[role="dialog"][aria-modal="true"]')) return
       const activeEl = document.activeElement
       if (activeEl instanceof HTMLInputElement || activeEl instanceof HTMLTextAreaElement) return
       if (e.key === 'Escape' && selectedNode) {

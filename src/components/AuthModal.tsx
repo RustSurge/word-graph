@@ -347,7 +347,11 @@ export function AuthModal({
           )}
 
           {successMsg && (
-            <div className="px-3 py-2 rounded-xl bg-emerald-500/12 border border-emerald-500/30 text-xs text-emerald-600 dark:text-emerald-400 leading-relaxed">
+            <div
+              className={`px-3 py-2 rounded-xl bg-emerald-500/12 border border-emerald-500/30 text-xs leading-relaxed ${
+                tCfg.isDark ? 'text-emerald-400' : 'text-emerald-600'
+              }`}
+            >
               {successMsg}
             </div>
           )}

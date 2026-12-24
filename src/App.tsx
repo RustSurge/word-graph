@@ -1,6 +1,8 @@
 import { useCallback, useEffect, useState } from 'react'
+import { AuthModal } from './components/AuthModal'
 import { DEFAULT_DECK_ID, getDeckById, VOCAB_DECKS } from './constants/decks'
 import { DEFAULT_THEME, getThemeConfig, THEME_MAP } from './constants/themes'
+import { useAuthAndProgress } from './hooks/useAuthAndProgress'
 import { useVocabData } from './hooks/useVocabData'
 import { EssayModule } from './modules/essay/EssayModule'
 import { GraphModule } from './modules/graph/GraphModule'
@@ -66,6 +68,8 @@ export function App() {
   const [pendingEssayWordId, setPendingEssayWordId] = useState<string | null>(null)
   // Lazy-mount EssayModule on first visit, then keep it mounted to preserve scroll & selection state
   const [essayMounted, setEssayMounted] = useState(false)
+  const [authModalOpen, setAuthModalOpen] = useState(false)
+  const authProgress = useAuthAndProgress()
 
   useEffect(() => {
     try {
@@ -187,6 +191,13 @@ export function App() {
           isVisible={activeModule === 'graph'}
           theme={theme}
           pendingFocusWordId={pendingGraphWordId}
+          user={authProgress.user}
+          syncing={authProgress.syncing}
+          progressMap={authProgress.progressMap}
+          progressStats={authProgress.stats}
+          onOpenAuth={() => setAuthModalOpen(true)}
+          onLogout={authProgress.logout}
+          onToggleWordStatus={authProgress.toggleWordStatus}
           onClearPendingFocus={handleClearPendingGraphFocus}
           onChangeModule={handleChangeModule}
           onChangeDeck={handleChangeDeck}
@@ -208,6 +219,13 @@ export function App() {
             nodeMap={nodeMap}
             groupMap={groupMap}
             pendingFocusWordId={pendingEssayWordId}
+            user={authProgress.user}
+            syncing={authProgress.syncing}
+            progressMap={authProgress.progressMap}
+            progressStats={authProgress.stats}
+            onOpenAuth={() => setAuthModalOpen(true)}
+            onLogout={authProgress.logout}
+            onToggleWordStatus={authProgress.toggleWordStatus}
             onClearPendingFocus={handleClearPendingEssayFocus}
             onChangeModule={handleChangeModule}
             onChangeDeck={handleChangeDeck}
@@ -217,6 +235,15 @@ export function App() {
           />
         </div>
       )}
+
+      <AuthModal
+        open={authModalOpen}
+        theme={theme}
+        guestCount={authProgress.user ? 0 : authProgress.stats.totalCount}
+        onClose={() => setAuthModalOpen(false)}
+        onLogin={authProgress.login}
+        onRegister={authProgress.register}
+      />
     </main>
   )
 }

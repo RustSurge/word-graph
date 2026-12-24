@@ -2,7 +2,9 @@ import type { ReactNode } from 'react'
 import { Volume2, X } from 'lucide-react'
 import { getThemeConfig, resolveMeaningRows } from '../constants/themes'
 import { speakWord, useActiveSpeechKey, type SpeechAccent } from '../services/vocabService'
+import type { WordLearningStatus } from '../types/progress'
 import type { PosMeaningItem, ThemeMode } from '../types/vocab'
+import { WordProgressToggle } from './WordProgressToggle'
 
 interface WordCardHeaderProps {
   word: string
@@ -14,6 +16,8 @@ interface WordCardHeaderProps {
   fallbackMeaning?: string
   theme: ThemeMode
   speechScope: string
+  progressStatus?: WordLearningStatus | null
+  onToggleProgress?: (targetStatus: WordLearningStatus) => void
   badge?: ReactNode
   actionButton?: ReactNode
   footer?: ReactNode
@@ -34,6 +38,8 @@ export function WordCardHeader({
   fallbackMeaning,
   theme,
   speechScope,
+  progressStatus = null,
+  onToggleProgress,
   badge,
   actionButton,
   footer,
@@ -109,6 +115,12 @@ export function WordCardHeader({
         {renderAccentPill('us', '美', usIpa)}
         {renderAccentPill('uk', '英', ukIpa)}
       </div>
+
+      {onToggleProgress && (
+        <div className="mt-2.5">
+          <WordProgressToggle status={progressStatus} theme={theme} onToggle={onToggleProgress} />
+        </div>
+      )}
 
       {/* Row 3: POS-aligned Chinese meanings (one row per POS, Chinese semicolon '；') */}
       {meaningRows.length > 0 && (

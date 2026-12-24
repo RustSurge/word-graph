@@ -22,6 +22,7 @@ export interface GlobalSearchMatch {
  */
 export interface VocabDataProvider {
   loadDataset(url?: string): Promise<VocabDataset>
+  getCachedDataset(url: string): VocabDataset | null
   getWordDetail?(id: string, url?: string): Promise<VocabNode | null>
   loadAllDecks(): Promise<DeckSearchEntry[]>
 }
@@ -36,6 +37,10 @@ class JsonVocabProvider implements VocabDataProvider {
 
   constructor(defaultUrl = DEFAULT_VOCAB_URL) {
     this.defaultUrl = defaultUrl
+  }
+
+  getCachedDataset(url: string): VocabDataset | null {
+    return this.cache.get(url) ?? null
   }
 
   async loadDataset(url = this.defaultUrl): Promise<VocabDataset> {

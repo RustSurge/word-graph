@@ -1,5 +1,6 @@
 import { BookOpenText, Compass, Sparkles } from 'lucide-react'
 import { getThemeConfig, resolveGroupColor } from '../constants/themes'
+import type { WordLearningStatus, WordProgressMap } from '../types/progress'
 import type { ThemeMode, VocabGroup, VocabNode } from '../types/vocab'
 import { WordCardHeader } from './WordCardHeader'
 
@@ -8,11 +9,13 @@ interface WordDetailPanelProps {
   group: VocabGroup | undefined
   groupWords: VocabNode[]
   theme: ThemeMode
+  progressMap: WordProgressMap
   desktopTopOffset?: number
   onClose: () => void
   onSelectWord: (node: VocabNode) => void
   onFocusGroup: (groupId: string) => void
   onJumpToEssay?: (wordId: string) => void
+  onToggleWordStatus: (wordKey: string, targetStatus: WordLearningStatus) => void
 }
 
 export function WordDetailPanel({
@@ -20,11 +23,13 @@ export function WordDetailPanel({
   group,
   groupWords,
   theme,
+  progressMap,
   desktopTopOffset = 128,
   onClose,
   onSelectWord,
   onFocusGroup,
   onJumpToEssay,
+  onToggleWordStatus,
 }: WordDetailPanelProps) {
   if (!node) return null
 
@@ -58,6 +63,8 @@ export function WordDetailPanel({
         fallbackMeaning={node.meaning}
         theme={theme}
         speechScope="graph"
+        progressStatus={progressMap[node.id.toLowerCase()]?.status ?? null}
+        onToggleProgress={(targetStatus) => onToggleWordStatus(node.id, targetStatus)}
         onClose={onClose}
         className="px-4 pt-2.5 md:pt-4 pb-3.5"
         badge={
@@ -130,21 +137,30 @@ export function WordDetailPanel({
             {node.isCenter ? `该中心词关联单词 (${peerWords.length})` : `同组其他单词 (${peerWords.length})`}
           </div>
           <div className="flex flex-wrap gap-1.5">
-            {peerWords.map((peer) => (
-              <button
-                key={peer.id}
-                type="button"
-                onClick={() => onSelectWord(peer)}
-                className={`px-2.5 py-1 rounded-lg text-xs border transition cursor-pointer ${
-                  peer.isCenter
-                    ? `${tCfg.accentSoftClass} border-transparent font-semibold`
-                    : `${tCfg.subtleBgClass} ${tCfg.borderClass} ${tCfg.hoverBgClass}`
-                }`}
-                title={`${peer.word} ${peer.meaning}`}
-              >
-                {peer.word}
-              </button>
-            ))}
+            {peerWords.map((peer) => {
+              const peerStatus = progressMap[peer.id.toLowerCase()]?.status
+              return (
+                <button
+                  key={peer.id}
+                  type="button"
+                  onClick={() => onSelectWord(peer)}
+                  className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs border transition cursor-pointer ${
+                    peer.isCenter
+                      ? `${tCfg.accentSoftClass} border-transparent font-semibold`
+                      : `${tCfg.subtleBgClass} ${tCfg.borderClass} ${tCfg.hoverBgClass}`
+                  }`}
+                  title={`${peer.word} ${peer.meaning}`}
+                >
+                  {peerStatus === 'new' && (
+                    <span className="w-1.5 h-1.5 rounded-full bg-amber-500 shrink-0" />
+                  )}
+                  {peerStatus === 'known' && (
+                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 shrink-0" />
+                  )}
+                  <span>{peer.word}</span>
+                </button>
+              )
+            })}
           </div>
         </div>
       </div>

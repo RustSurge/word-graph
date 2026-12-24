@@ -1,0 +1,142 @@
+import { useCallback, useEffect, useMemo, useState } from 'react'
+import {
+  clearGuestProgress,
+  fetchServerProgress,
+  fetchSessionUser,
+  loadGuestProgress,
+  loginAccount,
+  logoutAccount,
+  mergeServerProgress,
+  normalizeProgressKey,
+  registerAccount,
+  saveGuestProgress,
+  summarizeProgress,
+  updateServerWordProgress,
+} from '../services/progressService'
+import type { AuthUser, WordLearningStatus, WordProgressMap } from '../types/progress'
+
+export function useAuthAndProgress() {
+  const [user, setUser] = useState<AuthUser | null>(null)
+  const [apiAvailable, setApiAvailable] = useState<boolean>(true)
+  const [authChecking, setAuthChecking] = useState<boolean>(true)
+  const [progressMap, setProgressMap] = useState<WordProgressMap>(() => loadGuestProgress())
+  const [syncing, setSyncing] = useState<boolean>(false)
+
+  // Restore active cloud session (and merge any guest marks made before reload)
+  useEffect(() => {
+    let active = true
+    fetchSessionUser()
+      .then(async ({ user: sessionUser, apiAvailable: hasApi }) => {
+        if (!active) return
+        setApiAvailable(hasApi)
+        setUser(sessionUser)
+        if (sessionUser) {
+          setSyncing(true)
+          try {
+            const guestItems = loadGuestProgress()
+            const hasGuest = Object.keys(guestItems).length > 0
+            const merged = hasGuest
+              ? await mergeServerProgress(guestItems)
+              : await fetchServerProgress()
+            if (hasGuest) clearGuestProgress()
+            if (active) setProgressMap(merged)
+          } catch {
+            // Keep existing map silently if initial cloud fetch fails
+          } finally {
+            if (active) setSyncing(false)
+          }
+        }
+      })
+      .finally(() => {
+        if (active) setAuthChecking(false)
+      })
+    return () => {
+      active = false
+    }
+  }, [])
+
+  const setWordStatus = useCallback(
+    (rawWordKey: string, nextStatus: WordLearningStatus | null) => {
+      const key = normalizeProgressKey(rawWordKey)
+      if (!key) return
+      const now = Date.now()
+
+      setProgressMap((prev) => {
+        const next: WordProgressMap = { ...prev }
+        if (nextStatus === null) {
+          delete next[key]
+        } else {
+          next[key] = { status: nextStatus, updatedAt: now }
+        }
+        if (!user) {
+          saveGuestProgress(next)
+        }
+        return next
+      })
+
+      if (user) {
+        void updateServerWordProgress(key, nextStatus, now).catch(() => {
+          // Silently ignore transient offline error while keeping optimistic UI
+        })
+      }
+    },
+    [user]
+  )
+
+  const toggleWordStatus = useCallback(
+    (rawWordKey: string, targetStatus: WordLearningStatus) => {
+      const key = normalizeProgressKey(rawWordKey)
+      if (!key) return
+      const current = progressMap[key]?.status ?? null
+      setWordStatus(key, current === targetStatus ? null : targetStatus)
+    },
+    [progressMap, setWordStatus]
+  )
+
+  const authenticate = useCallback(
+    async (mode: 'login' | 'register', username: string, password: string) => {
+      const authedUser =
+        mode === 'register'
+          ? await registerAccount(username, password)
+          : await loginAccount(username, password)
+
+      setApiAvailable(true)
+      setUser(authedUser)
+      setSyncing(true)
+      try {
+        const guestItems = loadGuestProgress()
+        const hasGuest = Object.keys(guestItems).length > 0
+        const serverItems = hasGuest
+          ? await mergeServerProgress(guestItems)
+          : await fetchServerProgress()
+        if (hasGuest) clearGuestProgress()
+        setProgressMap(serverItems)
+      } finally {
+        setSyncing(false)
+      }
+    },
+    []
+  )
+
+  const logout = useCallback(async () => {
+    await logoutAccount()
+    setUser(null)
+    setProgressMap(loadGuestProgress())
+  }, [])
+
+  const stats = useMemo(() => summarizeProgress(progressMap), [progressMap])
+
+  return {
+    user,
+    apiAvailable,
+    authChecking,
+    syncing,
+    progressMap,
+    stats,
+    setWordStatus,
+    toggleWordStatus,
+    login: (u: string, p: string) => authenticate('login', u, p),
+    register: (u: string, p: string) => authenticate('register', u, p),
+    logout,
+  }
+}

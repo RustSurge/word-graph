@@ -1,3 +1,4 @@
+import { Bookmark } from 'lucide-react'
 import { getThemeConfig, resolveGroupColor } from '../constants/themes'
 import type { ThemeMode, VocabGroup } from '../types/vocab'
 
@@ -6,6 +7,10 @@ interface GroupFilterBarProps {
   totalWords: number
   activeGroupId: string | null
   theme: ThemeMode
+  newWordCount?: number
+  knownWordCount?: number
+  filterNewOnly?: boolean
+  onToggleFilterNew?: () => void
   onSelectGroup: (groupId: string | null) => void
 }
 
@@ -14,6 +19,10 @@ export function GroupFilterBar({
   totalWords,
   activeGroupId,
   theme,
+  newWordCount = 0,
+  knownWordCount = 0,
+  filterNewOnly = false,
+  onToggleFilterNew,
   onSelectGroup,
 }: GroupFilterBarProps) {
   const tCfg = getThemeConfig(theme)
@@ -26,14 +35,37 @@ export function GroupFilterBar({
             type="button"
             onClick={() => onSelectGroup(null)}
             className={`pointer-events-auto shrink-0 px-2.5 py-1 rounded-full text-xs font-medium border backdrop-blur-md transition cursor-pointer ${
-              activeGroupId === null
+              activeGroupId === null && !filterNewOnly
                 ? `${tCfg.accentBtnClass} border-transparent shadow-sm`
                 : `${tCfg.panelClass} ${tCfg.hoverBgClass}`
             }`}
-            title={`全部 ${groups.length} 组 · 共 ${totalWords} 词`}
+            title={`全部 ${groups.length} 组 · 共 ${totalWords} 词${knownWordCount > 0 ? ` · 已掌握 ${knownWordCount}` : ''}`}
           >
             全部 {totalWords}
           </button>
+
+          {newWordCount > 0 && onToggleFilterNew && (
+            <button
+              type="button"
+              onClick={onToggleFilterNew}
+              style={
+                filterNewOnly
+                  ? {
+                      backgroundColor: tCfg.isDark ? 'rgba(245, 158, 11, 0.22)' : 'rgba(217, 119, 6, 0.14)',
+                      borderColor: tCfg.isDark ? 'rgba(251, 191, 36, 0.7)' : 'rgba(217, 119, 6, 0.6)',
+                      color: tCfg.isDark ? '#FBBF24' : '#B45309',
+                    }
+                  : undefined
+              }
+              className={`pointer-events-auto shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-medium border backdrop-blur-md transition cursor-pointer ${
+                filterNewOnly ? 'font-semibold shadow-sm' : `${tCfg.panelClass} ${tCfg.hoverBgClass}`
+              }`}
+              title={filterNewOnly ? '点击取消生词高亮筛选' : `高亮本辑已标记的 ${newWordCount} 个生词`}
+            >
+              <Bookmark className={`w-3 h-3 ${filterNewOnly ? 'fill-current' : 'text-amber-500'}`} />
+              <span>生词 {newWordCount}</span>
+            </button>
+          )}
 
           <div className="flex items-center gap-1.5 flex-nowrap md:flex-wrap min-w-0">
             {groups.map((g) => {

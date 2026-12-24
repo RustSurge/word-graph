@@ -12,6 +12,7 @@ import { WordCardHeader } from '../../components/WordCardHeader'
 import { formatPosAbbr, getThemeConfig } from '../../constants/themes'
 import { speakWord, useActiveSpeechKey } from '../../services/vocabService'
 import type { EssaySentence, EssayWordDetail, WordSentenceRole } from '../../types/essay'
+import type { WordLearningStatus } from '../../types/progress'
 import type { ThemeMode, VocabGroup, VocabNode } from '../../types/vocab'
 
 interface EssayWordPanelProps {
@@ -23,9 +24,11 @@ interface EssayWordPanelProps {
   group: VocabGroup | undefined
   detailedWords: string[]
   theme: ThemeMode
+  progressStatus: WordLearningStatus | null
   onClose: () => void
   onSelectDetailedWord: (word: string) => void
   onJumpToGraph: (nodeId: string) => void
+  onToggleWordStatus: (wordKey: string, targetStatus: WordLearningStatus) => void
 }
 
 function renderHighlightedSentence(text: string, targetWord: string, accentColor: string, isDark: boolean) {
@@ -64,9 +67,11 @@ export function EssayWordPanel({
   group: _group,
   detailedWords,
   theme,
+  progressStatus,
   onClose,
   onSelectDetailedWord,
   onJumpToGraph,
+  onToggleWordStatus,
 }: EssayWordPanelProps) {
   const tCfg = getThemeConfig(theme)
   const activeSpeechKey = useActiveSpeechKey()
@@ -146,6 +151,10 @@ export function EssayWordPanel({
         fallbackMeaning={meaning}
         theme={theme}
         speechScope="essay"
+        progressStatus={progressStatus}
+        onToggleProgress={(targetStatus) =>
+          onToggleWordStatus((vocabNode?.id ?? selectedWord).toLowerCase(), targetStatus)
+        }
         onClose={onClose}
         closeButtonMobileOnly
         actionButton={

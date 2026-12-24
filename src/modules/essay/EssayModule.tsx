@@ -13,6 +13,7 @@ import {
   Volume2,
   X,
 } from 'lucide-react'
+import { AccountMenuButton } from '../../components/AccountMenuButton'
 import { DeckPicker } from '../../components/DeckPicker'
 import { GlobalSearchResults } from '../../components/GlobalSearchResults'
 import { ModuleSwitcher } from '../../components/ModuleSwitcher'
@@ -28,8 +29,10 @@ import {
 } from '../../constants/themes'
 import { useEssayData } from '../../hooks/useEssayData'
 import { useGlobalDeckSearch } from '../../hooks/useGlobalDeckSearch'
+import { summarizeDeckProgress } from '../../services/progressService'
 import { speakWord, useActiveSpeechKey, type GlobalSearchMatch } from '../../services/vocabService'
 import type { AppModule, EssaySentence } from '../../types/essay'
+import type { AuthUser, WordLearningStatus, WordProgressMap } from '../../types/progress'
 import type { PosMeaningItem, ThemeMode, VocabGroup, VocabNode } from '../../types/vocab'
 import { EssayWordPanel } from './EssayWordPanel'
 
@@ -41,6 +44,13 @@ interface EssayModuleProps {
   nodeMap: Map<string, VocabNode>
   groupMap: Map<string, VocabGroup>
   pendingFocusWordId: string | null
+  user: AuthUser | null
+  syncing: boolean
+  progressMap: WordProgressMap
+  progressStats: { newCount: number; knownCount: number; totalCount: number }
+  onOpenAuth: () => void
+  onLogout: () => Promise<void>
+  onToggleWordStatus: (wordKey: string, targetStatus: WordLearningStatus) => void
   onClearPendingFocus: () => void
   onChangeModule: (module: AppModule) => void
   onChangeDeck: (deckId: string) => void
@@ -132,6 +142,13 @@ export function EssayModule({
   nodeMap,
   groupMap,
   pendingFocusWordId,
+  user,
+  syncing,
+  progressMap,
+  progressStats,
+  onOpenAuth,
+  onLogout,
+  onToggleWordStatus,
   onClearPendingFocus,
   onChangeModule,
   onChangeDeck,
@@ -184,6 +201,10 @@ export function EssayModule({
 
   const tCfg = getThemeConfig(theme)
   const activeSpeechKey = useActiveSpeechKey()
+  const deckProgress = useMemo(
+    () => summarizeDeckProgress(progressMap, Array.from(nodeMap.values())),
+    [progressMap, nodeMap]
+  )
 
   const compoundMatcher = useMemo(() => {
     if (!essay) return null
@@ -606,7 +627,12 @@ export function EssayModule({
         <div className="mx-auto max-w-7xl flex flex-wrap items-center justify-between gap-2 md:grid md:grid-cols-[1fr_minmax(220px,480px)_1fr] md:items-center md:gap-3">
           <div className="flex items-center gap-2 shrink-0 md:justify-self-start">
             <ModuleSwitcher activeModule={activeModule} theme={theme} onChange={onChangeModule} />
-            <DeckPicker activeDeckId={activeDeckId} theme={theme} onChangeDeck={onChangeDeck} />
+            <DeckPicker
+              activeDeckId={activeDeckId}
+              theme={theme}
+              progressMap={progressMap}
+              onChangeDeck={onChangeDeck}
+            />
           </div>
 
           {activeDeck.essayUrl && (
@@ -774,6 +800,14 @@ export function EssayModule({
             </button>
 
             <ThemePicker theme={theme} onChangeTheme={onChangeTheme} />
+            <AccountMenuButton
+              user={user}
+              syncing={syncing}
+              stats={progressStats}
+              theme={theme}
+              onOpenAuth={onOpenAuth}
+              onLogout={onLogout}
+            />
           </div>
         </div>
       </header>
@@ -927,6 +961,8 @@ export function EssayModule({
                     <div className="flex items-center gap-1 shrink-0">
                       <span className={`hidden sm:inline text-[11px] font-mono mr-1.5 ${tCfg.mutedTextClass}`}>
                         {activeDeck.wordCount} 词 · {activeDeck.groupCount} 组 · {essay.meta.totalSentences} 句
+                        {(deckProgress.knownCount > 0 || deckProgress.newCount > 0) &&
+                          ` · 已掌握 ${deckProgress.knownCount} · 生词 ${deckProgress.newCount}`}
                       </span>
                       <button
                         type="button"
@@ -1098,29 +1134,37 @@ export function EssayModule({
                                   )
                                   const hoverSummaryMeaning = hoverMeaningRows.map((r) => r.def).join('；')
 
+                                  const wordProgressStatus = progressMap[lower]?.status ?? null
                                   const wordStyle = isSelected
                                     ? {
                                         backgroundColor: tCfg.swatch,
                                         color: tCfg.isDark ? '#0F1218' : '#FFFFFF',
                                       }
-                                    : highlightVocab && hasDeepDetail
-                                      ? isHovered
-                                        ? {
-                                            backgroundColor: `${underlineColor}${tCfg.isDark ? '29' : '1A'}`,
-                                            boxShadow: `inset 0 -2px 0 ${underlineColor}${tCfg.isDark ? 'E0' : 'CC'}`,
-                                          }
-                                        : {
-                                            boxShadow: isFuncWord
-                                              ? `inset 0 -1px 0 ${underlineColor}${tCfg.isDark ? '34' : '2E'}`
-                                              : `inset 0 -1.5px 0 ${underlineColor}${tCfg.isDark ? '9E' : '8C'}`,
-                                          }
-                                      : isHovered
-                                        ? {
-                                            backgroundColor: tCfg.isDark
-                                              ? 'rgba(255, 255, 255, 0.1)'
-                                              : 'rgba(15, 23, 42, 0.07)',
-                                          }
-                                        : undefined
+                                    : wordProgressStatus === 'new'
+                                      ? {
+                                          backgroundColor: tCfg.isDark
+                                            ? 'rgba(245, 158, 11, 0.2)'
+                                            : 'rgba(217, 119, 6, 0.13)',
+                                          boxShadow: `inset 0 -2px 0 ${tCfg.isDark ? '#F59E0B' : '#D97706'}`,
+                                        }
+                                      : highlightVocab && hasDeepDetail
+                                        ? isHovered
+                                          ? {
+                                              backgroundColor: `${underlineColor}${tCfg.isDark ? '29' : '1A'}`,
+                                              boxShadow: `inset 0 -2px 0 ${underlineColor}${tCfg.isDark ? 'E0' : 'CC'}`,
+                                            }
+                                          : {
+                                              boxShadow: isFuncWord
+                                                ? `inset 0 -1px 0 ${underlineColor}${tCfg.isDark ? '34' : '2E'}`
+                                                : `inset 0 -1.5px 0 ${underlineColor}${tCfg.isDark ? '9E' : '8C'}`,
+                                            }
+                                        : isHovered
+                                          ? {
+                                              backgroundColor: tCfg.isDark
+                                                ? 'rgba(255, 255, 255, 0.1)'
+                                                : 'rgba(15, 23, 42, 0.07)',
+                                            }
+                                          : undefined
 
                                   return (
                                     <button
@@ -1263,9 +1307,13 @@ export function EssayModule({
               group={selectedGroup}
               detailedWords={detailedWordList}
               theme={theme}
+              progressStatus={
+                lowerSelected ? (progressMap[lowerSelected]?.status ?? null) : null
+              }
               onClose={() => setSelection(null)}
               onSelectDetailedWord={handleSelectSentence1Word}
               onJumpToGraph={onJumpToGraph}
+              onToggleWordStatus={onToggleWordStatus}
             />
           </div>
         )}

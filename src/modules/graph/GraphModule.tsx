@@ -1,11 +1,13 @@
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { GraphControls } from '../../components/GraphControls'
 import { GroupFilterBar } from '../../components/GroupFilterBar'
 import { TopToolbar } from '../../components/TopToolbar'
 import { WordDetailPanel } from '../../components/WordDetailPanel'
 import { WordGraph, type WordGraphHandle } from '../../components/WordGraph'
 import { getThemeConfig } from '../../constants/themes'
+import { summarizeDeckProgress } from '../../services/progressService'
 import type { AppModule } from '../../types/essay'
+import type { AuthUser, WordLearningStatus, WordProgressMap } from '../../types/progress'
 import type { ThemeMode, VocabDataset, VocabGroup, VocabNode } from '../../types/vocab'
 
 interface GraphModuleProps {
@@ -18,6 +20,13 @@ interface GraphModuleProps {
   isVisible: boolean
   theme: ThemeMode
   pendingFocusWordId: string | null
+  user: AuthUser | null
+  syncing: boolean
+  progressMap: WordProgressMap
+  progressStats: { newCount: number; knownCount: number; totalCount: number }
+  onOpenAuth: () => void
+  onLogout: () => Promise<void>
+  onToggleWordStatus: (wordKey: string, targetStatus: WordLearningStatus) => void
   onClearPendingFocus: () => void
   onChangeModule: (module: AppModule) => void
   onChangeDeck: (deckId: string) => void
@@ -36,6 +45,13 @@ export function GraphModule({
   isVisible,
   theme,
   pendingFocusWordId,
+  user,
+  syncing,
+  progressMap,
+  progressStats,
+  onOpenAuth,
+  onLogout,
+  onToggleWordStatus,
   onClearPendingFocus,
   onChangeModule,
   onChangeDeck,
@@ -49,9 +65,21 @@ export function GraphModule({
   const [activeGroupId, setActiveGroupId] = useState<string | null>(
     () => dataset.groups[0]?.id ?? null
   )
+  const [filterNewOnly, setFilterNewOnly] = useState(false)
   const [showMeaning, setShowMeaning] = useState(false)
   const [showGroupBoxes, setShowGroupBoxes] = useState(true)
   const [panelTopOffset, setPanelTopOffset] = useState(128)
+
+  const deckProgress = useMemo(
+    () => summarizeDeckProgress(progressMap, dataset.nodes),
+    [progressMap, dataset.nodes]
+  )
+
+  useEffect(() => {
+    if (deckProgress.newCount === 0 && filterNewOnly) {
+      setFilterNewOnly(false)
+    }
+  }, [deckProgress.newCount, filterNewOnly])
 
   const tCfg = getThemeConfig(theme)
 
@@ -139,12 +167,26 @@ export function GraphModule({
   }, [])
 
   const handleSelectGroup = useCallback((groupId: string | null) => {
+    setFilterNewOnly(false)
     setActiveGroupId(groupId)
     setSelectedNode(null)
     graphRef.current?.focusGroup(groupId)
   }, [])
 
+  const handleToggleFilterNew = useCallback(() => {
+    setFilterNewOnly((prev) => {
+      const next = !prev
+      if (next) {
+        setActiveGroupId(null)
+        setSelectedNode(null)
+        graphRef.current?.fitAll()
+      }
+      return next
+    })
+  }, [])
+
   const handleResetAll = useCallback(() => {
+    setFilterNewOnly(false)
     setSelectedNode(null)
     setActiveGroupId(null)
     graphRef.current?.fitAll()
@@ -164,6 +206,8 @@ export function GraphModule({
           showMeaning={showMeaning}
           showGroupBoxes={showGroupBoxes}
           theme={theme}
+          progressMap={progressMap}
+          filterNewOnly={filterNewOnly}
           onSelectNode={handleSelectNode}
           onSelectGroup={handleSelectGroup}
         />
@@ -185,6 +229,12 @@ export function GraphModule({
             showMeaning={showMeaning}
             showGroupBoxes={showGroupBoxes}
             theme={theme}
+            user={user}
+            syncing={syncing}
+            progressMap={progressMap}
+            progressStats={progressStats}
+            onOpenAuth={onOpenAuth}
+            onLogout={onLogout}
             onToggleMeaning={() => setShowMeaning((v) => !v)}
             onToggleGroupBoxes={() => setShowGroupBoxes((v) => !v)}
             onChangeTheme={onChangeTheme}
@@ -197,6 +247,10 @@ export function GraphModule({
             totalWords={dataset.meta.totalWords}
             activeGroupId={activeGroupId}
             theme={theme}
+            newWordCount={deckProgress.newCount}
+            knownWordCount={deckProgress.knownCount}
+            filterNewOnly={filterNewOnly}
+            onToggleFilterNew={handleToggleFilterNew}
             onSelectGroup={handleSelectGroup}
           />
         </div>
@@ -224,11 +278,13 @@ export function GraphModule({
         group={activeGroup}
         groupWords={activeGroupWords}
         theme={theme}
+        progressMap={progressMap}
         desktopTopOffset={panelTopOffset}
         onClose={() => setSelectedNode(null)}
         onSelectWord={handleJumpToWord}
         onFocusGroup={handleSelectGroup}
         onJumpToEssay={onJumpToEssay}
+        onToggleWordStatus={onToggleWordStatus}
       />
     </div>
   )

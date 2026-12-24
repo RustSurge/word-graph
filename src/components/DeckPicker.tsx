@@ -7,21 +7,26 @@ import {
   type VocabDeck,
 } from '../constants/decks'
 import { getThemeConfig } from '../constants/themes'
+import { summarizeDeckProgress, summarizeProgress } from '../services/progressService'
+import { vocabService } from '../services/vocabService'
+import type { WordProgressMap } from '../types/progress'
 import type { ThemeMode } from '../types/vocab'
 
 interface DeckPickerProps {
   activeDeckId: string
   theme: ThemeMode
+  progressMap: WordProgressMap
   onChangeDeck: (deckId: string) => void
 }
 
-export function DeckPicker({ activeDeckId, theme, onChangeDeck }: DeckPickerProps) {
+export function DeckPicker({ activeDeckId, theme, progressMap, onChangeDeck }: DeckPickerProps) {
   const [open, setOpen] = useState(false)
   const menuRef = useRef<HTMLDivElement | null>(null)
   const tCfg = getThemeConfig(theme)
   const activeDeck = getDeckById(activeDeckId)
   const activeFraction = formatDeckFraction(activeDeck)
   const seriesGroups = groupDecksBySeries()
+  const totalStats = summarizeProgress(progressMap)
 
   useEffect(() => {
     if (!open) return
@@ -44,6 +49,11 @@ export function DeckPicker({ activeDeckId, theme, onChangeDeck }: DeckPickerProp
   const renderDeckItem = (deck: VocabDeck) => {
     const active = deck.id === activeDeck.id
     const fraction = formatDeckFraction(deck)
+    const cachedDataset = vocabService.getCachedDataset(deck.vocabUrl)
+    const deckStats =
+      cachedDataset && totalStats.totalCount > 0
+        ? summarizeDeckProgress(progressMap, cachedDataset.nodes)
+        : null
     return (
       <button
         key={deck.id}
@@ -70,6 +80,14 @@ export function DeckPicker({ activeDeckId, theme, onChangeDeck }: DeckPickerProp
           <div className={`mt-1 text-[11px] truncate tabular-nums ${tCfg.mutedTextClass}`}>
             {deck.wordCount} 词 · {deck.groupCount} 组 ·{' '}
             {deck.sentenceCount ? `${deck.sentenceCount} 句` : '图谱已就绪'}
+            {deckStats && (deckStats.knownCount > 0 || deckStats.newCount > 0) && (
+              <>
+                {' · '}
+                {deckStats.knownCount > 0 && `已掌握 ${deckStats.knownCount}`}
+                {deckStats.knownCount > 0 && deckStats.newCount > 0 && ' · '}
+                {deckStats.newCount > 0 && `生词 ${deckStats.newCount}`}
+              </>
+            )}
           </div>
         </div>
         {active && <Check className="w-3.5 h-3.5 shrink-0" />}

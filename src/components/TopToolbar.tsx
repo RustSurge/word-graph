@@ -4,7 +4,9 @@ import { getThemeConfig, resolveGroupColor } from '../constants/themes'
 import { useGlobalDeckSearch } from '../hooks/useGlobalDeckSearch'
 import type { GlobalSearchMatch } from '../services/vocabService'
 import type { AppModule } from '../types/essay'
+import type { AuthUser, WordProgressMap } from '../types/progress'
 import type { ThemeMode, VocabGroup, VocabNode } from '../types/vocab'
+import { AccountMenuButton } from './AccountMenuButton'
 import { DeckPicker } from './DeckPicker'
 import { GlobalSearchResults } from './GlobalSearchResults'
 import { ModuleSwitcher } from './ModuleSwitcher'
@@ -21,6 +23,12 @@ interface TopToolbarProps {
   showMeaning: boolean
   showGroupBoxes: boolean
   theme: ThemeMode
+  user: AuthUser | null
+  syncing: boolean
+  progressMap: WordProgressMap
+  progressStats: { newCount: number; knownCount: number; totalCount: number }
+  onOpenAuth: () => void
+  onLogout: () => Promise<void>
   onToggleMeaning: () => void
   onToggleGroupBoxes: () => void
   onChangeTheme: (theme: ThemeMode) => void
@@ -39,6 +47,12 @@ export function TopToolbar({
   showMeaning,
   showGroupBoxes,
   theme,
+  user,
+  syncing,
+  progressMap,
+  progressStats,
+  onOpenAuth,
+  onLogout,
   onToggleMeaning,
   onToggleGroupBoxes,
   onChangeTheme,
@@ -148,7 +162,12 @@ export function TopToolbar({
         {/* Left: Module Switcher + Deck Picker */}
         <div className="flex items-center gap-2 shrink-0 md:justify-self-start">
           <ModuleSwitcher activeModule={activeModule} theme={theme} onChange={onChangeModule} />
-          <DeckPicker activeDeckId={activeDeckId} theme={theme} onChangeDeck={onChangeDeck} />
+          <DeckPicker
+            activeDeckId={activeDeckId}
+            theme={theme}
+            progressMap={progressMap}
+            onChangeDeck={onChangeDeck}
+          />
         </div>
 
         {/* Center: Search Input */}
@@ -315,6 +334,14 @@ export function TopToolbar({
           </button>
 
           <ThemePicker theme={theme} onChangeTheme={onChangeTheme} />
+          <AccountMenuButton
+            user={user}
+            syncing={syncing}
+            stats={progressStats}
+            theme={theme}
+            onOpenAuth={onOpenAuth}
+            onLogout={onLogout}
+          />
         </div>
       </div>
     </header>

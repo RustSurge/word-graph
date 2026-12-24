@@ -1,6 +1,7 @@
 import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react'
 import cytoscape, { type Core, type ElementDefinition, type StylesheetStyle } from 'cytoscape'
 import { getThemeConfig, resolveGroupColor } from '../constants/themes'
+import type { WordProgressMap } from '../types/progress'
 import type { ThemeMode, VocabDataset, VocabNode } from '../types/vocab'
 import { computeInitialSeedPositions, computeNodeBoxSize } from '../utils/initialPositions'
 
@@ -31,6 +32,8 @@ interface WordGraphProps {
   showMeaning: boolean
   showGroupBoxes: boolean
   theme: ThemeMode
+  progressMap: WordProgressMap
+  filterNewOnly?: boolean
   onSelectNode: (node: VocabNode | null) => void
   onSelectGroup?: (groupId: string) => void
 }
@@ -189,6 +192,28 @@ function buildStyles(theme: ThemeMode, showMeaning: boolean, showGroupBoxes: boo
         'curve-style': 'straight',
         'transition-property': 'line-opacity, line-color, width',
         'transition-duration': 180,
+      },
+    },
+    {
+      selector: 'node[nodeType = "word"].progress-known',
+      style: {
+        'border-color': cfg.isDark ? '#22C55E' : '#16A34A',
+        'border-width': 1.5,
+      },
+    },
+    {
+      selector: 'node[nodeType = "word"].progress-new',
+      style: {
+        'background-color': cfg.isDark ? '#2A2112' : '#FFFBEB',
+        'border-color': cfg.isDark ? '#F59E0B' : '#D97706',
+        'border-width': 1.8,
+      },
+    },
+    {
+      selector: 'node[nodeType = "center"].progress-new',
+      style: {
+        'border-width': 2.2,
+        'border-color': cfg.isDark ? '#FBBF24' : '#B45309',
       },
     },
     {
@@ -483,6 +508,8 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
     showMeaning,
     showGroupBoxes,
     theme,
+    progressMap,
+    filterNewOnly = false,
     onSelectNode,
     onSelectGroup,
   },
@@ -691,6 +718,13 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
     if (!cy) return
 
     cy.batch(() => {
+      cy.nodes('node[nodeType != "group"]').forEach((n) => {
+        const st = progressMap[n.id().toLowerCase()]?.status
+        n.removeClass('progress-new progress-known')
+        if (st === 'new') n.addClass('progress-new')
+        else if (st === 'known') n.addClass('progress-known')
+      })
+
       cy.elements().removeClass('highlighted dimmed selected-focus')
 
       if (selectedNodeId) {
@@ -727,6 +761,16 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
         }
       }
 
+      if (filterNewOnly) {
+        const newNodes = cy.nodes('node[nodeType != "group"].progress-new')
+        if (newNodes.length > 0) {
+          cy.elements().addClass('dimmed')
+          const parents = newNodes.parent()
+          newNodes.union(parents).removeClass('dimmed')
+          return
+        }
+      }
+
       if (activeGroupId) {
         const groupNodes = cy.elements(`[groupId = "${activeGroupId}"]`)
         const groupBox = cy.getElementById(activeGroupId)
@@ -735,7 +779,7 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
         active.removeClass('dimmed')
       }
     })
-  }, [selectedNodeId, activeGroupId])
+  }, [selectedNodeId, activeGroupId, progressMap, filterNewOnly, dataset])
 
   useImperativeHandle(
     ref,

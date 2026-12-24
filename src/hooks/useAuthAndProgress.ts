@@ -1,12 +1,14 @@
 import { useCallback, useEffect, useMemo, useState } from 'react'
 import {
   ApiHttpError,
+  changeAccountPassword,
   clearGuestProgress,
   fetchServerProgress,
   fetchSessionUser,
   loadGuestProgress,
   loginAccount,
   logoutAccount,
+  mergeProgressMapsLocal,
   mergeServerProgress,
   normalizeProgressKey,
   registerAccount,
@@ -135,6 +137,55 @@ export function useAuthAndProgress() {
     setProgressMap(loadGuestProgress())
   }, [])
 
+  const importProgress = useCallback(
+    async (importedItems: WordProgressMap): Promise<{ importedCount: number }> => {
+      const importedCount = Object.keys(importedItems).length
+      if (importedCount === 0) return { importedCount: 0 }
+
+      if (user) {
+        setSyncing(true)
+        try {
+          const merged = await mergeServerProgress(importedItems)
+          setProgressMap(merged)
+          return { importedCount }
+        } catch (err) {
+          if (err instanceof ApiHttpError && err.status === 401) {
+            setUser(null)
+            const fallbackMerged = mergeProgressMapsLocal(loadGuestProgress(), importedItems)
+            saveGuestProgress(fallbackMerged)
+            setProgressMap(fallbackMerged)
+            return { importedCount }
+          }
+          throw err
+        } finally {
+          setSyncing(false)
+        }
+      }
+
+      setProgressMap((prev) => {
+        const next = mergeProgressMapsLocal(prev, importedItems)
+        saveGuestProgress(next)
+        return next
+      })
+      return { importedCount }
+    },
+    [user]
+  )
+
+  const changePassword = useCallback(
+    async (currentPassword: string, newPassword: string) => {
+      try {
+        await changeAccountPassword(currentPassword, newPassword)
+      } catch (err) {
+        if (err instanceof ApiHttpError && err.status === 401 && !user) {
+          setUser(null)
+        }
+        throw err
+      }
+    },
+    [user]
+  )
+
   const stats = useMemo(() => summarizeProgress(progressMap), [progressMap])
 
   return {
@@ -146,6 +197,8 @@ export function useAuthAndProgress() {
     stats,
     setWordStatus,
     toggleWordStatus,
+    importProgress,
+    changePassword,
     login: (u: string, p: string) => authenticate('login', u, p),
     register: (u: string, p: string) => authenticate('register', u, p),
     logout,

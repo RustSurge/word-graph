@@ -1,9 +1,11 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import {
+  Bookmark,
   BookOpenText,
   ChevronDown,
   ChevronLeft,
   ChevronRight,
+  CornerDownRight,
   Eye,
   EyeOff,
   Highlighter,
@@ -13,11 +15,10 @@ import {
   Volume2,
   X,
 } from 'lucide-react'
-import { AccountMenuButton } from '../../components/AccountMenuButton'
 import { DeckPicker } from '../../components/DeckPicker'
 import { GlobalSearchResults } from '../../components/GlobalSearchResults'
 import { ModuleSwitcher } from '../../components/ModuleSwitcher'
-import { ThemePicker } from '../../components/ThemePicker'
+import { ToolbarUserControls, type UserToolbarBundle } from '../../components/ToolbarUserControls'
 import { DEFAULT_DECK_ID, formatDeckFraction, getDeckById } from '../../constants/decks'
 import {
   classifyPosCategory,
@@ -29,10 +30,9 @@ import {
 } from '../../constants/themes'
 import { useEssayData } from '../../hooks/useEssayData'
 import { useGlobalDeckSearch } from '../../hooks/useGlobalDeckSearch'
-import { summarizeDeckProgress } from '../../services/progressService'
 import { speakWord, useActiveSpeechKey, type GlobalSearchMatch } from '../../services/vocabService'
 import type { AppModule, EssaySentence } from '../../types/essay'
-import type { AuthUser, WordLearningStatus, WordProgressMap } from '../../types/progress'
+import type { WordLearningStatus, WordProgressMap } from '../../types/progress'
 import type { PosMeaningItem, ThemeMode, VocabGroup, VocabNode } from '../../types/vocab'
 import { EssayWordPanel } from './EssayWordPanel'
 
@@ -44,12 +44,8 @@ interface EssayModuleProps {
   nodeMap: Map<string, VocabNode>
   groupMap: Map<string, VocabGroup>
   pendingFocusWordId: string | null
-  user: AuthUser | null
-  syncing: boolean
   progressMap: WordProgressMap
-  progressStats: { newCount: number; knownCount: number; totalCount: number }
-  onOpenAuth: () => void
-  onLogout: () => Promise<void>
+  userToolbar: UserToolbarBundle
   onToggleWordStatus: (wordKey: string, targetStatus: WordLearningStatus) => void
   onClearPendingFocus: () => void
   onChangeModule: (module: AppModule) => void
@@ -142,12 +138,8 @@ export function EssayModule({
   nodeMap,
   groupMap,
   pendingFocusWordId,
-  user,
-  syncing,
   progressMap,
-  progressStats,
-  onOpenAuth,
-  onLogout,
+  userToolbar,
   onToggleWordStatus,
   onClearPendingFocus,
   onChangeModule,
@@ -163,6 +155,7 @@ export function EssayModule({
   const [showTranslation, setShowTranslation] = useState(true)
   const [revealedIds, setRevealedIds] = useState<Set<string>>(() => new Set())
   const [highlightVocab, setHighlightVocab] = useState(true)
+  const [onlyNewSentences, setOnlyNewSentences] = useState(false)
   const [activeParaId, setActiveParaId] = useState<string | null>(null)
   const [chapterMenuOpen, setChapterMenuOpen] = useState(false)
   const [hoveredWord, setHoveredWord] = useState<HoveredWordInfo | null>(null)
@@ -201,10 +194,6 @@ export function EssayModule({
 
   const tCfg = getThemeConfig(theme)
   const activeSpeechKey = useActiveSpeechKey()
-  const deckProgress = useMemo(
-    () => summarizeDeckProgress(progressMap, Array.from(nodeMap.values())),
-    [progressMap, nodeMap]
-  )
 
   const compoundMatcher = useMemo(() => {
     if (!essay) return null
@@ -273,6 +262,7 @@ export function EssayModule({
     }
 
     setInitialized(true)
+    setOnlyNewSentences(false)
     if (matchedParaId) {
       programmaticTargetTopRef.current = null
       programmaticLockUntilRef.current = Date.now() + 900
@@ -410,6 +400,7 @@ export function EssayModule({
 
   const handlePickEssaySearch = (item: (typeof searchableWords)[number]) => {
     setInitialized(true)
+    setOnlyNewSentences(false)
     const ownerPara = essay?.paragraphs.find((p) => p.sentences.some((s) => s.id === item.sentenceId))
     if (ownerPara) {
       programmaticTargetTopRef.current = null
@@ -463,6 +454,7 @@ export function EssayModule({
   }, [chapterMenuOpen])
 
   const scrollToParagraph = (paraId: string) => {
+    setOnlyNewSentences(false)
     setActiveParaId(paraId)
     setChapterMenuOpen(false)
     const scroller = readerScrollRef.current
@@ -476,6 +468,72 @@ export function EssayModule({
     } else {
       el?.scrollIntoView({ behavior: 'smooth', block: 'start' })
     }
+  }
+
+  const essayNewState = useMemo(() => {
+    const sentencesWithNew = new Set<string>()
+    const newOccurrences: Array<{
+      word: string
+      sentenceId: string
+      paraId: string
+      wordIndex: number
+    }> = []
+    if (!essay) return { sentencesWithNew, newOccurrences }
+
+    for (const para of essay.paragraphs) {
+      for (const s of para.sentences) {
+        let wordCounter = -1
+        for (const seg of tokenizeSentenceText(s.en, compoundMatcher)) {
+          if (!seg.isWord || !seg.lookupKey) continue
+          wordCounter += 1
+          if (progressMap[seg.lookupKey]?.status === 'new') {
+            sentencesWithNew.add(s.id)
+            newOccurrences.push({
+              word: seg.lookupKey,
+              sentenceId: s.id,
+              paraId: para.id,
+              wordIndex: wordCounter,
+            })
+          }
+        }
+      }
+    }
+    return { sentencesWithNew, newOccurrences }
+  }, [essay, compoundMatcher, progressMap])
+
+  useEffect(() => {
+    if (onlyNewSentences && essayNewState.sentencesWithNew.size === 0) {
+      setOnlyNewSentences(false)
+    }
+  }, [onlyNewSentences, essayNewState.sentencesWithNew.size])
+
+  const handleJumpNextNewWord = () => {
+    const list = essayNewState.newOccurrences
+    if (list.length === 0) return
+    const curIdx = selection
+      ? list.findIndex(
+          (item) =>
+            item.sentenceId === selection.sentenceId &&
+            (typeof selection.wordIndex === 'number'
+              ? item.wordIndex === selection.wordIndex
+              : item.word === selection.word.toLowerCase())
+        )
+      : -1
+    const nextItem = list[(curIdx + 1) % list.length]
+    setInitialized(true)
+    programmaticTargetTopRef.current = null
+    programmaticLockUntilRef.current = Date.now() + 900
+    setActiveParaId(nextItem.paraId)
+    setSelection({
+      word: nextItem.word,
+      sentenceId: nextItem.sentenceId,
+      wordIndex: nextItem.wordIndex,
+    })
+    requestAnimationFrame(() => {
+      document
+        .getElementById(`essay-sentence-${nextItem.sentenceId}`)
+        ?.scrollIntoView({ behavior: 'smooth', block: 'center' })
+    })
   }
 
   useEffect(() => {
@@ -799,14 +857,10 @@ export function EssayModule({
               <span className="hidden lg:inline">词汇标注</span>
             </button>
 
-            <ThemePicker theme={theme} onChangeTheme={onChangeTheme} />
-            <AccountMenuButton
-              user={user}
-              syncing={syncing}
-              stats={progressStats}
+            <ToolbarUserControls
               theme={theme}
-              onOpenAuth={onOpenAuth}
-              onLogout={onLogout}
+              onChangeTheme={onChangeTheme}
+              userToolbar={userToolbar}
             />
           </div>
         </div>
@@ -959,11 +1013,52 @@ export function EssayModule({
                     </button>
 
                     <div className="flex items-center gap-1 shrink-0">
-                      <span className={`hidden sm:inline text-[11px] font-mono mr-1.5 ${tCfg.mutedTextClass}`}>
+                      <span className={`hidden lg:inline text-[11px] font-mono mr-1 ${tCfg.mutedTextClass}`}>
                         {activeDeck.wordCount} 词 · {activeDeck.groupCount} 组 · {essay.meta.totalSentences} 句
-                        {(deckProgress.knownCount > 0 || deckProgress.newCount > 0) &&
-                          ` · 已掌握 ${deckProgress.knownCount} · 生词 ${deckProgress.newCount}`}
                       </span>
+
+                      {essayNewState.sentencesWithNew.size > 0 && (
+                        <>
+                          <button
+                            type="button"
+                            onClick={() => setOnlyNewSentences((v) => !v)}
+                            className={`inline-flex items-center gap-1 px-2 py-1 rounded-lg border text-[11px] font-medium transition cursor-pointer ${
+                              onlyNewSentences
+                                ? 'font-semibold'
+                                : `${tCfg.borderClass} ${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`
+                            }`}
+                            style={
+                              onlyNewSentences
+                                ? {
+                                    backgroundColor: tCfg.isDark
+                                      ? 'rgba(245, 158, 11, 0.2)'
+                                      : 'rgba(217, 119, 6, 0.13)',
+                                    borderColor: tCfg.isDark
+                                      ? 'rgba(251, 191, 36, 0.55)'
+                                      : 'rgba(217, 119, 6, 0.45)',
+                                    color: tCfg.isDark ? '#FBBF24' : '#B45309',
+                                  }
+                                : undefined
+                            }
+                            aria-pressed={onlyNewSentences}
+                            title="只显示包含本词库生词的句子"
+                          >
+                            <Bookmark className={`w-3 h-3 ${onlyNewSentences ? 'fill-current' : ''}`} />
+                            <span>生词句 {essayNewState.sentencesWithNew.size}</span>
+                          </button>
+
+                          <button
+                            type="button"
+                            onClick={handleJumpNextNewWord}
+                            className={`inline-flex items-center gap-1 px-2 py-1 rounded-lg border text-[11px] font-medium transition cursor-pointer ${tCfg.borderClass} ${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`}
+                            title="顺序定位到短文中的下一个生词"
+                          >
+                            <CornerDownRight className="w-3 h-3" />
+                            <span className="hidden sm:inline">下个生词</span>
+                          </button>
+                        </>
+                      )}
+
                       <button
                         type="button"
                         disabled={currentIdx <= 0}
@@ -1053,7 +1148,12 @@ export function EssayModule({
 
               {/* Paragraphs */}
               <div className="space-y-6 pb-20 lg:pb-6">
-                {essay.paragraphs.map((para) => (
+                {essay.paragraphs.map((para) => {
+                  const visibleSentences = onlyNewSentences
+                    ? para.sentences.filter((s) => essayNewState.sentencesWithNew.has(s.id))
+                    : para.sentences
+                  if (visibleSentences.length === 0) return null
+                  return (
                   <article key={para.id} id={`essay-para-${para.id}`} className="space-y-3 scroll-mt-3">
                     <div className="flex items-center justify-between gap-2">
                       <h2 className="text-sm font-bold tracking-tight flex items-center gap-2">
@@ -1068,7 +1168,7 @@ export function EssayModule({
                         return (
                           <button
                             type="button"
-                            onClick={() => speakWord(para.sentences.map((s) => s.en).join(' '), paraKey)}
+                            onClick={() => speakWord(visibleSentences.map((s) => s.en).join(' '), paraKey)}
                             className={`inline-flex items-center gap-1 text-[11px] px-2 py-1 rounded-lg transition cursor-pointer ${
                               isParaSpeaking
                                 ? tCfg.accentSoftClass
@@ -1084,7 +1184,7 @@ export function EssayModule({
                     </div>
 
                     <div className="space-y-3">
-                      {para.sentences.map((sentence) => {
+                      {visibleSentences.map((sentence) => {
                         const isDetailedSentence = Boolean(sentence.detailed)
                         const tokens = tokenizeSentenceText(sentence.en, compoundMatcher)
 
@@ -1259,7 +1359,8 @@ export function EssayModule({
                       })}
                     </div>
                   </article>
-                ))}
+                  )
+                })}
               </div>
               </div>
 

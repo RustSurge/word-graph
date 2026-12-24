@@ -234,6 +234,61 @@ app.post('/auth/logout', async (c) => {
   return c.json({ ok: true })
 })
 
+app.post('/auth/password', async (c) => {
+  const user = await resolveSessionUser(c)
+  if (!user) return c.json({ error: '请先登录' }, 401)
+
+  let body: Record<string, unknown>
+  try {
+    body = await c.req.json()
+  } catch {
+    return c.json({ error: '请求格式无效' }, 400)
+  }
+
+  const currentPassword = validatePassword(body.currentPassword)
+  const newPassword = validatePassword(body.newPassword)
+  if (!currentPassword || !newPassword) {
+    return c.json({ error: '当前密码与新密码长度需在 6–128 个字符之间' }, 400)
+  }
+  if (currentPassword === newPassword) {
+    return c.json({ error: '新密码不能与当前密码相同' }, 400)
+  }
+
+  const userRow = await c.env.DB.prepare(
+    'SELECT password_hash FROM users WHERE id = ?1 LIMIT 1'
+  )
+    .bind(user.id)
+    .first<{ password_hash: string }>()
+  if (!userRow) {
+    return c.json({ error: '账号不存在或已被删除' }, 404)
+  }
+
+  const ok = await verifyPassword(currentPassword, userRow.password_hash)
+  if (!ok) {
+    return c.json({ error: '当前密码不正确' }, 401)
+  }
+
+  const nextHash = await hashPassword(newPassword)
+  const currentToken = getCookie(c, SESSION_COOKIE)
+  const currentTokenHash = currentToken ? await sha256Hex(currentToken) : null
+
+  const ops: D1PreparedStatementCompat[] = [
+    c.env.DB.prepare('UPDATE users SET password_hash = ?1 WHERE id = ?2').bind(nextHash, user.id),
+  ]
+  if (currentTokenHash) {
+    // Keep current browser active while revoking older sessions on other devices
+    ops.push(
+      c.env.DB.prepare('DELETE FROM sessions WHERE user_id = ?1 AND token_hash != ?2').bind(
+        user.id,
+        currentTokenHash
+      )
+    )
+  }
+  await c.env.DB.batch(ops)
+
+  return c.json({ ok: true })
+})
+
 // ==================== Progress Routes ====================
 
 app.get('/progress', async (c) => {

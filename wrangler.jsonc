@@ -1,14 +1,14 @@
 {
-  "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "word-knowledge-graph",
-  "compatibility_date": "2026-01-01",
-  "pages_build_output_dir": "./dist",
-  "d1_databases": [
-    {
-      "binding": "DB",
-      "database_name": "word-knowledge-graph-db",
-      "database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID",
-      "migrations_dir": "./migrations"
-    }
-  ]
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "word-knowledge-graph",
+	"compatibility_date": "2026-01-01",
+	"pages_build_output_dir": "./dist",
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "word-knowledge-graph-db",
+			"database_id": "ce110456-9fa2-420d-b965-ba840c48ddf6",
+			"migrations_dir": "./migrations"
+		}
+	]
 }

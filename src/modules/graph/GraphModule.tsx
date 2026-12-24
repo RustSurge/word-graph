@@ -6,8 +6,9 @@ import { WordDetailPanel } from '../../components/WordDetailPanel'
 import { WordGraph, type WordGraphHandle } from '../../components/WordGraph'
 import { getThemeConfig } from '../../constants/themes'
 import { summarizeDeckProgress } from '../../services/progressService'
+import type { UserToolbarBundle } from '../../components/ToolbarUserControls'
 import type { AppModule } from '../../types/essay'
-import type { AuthUser, WordLearningStatus, WordProgressMap } from '../../types/progress'
+import type { WordLearningStatus, WordProgressMap } from '../../types/progress'
 import type { ThemeMode, VocabDataset, VocabGroup, VocabNode } from '../../types/vocab'
 
 interface GraphModuleProps {
@@ -20,12 +21,8 @@ interface GraphModuleProps {
   isVisible: boolean
   theme: ThemeMode
   pendingFocusWordId: string | null
-  user: AuthUser | null
-  syncing: boolean
   progressMap: WordProgressMap
-  progressStats: { newCount: number; knownCount: number; totalCount: number }
-  onOpenAuth: () => void
-  onLogout: () => Promise<void>
+  userToolbar: UserToolbarBundle
   onToggleWordStatus: (wordKey: string, targetStatus: WordLearningStatus) => void
   onClearPendingFocus: () => void
   onChangeModule: (module: AppModule) => void
@@ -45,12 +42,8 @@ export function GraphModule({
   isVisible,
   theme,
   pendingFocusWordId,
-  user,
-  syncing,
   progressMap,
-  progressStats,
-  onOpenAuth,
-  onLogout,
+  userToolbar,
   onToggleWordStatus,
   onClearPendingFocus,
   onChangeModule,
@@ -229,12 +222,8 @@ export function GraphModule({
             showMeaning={showMeaning}
             showGroupBoxes={showGroupBoxes}
             theme={theme}
-            user={user}
-            syncing={syncing}
             progressMap={progressMap}
-            progressStats={progressStats}
-            onOpenAuth={onOpenAuth}
-            onLogout={onLogout}
+            userToolbar={userToolbar}
             onToggleMeaning={() => setShowMeaning((v) => !v)}
             onToggleGroupBoxes={() => setShowGroupBoxes((v) => !v)}
             onChangeTheme={onChangeTheme}

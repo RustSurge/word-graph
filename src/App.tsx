@@ -1,13 +1,17 @@
-import { useCallback, useEffect, useState } from 'react'
-import { AuthModal } from './components/AuthModal'
+import { useCallback, useEffect, useMemo, useState } from 'react'
+import { AuthModal, type AuthModalMode } from './components/AuthModal'
+import type { UserToolbarBundle } from './components/ToolbarUserControls'
+import { VocabBookModal } from './components/VocabBookModal'
 import { DEFAULT_DECK_ID, getDeckById, VOCAB_DECKS } from './constants/decks'
 import { DEFAULT_THEME, getThemeConfig, THEME_MAP } from './constants/themes'
 import { useAuthAndProgress } from './hooks/useAuthAndProgress'
 import { useVocabData } from './hooks/useVocabData'
 import { EssayModule } from './modules/essay/EssayModule'
 import { GraphModule } from './modules/graph/GraphModule'
+import { downloadProgressBackup } from './services/progressService'
 import { stopSpeaking } from './services/vocabService'
 import type { AppModule } from './types/essay'
+import type { WordLearningStatus } from './types/progress'
 import type { ThemeMode } from './types/vocab'
 
 const THEME_STORAGE_KEY = 'word-graph-theme'
@@ -69,6 +73,9 @@ export function App() {
   // Lazy-mount EssayModule on first visit, then keep it mounted to preserve scroll & selection state
   const [essayMounted, setEssayMounted] = useState(false)
   const [authModalOpen, setAuthModalOpen] = useState(false)
+  const [authModalMode, setAuthModalMode] = useState<AuthModalMode>('login')
+  const [vocabBookOpen, setVocabBookOpen] = useState(false)
+  const [vocabBookFilter, setVocabBookFilter] = useState<WordLearningStatus | 'all'>('new')
   const authProgress = useAuthAndProgress()
 
   useEffect(() => {
@@ -145,6 +152,50 @@ export function App() {
     setPendingEssayWordId(null)
   }, [])
 
+  const handleOpenAuth = useCallback(() => {
+    setAuthModalMode('login')
+    setAuthModalOpen(true)
+  }, [])
+
+  const handleOpenChangePassword = useCallback(() => {
+    setAuthModalMode('password')
+    setAuthModalOpen(true)
+  }, [])
+
+  const handleOpenVocabBook = useCallback((filter: WordLearningStatus | 'all' = 'new') => {
+    setVocabBookFilter(filter)
+    setVocabBookOpen(true)
+  }, [])
+
+  const handleExportProgress = useCallback(() => {
+    downloadProgressBackup(authProgress.progressMap, authProgress.user?.username)
+  }, [authProgress.progressMap, authProgress.user?.username])
+
+  const userToolbar = useMemo<UserToolbarBundle>(
+    () => ({
+      user: authProgress.user,
+      syncing: authProgress.syncing,
+      stats: authProgress.stats,
+      onOpenAuth: handleOpenAuth,
+      onOpenChangePassword: handleOpenChangePassword,
+      onOpenVocabBook: handleOpenVocabBook,
+      onExportProgress: handleExportProgress,
+      onImportProgress: authProgress.importProgress,
+      onLogout: authProgress.logout,
+    }),
+    [
+      authProgress.user,
+      authProgress.syncing,
+      authProgress.stats,
+      authProgress.importProgress,
+      authProgress.logout,
+      handleOpenAuth,
+      handleOpenChangePassword,
+      handleOpenVocabBook,
+      handleExportProgress,
+    ]
+  )
+
   const tCfg = getThemeConfig(theme)
 
   if (loading) {
@@ -191,12 +242,8 @@ export function App() {
           isVisible={activeModule === 'graph'}
           theme={theme}
           pendingFocusWordId={pendingGraphWordId}
-          user={authProgress.user}
-          syncing={authProgress.syncing}
           progressMap={authProgress.progressMap}
-          progressStats={authProgress.stats}
-          onOpenAuth={() => setAuthModalOpen(true)}
-          onLogout={authProgress.logout}
+          userToolbar={userToolbar}
           onToggleWordStatus={authProgress.toggleWordStatus}
           onClearPendingFocus={handleClearPendingGraphFocus}
           onChangeModule={handleChangeModule}
@@ -219,12 +266,8 @@ export function App() {
             nodeMap={nodeMap}
             groupMap={groupMap}
             pendingFocusWordId={pendingEssayWordId}
-            user={authProgress.user}
-            syncing={authProgress.syncing}
             progressMap={authProgress.progressMap}
-            progressStats={authProgress.stats}
-            onOpenAuth={() => setAuthModalOpen(true)}
-            onLogout={authProgress.logout}
+            userToolbar={userToolbar}
             onToggleWordStatus={authProgress.toggleWordStatus}
             onClearPendingFocus={handleClearPendingEssayFocus}
             onChangeModule={handleChangeModule}
@@ -238,11 +281,29 @@ export function App() {
 
       <AuthModal
         open={authModalOpen}
+        initialMode={authModalMode}
+        currentUsername={authProgress.user?.username}
         theme={theme}
         guestCount={authProgress.user ? 0 : authProgress.stats.totalCount}
         onClose={() => setAuthModalOpen(false)}
         onLogin={authProgress.login}
         onRegister={authProgress.register}
+        onChangePassword={authProgress.changePassword}
+      />
+
+      <VocabBookModal
+        open={vocabBookOpen}
+        initialFilter={vocabBookFilter}
+        activeDeckId={activeDeckId}
+        theme={theme}
+        progressMap={authProgress.progressMap}
+        stats={authProgress.stats}
+        onClose={() => setVocabBookOpen(false)}
+        onToggleWordStatus={authProgress.toggleWordStatus}
+        onSetWordStatus={authProgress.setWordStatus}
+        onJumpToDeckWord={handleJumpToDeckWord}
+        onExportProgress={handleExportProgress}
+        onImportProgress={authProgress.importProgress}
       />
     </main>
   )

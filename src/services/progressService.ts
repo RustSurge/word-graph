@@ -12,26 +12,44 @@ export function normalizeProgressKey(word: string): string {
   return word.trim().toLowerCase()
 }
 
+export function sanitizeProgressMap(raw: unknown): WordProgressMap {
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return {}
+  const clean: WordProgressMap = {}
+  const fallbackNow = Date.now()
+  for (const [k, v] of Object.entries(raw)) {
+    const key = normalizeProgressKey(k)
+    if (!key || !v || typeof v !== 'object') continue
+    const entry = v as Partial<WordProgressEntry>
+    if (entry.status !== 'new' && entry.status !== 'known') continue
+    const updatedAt =
+      typeof entry.updatedAt === 'number' && Number.isFinite(entry.updatedAt) && entry.updatedAt > 0
+        ? Math.floor(entry.updatedAt)
+        : fallbackNow
+    clean[key] = { status: entry.status, updatedAt }
+  }
+  return clean
+}
+
+export function mergeProgressMapsLocal(
+  base: WordProgressMap,
+  incoming: WordProgressMap
+): WordProgressMap {
+  const merged: WordProgressMap = { ...base }
+  for (const [key, entry] of Object.entries(incoming)) {
+    const prev = merged[key]
+    if (!prev || entry.updatedAt >= prev.updatedAt) {
+      merged[key] = entry
+    }
+  }
+  return merged
+}
+
 export function loadGuestProgress(): WordProgressMap {
   if (typeof window === 'undefined') return {}
   try {
     const raw = localStorage.getItem(GUEST_PROGRESS_STORAGE_KEY)
     if (!raw) return {}
-    const parsed = JSON.parse(raw) as unknown
-    if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) return {}
-    const clean: WordProgressMap = {}
-    for (const [k, v] of Object.entries(parsed)) {
-      const key = normalizeProgressKey(k)
-      if (!key || !v || typeof v !== 'object') continue
-      const entry = v as Partial<WordProgressEntry>
-      if (entry.status !== 'new' && entry.status !== 'known') continue
-      const updatedAt =
-        typeof entry.updatedAt === 'number' && Number.isFinite(entry.updatedAt) && entry.updatedAt > 0
-          ? entry.updatedAt
-          : Date.now()
-      clean[key] = { status: entry.status, updatedAt }
-    }
-    return clean
+    return sanitizeProgressMap(JSON.parse(raw) as unknown)
   } catch {
     return {}
   }
@@ -169,7 +187,10 @@ export async function fetchServerProgress(): Promise<WordProgressMap> {
   const res = await fetch('/api/progress', { credentials: 'same-origin' })
   const data = await parseJsonSafe(res)
   if (!res.ok || !data) {
-    throw new Error(typeof data?.error === 'string' ? data.error : '拉取云端学习进度失败')
+    throw new ApiHttpError(
+      typeof data?.error === 'string' ? data.error : '拉取云端学习进度失败',
+      res.status
+    )
   }
   return (data.items as WordProgressMap) ?? {}
 }
@@ -183,7 +204,10 @@ export async function mergeServerProgress(items: WordProgressMap): Promise<WordP
   })
   const data = await parseJsonSafe(res)
   if (!res.ok || !data) {
-    throw new Error(typeof data?.error === 'string' ? data.error : '同步本地进度到云端失败')
+    throw new ApiHttpError(
+      typeof data?.error === 'string' ? data.error : '同步本地进度到云端失败',
+      res.status
+    )
   }
   return (data.items as WordProgressMap) ?? {}
 }
@@ -206,4 +230,77 @@ export async function updateServerWordProgress(
       res.status
     )
   }
+}
+
+export async function changeAccountPassword(
+  currentPassword: string,
+  newPassword: string
+): Promise<void> {
+  let res: Response
+  try {
+    res = await fetch('/api/auth/password', {
+      method: 'POST',
+      credentials: 'same-origin',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ currentPassword, newPassword }),
+    })
+  } catch {
+    throw new Error('无法连接服务端，请确认网络后重试')
+  }
+
+  const data = await parseJsonSafe(res)
+  if (!data) {
+    throw new Error('当前静态预览环境不支持修改云端密码')
+  }
+  if (!res.ok) {
+    throw new ApiHttpError(
+      typeof data.error === 'string' ? data.error : '修改密码失败，请稍后重试',
+      res.status
+    )
+  }
+}
+
+export function downloadProgressBackup(
+  progressMap: WordProgressMap,
+  username?: string | null
+): void {
+  if (typeof window === 'undefined') return
+  const stats = summarizeProgress(progressMap)
+  const payload = {
+    app: 'word-knowledge-graph',
+    version: 1,
+    exportedAt: new Date().toISOString(),
+    username: username ?? null,
+    stats,
+    items: progressMap,
+  }
+  const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json;charset=utf-8' })
+  const url = URL.createObjectURL(blob)
+  const dateTag = new Date().toISOString().slice(0, 10)
+  const a = document.createElement('a')
+  a.href = url
+  a.download = `word-graph-progress-${dateTag}.json`
+  document.body.appendChild(a)
+  a.click()
+  a.remove()
+  window.setTimeout(() => URL.revokeObjectURL(url), 1000)
+}
+
+export function parseProgressBackupJson(rawText: string): WordProgressMap {
+  let parsed: unknown
+  try {
+    parsed = JSON.parse(rawText)
+  } catch {
+    throw new Error('备份文件不是有效的 JSON 格式')
+  }
+  if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {
+    throw new Error('备份文件结构无效')
+  }
+  const obj = parsed as Record<string, unknown>
+  const candidate = 'items' in obj && obj.items && typeof obj.items === 'object' ? obj.items : obj
+  const clean = sanitizeProgressMap(candidate)
+  if (Object.keys(clean).length === 0) {
+    throw new Error('备份文件中未包含有效的生词或已掌握记录')
+  }
+  return clean
 }

@@ -4,13 +4,12 @@ import { getThemeConfig, resolveGroupColor } from '../constants/themes'
 import { useGlobalDeckSearch } from '../hooks/useGlobalDeckSearch'
 import type { GlobalSearchMatch } from '../services/vocabService'
 import type { AppModule } from '../types/essay'
-import type { AuthUser, WordProgressMap } from '../types/progress'
+import type { WordProgressMap } from '../types/progress'
 import type { ThemeMode, VocabGroup, VocabNode } from '../types/vocab'
-import { AccountMenuButton } from './AccountMenuButton'
 import { DeckPicker } from './DeckPicker'
 import { GlobalSearchResults } from './GlobalSearchResults'
 import { ModuleSwitcher } from './ModuleSwitcher'
-import { ThemePicker } from './ThemePicker'
+import { ToolbarUserControls, type UserToolbarBundle } from './ToolbarUserControls'
 
 interface TopToolbarProps {
   activeModule: AppModule
@@ -23,12 +22,8 @@ interface TopToolbarProps {
   showMeaning: boolean
   showGroupBoxes: boolean
   theme: ThemeMode
-  user: AuthUser | null
-  syncing: boolean
   progressMap: WordProgressMap
-  progressStats: { newCount: number; knownCount: number; totalCount: number }
-  onOpenAuth: () => void
-  onLogout: () => Promise<void>
+  userToolbar: UserToolbarBundle
   onToggleMeaning: () => void
   onToggleGroupBoxes: () => void
   onChangeTheme: (theme: ThemeMode) => void
@@ -47,12 +42,8 @@ export function TopToolbar({
   showMeaning,
   showGroupBoxes,
   theme,
-  user,
-  syncing,
   progressMap,
-  progressStats,
-  onOpenAuth,
-  onLogout,
+  userToolbar,
   onToggleMeaning,
   onToggleGroupBoxes,
   onChangeTheme,
@@ -333,14 +324,10 @@ export function TopToolbar({
             <span className="hidden lg:inline">分组框</span>
           </button>
 
-          <ThemePicker theme={theme} onChangeTheme={onChangeTheme} />
-          <AccountMenuButton
-            user={user}
-            syncing={syncing}
-            stats={progressStats}
+          <ToolbarUserControls
             theme={theme}
-            onOpenAuth={onOpenAuth}
-            onLogout={onLogout}
+            onChangeTheme={onChangeTheme}
+            userToolbar={userToolbar}
           />
         </div>
       </div>

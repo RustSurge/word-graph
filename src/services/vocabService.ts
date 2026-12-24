@@ -1,6 +1,7 @@
 import { useSyncExternalStore } from 'react'
 import { VOCAB_DECKS, type VocabDeck } from '../constants/decks'
-import type { VocabDataset, VocabGroup, VocabNode } from '../types/vocab'
+import type { WordLearningStatus, WordProgressMap } from '../types/progress'
+import type { PosMeaningItem, VocabDataset, VocabGroup, VocabNode } from '../types/vocab'
 
 export interface DeckSearchEntry {
   deck: VocabDeck
@@ -12,6 +13,27 @@ export interface GlobalSearchMatch {
   deck: VocabDeck
   node: VocabNode
   group?: VocabGroup
+}
+
+export interface ProgressWordOccurrence {
+  deck: VocabDeck
+  node: VocabNode
+  group?: VocabGroup
+}
+
+export interface ResolvedProgressWord {
+  wordKey: string
+  word: string
+  phonetic?: string
+  phoneticUs?: string
+  phoneticUk?: string
+  pos: string
+  meaning: string
+  meanings?: PosMeaningItem[]
+  status: WordLearningStatus
+  updatedAt: number
+  primaryOccurrence: ProgressWordOccurrence | null
+  occurrences: ProgressWordOccurrence[]
 }
 
 /**
@@ -113,6 +135,58 @@ export function searchAcrossDecks(
   }
 
   return [...exact, ...prefix, ...contains].slice(0, limit)
+}
+
+export function resolveProgressWords(
+  entries: DeckSearchEntry[],
+  progressMap: WordProgressMap,
+  preferredDeckId?: string
+): ResolvedProgressWord[] {
+  const index = new Map<string, ProgressWordOccurrence[]>()
+
+  for (const entry of entries) {
+    for (const node of entry.nodes) {
+      const occ: ProgressWordOccurrence = {
+        deck: entry.deck,
+        node,
+        group: entry.groupMap.get(node.groupId),
+      }
+      const key = node.id.toLowerCase()
+      const list = index.get(key)
+      if (list) {
+        list.push(occ)
+      } else {
+        index.set(key, [occ])
+      }
+    }
+  }
+
+  const resolved: ResolvedProgressWord[] = []
+  for (const [wordKey, record] of Object.entries(progressMap)) {
+    const occurrences = index.get(wordKey) ?? []
+    const preferred = preferredDeckId
+      ? occurrences.find((o) => o.deck.id === preferredDeckId)
+      : undefined
+    const primary = preferred ?? occurrences[0] ?? null
+
+    resolved.push({
+      wordKey,
+      word: primary?.node.word ?? wordKey,
+      phonetic: primary?.node.phonetic,
+      phoneticUs: primary?.node.phoneticUs,
+      phoneticUk: primary?.node.phoneticUk,
+      pos: primary?.node.pos ?? '',
+      meaning: primary?.node.meaning ?? '',
+      meanings: primary?.node.meanings,
+      status: record.status,
+      updatedAt: record.updatedAt,
+      primaryOccurrence: primary,
+      occurrences,
+    })
+  }
+
+  resolved.sort((a, b) => b.updatedAt - a.updatedAt)
+  return resolved
 }
 
 export const vocabService: VocabDataProvider = new JsonVocabProvider(DEFAULT_VOCAB_URL)

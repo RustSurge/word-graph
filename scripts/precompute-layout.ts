@@ -199,15 +199,61 @@ function layoutSingleGroup(
 
   for (const m of members) {
     const pos = cy.getElementById(m.id).position()
-    const sz = sizeMap.get(m.id)!
     rawPos.set(m.id, { x: pos.x, y: pos.y })
+  }
+
+  cy.destroy()
+
+  // Deterministic rectangle de-overlap pass so card boxes never touch or clip each other
+  const padX = isLargeDeck ? 16 : 14
+  const padY = isLargeDeck ? 13 : 12
+  for (let iter = 0; iter < 140; iter++) {
+    let moved = false
+    for (let i = 0; i < members.length; i++) {
+      for (let j = i + 1; j < members.length; j++) {
+        const a = members[i]
+        const b = members[j]
+        const pa = rawPos.get(a.id)!
+        const pb = rawPos.get(b.id)!
+        const sa = sizeMap.get(a.id)!
+        const sb = sizeMap.get(b.id)!
+
+        const reqX = (sa.boxW + sb.boxW) / 2 + padX
+        const reqY = (sa.boxH + sb.boxH) / 2 + padY
+        const dx = pb.x - pa.x
+        const dy = pb.y - pa.y
+        const overlapX = reqX - Math.abs(dx)
+        const overlapY = reqY - Math.abs(dy)
+        if (overlapX <= 0 || overlapY <= 0) continue
+
+        moved = true
+        const wa = a.isCenter ? 0.15 : b.isCenter ? 0.85 : 0.5
+        const wb = 1 - wa
+        // Prefer nudging along the axis with less penetration to keep local branching intact
+        if (overlapX * 0.72 < overlapY) {
+          const dirX = dx === 0 ? (i % 2 === 0 ? 1 : -1) : Math.sign(dx)
+          const shift = overlapX + 0.5
+          pa.x -= dirX * shift * wa
+          pb.x += dirX * shift * wb
+        } else {
+          const dirY = dy === 0 ? (j % 2 === 0 ? 1 : -1) : Math.sign(dy)
+          const shift = overlapY + 0.5
+          pa.y -= dirY * shift * wa
+          pb.y += dirY * shift * wb
+        }
+      }
+    }
+    if (!moved) break
+  }
+
+  for (const m of members) {
+    const pos = rawPos.get(m.id)!
+    const sz = sizeMap.get(m.id)!
     minX = Math.min(minX, pos.x - sz.boxW / 2)
     maxX = Math.max(maxX, pos.x + sz.boxW / 2)
     minY = Math.min(minY, pos.y - sz.boxH / 2)
     maxY = Math.max(maxY, pos.y + sz.boxH / 2)
   }
-
-  cy.destroy()
 
   const cx = (minX + maxX) / 2
   const cyMid = (minY + maxY) / 2

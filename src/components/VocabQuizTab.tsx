@@ -41,6 +41,10 @@ interface VocabQuizTabProps {
   onBackToList: () => void
 }
 
+function normalizeSpelling(raw: string): string {
+  return raw.trim().toLowerCase().replace(/\s+/g, ' ')
+}
+
 export function VocabQuizTab({
   sourceItems,
   entries,
@@ -53,6 +57,7 @@ export function VocabQuizTab({
   const [idx, setIdx] = useState(0)
   const [autoMarkKnown, setAutoMarkKnown] = useState(true)
   const [records, setRecords] = useState<QuizRecord[]>([])
+  const [roundId, setRoundId] = useState(0)
 
   // 4-choice state
   const [pickedChoiceIdx, setPickedChoiceIdx] = useState<number | null>(null)
@@ -88,6 +93,7 @@ export function VocabQuizTab({
     setTypedWord('')
     setDictationSubmitted(false)
     setShowHint(false)
+    setRoundId((r) => r + 1)
   }
 
   useEffect(() => {
@@ -121,7 +127,7 @@ export function VocabQuizTab({
       }, 90)
       return () => window.clearTimeout(timer)
     }
-  }, [currentItem, idx, isFinished, quizKind])
+  }, [currentItem, idx, roundId, isFinished, quizKind])
 
   const recordOutcome = (item: ResolvedProgressWord, correct: boolean, userAnswer: string) => {
     if (!correct) {
@@ -147,9 +153,9 @@ export function VocabQuizTab({
       handleNext()
       return
     }
-    const clean = typedWord.trim().toLowerCase().replace(/\s+/g, ' ')
+    const clean = normalizeSpelling(typedWord)
     if (!clean) return
-    const expected = currentItem.word.trim().toLowerCase().replace(/\s+/g, ' ')
+    const expected = normalizeSpelling(currentItem.word)
     setDictationSubmitted(true)
     recordOutcome(currentItem, clean === expected, typedWord.trim())
   }
@@ -187,6 +193,7 @@ export function VocabQuizTab({
           handlePickChoice(n - 1)
         }
       } else if (e.key === 'Enter' || e.key === ' ') {
+        if (e.target instanceof HTMLButtonElement) return
         e.preventDefault()
         handleNext()
       }
@@ -434,7 +441,7 @@ export function VocabQuizTab({
                 {showHint && !dictationSubmitted && (
                   <p className={`text-xs font-mono ${tCfg.mutedTextClass}`}>
                     首字母提示：{currentItem.word.slice(0, 1)}
-                    {'_'.repeat(Math.max(1, currentItem.word.length - 1))}（共 {currentItem.word.length} 字母）
+                    {currentItem.word.slice(1).replace(/[A-Za-z]/g, '_')}（共 {currentItem.word.length} 字符）
                   </p>
                 )}
               </div>
@@ -455,31 +462,33 @@ export function VocabQuizTab({
                   }`}
                 />
 
-                {dictationSubmitted && (
-                  <div
-                    className={`px-3.5 py-2.5 rounded-xl border text-xs flex items-center justify-between gap-2 ${
-                      typedWord.trim().toLowerCase().replace(/\s+/g, ' ') ===
-                      currentItem.word.trim().toLowerCase().replace(/\s+/g, ' ')
-                        ? 'bg-emerald-500/12 border-emerald-500/35'
-                        : 'bg-rose-500/12 border-rose-500/35'
-                    }`}
-                  >
-                    <span>
-                      正确拼写：<strong className="font-mono text-sm">{currentItem.word}</strong>
-                      {(currentItem.phoneticUs ?? currentItem.phonetic)
-                        ? ` ${currentItem.phoneticUs ?? currentItem.phonetic}`
-                        : ''}
-                    </span>
-                    {typedWord.trim().toLowerCase().replace(/\s+/g, ' ') ===
-                    currentItem.word.trim().toLowerCase().replace(/\s+/g, ' ') ? (
-                      <span className={tCfg.isDark ? 'text-emerald-400 font-semibold' : 'text-emerald-600 font-semibold'}>
-                        拼写正确
+                {dictationSubmitted && (() => {
+                  const isCorrect =
+                    normalizeSpelling(typedWord) === normalizeSpelling(currentItem.word)
+                  return (
+                    <div
+                      className={`px-3.5 py-2.5 rounded-xl border text-xs flex items-center justify-between gap-2 ${
+                        isCorrect
+                          ? 'bg-emerald-500/12 border-emerald-500/35'
+                          : 'bg-rose-500/12 border-rose-500/35'
+                      }`}
+                    >
+                      <span>
+                        正确拼写：<strong className="font-mono text-sm">{currentItem.word}</strong>
+                        {(currentItem.phoneticUs ?? currentItem.phonetic)
+                          ? ` ${currentItem.phoneticUs ?? currentItem.phonetic}`
+                          : ''}
                       </span>
-                    ) : (
-                      <span className="text-rose-500 font-semibold">已加入错词复习</span>
-                    )}
-                  </div>
-                )}
+                      {isCorrect ? (
+                        <span className={tCfg.isDark ? 'text-emerald-400 font-semibold' : 'text-emerald-600 font-semibold'}>
+                          拼写正确
+                        </span>
+                      ) : (
+                        <span className="text-rose-500 font-semibold">已加入错词复习</span>
+                      )}
+                    </div>
+                  )
+                })()}
               </div>
 
               <div className="flex items-center gap-2">

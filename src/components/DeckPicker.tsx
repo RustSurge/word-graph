@@ -21,12 +21,29 @@ interface DeckPickerProps {
 
 export function DeckPicker({ activeDeckId, theme, progressMap, onChangeDeck }: DeckPickerProps) {
   const [open, setOpen] = useState(false)
+  const [, setAllDecksReady] = useState(false)
   const menuRef = useRef<HTMLDivElement | null>(null)
   const tCfg = getThemeConfig(theme)
   const activeDeck = getDeckById(activeDeckId)
   const activeFraction = formatDeckFraction(activeDeck)
   const seriesGroups = groupDecksBySeries()
   const totalStats = summarizeProgress(progressMap)
+
+  useEffect(() => {
+    if (!open || totalStats.totalCount === 0) return
+    let active = true
+    vocabService
+      .loadAllDecks()
+      .then(() => {
+        if (active) setAllDecksReady(true)
+      })
+      .catch(() => {
+        // Fallback gracefully to cached decks only
+      })
+    return () => {
+      active = false
+    }
+  }, [open, totalStats.totalCount])
 
   useEffect(() => {
     if (!open) return
@@ -89,6 +106,32 @@ export function DeckPicker({ activeDeckId, theme, progressMap, onChangeDeck }: D
               </>
             )}
           </div>
+          {deckStats && (deckStats.knownCount > 0 || deckStats.newCount > 0) && (
+            <div
+              className={`mt-1.5 h-1 w-full rounded-full overflow-hidden flex ${
+                tCfg.isDark ? 'bg-white/10' : 'bg-slate-900/10'
+              }`}
+            >
+              {deckStats.knownCount > 0 && (
+                <div
+                  className="h-full"
+                  style={{
+                    width: `${(deckStats.knownCount / Math.max(1, deck.wordCount)) * 100}%`,
+                    backgroundColor: tCfg.isDark ? '#4ADE80' : '#16A34A',
+                  }}
+                />
+              )}
+              {deckStats.newCount > 0 && (
+                <div
+                  className="h-full"
+                  style={{
+                    width: `${(deckStats.newCount / Math.max(1, deck.wordCount)) * 100}%`,
+                    backgroundColor: tCfg.isDark ? '#FBBF24' : '#D97706',
+                  }}
+                />
+              )}
+            </div>
+          )}
         </div>
         {active && <Check className="w-3.5 h-3.5 shrink-0" />}
       </button>

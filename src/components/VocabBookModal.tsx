@@ -1,11 +1,13 @@
 import { useEffect, useMemo, useRef, useState, type ChangeEvent } from 'react'
 import {
+  BarChart3,
   BookMarked,
   BookOpenText,
   CheckCircle2,
   Download,
   Eye,
   EyeOff,
+  HelpCircle,
   Layers,
   Loader2,
   Network,
@@ -22,6 +24,7 @@ import { getThemeConfig, resolveMeaningRows } from '../constants/themes'
 import { parseProgressBackupJson } from '../services/progressService'
 import {
   resolveProgressWords,
+  shuffleItems,
   speakWord,
   stopSpeaking,
   useActiveSpeechKey,
@@ -33,10 +36,12 @@ import {
 import type { AppModule } from '../types/essay'
 import type { WordLearningStatus, WordProgressMap } from '../types/progress'
 import type { ThemeMode } from '../types/vocab'
+import { VocabQuizTab } from './VocabQuizTab'
+import { VocabStatsTab } from './VocabStatsTab'
 import { WordProgressToggle } from './WordProgressToggle'
 
 type StatusFilter = WordLearningStatus | 'all'
-type BookTab = 'list' | 'flashcard'
+type BookTab = 'list' | 'flashcard' | 'quiz' | 'stats'
 
 interface VocabBookModalProps {
   open: boolean
@@ -51,15 +56,6 @@ interface VocabBookModalProps {
   onJumpToDeckWord: (deckId: string, wordId: string, targetModule: AppModule) => void
   onExportProgress: () => void
   onImportProgress: (items: WordProgressMap) => Promise<{ importedCount: number }>
-}
-
-function shuffleItems<T>(list: T[]): T[] {
-  const arr = [...list]
-  for (let i = arr.length - 1; i > 0; i -= 1) {
-    const j = Math.floor(Math.random() * (i + 1))
-    ;[arr[i], arr[j]] = [arr[j], arr[i]]
-  }
-  return arr
 }
 
 export function VocabBookModal({
@@ -306,7 +302,7 @@ export function VocabBookModal({
         />
 
         {/* Modal Header */}
-        <div className={`shrink-0 px-4 sm:px-6 py-3.5 border-b flex items-center justify-between gap-3 ${tCfg.borderClass}`}>
+        <div className={`shrink-0 px-4 sm:px-6 py-3.5 border-b flex items-center justify-between gap-2.5 flex-wrap ${tCfg.borderClass}`}>
           <div className="flex items-center gap-2.5 min-w-0">
             <div
               className="w-8 h-8 rounded-xl flex items-center justify-center shrink-0"
@@ -325,15 +321,15 @@ export function VocabBookModal({
             </div>
           </div>
 
-          <div className="flex items-center gap-1.5 shrink-0">
-            <div className={`flex items-center p-0.5 rounded-xl border ${tCfg.subtleBgClass} ${tCfg.borderClass}`}>
+          <div className="flex items-center gap-1.5 shrink-0 max-w-full">
+            <div className={`flex items-center p-0.5 rounded-xl border overflow-x-auto no-scrollbar ${tCfg.subtleBgClass} ${tCfg.borderClass}`}>
               <button
                 type="button"
                 onClick={() => {
                   stopSpeaking()
                   setTab('list')
                 }}
-                className={`px-2.5 py-1 rounded-lg text-xs font-medium transition cursor-pointer ${
+                className={`px-2.5 py-1 rounded-lg text-xs font-medium whitespace-nowrap transition cursor-pointer ${
                   tab === 'list' ? tCfg.accentBtnClass : tCfg.mutedTextClass
                 }`}
               >
@@ -346,12 +342,39 @@ export function VocabBookModal({
                   stopSpeaking()
                   startFlashcards(filteredItems, false)
                 }}
-                className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium transition cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed ${
+                className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium whitespace-nowrap transition cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed ${
                   tab === 'flashcard' ? tCfg.accentBtnClass : tCfg.mutedTextClass
                 }`}
               >
                 <Sparkles className="w-3 h-3" />
-                <span>闪卡自测</span>
+                <span>闪卡</span>
+              </button>
+              <button
+                type="button"
+                disabled={tab !== 'quiz' && filteredItems.length === 0}
+                onClick={() => {
+                  stopSpeaking()
+                  setTab('quiz')
+                }}
+                className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium whitespace-nowrap transition cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed ${
+                  tab === 'quiz' ? tCfg.accentBtnClass : tCfg.mutedTextClass
+                }`}
+              >
+                <HelpCircle className="w-3 h-3" />
+                <span>测验</span>
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  stopSpeaking()
+                  setTab('stats')
+                }}
+                className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium whitespace-nowrap transition cursor-pointer ${
+                  tab === 'stats' ? tCfg.accentBtnClass : tCfg.mutedTextClass
+                }`}
+              >
+                <BarChart3 className="w-3 h-3" />
+                <span>看板</span>
               </button>
             </div>
 
@@ -461,6 +484,26 @@ export function VocabBookModal({
             <div className="h-full flex items-center justify-center text-sm text-rose-500">
               {loadError}
             </div>
+          ) : tab === 'stats' && allEntries ? (
+            <VocabStatsTab
+              entries={allEntries}
+              progressMap={progressMap}
+              theme={theme}
+              onSelectDeckFilter={(deckId) => {
+                setStatusFilter('all')
+                setDeckFilter(deckId)
+                setTab('list')
+              }}
+              onOpenDeckGraph={(deckId, firstWordId) => handleJump(deckId, firstWordId, 'graph')}
+            />
+          ) : tab === 'quiz' && allEntries ? (
+            <VocabQuizTab
+              sourceItems={filteredItems}
+              entries={allEntries}
+              theme={theme}
+              onSetWordStatus={onSetWordStatus}
+              onBackToList={() => setTab('list')}
+            />
           ) : tab === 'flashcard' ? (
             isRoundFinished ? (
               <div className="h-full flex items-center justify-center">

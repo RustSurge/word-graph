@@ -189,6 +189,134 @@ export function resolveProgressWords(
   return resolved
 }
 
+export interface DeckMasteryItem {
+  deck: VocabDeck
+  totalWords: number
+  newCount: number
+  knownCount: number
+  knownPercent: number
+}
+
+export interface AllDecksMasterySummary {
+  uniqueTotalWords: number
+  uniqueNewCount: number
+  uniqueKnownCount: number
+  decks: DeckMasteryItem[]
+}
+
+export function summarizeAllDecksProgress(
+  entries: DeckSearchEntry[],
+  progressMap: WordProgressMap
+): AllDecksMasterySummary {
+  const uniqueKeys = new Set<string>()
+  let uniqueNewCount = 0
+  let uniqueKnownCount = 0
+
+  const decks: DeckMasteryItem[] = entries.map((entry) => {
+    let newCount = 0
+    let knownCount = 0
+    for (const n of entry.nodes) {
+      const key = n.id.toLowerCase()
+      const status = progressMap[key]?.status
+      if (!uniqueKeys.has(key)) {
+        uniqueKeys.add(key)
+        if (status === 'new') uniqueNewCount += 1
+        else if (status === 'known') uniqueKnownCount += 1
+      }
+      if (status === 'new') newCount += 1
+      else if (status === 'known') knownCount += 1
+    }
+    const totalWords = entry.nodes.length
+    const knownPercent = totalWords > 0 ? Math.round((knownCount / totalWords) * 100) : 0
+    return { deck: entry.deck, totalWords, newCount, knownCount, knownPercent }
+  })
+
+  return {
+    uniqueTotalWords: uniqueKeys.size,
+    uniqueNewCount,
+    uniqueKnownCount,
+    decks,
+  }
+}
+
+export interface MeaningQuizChoice {
+  wordKey: string
+  word: string
+  meaning: string
+  isCorrect: boolean
+}
+
+export function shuffleItems<T>(list: T[]): T[] {
+  const arr = [...list]
+  for (let i = arr.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(Math.random() * (i + 1))
+    ;[arr[i], arr[j]] = [arr[j], arr[i]]
+  }
+  return arr
+}
+
+export function buildMeaningQuizOptions(
+  target: ResolvedProgressWord,
+  entries: DeckSearchEntry[],
+  optionCount = 4
+): MeaningQuizChoice[] {
+  const targetMeaning = target.meaning.trim()
+  if (!targetMeaning || entries.length === 0) return []
+
+  const seenMeanings = new Set<string>([targetMeaning.toLowerCase()])
+  const seenKeys = new Set<string>([target.wordKey])
+  const sameDeckSamePos: VocabNode[] = []
+  const sameDeckOther: VocabNode[] = []
+  const otherDecks: VocabNode[] = []
+
+  const primaryDeckId = target.primaryOccurrence?.deck.id
+  for (const entry of entries) {
+    const isSameDeck = entry.deck.id === primaryDeckId
+    for (const node of entry.nodes) {
+      const k = node.id.toLowerCase()
+      const m = node.meaning.trim()
+      if (!m || seenKeys.has(k) || seenMeanings.has(m.toLowerCase())) continue
+      if (isSameDeck && node.pos && node.pos === target.pos) {
+        sameDeckSamePos.push(node)
+      } else if (isSameDeck) {
+        sameDeckOther.push(node)
+      } else {
+        otherDecks.push(node)
+      }
+    }
+  }
+
+  const distractors: MeaningQuizChoice[] = []
+  const pools = [shuffleItems(sameDeckSamePos), shuffleItems(sameDeckOther), shuffleItems(otherDecks)]
+  for (const pool of pools) {
+    for (const node of pool) {
+      if (distractors.length >= optionCount - 1) break
+      const key = node.id.toLowerCase()
+      const m = node.meaning.trim()
+      if (seenKeys.has(key) || seenMeanings.has(m.toLowerCase())) continue
+      seenKeys.add(key)
+      seenMeanings.add(m.toLowerCase())
+      distractors.push({
+        wordKey: key,
+        word: node.word,
+        meaning: m,
+        isCorrect: false,
+      })
+    }
+    if (distractors.length >= optionCount - 1) break
+  }
+
+  return shuffleItems([
+    {
+      wordKey: target.wordKey,
+      word: target.word,
+      meaning: targetMeaning,
+      isCorrect: true,
+    },
+    ...distractors,
+  ])
+}
+
 export const vocabService: VocabDataProvider = new JsonVocabProvider(DEFAULT_VOCAB_URL)
 
 // ==================== Enhanced Pronunciation Controller ====================

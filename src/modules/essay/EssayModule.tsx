@@ -171,6 +171,7 @@ export function EssayModule({
   const chapterMenuRef = useRef<HTMLDivElement | null>(null)
   const programmaticLockUntilRef = useRef(0)
   const programmaticTargetTopRef = useRef<number | null>(null)
+  const scrollRafRef = useRef<number | null>(null)
 
   const handleToggleTranslation = () => {
     setShowTranslation((prev) => {
@@ -395,6 +396,10 @@ export function EssayModule({
   useEffect(() => {
     return () => {
       if (searchBlurTimerRef.current !== null) window.clearTimeout(searchBlurTimerRef.current)
+      if (scrollRafRef.current !== null) {
+        cancelAnimationFrame(scrollRafRef.current)
+        scrollRafRef.current = null
+      }
     }
   }, [])
 
@@ -454,19 +459,40 @@ export function EssayModule({
   }, [chapterMenuOpen])
 
   const scrollToParagraph = (paraId: string) => {
-    setOnlyNewSentences(false)
+    const wasFiltered = onlyNewSentences
+    if (wasFiltered) setOnlyNewSentences(false)
     setActiveParaId(paraId)
     setChapterMenuOpen(false)
-    const scroller = readerScrollRef.current
-    const el = document.getElementById(`essay-para-${paraId}`)
-    if (scroller && el) {
-      const maxScroll = Math.max(0, scroller.scrollHeight - scroller.clientHeight)
-      const targetTop = Math.min(maxScroll, Math.max(0, el.offsetTop - scroller.offsetTop - 16))
-      programmaticTargetTopRef.current = targetTop
+    if (scrollRafRef.current !== null) {
+      cancelAnimationFrame(scrollRafRef.current)
+      scrollRafRef.current = null
+    }
+
+    const performScroll = () => {
+      const scroller = readerScrollRef.current
+      const el = document.getElementById(`essay-para-${paraId}`)
+      if (scroller && el) {
+        const maxScroll = Math.max(0, scroller.scrollHeight - scroller.clientHeight)
+        const targetTop = Math.min(maxScroll, Math.max(0, el.offsetTop - scroller.offsetTop - 16))
+        programmaticTargetTopRef.current = targetTop
+        programmaticLockUntilRef.current = Date.now() + 900
+        scroller.scrollTo({ top: targetTop, behavior: 'smooth' })
+      } else {
+        el?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+      }
+    }
+
+    if (wasFiltered) {
+      programmaticTargetTopRef.current = null
       programmaticLockUntilRef.current = Date.now() + 900
-      scroller.scrollTo({ top: targetTop, behavior: 'smooth' })
+      scrollRafRef.current = requestAnimationFrame(() => {
+        scrollRafRef.current = requestAnimationFrame(() => {
+          scrollRafRef.current = null
+          performScroll()
+        })
+      })
     } else {
-      el?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+      performScroll()
     }
   }
 
@@ -683,8 +709,8 @@ export function EssayModule({
     <div className="w-full h-full flex flex-col overflow-hidden">
       {/* Top Header */}
       <header className="shrink-0 z-30 px-3 md:px-5 pt-3 md:pt-4 pb-2">
-        <div className="mx-auto max-w-7xl flex flex-wrap items-center justify-between gap-2 md:grid md:grid-cols-[1fr_minmax(220px,480px)_1fr] md:items-center md:gap-3">
-          <div className="flex items-center gap-2 shrink-0 md:justify-self-start">
+        <div className="mx-auto max-w-7xl flex flex-wrap items-center justify-between gap-2 lg:flex-nowrap lg:gap-3">
+          <div className="flex items-center gap-2 shrink-0">
             <ModuleSwitcher activeModule={activeModule} theme={theme} onChange={onChangeModule} />
             <DeckPicker
               activeDeckId={activeDeckId}
@@ -695,7 +721,7 @@ export function EssayModule({
           </div>
 
           {activeDeck.essayUrl && (
-            <div className="relative order-3 md:order-2 basis-full md:basis-auto w-full md:justify-self-center">
+            <div className="relative order-3 lg:order-2 basis-full lg:basis-auto w-full lg:flex-1 lg:min-w-[200px] lg:max-w-[440px] lg:mx-auto">
               <div
                 className={`h-[38px] flex items-center gap-2 px-3 rounded-xl border backdrop-blur-md transition ${tCfg.panelClass}`}
               >
@@ -832,29 +858,29 @@ export function EssayModule({
           )}
 
           <div
-            className={`h-[38px] flex items-center gap-1 p-1 rounded-xl border backdrop-blur-md shrink-0 order-2 md:order-3 md:justify-self-end ${tCfg.panelClass}`}
+            className={`h-[38px] flex items-center gap-1 p-1 rounded-xl border backdrop-blur-md shrink-0 order-2 lg:order-3 whitespace-nowrap ${tCfg.panelClass}`}
           >
             <button
               type="button"
               onClick={handleToggleTranslation}
-              className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer ${
+              className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap shrink-0 transition cursor-pointer ${
                 showTranslation ? tCfg.accentSoftClass : `${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`
               }`}
               title="点击显示或隐藏译文"
             >
-              {showTranslation ? <Eye className="w-3.5 h-3.5" /> : <EyeOff className="w-3.5 h-3.5" />}
+              {showTranslation ? <Eye className="w-3.5 h-3.5 shrink-0" /> : <EyeOff className="w-3.5 h-3.5 shrink-0" />}
               <span className="hidden lg:inline">译文</span>
             </button>
 
             <button
               type="button"
               onClick={() => setHighlightVocab((v) => !v)}
-              className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer ${
+              className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap shrink-0 transition cursor-pointer ${
                 highlightVocab ? tCfg.accentSoftClass : `${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`
               }`}
               title="切换词性下划线标注"
             >
-              <Highlighter className="w-3.5 h-3.5" />
+              <Highlighter className="w-3.5 h-3.5 shrink-0" />
               <span className="hidden lg:inline">词汇标注</span>
             </button>
 

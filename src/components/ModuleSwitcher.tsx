@@ -16,20 +16,20 @@ export function ModuleSwitcher({ activeModule, theme, onChange }: ModuleSwitcher
     <div
       role="tablist"
       aria-label="功能板块切换"
-      className={`pointer-events-auto h-[38px] inline-flex items-center p-1 rounded-xl border backdrop-blur-md ${tCfg.panelClass}`}
+      className={`pointer-events-auto h-[38px] inline-flex items-center p-1 rounded-xl border backdrop-blur-md shrink-0 whitespace-nowrap ${tCfg.panelClass}`}
     >
       <button
         type="button"
         role="tab"
         aria-selected={activeModule === 'graph'}
         onClick={() => onChange('graph')}
-        className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition cursor-pointer ${
+        className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap shrink-0 transition cursor-pointer ${
           activeModule === 'graph'
             ? `${tCfg.accentBtnClass} shadow-sm`
             : `${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`
         }`}
       >
-        <Network className="w-3.5 h-3.5" />
+        <Network className="w-3.5 h-3.5 shrink-0" />
         <span>词汇图谱</span>
       </button>
 
@@ -38,13 +38,13 @@ export function ModuleSwitcher({ activeModule, theme, onChange }: ModuleSwitcher
         role="tab"
         aria-selected={activeModule === 'essay'}
         onClick={() => onChange('essay')}
-        className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition cursor-pointer ${
+        className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap shrink-0 transition cursor-pointer ${
           activeModule === 'essay'
             ? `${tCfg.accentBtnClass} shadow-sm`
             : `${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`
         }`}
       >
-        <BookOpenText className="w-3.5 h-3.5" />
+        <BookOpenText className="w-3.5 h-3.5 shrink-0" />
         <span>语境短文</span>
       </button>
     </div>

@@ -77,14 +77,14 @@ export function AccountMenuButton({
       <button
         type="button"
         onClick={onOpenAuth}
-        className={`relative flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer ${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`}
+        className={`relative flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap shrink-0 transition cursor-pointer ${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`}
         title={
           stats.totalCount > 0
             ? `本地已标记 ${stats.totalCount} 词（生词 ${stats.newCount} · 已掌握 ${stats.knownCount}），点击登录云端同步`
             : '登录或注册账号以云端同步学习进度'
         }
       >
-        <User className="w-3.5 h-3.5" />
+        <User className="w-3.5 h-3.5 shrink-0" />
         <span className="hidden sm:inline">登录</span>
         {stats.totalCount > 0 && (
           <span
@@ -98,11 +98,11 @@ export function AccountMenuButton({
   }
 
   return (
-    <div ref={menuRef} className="relative">
+    <div ref={menuRef} className="relative shrink-0">
       <button
         type="button"
         onClick={() => setOpen((v) => !v)}
-        className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer ${
+        className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap shrink-0 transition cursor-pointer ${
           open ? tCfg.accentSoftClass : `${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`
         }`}
         title={`已登录 ${user.username}（生词 ${stats.newCount} · 已掌握 ${stats.knownCount}）`}

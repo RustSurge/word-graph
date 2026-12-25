@@ -139,11 +139,11 @@ export function DeckPicker({ activeDeckId, theme, progressMap, onChangeDeck }: D
   }
 
   return (
-    <div ref={menuRef} className="pointer-events-auto relative">
+    <div ref={menuRef} className="pointer-events-auto relative shrink-0">
       <button
         type="button"
         onClick={() => setOpen((o) => !o)}
-        className={`h-[38px] inline-flex items-center gap-1.5 px-3 rounded-xl border text-xs font-semibold backdrop-blur-md transition cursor-pointer ${
+        className={`h-[38px] inline-flex items-center gap-1.5 px-3 rounded-xl border text-xs font-semibold whitespace-nowrap shrink-0 backdrop-blur-md transition cursor-pointer ${
           open ? `${tCfg.panelSolidClass}` : `${tCfg.panelClass} ${tCfg.hoverBgClass}`
         }`}
         title={`${activeDeck.series} · ${activeFraction}（${activeDeck.wordCount} 词）`}

@@ -1,16 +1,20 @@
 import { useCallback, useEffect, useMemo, useState } from 'react'
 import {
   ApiHttpError,
+  applyPendingSyncLocal,
   changeAccountPassword,
   clearGuestProgress,
+  clearPendingSyncEntry,
   fetchServerProgress,
   fetchSessionUser,
   loadGuestProgress,
+  loadPendingSync,
   loginAccount,
   logoutAccount,
   mergeProgressMapsLocal,
   mergeServerProgress,
   normalizeProgressKey,
+  recordPendingSyncEntry,
   registerAccount,
   saveGuestProgress,
   summarizeProgress,
@@ -25,7 +29,49 @@ export function useAuthAndProgress() {
   const [progressMap, setProgressMap] = useState<WordProgressMap>(() => loadGuestProgress())
   const [syncing, setSyncing] = useState<boolean>(false)
 
-  // Restore active cloud session (and merge any guest marks made before reload)
+  const flushPendingSync = useCallback(
+    async (userId: number, extraGuest?: WordProgressMap): Promise<WordProgressMap> => {
+      const pending = loadPendingSync(userId)
+      const upserts: WordProgressMap = {}
+      const deletes: Array<[string, number]> = []
+
+      for (const [key, entry] of Object.entries(pending)) {
+        if (entry.status === null) {
+          deletes.push([key, entry.updatedAt])
+        } else {
+          upserts[key] = { status: entry.status, updatedAt: entry.updatedAt }
+        }
+      }
+
+      for (const [key, updatedAt] of deletes) {
+        try {
+          await updateServerWordProgress(key, null, updatedAt)
+          clearPendingSyncEntry(userId, key, updatedAt)
+        } catch (err) {
+          if (err instanceof ApiHttpError && err.status === 401) throw err
+          // Keep failed deletion in pending queue for next retry
+        }
+      }
+
+      const hasExtraGuest = extraGuest ? Object.keys(extraGuest).length > 0 : false
+      const mergedUpserts = mergeProgressMapsLocal(extraGuest ?? {}, upserts)
+      let serverItems: WordProgressMap
+      if (Object.keys(mergedUpserts).length > 0) {
+        serverItems = await mergeServerProgress(mergedUpserts)
+        for (const [key, entry] of Object.entries(upserts)) {
+          clearPendingSyncEntry(userId, key, entry.updatedAt)
+        }
+        if (hasExtraGuest) clearGuestProgress()
+      } else {
+        serverItems = await fetchServerProgress()
+      }
+
+      return applyPendingSyncLocal(serverItems, loadPendingSync(userId))
+    },
+    []
+  )
+
+  // Restore active cloud session (and merge any guest marks or queued offline edits)
   useEffect(() => {
     let active = true
     fetchSessionUser()
@@ -37,14 +83,18 @@ export function useAuthAndProgress() {
           setSyncing(true)
           try {
             const guestItems = loadGuestProgress()
-            const hasGuest = Object.keys(guestItems).length > 0
-            const merged = hasGuest
-              ? await mergeServerProgress(guestItems)
-              : await fetchServerProgress()
-            if (hasGuest) clearGuestProgress()
-            if (active) setProgressMap(merged)
-          } catch {
-            // Keep existing map silently if initial cloud fetch fails
+            const synced = await flushPendingSync(sessionUser.id, guestItems)
+            if (active) setProgressMap(synced)
+          } catch (err) {
+            if (err instanceof ApiHttpError && err.status === 401) {
+              if (active) {
+                setUser(null)
+                setProgressMap(loadGuestProgress())
+              }
+            } else if (active) {
+              // Keep existing map with any pending local edits applied if initial cloud fetch fails
+              setProgressMap((prev) => applyPendingSyncLocal(prev, loadPendingSync(sessionUser.id)))
+            }
           } finally {
             if (active) setSyncing(false)
           }
@@ -56,7 +106,34 @@ export function useAuthAndProgress() {
     return () => {
       active = false
     }
-  }, [])
+  }, [flushPendingSync])
+
+  // Auto-flush queued edits when connectivity returns
+  useEffect(() => {
+    if (!user) return
+    let active = true
+    const handleOnline = () => {
+      if (Object.keys(loadPendingSync(user.id)).length === 0) return
+      setSyncing(true)
+      void flushPendingSync(user.id)
+        .then((synced) => {
+          if (active) setProgressMap(synced)
+        })
+        .catch((err) => {
+          if (err instanceof ApiHttpError && err.status === 401 && active) {
+            setUser(null)
+          }
+        })
+        .finally(() => {
+          if (active) setSyncing(false)
+        })
+    }
+    window.addEventListener('online', handleOnline)
+    return () => {
+      active = false
+      window.removeEventListener('online', handleOnline)
+    }
+  }, [user, flushPendingSync])
 
   const setWordStatus = useCallback(
     (rawWordKey: string, nextStatus: WordLearningStatus | null) => {
@@ -78,19 +155,26 @@ export function useAuthAndProgress() {
       })
 
       if (user) {
-        void updateServerWordProgress(key, nextStatus, now).catch((err) => {
-          // If session expired on another device, seamlessly persist this change locally so it merges on next login
-          if (err instanceof ApiHttpError && err.status === 401) {
-            setUser(null)
-            const guestNext = loadGuestProgress()
-            if (nextStatus === null) {
-              delete guestNext[key]
-            } else {
-              guestNext[key] = { status: nextStatus, updatedAt: now }
+        void updateServerWordProgress(key, nextStatus, now)
+          .then(() => {
+            clearPendingSyncEntry(user.id, key, now)
+          })
+          .catch((err) => {
+            // If session expired on another device, seamlessly persist this change locally so it merges on next login
+            if (err instanceof ApiHttpError && err.status === 401) {
+              setUser(null)
+              const guestNext = loadGuestProgress()
+              if (nextStatus === null) {
+                delete guestNext[key]
+              } else {
+                guestNext[key] = { status: nextStatus, updatedAt: now }
+              }
+              saveGuestProgress(guestNext)
+              return
             }
-            saveGuestProgress(guestNext)
-          }
-        })
+            // Queue transient network/5xx errors for automatic retry on reconnect or reload
+            recordPendingSyncEntry(user.id, key, nextStatus, now)
+          })
       }
     },
     [user]
@@ -118,17 +202,13 @@ export function useAuthAndProgress() {
       setSyncing(true)
       try {
         const guestItems = loadGuestProgress()
-        const hasGuest = Object.keys(guestItems).length > 0
-        const serverItems = hasGuest
-          ? await mergeServerProgress(guestItems)
-          : await fetchServerProgress()
-        if (hasGuest) clearGuestProgress()
+        const serverItems = await flushPendingSync(authedUser.id, guestItems)
         setProgressMap(serverItems)
       } finally {
         setSyncing(false)
       }
     },
-    []
+    [flushPendingSync]
   )
 
   const logout = useCallback(async () => {

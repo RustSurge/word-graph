@@ -7,6 +7,14 @@ import type {
 import type { VocabNode } from '../types/vocab'
 
 const GUEST_PROGRESS_STORAGE_KEY = 'word-graph-guest-progress-v1'
+const PENDING_SYNC_KEY_PREFIX = 'word-graph-pending-sync-v1:'
+
+export interface PendingSyncEntry {
+  status: WordLearningStatus | null
+  updatedAt: number
+}
+
+export type PendingSyncMap = Record<string, PendingSyncEntry>
 
 export function normalizeProgressKey(word: string): string {
   return word.trim().toLowerCase()
@@ -75,6 +83,101 @@ export function clearGuestProgress(): void {
   } catch {
     // ignore storage errors
   }
+}
+
+function getPendingSyncStorageKey(userId: number): string {
+  return `${PENDING_SYNC_KEY_PREFIX}${userId}`
+}
+
+export function sanitizePendingSyncMap(raw: unknown): PendingSyncMap {
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return {}
+  const clean: PendingSyncMap = {}
+  const fallbackNow = Date.now()
+  for (const [k, v] of Object.entries(raw)) {
+    const key = normalizeProgressKey(k)
+    if (!key || !v || typeof v !== 'object') continue
+    const entry = v as Partial<PendingSyncEntry>
+    if (entry.status !== 'new' && entry.status !== 'known' && entry.status !== null) continue
+    const updatedAt =
+      typeof entry.updatedAt === 'number' && Number.isFinite(entry.updatedAt) && entry.updatedAt > 0
+        ? Math.floor(entry.updatedAt)
+        : fallbackNow
+    clean[key] = { status: entry.status, updatedAt }
+  }
+  return clean
+}
+
+export function loadPendingSync(userId: number): PendingSyncMap {
+  if (typeof window === 'undefined') return {}
+  try {
+    const raw = localStorage.getItem(getPendingSyncStorageKey(userId))
+    if (!raw) return {}
+    return sanitizePendingSyncMap(JSON.parse(raw) as unknown)
+  } catch {
+    return {}
+  }
+}
+
+export function savePendingSync(userId: number, map: PendingSyncMap): void {
+  if (typeof window === 'undefined') return
+  try {
+    const storageKey = getPendingSyncStorageKey(userId)
+    if (Object.keys(map).length === 0) {
+      localStorage.removeItem(storageKey)
+    } else {
+      localStorage.setItem(storageKey, JSON.stringify(map))
+    }
+  } catch {
+    // ignore storage errors
+  }
+}
+
+export function recordPendingSyncEntry(
+  userId: number,
+  wordKey: string,
+  status: WordLearningStatus | null,
+  updatedAt: number
+): void {
+  const key = normalizeProgressKey(wordKey)
+  if (!key) return
+  const current = loadPendingSync(userId)
+  const existing = current[key]
+  if (!existing || updatedAt >= existing.updatedAt) {
+    current[key] = { status, updatedAt: Math.floor(updatedAt) }
+    savePendingSync(userId, current)
+  }
+}
+
+export function clearPendingSyncEntry(
+  userId: number,
+  wordKey: string,
+  maxUpdatedAt: number
+): void {
+  const key = normalizeProgressKey(wordKey)
+  if (!key) return
+  const current = loadPendingSync(userId)
+  const existing = current[key]
+  if (!existing || existing.updatedAt > maxUpdatedAt) return
+  delete current[key]
+  savePendingSync(userId, current)
+}
+
+export function applyPendingSyncLocal(
+  base: WordProgressMap,
+  pending: PendingSyncMap
+): WordProgressMap {
+  const merged: WordProgressMap = { ...base }
+  for (const [key, entry] of Object.entries(pending)) {
+    const prev = merged[key]
+    if (!prev || entry.updatedAt >= prev.updatedAt) {
+      if (entry.status === null) {
+        delete merged[key]
+      } else {
+        merged[key] = { status: entry.status, updatedAt: entry.updatedAt }
+      }
+    }
+  }
+  return merged
 }
 
 export function summarizeProgress(progress: WordProgressMap): {

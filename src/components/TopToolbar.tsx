@@ -150,9 +150,9 @@ export function TopToolbar({
 
   return (
     <header className="pointer-events-none relative z-30 w-full">
-      <div className="flex flex-wrap items-center justify-between gap-2 md:grid md:grid-cols-[1fr_minmax(220px,480px)_1fr] md:items-center md:gap-3">
+      <div className="flex flex-wrap items-center justify-between gap-2 lg:flex-nowrap lg:gap-3">
         {/* Left: Module Switcher + Deck Picker */}
-        <div className="flex items-center gap-2 shrink-0 md:justify-self-start">
+        <div className="flex items-center gap-2 shrink-0">
           <ModuleSwitcher activeModule={activeModule} theme={theme} onChange={onChangeModule} />
           <DeckPicker
             activeDeckId={activeDeckId}
@@ -163,7 +163,7 @@ export function TopToolbar({
         </div>
 
         {/* Center: Search Input */}
-        <div className="pointer-events-auto relative order-3 md:order-2 basis-full md:basis-auto w-full md:justify-self-center">
+        <div className="pointer-events-auto relative order-3 lg:order-2 basis-full lg:basis-auto w-full lg:flex-1 lg:min-w-[200px] lg:max-w-[440px] lg:mx-auto">
           <div
             className={`h-[38px] flex items-center gap-2 px-3 rounded-xl border backdrop-blur-md transition ${tCfg.panelClass}`}
           >
@@ -299,29 +299,29 @@ export function TopToolbar({
 
         {/* Right: Uniform Feature Toggles + Theme Switcher */}
         <div
-          className={`pointer-events-auto h-[38px] flex items-center gap-1 p-1 rounded-xl border backdrop-blur-md shrink-0 order-2 md:order-3 md:justify-self-end ${tCfg.panelClass}`}
+          className={`pointer-events-auto h-[38px] flex items-center gap-1 p-1 rounded-xl border backdrop-blur-md shrink-0 order-2 lg:order-3 whitespace-nowrap ${tCfg.panelClass}`}
         >
           <button
             type="button"
             onClick={onToggleMeaning}
-            className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer ${
+            className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap shrink-0 transition cursor-pointer ${
               showMeaning ? tCfg.accentSoftClass : `${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`
             }`}
             title="显示或隐藏节点中文释义"
           >
-            <Languages className="w-3.5 h-3.5" />
+            <Languages className="w-3.5 h-3.5 shrink-0" />
             <span className="hidden lg:inline">释义</span>
           </button>
 
           <button
             type="button"
             onClick={onToggleGroupBoxes}
-            className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer ${
+            className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap shrink-0 transition cursor-pointer ${
               showGroupBoxes ? tCfg.accentSoftClass : `${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`
             }`}
             title="显示或隐藏分组边框"
           >
-            <Box className="w-3.5 h-3.5" />
+            <Box className="w-3.5 h-3.5 shrink-0" />
             <span className="hidden lg:inline">分组框</span>
           </button>
 

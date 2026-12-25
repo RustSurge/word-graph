@@ -69,11 +69,11 @@ export function ThemePicker({ theme, onChangeTheme }: ThemePickerProps) {
   }
 
   return (
-    <div ref={menuRef} className="relative">
+    <div ref={menuRef} className="relative shrink-0">
       <button
         type="button"
         onClick={() => setOpen((o) => !o)}
-        className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer ${
+        className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap shrink-0 transition cursor-pointer ${
           open ? tCfg.accentSoftClass : tCfg.hoverBgClass
         }`}
         title="切换配色主题"
@@ -81,7 +81,7 @@ export function ThemePicker({ theme, onChangeTheme }: ThemePickerProps) {
         aria-expanded={open}
         aria-haspopup="menu"
       >
-        <Palette className="w-3.5 h-3.5" />
+        <Palette className="w-3.5 h-3.5 shrink-0" />
         <span
           className="w-2.5 h-2.5 rounded-full shrink-0"
           style={{

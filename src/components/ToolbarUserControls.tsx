@@ -36,7 +36,7 @@ export function ToolbarUserControls({
       <button
         type="button"
         onClick={() => userToolbar.onOpenVocabBook(newCount > 0 ? 'new' : 'all')}
-        className={`relative flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium transition cursor-pointer ${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`}
+        className={`relative flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap shrink-0 transition cursor-pointer ${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`}
         title={
           totalCount > 0
             ? `打开全局生词本与闪卡自测（生词 ${newCount} · 已记录 ${totalCount}）`
@@ -51,7 +51,7 @@ export function ToolbarUserControls({
         <span className="hidden xl:inline">生词本</span>
         {newCount > 0 && (
           <span
-            className="px-1.5 py-0.2 rounded-full text-[10px] font-mono font-bold leading-tight"
+            className="px-1.5 py-0.5 rounded-full text-[10px] font-mono font-bold leading-tight shrink-0"
             style={{
               backgroundColor: tCfg.isDark ? 'rgba(245, 158, 11, 0.2)' : 'rgba(217, 119, 6, 0.14)',
               color: tCfg.isDark ? '#FBBF24' : '#B45309',

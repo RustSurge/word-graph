@@ -323,10 +323,20 @@ const SEMANTIC_SLOT_MAP: Record<string, string> = {
   scale: 'slot_sky',
 }
 
+const GROUP_SLOT_OVERRIDES: Record<string, string> = {
+  gb1_society: 'slot_purple',
+  gb2a_leisure: 'slot_sky',
+  gb2a_thinking: 'slot_teal',
+  gb2b_thinking: 'slot_purple',
+  gb2b_sport: 'slot_emerald',
+}
+
 export function resolveGroupColor(groupId: string | undefined, defaultColor: string, theme: ThemeMode): string {
   if (!groupId) return defaultColor
   const colors = getThemeConfig(theme).graph.groupColors
   if (colors[groupId]) return colors[groupId]
+  const overrideSlot = GROUP_SLOT_OVERRIDES[groupId]
+  if (overrideSlot && colors[overrideSlot]) return colors[overrideSlot]
   const suffix = groupId.replace(/^g[a-z0-9]*_/, '')
   const slotKey = SEMANTIC_SLOT_MAP[suffix]
   if (slotKey && colors[slotKey]) return colors[slotKey]

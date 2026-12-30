@@ -163,6 +163,7 @@ export function App() {
   }, [])
 
   const handleOpenVocabBook = useCallback((filter: WordLearningStatus | 'all' = 'new') => {
+    stopSpeaking()
     setVocabBookFilter(filter)
     setVocabBookOpen(true)
   }, [])

@@ -39,6 +39,7 @@ import {
   buildScopedPlaylistIds,
   getNextPlaybackSentenceId,
   getPrevPlaybackSentenceId,
+  getSpeechSessionId,
   loadSavedSpeechAccent,
   loadSavedSpeechRate,
   saveSpeechAccent,
@@ -46,6 +47,7 @@ import {
   speakWord,
   stopSpeaking,
   useActiveSpeechKey,
+  useSpeechSessionId,
   type GlobalSearchMatch,
   type PlaybackScope,
   type SpeechAccent,
@@ -216,6 +218,7 @@ export function EssayModule({
   const [loopSentence, setLoopSentence] = useState(false)
   const [playerError, setPlayerError] = useState<string | null>(null)
   const nextSentenceTimerRef = useRef<number | null>(null)
+  const playerSessionIdRef = useRef<number | null>(null)
 
   const handleToggleTranslation = () => {
     setShowTranslation((prev) => {
@@ -239,6 +242,7 @@ export function EssayModule({
 
   const tCfg = getThemeConfig(theme)
   const activeSpeechKey = useActiveSpeechKey()
+  const speechSessionId = useSpeechSessionId()
 
   const compoundMatcher = useMemo(() => {
     if (!essay) return null
@@ -862,6 +866,7 @@ export function EssayModule({
 
   const stopPlayback = useCallback(() => {
     clearNextTimer()
+    playerSessionIdRef.current = null
     stopSpeaking()
     setPlayerStatus('idle')
     setPlayerSentenceId(null)
@@ -923,7 +928,7 @@ export function EssayModule({
       setPlayerStatus('playing')
       scrollSentenceIntoView(item.id, item.paraId, wasIdle)
 
-      speakWord(item.en, `essay-player:${item.id}`, options?.accent ?? cfg.speechAccent, {
+      const started = speakWord(item.en, `essay-player:${item.id}`, options?.accent ?? cfg.speechAccent, {
         rate: options?.rate ?? cfg.speechRate,
         forceRestart: true,
         onEnd: () => {
@@ -934,6 +939,7 @@ export function EssayModule({
             latest.loopSentence
           )
           if (!nextId) {
+            playerSessionIdRef.current = null
             setPlayerStatus('idle')
             setPlayerSentenceId(null)
             setPlayerScope('all')
@@ -946,12 +952,21 @@ export function EssayModule({
             playSentenceById(nextId)
           }, latest.loopSentence ? 450 : 350)
         },
-        onError: () => {
+        onError: (reason) => {
           clearNextTimer()
+          playerSessionIdRef.current = null
           setPlayerStatus('paused')
-          setPlayerError('当前浏览器语音朗读暂不可用，请检查系统语音或稍后重试')
+          if (reason !== 'canceled' && reason !== 'interrupted') {
+            setPlayerError('当前浏览器语音朗读暂不可用，请检查系统语音或稍后重试')
+          }
         },
       })
+      if (started) {
+        playerSessionIdRef.current = getSpeechSessionId()
+      } else {
+        playerSessionIdRef.current = null
+        setPlayerStatus('paused')
+      }
     },
     [clearNextTimer, scrollSentenceIntoView, stopPlayback]
   )
@@ -959,6 +974,7 @@ export function EssayModule({
   const togglePlayPause = useCallback(() => {
     if (playerStatus === 'playing') {
       clearNextTimer()
+      playerSessionIdRef.current = null
       stopSpeaking()
       setPlayerStatus('paused')
       return
@@ -1084,6 +1100,7 @@ export function EssayModule({
   useEffect(() => {
     if (!isVisible || !essay) {
       clearNextTimer()
+      playerSessionIdRef.current = null
       setPlayerStatus('idle')
       setPlayerSentenceId(null)
       setPlayerScope('all')
@@ -1095,13 +1112,18 @@ export function EssayModule({
   // If user plays a single-word pill or an external modal calls stopSpeaking(), pause cleanly
   useEffect(() => {
     if (playerStatus !== 'playing') return
-    const isExternalSpeech = Boolean(activeSpeechKey && !activeSpeechKey.startsWith('essay-player:'))
-    const wasExternallyStopped = activeSpeechKey === null && nextSentenceTimerRef.current === null
-    if (isExternalSpeech || wasExternallyStopped) {
+    const expectedSession = playerSessionIdRef.current
+    const isExternalSession =
+      expectedSession === null || speechSessionId !== expectedSession
+    const isExternalSpeech = Boolean(
+      activeSpeechKey && !activeSpeechKey.startsWith('essay-player:')
+    )
+    if (isExternalSession || isExternalSpeech) {
       clearNextTimer()
+      playerSessionIdRef.current = null
       setPlayerStatus('paused')
     }
-  }, [activeSpeechKey, playerStatus, clearNextTimer])
+  }, [activeSpeechKey, speechSessionId, playerStatus, clearNextTimer])
 
   // Stop cleanly if the currently active sentence is filtered out (e.g. toggling 生词句)
   useEffect(() => {
@@ -1134,9 +1156,16 @@ export function EssayModule({
 
       if (isTyping) return
 
-      if (e.key === ' ' && playerStatus !== 'idle' && !(activeEl instanceof HTMLSelectElement)) {
+      if (
+        e.key === ' ' &&
+        !e.ctrlKey &&
+        !e.metaKey &&
+        !e.altKey &&
+        playerStatus !== 'idle' &&
+        !(activeEl instanceof HTMLSelectElement)
+      ) {
         e.preventDefault()
-        togglePlayPause()
+        if (!e.repeat) togglePlayPause()
         return
       }
 
@@ -1608,34 +1637,38 @@ export function EssayModule({
                         </>
                       )}
 
-                      <button
-                        type="button"
-                        disabled={currentIdx <= 0}
-                        onClick={() => {
-                          if (currentIdx > 0) {
-                            scrollToParagraph(essay.paragraphs[currentIdx - 1].id)
-                          }
-                        }}
-                        className={`p-1 rounded-lg border transition cursor-pointer disabled:opacity-35 disabled:cursor-not-allowed ${tCfg.borderClass} ${tCfg.hoverBgClass}`}
-                        title="上一章"
-                        aria-label="上一章"
-                      >
-                        <ChevronLeft className="w-3.5 h-3.5" />
-                      </button>
-                      <button
-                        type="button"
-                        disabled={currentIdx >= totalCh - 1}
-                        onClick={() => {
-                          if (currentIdx < totalCh - 1) {
-                            scrollToParagraph(essay.paragraphs[currentIdx + 1].id)
-                          }
-                        }}
-                        className={`p-1 rounded-lg border transition cursor-pointer disabled:opacity-35 disabled:cursor-not-allowed ${tCfg.borderClass} ${tCfg.hoverBgClass}`}
-                        title="下一章"
-                        aria-label="下一章"
-                      >
-                        <ChevronRight className="w-3.5 h-3.5" />
-                      </button>
+                      {totalCh > 1 && (
+                        <>
+                          <button
+                            type="button"
+                            disabled={currentIdx <= 0}
+                            onClick={() => {
+                              if (currentIdx > 0) {
+                                scrollToParagraph(essay.paragraphs[currentIdx - 1].id)
+                              }
+                            }}
+                            className={`p-1 rounded-lg border transition cursor-pointer disabled:opacity-35 disabled:cursor-not-allowed ${tCfg.borderClass} ${tCfg.hoverBgClass}`}
+                            title="上一章"
+                            aria-label="上一章"
+                          >
+                            <ChevronLeft className="w-3.5 h-3.5" />
+                          </button>
+                          <button
+                            type="button"
+                            disabled={currentIdx >= totalCh - 1}
+                            onClick={() => {
+                              if (currentIdx < totalCh - 1) {
+                                scrollToParagraph(essay.paragraphs[currentIdx + 1].id)
+                              }
+                            }}
+                            className={`p-1 rounded-lg border transition cursor-pointer disabled:opacity-35 disabled:cursor-not-allowed ${tCfg.borderClass} ${tCfg.hoverBgClass}`}
+                            title="下一章"
+                            aria-label="下一章"
+                          >
+                            <ChevronRight className="w-3.5 h-3.5" />
+                          </button>
+                        </>
+                      )}
                     </div>
 
                     {chapterMenuOpen && (
@@ -2072,6 +2105,7 @@ export function EssayModule({
               group={selectedGroup}
               detailedWords={detailedWordList}
               theme={theme}
+              speechAccent={speechAccent}
               progressStatus={
                 lowerSelected ? (progressMap[lowerSelected]?.status ?? null) : null
               }

@@ -343,7 +343,7 @@ export interface SpeakOptions {
   rate?: SpeechRate
   forceRestart?: boolean
   onEnd?: () => void
-  onError?: () => void
+  onError?: (reason?: string) => void
 }
 
 const SPEECH_RATE_STORAGE_KEY = 'word-graph-speech-rate'
@@ -434,12 +434,16 @@ let speechSessionId = 0
 const cachedPreferredVoice: Partial<Record<SpeechAccent, SpeechSynthesisVoice | null>> = {}
 const speechListeners = new Set<() => void>()
 
-function emitSpeechState(nextKey: string | null) {
-  if (activeSpeechKey === nextKey) return
-  activeSpeechKey = nextKey
+function notifySpeechListeners() {
   for (const listener of speechListeners) {
     listener()
   }
+}
+
+function emitSpeechState(nextKey: string | null) {
+  if (activeSpeechKey === nextKey) return
+  activeSpeechKey = nextKey
+  notifySpeechListeners()
 }
 
 function subscribeSpeech(listener: () => void) {
@@ -453,9 +457,19 @@ function getSpeechSnapshot() {
   return activeSpeechKey
 }
 
+/** Monotonic session counter incremented on every stopSpeaking() / speakWord() start */
+export function getSpeechSessionId(): number {
+  return speechSessionId
+}
+
 /** Reactive hook returning the key of the currently playing word/sentence/paragraph (or null) */
 export function useActiveSpeechKey(): string | null {
   return useSyncExternalStore(subscribeSpeech, getSpeechSnapshot, () => null)
+}
+
+/** Reactive hook returning the current speech session counter */
+export function useSpeechSessionId(): number {
+  return useSyncExternalStore(subscribeSpeech, getSpeechSessionId, () => 0)
 }
 
 function pickBestEnglishVoice(accent: SpeechAccent = 'us'): SpeechSynthesisVoice | null {
@@ -505,7 +519,7 @@ if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
   })
 }
 
-export function stopSpeaking(): void {
+function stopSpeakingInternal(notify = true): boolean {
   speechSessionId += 1
   if (pendingTimer !== null) {
     window.clearTimeout(pendingTimer)
@@ -519,31 +533,48 @@ export function stopSpeaking(): void {
     activeAudio.src = ''
     activeAudio = null
   }
+  let hadActiveSynth = false
   if (activeUtterance) {
+    hadActiveSynth = true
     activeUtterance.onend = null
     activeUtterance.onerror = null
     activeUtterance = null
   }
   if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-    try {
-      window.speechSynthesis.cancel()
-    } catch {
-      // ignore synthesis cancel errors
+    const synth = window.speechSynthesis
+    if (synth.speaking || synth.pending) {
+      hadActiveSynth = true
+    }
+    if (hadActiveSynth) {
+      try {
+        synth.cancel()
+      } catch {
+        // ignore synthesis cancel errors
+      }
     }
   }
-  emitSpeechState(null)
+  activeSpeechKey = null
+  if (notify) {
+    notifySpeechListeners()
+  }
+  return hadActiveSynth
+}
+
+export function stopSpeaking(): void {
+  stopSpeakingInternal(true)
 }
 
 function speakViaWebSpeech(
   text: string,
   session: number,
   accent: SpeechAccent = 'us',
-  options?: SpeakOptions
+  options?: SpeakOptions,
+  hadActiveSynth = false
 ): boolean {
   if (typeof window === 'undefined' || !('speechSynthesis' in window)) {
     if (session === speechSessionId) {
       emitSpeechState(null)
-      options?.onError?.()
+      options?.onError?.('synthesis-unavailable')
     }
     return false
   }
@@ -567,7 +598,7 @@ function speakViaWebSpeech(
 
       // Keep strong reference so Chromium doesn't GC long utterances mid-playback
       activeUtterance = utterance
-      const clearUtterance = (failed: boolean) => {
+      const clearUtterance = (failed: boolean, errorReason?: string) => {
         if (session !== speechSessionId) return
         if (activeUtterance) {
           activeUtterance.onend = null
@@ -576,13 +607,13 @@ function speakViaWebSpeech(
         }
         emitSpeechState(null)
         if (failed) {
-          options?.onError?.()
+          options?.onError?.(errorReason)
         } else {
           options?.onEnd?.()
         }
       }
       utterance.onend = () => clearUtterance(false)
-      utterance.onerror = () => clearUtterance(true)
+      utterance.onerror = (ev) => clearUtterance(true, ev.error)
       synth.speak(utterance)
     } catch {
       if (session === speechSessionId) {
@@ -592,13 +623,13 @@ function speakViaWebSpeech(
           activeUtterance = null
         }
         emitSpeechState(null)
-        options?.onError?.()
+        options?.onError?.('synthesis-failed')
       }
     }
   }
 
   // Chromium occasionally drops utterances invoked synchronously right after cancel()
-  if (wasBusy) {
+  if (wasBusy || hadActiveSynth) {
     pendingTimer = window.setTimeout(() => {
       pendingTimer = null
       start()
@@ -632,9 +663,10 @@ export function speakWord(
     return false
   }
 
-  stopSpeaking()
+  const hadActiveSynth = stopSpeakingInternal(false)
   const session = speechSessionId
-  emitSpeechState(targetKey)
+  activeSpeechKey = targetKey
+  notifySpeechListeners()
 
   if (SINGLE_WORD_RE.test(clean) && typeof Audio !== 'undefined') {
     const youdaoType = accent === 'uk' ? 1 : 2
@@ -659,7 +691,7 @@ export function speakWord(
         activeAudio.pause()
         activeAudio = null
       }
-      speakViaWebSpeech(clean, session, accent, options)
+      speakViaWebSpeech(clean, session, accent, options, false)
     }
 
     // Fast fallback if remote audio hangs on restricted networks
@@ -688,5 +720,5 @@ export function speakWord(
     return true
   }
 
-  return speakViaWebSpeech(clean, session, accent, options)
+  return speakViaWebSpeech(clean, session, accent, options, hadActiveSynth)
 }

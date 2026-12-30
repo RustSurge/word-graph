@@ -218,16 +218,17 @@ export function VocabBookModal({
   useEffect(() => {
     if (!open || tab !== 'flashcard' || isRoundFinished || !currentCard) return
     const onKeyDown = (e: KeyboardEvent) => {
+      if (e.ctrlKey || e.metaKey || e.altKey) return
       if (e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement) return
       if (e.key === ' ') {
         e.preventDefault()
-        setCardRevealed((v) => !v)
+        if (!e.repeat) setCardRevealed((v) => !v)
       } else if (e.key === '1' || e.key === 'ArrowLeft') {
         e.preventDefault()
-        handleReviewDecision('again')
+        if (!e.repeat) handleReviewDecision('again')
       } else if (e.key === '2' || e.key === 'ArrowRight') {
         e.preventDefault()
-        handleReviewDecision('mastered')
+        if (!e.repeat) handleReviewDecision('mastered')
       }
     }
     window.addEventListener('keydown', onKeyDown)

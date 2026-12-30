@@ -10,7 +10,7 @@ import {
 } from 'lucide-react'
 import { WordCardHeader } from '../../components/WordCardHeader'
 import { formatPosAbbr, getThemeConfig } from '../../constants/themes'
-import { speakWord, useActiveSpeechKey } from '../../services/vocabService'
+import { speakWord, useActiveSpeechKey, type SpeechAccent } from '../../services/vocabService'
 import type { EssaySentence, EssayWordDetail, WordSentenceRole } from '../../types/essay'
 import type { WordLearningStatus } from '../../types/progress'
 import type { ThemeMode, VocabGroup, VocabNode } from '../../types/vocab'
@@ -24,6 +24,7 @@ interface EssayWordPanelProps {
   group: VocabGroup | undefined
   detailedWords: string[]
   theme: ThemeMode
+  speechAccent?: SpeechAccent
   progressStatus: WordLearningStatus | null
   onClose: () => void
   onSelectDetailedWord: (word: string) => void
@@ -67,6 +68,7 @@ export function EssayWordPanel({
   group: _group,
   detailedWords,
   theme,
+  speechAccent = 'us',
   progressStatus,
   onClose,
   onSelectDetailedWord,
@@ -272,11 +274,15 @@ export function EssayWordPanel({
                         return (
                           <button
                             type="button"
-                            onClick={() => speakWord(sc.en, scKey)}
+                            onClick={() => speakWord(sc.en, scKey, speechAccent)}
                             className={`p-1 rounded-md shrink-0 transition cursor-pointer ${
                               isScSpeaking ? tCfg.accentSoftClass : `${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`
                             }`}
-                            title={isScSpeaking ? '停止朗读例句' : '朗读例句'}
+                            title={
+                              isScSpeaking
+                                ? '停止朗读例句'
+                                : `朗读例句（${speechAccent === 'uk' ? '英' : '美'}）`
+                            }
                             aria-label={isScSpeaking ? '停止朗读例句' : '朗读例句'}
                           >
                             <Volume2 className={`w-3.5 h-3.5 ${isScSpeaking ? 'animate-pulse' : ''}`} />

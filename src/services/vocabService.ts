@@ -334,6 +334,85 @@ export const vocabService: VocabDataProvider = new JsonVocabProvider(DEFAULT_VOC
 // ==================== Enhanced Pronunciation Controller ====================
 
 export type SpeechAccent = 'us' | 'uk'
+export type SpeechRate = 0.75 | 1 | 1.25
+
+export const SPEECH_RATE_OPTIONS: readonly SpeechRate[] = [0.75, 1, 1.25]
+
+export interface SpeakOptions {
+  rate?: SpeechRate
+  forceRestart?: boolean
+  onEnd?: () => void
+  onError?: () => void
+}
+
+const SPEECH_RATE_STORAGE_KEY = 'word-graph-speech-rate'
+const SPEECH_ACCENT_STORAGE_KEY = 'word-graph-speech-accent'
+
+export function computeWebSpeechRate(rate: SpeechRate = 1): number {
+  return Math.min(2, Math.max(0.5, Number((0.94 * rate).toFixed(2))))
+}
+
+export function getNextPlaybackSentenceId(
+  playlistIds: readonly string[],
+  currentId: string,
+  loopSingle: boolean
+): string | null {
+  if (playlistIds.length === 0) return null
+  if (loopSingle && playlistIds.includes(currentId)) return currentId
+  const idx = playlistIds.indexOf(currentId)
+  if (idx >= 0 && idx + 1 < playlistIds.length) {
+    return playlistIds[idx + 1]
+  }
+  return null
+}
+
+export function getPrevPlaybackSentenceId(
+  playlistIds: readonly string[],
+  currentId: string
+): string | null {
+  const idx = playlistIds.indexOf(currentId)
+  return idx > 0 ? playlistIds[idx - 1] : null
+}
+
+export function loadSavedSpeechRate(): SpeechRate {
+  if (typeof window === 'undefined') return 1
+  try {
+    const raw = Number(localStorage.getItem(SPEECH_RATE_STORAGE_KEY))
+    if (raw === 0.75 || raw === 1 || raw === 1.25) return raw
+  } catch {
+    // ignore storage errors
+  }
+  return 1
+}
+
+export function saveSpeechRate(rate: SpeechRate): void {
+  if (typeof window === 'undefined') return
+  try {
+    localStorage.setItem(SPEECH_RATE_STORAGE_KEY, String(rate))
+  } catch {
+    // ignore storage errors
+  }
+}
+
+export function loadSavedSpeechAccent(): SpeechAccent {
+  if (typeof window === 'undefined') return 'us'
+  try {
+    const raw = localStorage.getItem(SPEECH_ACCENT_STORAGE_KEY)
+    if (raw === 'us' || raw === 'uk') return raw
+  } catch {
+    // ignore storage errors
+  }
+  return 'us'
+}
+
+export function saveSpeechAccent(accent: SpeechAccent): void {
+  if (typeof window === 'undefined') return
+  try {
+    localStorage.setItem(SPEECH_ACCENT_STORAGE_KEY, accent)
+  } catch {
+    // ignore storage errors
+  }
+}
 
 let activeSpeechKey: string | null = null
 let activeAudio: HTMLAudioElement | null = null
@@ -446,10 +525,14 @@ export function stopSpeaking(): void {
 function speakViaWebSpeech(
   text: string,
   session: number,
-  accent: SpeechAccent = 'us'
+  accent: SpeechAccent = 'us',
+  options?: SpeakOptions
 ): boolean {
   if (typeof window === 'undefined' || !('speechSynthesis' in window)) {
-    if (session === speechSessionId) emitSpeechState(null)
+    if (session === speechSessionId) {
+      emitSpeechState(null)
+      options?.onError?.()
+    }
     return false
   }
 
@@ -466,13 +549,13 @@ function speakViaWebSpeech(
     try {
       const utterance = new SpeechSynthesisUtterance(text)
       utterance.lang = accent === 'uk' ? 'en-GB' : 'en-US'
-      utterance.rate = 0.94
+      utterance.rate = computeWebSpeechRate(options?.rate ?? 1)
       const voice = pickBestEnglishVoice(accent)
       if (voice) utterance.voice = voice
 
       // Keep strong reference so Chromium doesn't GC long utterances mid-playback
       activeUtterance = utterance
-      const clearUtterance = () => {
+      const clearUtterance = (failed: boolean) => {
         if (session !== speechSessionId) return
         if (activeUtterance) {
           activeUtterance.onend = null
@@ -480,9 +563,14 @@ function speakViaWebSpeech(
           activeUtterance = null
         }
         emitSpeechState(null)
+        if (failed) {
+          options?.onError?.()
+        } else {
+          options?.onEnd?.()
+        }
       }
-      utterance.onend = clearUtterance
-      utterance.onerror = clearUtterance
+      utterance.onend = () => clearUtterance(false)
+      utterance.onerror = () => clearUtterance(true)
       synth.speak(utterance)
     } catch {
       if (session === speechSessionId) {
@@ -492,6 +580,7 @@ function speakViaWebSpeech(
           activeUtterance = null
         }
         emitSpeechState(null)
+        options?.onError?.()
       }
     }
   }
@@ -514,14 +603,19 @@ const SINGLE_WORD_RE = /^[A-Za-z]+(?:[-'][A-Za-z]+)*$/
  * Play English pronunciation:
  * - Single words try real human dictionary audio (US type=2 / UK type=1) first, falling back seamlessly to Web Speech API.
  * - Sentences/paragraphs use upgraded Web Speech API with best available en-US / en-GB voice.
- * - Clicking the same playing key again toggles playback off.
+ * - Clicking the same playing key again toggles playback off unless forceRestart is set.
  */
-export function speakWord(text: string, key?: string, accent: SpeechAccent = 'us'): boolean {
+export function speakWord(
+  text: string,
+  key?: string,
+  accent: SpeechAccent = 'us',
+  options?: SpeakOptions
+): boolean {
   const clean = text.trim()
   if (!clean || typeof window === 'undefined') return false
 
   const targetKey = key ?? `${accent}:${clean}`
-  if (activeSpeechKey === targetKey) {
+  if (!options?.forceRestart && activeSpeechKey === targetKey) {
     stopSpeaking()
     return false
   }
@@ -535,6 +629,7 @@ export function speakWord(text: string, key?: string, accent: SpeechAccent = 'us
     const audio = new Audio(
       `https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(clean.toLowerCase())}&type=${youdaoType}`
     )
+    audio.playbackRate = options?.rate ?? 1
     activeAudio = audio
     let settled = false
 
@@ -546,12 +641,13 @@ export function speakWord(text: string, key?: string, accent: SpeechAccent = 'us
         pendingTimer = null
       }
       if (activeAudio === audio) {
+        activeAudio.onplaying = null
         activeAudio.onended = null
         activeAudio.onerror = null
         activeAudio.pause()
         activeAudio = null
       }
-      speakViaWebSpeech(clean, session, accent)
+      speakViaWebSpeech(clean, session, accent, options)
     }
 
     // Fast fallback if remote audio hangs on restricted networks
@@ -568,6 +664,7 @@ export function speakWord(text: string, key?: string, accent: SpeechAccent = 'us
       if (session === speechSessionId) {
         activeAudio = null
         emitSpeechState(null)
+        options?.onEnd?.()
       }
     }
     audio.onerror = fallback
@@ -579,5 +676,5 @@ export function speakWord(text: string, key?: string, accent: SpeechAccent = 'us
     return true
   }
 
-  return speakViaWebSpeech(clean, session, accent)
+  return speakViaWebSpeech(clean, session, accent, options)
 }

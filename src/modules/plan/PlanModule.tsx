@@ -40,6 +40,7 @@ import {
   getMaxCheckedDay,
   MAX_PLAN_DAYS,
   MIN_PLAN_DAYS,
+  selectReviewFocusSentenceIds,
 } from '../../services/planService'
 import { summarizeDeckProgress } from '../../services/progressService'
 import {
@@ -382,15 +383,16 @@ export function PlanModule({
   }, [selectedDay, progressMap, wordFilter])
 
   const recentReviewSentenceIds = useMemo(() => {
-    if (!activeSchedule || !selectedDay || !selectedDay.isReviewDay) return []
-    const ids = new Set<string>()
-    for (const srcDay of selectedDay.reviewSourceDays) {
-      const src = activeSchedule.days[srcDay - 1]
-      if (!src) continue
-      for (const sid of src.sentenceIds) ids.add(sid)
-    }
-    return Array.from(ids).slice(0, 6)
-  }, [activeSchedule, selectedDay])
+    if (!bundle || !activeSchedule || !selectedDay || !selectedDay.isReviewDay) return []
+    return selectReviewFocusSentenceIds(
+      bundle.essay,
+      bundle.dataset.nodes,
+      activeSchedule,
+      selectedDay,
+      progressMap,
+      6
+    )
+  }, [bundle, activeSchedule, selectedDay, progressMap])
 
   const dictationWordKeys = useMemo(() => {
     if (!selectedDay) return []

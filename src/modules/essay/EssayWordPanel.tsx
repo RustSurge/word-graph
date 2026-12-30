@@ -10,6 +10,7 @@ import {
 } from 'lucide-react'
 import { WordCardHeader } from '../../components/WordCardHeader'
 import { formatPosAbbr, getThemeConfig } from '../../constants/themes'
+import { maskClozeWordsInSentence } from '../../services/clozeService'
 import { speakWord, useActiveSpeechKey, type SpeechAccent } from '../../services/vocabService'
 import type { EssaySentence, EssayWordDetail, WordSentenceRole } from '../../types/essay'
 import type { WordLearningStatus } from '../../types/progress'
@@ -26,6 +27,7 @@ interface EssayWordPanelProps {
   theme: ThemeMode
   speechAccent?: SpeechAccent
   progressStatus: WordLearningStatus | null
+  maskedClozeWords?: readonly string[]
   onClose: () => void
   onSelectDetailedWord: (word: string) => void
   onJumpToGraph: (nodeId: string) => void
@@ -70,6 +72,7 @@ export function EssayWordPanel({
   theme,
   speechAccent = 'us',
   progressStatus,
+  maskedClozeWords,
   onClose,
   onSelectDetailedWord,
   onJumpToGraph,
@@ -121,6 +124,11 @@ export function EssayWordPanel({
   const pos = detail?.pos ?? vocabNode?.pos ?? ''
   const meaning = detail?.meaning ?? vocabNode?.meaning ?? '语境辅助词'
   const meanings = detail?.meanings ?? vocabNode?.meanings
+  const safeSentenceEn = sentence
+    ? maskedClozeWords && maskedClozeWords.length > 0
+      ? maskClozeWordsInSentence(sentence.en, maskedClozeWords)
+      : sentence.en
+    : ''
 
   return (
     <>
@@ -206,7 +214,7 @@ export function EssayWordPanel({
 
                 {sentence && (
                   <p className={`text-xs leading-relaxed mb-2.5 pb-2.5 border-b ${tCfg.borderClass}`}>
-                    {renderHighlightedSentence(sentence.en, displayWord, accent, tCfg.isDark)}
+                    {renderHighlightedSentence(safeSentenceEn, displayWord, accent, tCfg.isDark)}
                   </p>
                 )}
 
@@ -325,7 +333,7 @@ export function EssayWordPanel({
               <section className={`rounded-xl p-3.5 border ${tCfg.subtleBgClass} ${tCfg.borderClass}`}>
                 <div className="text-xs font-bold mb-1.5">所在句子</div>
                 <p className="text-xs leading-relaxed">
-                  {renderHighlightedSentence(sentence.en, displayWord, accent, tCfg.isDark)}
+                  {renderHighlightedSentence(safeSentenceEn, displayWord, accent, tCfg.isDark)}
                 </p>
                 <p className={`text-xs mt-1.5 ${tCfg.mutedTextClass}`}>{sentence.zh}</p>
               </section>

@@ -207,6 +207,7 @@ export function EssayModule({
   onBackToPlan,
 }: EssayModuleProps) {
   const activeDeck = getDeckById(activeDeckId)
+  const matchingPlanFocus = planFocus && planFocus.deckId === activeDeckId ? planFocus : null
   const { essay, loading, error } = useEssayData(activeDeck.essayUrl)
   const [selection, setSelection] = useState<ActiveSelection | null>(null)
   const [initialized, setInitialized] = useState(false)
@@ -227,6 +228,15 @@ export function EssayModule({
   const [clozeFrozenKeys, setClozeFrozenKeys] = useState<Set<string> | null>(null)
   const [clozeAnswers, setClozeAnswers] = useState<Record<string, ClozeAnswerEntry>>({})
   const clozeInputRefs = useRef<Record<string, HTMLInputElement | null>>({})
+  const clozeAnswersRef = useRef<Record<string, ClozeAnswerEntry>>(clozeAnswers)
+  clozeAnswersRef.current = clozeAnswers
+  const clozeDataRef = useRef<{
+    blanks: ClozeBlankSpec[]
+    blankByKey: Map<string, ClozeBlankSpec>
+  }>({
+    blanks: [],
+    blankByKey: new Map(),
+  })
 
   // In-essay quick word search
   const [essayQuery, setEssayQuery] = useState('')
@@ -309,7 +319,7 @@ export function EssayModule({
 
   // Only once on very first open (desktop): pre-select the very first word of Sentence 1
   useEffect(() => {
-    if (!essay || !isVisible || initialized || pendingFocusWordId) return
+    if (!essay || !isVisible || initialized || pendingFocusWordId || matchingPlanFocus) return
     setInitialized(true)
     if (typeof window !== 'undefined' && window.innerWidth >= 1024) {
       const firstSentence = essay.paragraphs[0]?.sentences[0]
@@ -322,7 +332,7 @@ export function EssayModule({
         }
       }
     }
-  }, [essay, isVisible, initialized, pendingFocusWordId, compoundMatcher])
+  }, [essay, isVisible, initialized, pendingFocusWordId, matchingPlanFocus, compoundMatcher])
 
   // Handle cross-module jump from Graph -> Essay: locate sentence containing the word & scroll smoothly
   useEffect(() => {
@@ -551,7 +561,55 @@ export function EssayModule({
     }
   }, [])
 
+  const focusClozeBlank = useCallback((blankKey: string) => {
+    if (scrollRafRef.current !== null) {
+      cancelAnimationFrame(scrollRafRef.current)
+      scrollRafRef.current = null
+    }
+    scrollRafRef.current = requestAnimationFrame(() => {
+      scrollRafRef.current = null
+      const el = clozeInputRefs.current[blankKey]
+      if (!el) return
+      el.scrollIntoView({ behavior: 'smooth', block: 'center' })
+      el.focus({ preventScroll: true })
+    })
+  }, [])
+
   const handlePickEssaySearch = (item: (typeof searchableWords)[number]) => {
+    const lowerTarget = item.word.toLowerCase()
+    if (clozeActive) {
+      const unsolvedTarget =
+        clozeDataRef.current.blanks.find(
+          (b) =>
+            b.sentenceId === item.sentenceId &&
+            b.lookupKey === lowerTarget &&
+            clozeAnswersRef.current[b.blankKey]?.state !== 'correct' &&
+            clozeAnswersRef.current[b.blankKey]?.state !== 'revealed'
+        ) ??
+        clozeDataRef.current.blanks.find(
+          (b) =>
+            b.lookupKey === lowerTarget &&
+            clozeAnswersRef.current[b.blankKey]?.state !== 'correct' &&
+            clozeAnswersRef.current[b.blankKey]?.state !== 'revealed'
+        )
+      if (unsolvedTarget) {
+        const ownerPara = essay?.paragraphs.find((p) =>
+          p.sentences.some((s) => s.id === unsolvedTarget.sentenceId)
+        )
+        if (ownerPara) {
+          programmaticTargetTopRef.current = null
+          programmaticLockUntilRef.current = Date.now() + 900
+          setActiveParaId(ownerPara.id)
+        }
+        setEssayQuery('')
+        setSearchFocused(false)
+        setSearchActiveIdx(0)
+        searchInputRef.current?.blur()
+        focusClozeBlank(unsolvedTarget.blankKey)
+        return
+      }
+    }
+
     const wasFiltered = onlyNewSentences
     setInitialized(true)
     if (wasFiltered) setOnlyNewSentences(false)
@@ -562,7 +620,7 @@ export function EssayModule({
       setActiveParaId(ownerPara.id)
     }
     setSelection({
-      word: item.word.toLowerCase(),
+      word: lowerTarget,
       sentenceId: item.sentenceId,
       wordIndex: item.wordIndex,
     })
@@ -692,13 +750,65 @@ export function EssayModule({
     return { sentencesWithNew, newOccurrences }
   }, [essay, renderedTokensBySentence, progressMap])
 
+  const effectiveNewSentenceIdSet = useMemo(() => {
+    if (
+      !clozeActive ||
+      clozeSource !== 'new' ||
+      !clozeFrozenKeys ||
+      clozeFrozenKeys.size === 0 ||
+      !essay
+    ) {
+      return essayNewState.sentencesWithNew
+    }
+    const merged = new Set(essayNewState.sentencesWithNew)
+    for (const para of essay.paragraphs) {
+      for (const s of para.sentences) {
+        if (merged.has(s.id)) continue
+        const tokens = renderedTokensBySentence.get(s.id) ?? []
+        if (tokens.some((seg) => seg.isWord && seg.lookupKey && clozeFrozenKeys.has(seg.lookupKey))) {
+          merged.add(s.id)
+        }
+      }
+    }
+    return merged
+  }, [
+    clozeActive,
+    clozeSource,
+    clozeFrozenKeys,
+    essay,
+    essayNewState.sentencesWithNew,
+    renderedTokensBySentence,
+  ])
+
   useEffect(() => {
-    if (onlyNewSentences && essayNewState.sentencesWithNew.size === 0) {
+    if (onlyNewSentences && effectiveNewSentenceIdSet.size === 0) {
       setOnlyNewSentences(false)
     }
-  }, [onlyNewSentences, essayNewState.sentencesWithNew.size])
+  }, [onlyNewSentences, effectiveNewSentenceIdSet.size])
 
   const handleJumpNextNewWord = () => {
+    if (clozeActive) {
+      const unsolved = clozeDataRef.current.blanks.filter((b) => {
+        const st = clozeAnswersRef.current[b.blankKey]?.state
+        return st !== 'correct' && st !== 'revealed'
+      })
+      if (unsolved.length > 0) {
+        const activeEl = document.activeElement
+        const curIdx = unsolved.findIndex((b) => clozeInputRefs.current[b.blankKey] === activeEl)
+        const nextBlank = unsolved[(curIdx + 1) % unsolved.length]
+        const ownerPara = essay?.paragraphs.find((p) =>
+          p.sentences.some((s) => s.id === nextBlank.sentenceId)
+        )
+        if (ownerPara) {
+          programmaticTargetTopRef.current = null
+          programmaticLockUntilRef.current = Date.now() + 900
+          setActiveParaId(ownerPara.id)
+        }
+        focusClozeBlank(nextBlank.blankKey)
+        return
+      }
+    }
+
     const list = essayNewState.newOccurrences
     if (list.length === 0) return
     const curIdx = selection
@@ -815,12 +925,12 @@ export function EssayModule({
     for (const para of essay.paragraphs) {
       const chapterLabel = para.titleZh.replace(/^[一二三四五六七八九十百]+、/, '')
       for (const s of para.sentences) {
-        if (onlyNewSentences && !essayNewState.sentencesWithNew.has(s.id)) continue
+        if (onlyNewSentences && !effectiveNewSentenceIdSet.has(s.id)) continue
         list.push({ id: s.id, en: s.en, paraId: para.id, chapterLabel })
       }
     }
     return list
-  }, [essay, onlyNewSentences, essayNewState.sentencesWithNew])
+  }, [essay, onlyNewSentences, effectiveNewSentenceIdSet])
 
   const visiblePlaylistMap = useMemo(
     () => new Map(visiblePlaylist.map((item) => [item.id, item])),
@@ -851,7 +961,6 @@ export function EssayModule({
     [activePlaylist]
   )
 
-  const matchingPlanFocus = planFocus && planFocus.deckId === activeDeckId ? planFocus : null
   const planFocusSentenceIdSet = useMemo(
     () => (matchingPlanFocus ? new Set(matchingPlanFocus.sentenceIds) : null),
     [matchingPlanFocus]
@@ -867,6 +976,13 @@ export function EssayModule({
     () => (essay ? essay.paragraphs.flatMap((p) => p.sentences) : []),
     [essay]
   )
+  const visibleEssaySentences = useMemo(
+    () =>
+      onlyNewSentences
+        ? allEssaySentences.filter((s) => effectiveNewSentenceIdSet.has(s.id))
+        : allEssaySentences,
+    [allEssaySentences, onlyNewSentences, effectiveNewSentenceIdSet]
+  )
 
   const snapshotCurrentNewKeys = useCallback((): Set<string> => {
     const keys = new Set<string>()
@@ -881,7 +997,7 @@ export function EssayModule({
       return { blanks: [] as ClozeBlankSpec[], blankByKey: new Map<string, ClozeBlankSpec>() }
     }
     return buildEssayClozeBlanks({
-      sentences: allEssaySentences,
+      sentences: visibleEssaySentences,
       tokensBySentence: renderedTokensBySentence,
       mode: clozeSource,
       progressMap,
@@ -896,7 +1012,7 @@ export function EssayModule({
   }, [
     clozeActive,
     essay,
-    allEssaySentences,
+    visibleEssaySentences,
     renderedTokensBySentence,
     clozeSource,
     progressMap,
@@ -906,6 +1022,65 @@ export function EssayModule({
     planFocusSentenceIdSet,
     planClozeWordKeySet,
     clozeCoreSeed,
+  ])
+  clozeDataRef.current = clozeData
+
+  const unsolvedClozeState = useMemo(() => {
+    const blankKeys = new Set<string>()
+    const lookupKeys = new Set<string>()
+    const wordsBySentence = new Map<string, string[]>()
+    if (!clozeActive) return { blankKeys, lookupKeys, wordsBySentence }
+    for (const b of clozeData.blanks) {
+      const st = clozeAnswers[b.blankKey]?.state
+      if (st === 'correct' || st === 'revealed') continue
+      blankKeys.add(b.blankKey)
+      lookupKeys.add(b.lookupKey)
+      const list = wordsBySentence.get(b.sentenceId)
+      if (list) {
+        list.push(b.expectedSurface, b.lookupKey)
+      } else {
+        wordsBySentence.set(b.sentenceId, [b.expectedSurface, b.lookupKey])
+      }
+    }
+    return { blankKeys, lookupKeys, wordsBySentence }
+  }, [clozeActive, clozeData.blanks, clozeAnswers])
+
+  const visibleDetailedWordList = useMemo(
+    () =>
+      clozeActive
+        ? detailedWordList.filter((w) => !unsolvedClozeState.lookupKeys.has(w.toLowerCase()))
+        : detailedWordList,
+    [clozeActive, detailedWordList, unsolvedClozeState.lookupKeys]
+  )
+
+  // Clear right-panel word detail whenever it would spoil an unsolved Cloze blank
+  useEffect(() => {
+    if (!clozeActive || !selection) return
+    const selLower = selection.word.toLowerCase()
+    const hitsUnsolved = clozeData.blanks.some((b) => {
+      if (b.lookupKey !== selLower) return false
+      const st = clozeAnswersRef.current[b.blankKey]?.state
+      return st !== 'correct' && st !== 'revealed'
+    })
+    if (hitsUnsolved) {
+      setSelection(null)
+    }
+  }, [clozeActive, clozeData, selection])
+
+  // Fall back away from 'plan' Cloze source if user dismissed the study-plan banner
+  useEffect(() => {
+    if (!clozeActive || clozeSource !== 'plan') return
+    if (planClozeWordKeySet && planClozeWordKeySet.size > 0) return
+    const nextSource: ClozeSourceMode = essayNewState.sentencesWithNew.size > 0 ? 'new' : 'core'
+    setClozeSource(nextSource)
+    setClozeFrozenKeys(nextSource === 'new' ? snapshotCurrentNewKeys() : null)
+    setClozeAnswers({})
+  }, [
+    clozeActive,
+    clozeSource,
+    planClozeWordKeySet,
+    essayNewState.sentencesWithNew.size,
+    snapshotCurrentNewKeys,
   ])
 
   const clozeStats = useMemo(() => {
@@ -923,6 +1098,14 @@ export function EssayModule({
       done: correct + revealed,
     }
   }, [clozeData.blanks, clozeAnswers])
+
+  const hasClozeInteraction = useMemo(
+    () =>
+      Object.values(clozeAnswers).some(
+        (e) => e.value.length > 0 || e.state !== 'idle' || e.hintShown
+      ),
+    [clozeAnswers]
+  )
 
   const activateCloze = useCallback(
     (preferredSource?: ClozeSourceMode) => {
@@ -944,7 +1127,7 @@ export function EssayModule({
       // Hide right-panel word detail if it would spoil one of the blank targets
       if (selection) {
         const preview = buildEssayClozeBlanks({
-          sentences: allEssaySentences,
+          sentences: visibleEssaySentences,
           tokensBySentence: renderedTokensBySentence,
           mode: nextSource,
           progressMap,
@@ -968,7 +1151,7 @@ export function EssayModule({
       essayNewState.sentencesWithNew.size,
       snapshotCurrentNewKeys,
       selection,
-      allEssaySentences,
+      visibleEssaySentences,
       renderedTokensBySentence,
       progressMap,
       nodeMap,
@@ -991,6 +1174,22 @@ export function EssayModule({
       setClozeFrozenKeys(snapshotCurrentNewKeys())
     }
   }, [clozeSource, snapshotCurrentNewKeys])
+
+  const handleRetryRevealedCloze = useCallback(() => {
+    const firstRevealed = clozeData.blanks.find(
+      (b) => clozeAnswersRef.current[b.blankKey]?.state === 'revealed'
+    )
+    setClozeAnswers((prev) => {
+      const next: Record<string, ClozeAnswerEntry> = {}
+      for (const [k, entry] of Object.entries(prev)) {
+        if (entry.state !== 'revealed') next[k] = entry
+      }
+      return next
+    })
+    if (firstRevealed) {
+      focusClozeBlank(firstRevealed.blankKey)
+    }
+  }, [clozeData.blanks, focusClozeBlank])
 
   const checkClozeBlank = useCallback(
     (blank: ClozeBlankSpec, advanceOnCorrect: boolean) => {
@@ -1026,14 +1225,17 @@ export function EssayModule({
         }
         if (advanceOnCorrect) {
           const curIdx = clozeData.blanks.findIndex((b) => b.blankKey === blank.blankKey)
-          const nextBlank = clozeData.blanks.slice(curIdx + 1).find((b) => {
+          const ordered =
+            curIdx >= 0
+              ? [...clozeData.blanks.slice(curIdx + 1), ...clozeData.blanks.slice(0, curIdx)]
+              : clozeData.blanks
+          const nextBlank = ordered.find((b) => {
+            if (b.blankKey === blank.blankKey) return false
             const st = clozeAnswers[b.blankKey]?.state
             return st !== 'correct' && st !== 'revealed'
           })
           if (nextBlank) {
-            requestAnimationFrame(() => {
-              clozeInputRefs.current[nextBlank.blankKey]?.focus()
-            })
+            focusClozeBlank(nextBlank.blankKey)
           }
         }
       } else {
@@ -1049,13 +1251,15 @@ export function EssayModule({
         onSetWordStatus(blank.lookupKey, 'new')
       }
     },
-    [clozeAnswers, clozeAutoMarkKnown, clozeData.blanks, onSetWordStatus]
+    [clozeAnswers, clozeAutoMarkKnown, clozeData.blanks, focusClozeBlank, onSetWordStatus]
   )
 
   const handleClozeHintOrReveal = useCallback(
     (blank: ClozeBlankSpec) => {
       const current = clozeAnswers[blank.blankKey]
-      if (!current?.hintShown && current?.state !== 'wrong') {
+      const hintAlreadyVisible =
+        clozeShowAllHints || Boolean(current?.hintShown) || current?.state === 'wrong'
+      if (!hintAlreadyVisible) {
         setClozeAnswers((prev) => ({
           ...prev,
           [blank.blankKey]: {
@@ -1078,7 +1282,7 @@ export function EssayModule({
       }))
       onSetWordStatus(blank.lookupKey, 'new')
     },
-    [clozeAnswers, onSetWordStatus]
+    [clozeAnswers, clozeShowAllHints, onSetWordStatus]
   )
 
   const playerConfigRef = useRef({
@@ -1421,7 +1625,7 @@ export function EssayModule({
     }
     const targetIds = matchingPlanFocus.sentenceIds
     const hasHiddenPlanSentence =
-      onlyNewSentences && targetIds.some((id) => !essayNewState.sentencesWithNew.has(id))
+      onlyNewSentences && targetIds.some((id) => !effectiveNewSentenceIdSet.has(id))
     if (hasHiddenPlanSentence) {
       setOnlyNewSentences(false)
       return
@@ -1432,6 +1636,7 @@ export function EssayModule({
     if (!firstItem) return
 
     handledPlanFocusIdRef.current = focusKey
+    setInitialized(true)
 
     if (matchingPlanFocus.clozeMode === true) {
       activateCloze(
@@ -1464,7 +1669,7 @@ export function EssayModule({
     essay,
     matchingPlanFocus,
     onlyNewSentences,
-    essayNewState.sentencesWithNew,
+    effectiveNewSentenceIdSet,
     visiblePlaylistMap,
     activateCloze,
     playSentenceById,
@@ -1551,19 +1756,25 @@ export function EssayModule({
           : essay.paragraphs[0]?.sentences[0]
         if (!currentSentence) return
 
-        const words = (renderedTokensBySentence.get(currentSentence.id) ?? [])
-          .filter((seg) => seg.isWord && seg.lookupKey)
-          .map((seg) => seg.lookupKey as string)
-        if (words.length === 0) return
+        const selectableWords = (renderedTokensBySentence.get(currentSentence.id) ?? []).filter(
+          (seg) =>
+            seg.isWord &&
+            seg.lookupKey &&
+            !(clozeActive && unsolvedClozeState.blankKeys.has(`${currentSentence.id}:${seg.wordIndex}`))
+        )
+        if (selectableWords.length === 0) return
 
         e.preventDefault()
 
         let currentIdx = -1
         if (selection && selection.sentenceId === currentSentence.id) {
-          if (typeof selection.wordIndex === 'number' && selection.wordIndex < words.length) {
-            currentIdx = selection.wordIndex
-          } else {
-            currentIdx = words.indexOf(selection.word.toLowerCase())
+          if (typeof selection.wordIndex === 'number') {
+            currentIdx = selectableWords.findIndex((seg) => seg.wordIndex === selection.wordIndex)
+          }
+          if (currentIdx === -1) {
+            currentIdx = selectableWords.findIndex(
+              (seg) => seg.lookupKey === selection.word.toLowerCase()
+            )
           }
         }
 
@@ -1572,19 +1783,30 @@ export function EssayModule({
           currentIdx === -1
             ? delta > 0
               ? 0
-              : words.length - 1
-            : (currentIdx + delta + words.length) % words.length
+              : selectableWords.length - 1
+            : (currentIdx + delta + selectableWords.length) % selectableWords.length
 
+        const nextSeg = selectableWords[nextIdx]
         setSelection({
-          word: words[nextIdx],
+          word: nextSeg.lookupKey as string,
           sentenceId: currentSentence.id,
-          wordIndex: nextIdx,
+          wordIndex: nextSeg.wordIndex,
         })
       }
     }
     window.addEventListener('keydown', handleKeyDown)
     return () => window.removeEventListener('keydown', handleKeyDown)
-  }, [isVisible, essay, selection, sentenceMap, renderedTokensBySentence, playerStatus, togglePlayPause])
+  }, [
+    isVisible,
+    essay,
+    selection,
+    sentenceMap,
+    renderedTokensBySentence,
+    playerStatus,
+    togglePlayPause,
+    clozeActive,
+    unsolvedClozeState.blankKeys,
+  ])
 
   return (
     <div className="w-full h-full flex flex-col overflow-hidden">
@@ -1983,7 +2205,8 @@ export function EssayModule({
                         </span>
                       </button>
 
-                      {essayNewState.sentencesWithNew.size > 0 && (
+                      {(essayNewState.sentencesWithNew.size > 0 ||
+                        (onlyNewSentences && effectiveNewSentenceIdSet.size > 0)) && (
                         <>
                           <button
                             type="button"
@@ -2010,7 +2233,12 @@ export function EssayModule({
                             title="只显示包含本词库生词的句子"
                           >
                             <Bookmark className={`w-3 h-3 ${onlyNewSentences ? 'fill-current' : ''}`} />
-                            <span>生词句 {essayNewState.sentencesWithNew.size}</span>
+                            <span>
+                              生词句{' '}
+                              {onlyNewSentences
+                                ? effectiveNewSentenceIdSet.size
+                                : essayNewState.sentencesWithNew.size}
+                            </span>
                           </button>
 
                           <button
@@ -2234,10 +2462,49 @@ export function EssayModule({
                     </div>
 
                     {clozeStats.total > 0 ? (
-                      <span className={`font-mono text-[11px] tabular-nums ${tCfg.mutedTextClass}`}>
-                        已完成 <strong className={tCfg.pageTextClass}>{clozeStats.done}</strong> /{' '}
-                        {clozeStats.total}（答对 {clozeStats.correct} · 看答案 {clozeStats.revealed}）
-                      </span>
+                      clozeStats.done === clozeStats.total ? (
+                        <>
+                          <span
+                            className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-semibold font-mono tabular-nums"
+                            style={{
+                              backgroundColor: tCfg.isDark
+                                ? 'rgba(34, 197, 94, 0.18)'
+                                : 'rgba(22, 163, 74, 0.12)',
+                              color: tCfg.isDark ? '#4ADE80' : '#15803D',
+                            }}
+                          >
+                            <Check className="w-3 h-3 shrink-0" />
+                            <span>
+                              全部完成 · 正确率{' '}
+                              {Math.round((clozeStats.correct / clozeStats.total) * 100)}%
+                            </span>
+                          </span>
+                          {clozeStats.revealed > 0 && (
+                            <button
+                              type="button"
+                              onClick={handleRetryRevealedCloze}
+                              className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-lg border text-[11px] font-medium transition cursor-pointer ${tCfg.borderClass} ${tCfg.hoverBgClass}`}
+                            >
+                              <RotateCcw className="w-3 h-3" />
+                              <span>重练看答案词 ({clozeStats.revealed})</span>
+                            </button>
+                          )}
+                          {clozeSource === 'plan' && onBackToPlan && (
+                            <button
+                              type="button"
+                              onClick={onBackToPlan}
+                              className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-lg text-[11px] font-semibold transition cursor-pointer hover:opacity-90 ${tCfg.accentBtnClass}`}
+                            >
+                              <span>返回计划打卡</span>
+                            </button>
+                          )}
+                        </>
+                      ) : (
+                        <span className={`font-mono text-[11px] tabular-nums ${tCfg.mutedTextClass}`}>
+                          已完成 <strong className={tCfg.pageTextClass}>{clozeStats.done}</strong> /{' '}
+                          {clozeStats.total}（答对 {clozeStats.correct} · 看答案 {clozeStats.revealed}）
+                        </span>
+                      )
                     ) : (
                       <span className={`text-[11px] ${tCfg.mutedTextClass}`}>
                         当前来源暂无挖空词，
@@ -2296,7 +2563,7 @@ export function EssayModule({
 
                     <button
                       type="button"
-                      disabled={clozeStats.done === 0}
+                      disabled={!hasClozeInteraction}
                       onClick={handleResetCloze}
                       className={`inline-flex items-center gap-1 px-2 py-1 rounded-lg border text-[11px] font-medium transition cursor-pointer disabled:opacity-35 disabled:cursor-not-allowed ${tCfg.borderClass} ${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`}
                     >
@@ -2344,7 +2611,7 @@ export function EssayModule({
               <div className="space-y-6 pb-20 lg:pb-6">
                 {essay.paragraphs.map((para) => {
                   const visibleSentences = onlyNewSentences
-                    ? para.sentences.filter((s) => essayNewState.sentencesWithNew.has(s.id))
+                    ? para.sentences.filter((s) => effectiveNewSentenceIdSet.has(s.id))
                     : para.sentences
                   if (visibleSentences.length === 0) return null
                   return (
@@ -2545,6 +2812,7 @@ export function EssayModule({
                                     }
 
                                     const showMask = clozeShowAllHints || Boolean(entry?.hintShown)
+                                    const willReveal = showMask || st === 'wrong'
                                     const placeholder = showMask
                                       ? clozeBlank.firstLetterHint
                                       : clozeBlank.meaningHint ||
@@ -2605,7 +2873,11 @@ export function EssayModule({
                                             if (
                                               cur &&
                                               cur.value.trim().length > 0 &&
-                                              cur.state === 'idle'
+                                              cur.state === 'idle' &&
+                                              isClozeAnswerMatch(
+                                                cur.value,
+                                                clozeBlank.expectedSurface
+                                              )
                                             ) {
                                               checkClozeBlank(clozeBlank, false)
                                             }
@@ -2618,14 +2890,12 @@ export function EssayModule({
                                           onClick={() => handleClozeHintOrReveal(clozeBlank)}
                                           className={`inline-flex items-center justify-center w-4 h-4 rounded-full text-[10px] font-bold transition cursor-pointer shrink-0 ${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`}
                                           title={
-                                            !entry?.hintShown && st !== 'wrong'
+                                            !willReveal
                                               ? `提示：${clozeBlank.meaningHint || clozeBlank.firstLetterHint}`
                                               : '显示答案（并保留在生词本）'
                                           }
                                           aria-label={
-                                            !entry?.hintShown && st !== 'wrong'
-                                              ? '显示首字母提示'
-                                              : '显示正确答案'
+                                            !willReveal ? '显示首字母提示' : '显示正确答案'
                                           }
                                         >
                                           ?
@@ -2873,11 +3143,16 @@ export function EssayModule({
               sentenceRole={selectedSentenceRole}
               vocabNode={selectedVocabNode}
               group={selectedGroup}
-              detailedWords={detailedWordList}
+              detailedWords={visibleDetailedWordList}
               theme={theme}
               speechAccent={speechAccent}
               progressStatus={
                 lowerSelected ? (progressMap[lowerSelected]?.status ?? null) : null
+              }
+              maskedClozeWords={
+                clozeActive && selection
+                  ? unsolvedClozeState.wordsBySentence.get(selection.sentenceId)
+                  : undefined
               }
               onClose={() => setSelection(null)}
               onSelectDetailedWord={handleSelectSentence1Word}

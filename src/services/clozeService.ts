@@ -57,6 +57,20 @@ export function buildFirstLetterHint(surface: string): string {
   return out
 }
 
+function escapeRegExp(str: string): string {
+  return str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+}
+
+export function maskClozeWordsInSentence(sentenceEn: string, words: readonly string[]): string {
+  const unique = Array.from(
+    new Set(words.map((w) => w.trim()).filter((w) => w.length > 0))
+  ).sort((a, b) => b.length - a.length)
+  if (unique.length === 0) return sentenceEn
+  const alts = unique.map((w) => escapeRegExp(w).replace(/\s+/g, '\\s+')).join('|')
+  const regex = new RegExp(`(?<![A-Za-z])(?:${alts})(?![A-Za-z])`, 'gi')
+  return sentenceEn.replace(regex, '_____')
+}
+
 function conciseMeaningHint(raw: string): string {
   const trimmed = raw.trim()
   if (!trimmed) return ''

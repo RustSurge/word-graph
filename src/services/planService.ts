@@ -20,6 +20,7 @@ export const EBBINGHAUS_OFFSETS = [1, 2, 4, 7, 15] as const
 const GUEST_PLAN_STORAGE_KEY = 'word-graph-guest-plan-v1'
 const USER_PLAN_KEY_PREFIX = 'word-graph-user-plan-v1:'
 const USER_PLAN_DIRTY_KEY_PREFIX = 'word-graph-user-plan-dirty-v1:'
+const USER_PLAN_DELETED_KEY_PREFIX = 'word-graph-user-plan-deleted-v1:'
 const VALID_DECK_IDS = new Set(VOCAB_DECKS.map((d) => d.id))
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/
 
@@ -717,6 +718,59 @@ export function buildStudyPlanSchedule(
   }
 }
 
+export function selectReviewFocusSentenceIds(
+  essay: EssayDataset,
+  nodes: VocabNode[],
+  schedule: StudyPlanSchedule,
+  day: PlanDayItem,
+  progressMap: WordProgressMap,
+  limit = 6
+): string[] {
+  if (!day.isReviewDay || limit <= 0) return []
+  const allSentences = extractSentenceDeckWords(essay, nodes)
+  const sentenceInfoById = new Map(
+    allSentences.map((s, orderIdx) => [s.id, { orderIdx, allWordKeys: s.allWordKeys }])
+  )
+
+  const candidateIds = new Set<string>()
+  for (const srcDay of day.reviewSourceDays) {
+    const src = schedule.days[srcDay - 1]
+    if (!src) continue
+    for (const sid of src.sentenceIds) {
+      if (sentenceInfoById.has(sid)) candidateIds.add(sid)
+    }
+  }
+
+  const candidates = Array.from(candidateIds)
+  if (candidates.length <= limit) {
+    return candidates.sort(
+      (a, b) => (sentenceInfoById.get(a)?.orderIdx ?? 0) - (sentenceInfoById.get(b)?.orderIdx ?? 0)
+    )
+  }
+
+  const reviewSet = new Set(day.reviewWordKeys)
+  const scored = candidates.map((id) => {
+    const info = sentenceInfoById.get(id)!
+    let hitCount = 0
+    let score = 0
+    for (const wk of info.allWordKeys) {
+      if (!reviewSet.has(wk)) continue
+      hitCount += 1
+      score += progressMap[wk]?.status === 'new' ? 3 : 1
+    }
+    return { id, orderIdx: info.orderIdx, hitCount, score }
+  })
+
+  scored.sort(
+    (a, b) => b.score - a.score || b.hitCount - a.hitCount || b.orderIdx - a.orderIdx
+  )
+
+  return scored
+    .slice(0, limit)
+    .sort((a, b) => a.orderIdx - b.orderIdx)
+    .map((item) => item.id)
+}
+
 // ==================== Local Storage & Cloud Sync Helpers ====================
 
 export function loadGuestStudyPlan(): StudyPlanStore | null {
@@ -806,6 +860,60 @@ export function saveUserPlanDirty(userId: number, dirty: boolean): void {
   } catch {
     // ignore storage errors
   }
+}
+
+function getUserPlanDeletedKey(userId: number): string {
+  return `${USER_PLAN_DELETED_KEY_PREFIX}${userId}`
+}
+
+export function loadPendingDeletedPlanDecks(userId: number): string[] {
+  if (typeof window === 'undefined') return []
+  try {
+    const raw = localStorage.getItem(getUserPlanDeletedKey(userId))
+    if (!raw) return []
+    const parsed = JSON.parse(raw) as unknown
+    if (!Array.isArray(parsed)) return []
+    const out = new Set<string>()
+    for (const item of parsed) {
+      if (typeof item === 'string' && VALID_DECK_IDS.has(item)) {
+        out.add(item)
+      }
+    }
+    return Array.from(out)
+  } catch {
+    return []
+  }
+}
+
+export function savePendingDeletedPlanDecks(userId: number, deckIds: readonly string[]): void {
+  if (typeof window === 'undefined') return
+  try {
+    const key = getUserPlanDeletedKey(userId)
+    const unique = Array.from(new Set(deckIds.filter((id) => VALID_DECK_IDS.has(id))))
+    if (unique.length === 0) {
+      localStorage.removeItem(key)
+    } else {
+      localStorage.setItem(key, JSON.stringify(unique))
+    }
+  } catch {
+    // ignore storage errors
+  }
+}
+
+export function recordPendingDeletedPlanDeck(userId: number, deckId: string): void {
+  if (!VALID_DECK_IDS.has(deckId)) return
+  const current = loadPendingDeletedPlanDecks(userId)
+  if (current.includes(deckId)) return
+  savePendingDeletedPlanDecks(userId, [...current, deckId])
+}
+
+export function clearPendingDeletedPlanDeck(userId: number, deckId: string): void {
+  const current = loadPendingDeletedPlanDecks(userId)
+  if (!current.includes(deckId)) return
+  savePendingDeletedPlanDecks(
+    userId,
+    current.filter((id) => id !== deckId)
+  )
 }
 
 async function parseJsonSafe(res: Response): Promise<Record<string, unknown> | null> {

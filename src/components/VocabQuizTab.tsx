@@ -43,7 +43,7 @@ interface VocabQuizTabProps {
 }
 
 function normalizeSpelling(raw: string): string {
-  return raw.trim().toLowerCase().replace(/\s+/g, ' ')
+  return raw.trim().toLowerCase().replace(/['’]/g, "'").replace(/\s+/g, ' ')
 }
 
 export function VocabQuizTab({

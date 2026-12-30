@@ -36,6 +36,7 @@ import {
 import { useEssayData } from '../../hooks/useEssayData'
 import { useGlobalDeckSearch } from '../../hooks/useGlobalDeckSearch'
 import {
+  buildScopedPlaylistIds,
   getNextPlaybackSentenceId,
   getPrevPlaybackSentenceId,
   loadSavedSpeechAccent,
@@ -46,6 +47,7 @@ import {
   stopSpeaking,
   useActiveSpeechKey,
   type GlobalSearchMatch,
+  type PlaybackScope,
   type SpeechAccent,
   type SpeechRate,
 } from '../../services/vocabService'
@@ -207,6 +209,8 @@ export function EssayModule({
   // Continuous sentence audio player state
   const [playerStatus, setPlayerStatus] = useState<'idle' | 'playing' | 'paused'>('idle')
   const [playerSentenceId, setPlayerSentenceId] = useState<string | null>(null)
+  const [playerScope, setPlayerScope] = useState<PlaybackScope>('all')
+  const [playerScopeParaId, setPlayerScopeParaId] = useState<string | null>(null)
   const [speechRate, setSpeechRate] = useState<SpeechRate>(loadSavedSpeechRate)
   const [speechAccent, setSpeechAccent] = useState<SpeechAccent>(loadSavedSpeechAccent)
   const [loopSentence, setLoopSentence] = useState(false)
@@ -776,27 +780,46 @@ export function EssayModule({
     return list
   }, [essay, onlyNewSentences, essayNewState.sentencesWithNew])
 
-  const visiblePlaylistIds = useMemo(() => visiblePlaylist.map((item) => item.id), [visiblePlaylist])
   const visiblePlaylistMap = useMemo(
     () => new Map(visiblePlaylist.map((item) => [item.id, item])),
     [visiblePlaylist]
   )
+  const activePlaylist = useMemo(() => {
+    if (playerScope === 'para' && playerScopeParaId) {
+      return visiblePlaylist.filter((item) => item.paraId === playerScopeParaId)
+    }
+    return visiblePlaylist
+  }, [visiblePlaylist, playerScope, playerScopeParaId])
+  const activePlaylistIds = useMemo(
+    () => buildScopedPlaylistIds(visiblePlaylist, playerScope, playerScopeParaId),
+    [visiblePlaylist, playerScope, playerScopeParaId]
+  )
+  const activePlaylistMap = useMemo(
+    () => new Map(activePlaylist.map((item) => [item.id, item])),
+    [activePlaylist]
+  )
 
   const playerConfigRef = useRef({
     visiblePlaylist,
-    visiblePlaylistIds,
+    visiblePlaylistMap,
+    activePlaylistIds,
     speechRate,
     speechAccent,
     loopSentence,
     playerStatus,
+    playerScope,
+    playerScopeParaId,
   })
   playerConfigRef.current = {
     visiblePlaylist,
-    visiblePlaylistIds,
+    visiblePlaylistMap,
+    activePlaylistIds,
     speechRate,
     speechAccent,
     loopSentence,
     playerStatus,
+    playerScope,
+    playerScopeParaId,
   }
 
   const clearNextTimer = useCallback(() => {
@@ -842,37 +865,79 @@ export function EssayModule({
     stopSpeaking()
     setPlayerStatus('idle')
     setPlayerSentenceId(null)
+    setPlayerScope('all')
+    setPlayerScopeParaId(null)
     setPlayerError(null)
   }, [clearNextTimer])
 
+  const getChapterAwareStartId = useCallback(() => {
+    const selectionItem = selection ? visiblePlaylistMap.get(selection.sentenceId) : undefined
+    const preferredFromSelection =
+      selectionItem && (!activeParaId || selectionItem.paraId === activeParaId)
+        ? selectionItem.id
+        : null
+    const preferredFromChapter = activeParaId
+      ? visiblePlaylist.find((item) => item.paraId === activeParaId)?.id ?? null
+      : null
+    return preferredFromSelection ?? preferredFromChapter ?? visiblePlaylist[0]?.id ?? null
+  }, [selection, visiblePlaylistMap, activeParaId, visiblePlaylist])
+
   const playSentenceById = useCallback(
-    (sentenceId: string, overrides?: { rate?: SpeechRate; accent?: SpeechAccent }) => {
+    (
+      sentenceId: string,
+      options?: {
+        rate?: SpeechRate
+        accent?: SpeechAccent
+        scope?: PlaybackScope
+        scopeParaId?: string | null
+        resetLoop?: boolean
+      }
+    ) => {
       const cfg = playerConfigRef.current
-      const item = cfg.visiblePlaylist.find((s) => s.id === sentenceId)
+      const item = cfg.visiblePlaylistMap.get(sentenceId)
       if (!item) {
         stopPlayback()
         return
       }
       const wasIdle = cfg.playerStatus === 'idle'
+      const nextScope: PlaybackScope = options?.scope ?? cfg.playerScope
+      const nextScopeParaId =
+        nextScope === 'para' ? (options?.scopeParaId ?? item.paraId) : null
+      const nextLoop = options?.resetLoop ? false : cfg.loopSentence
+      const nextIds = buildScopedPlaylistIds(cfg.visiblePlaylist, nextScope, nextScopeParaId)
+
+      playerConfigRef.current = {
+        ...cfg,
+        playerScope: nextScope,
+        playerScopeParaId: nextScopeParaId,
+        loopSentence: nextLoop,
+        activePlaylistIds: nextIds,
+      }
+
       clearNextTimer()
+      setPlayerScope(nextScope)
+      setPlayerScopeParaId(nextScopeParaId)
+      if (options?.resetLoop) setLoopSentence(false)
       setPlayerError(null)
       setPlayerSentenceId(item.id)
       setPlayerStatus('playing')
       scrollSentenceIntoView(item.id, item.paraId, wasIdle)
 
-      speakWord(item.en, `essay-player:${item.id}`, overrides?.accent ?? cfg.speechAccent, {
-        rate: overrides?.rate ?? cfg.speechRate,
+      speakWord(item.en, `essay-player:${item.id}`, options?.accent ?? cfg.speechAccent, {
+        rate: options?.rate ?? cfg.speechRate,
         forceRestart: true,
         onEnd: () => {
           const latest = playerConfigRef.current
           const nextId = getNextPlaybackSentenceId(
-            latest.visiblePlaylistIds,
+            latest.activePlaylistIds,
             item.id,
             latest.loopSentence
           )
           if (!nextId) {
             setPlayerStatus('idle')
             setPlayerSentenceId(null)
+            setPlayerScope('all')
+            setPlayerScopeParaId(null)
             return
           }
           clearNextTimer()
@@ -898,31 +963,52 @@ export function EssayModule({
       setPlayerStatus('paused')
       return
     }
-    if (playerSentenceId && visiblePlaylistMap.has(playerSentenceId)) {
+    if (playerStatus === 'paused' && playerSentenceId && activePlaylistMap.has(playerSentenceId)) {
       playSentenceById(playerSentenceId)
       return
     }
-    const selectionItem = selection ? visiblePlaylistMap.get(selection.sentenceId) : undefined
-    const preferredFromSelection =
-      selectionItem && (!activeParaId || selectionItem.paraId === activeParaId)
-        ? selectionItem.id
-        : null
-    const preferredFromChapter = activeParaId
-      ? visiblePlaylist.find((item) => item.paraId === activeParaId)?.id ?? null
-      : null
-    const startId = preferredFromSelection ?? preferredFromChapter ?? visiblePlaylist[0]?.id ?? null
+    const startId = getChapterAwareStartId()
     if (startId) {
-      playSentenceById(startId)
+      playSentenceById(startId, { scope: 'all', resetLoop: true })
     }
   }, [
     playerStatus,
     playerSentenceId,
-    visiblePlaylistMap,
-    visiblePlaylist,
-    selection,
-    activeParaId,
+    activePlaylistMap,
+    getChapterAwareStartId,
     clearNextTimer,
     playSentenceById,
+  ])
+
+  const handleTopContinuousToggle = useCallback(() => {
+    if (playerScope === 'all' && playerStatus === 'playing') {
+      togglePlayPause()
+      return
+    }
+    if (
+      playerScope === 'all' &&
+      playerStatus === 'paused' &&
+      playerSentenceId &&
+      visiblePlaylistMap.has(playerSentenceId)
+    ) {
+      playSentenceById(playerSentenceId, { scope: 'all' })
+      return
+    }
+    const startId =
+      playerScope === 'para' && playerSentenceId && visiblePlaylistMap.has(playerSentenceId)
+        ? playerSentenceId
+        : getChapterAwareStartId()
+    if (startId) {
+      playSentenceById(startId, { scope: 'all', resetLoop: true })
+    }
+  }, [
+    playerScope,
+    playerStatus,
+    playerSentenceId,
+    visiblePlaylistMap,
+    togglePlayPause,
+    playSentenceById,
+    getChapterAwareStartId,
   ])
 
   const handleChangeRate = useCallback(
@@ -951,19 +1037,19 @@ export function EssayModule({
 
   const handlePrevSentence = useCallback(() => {
     if (!playerSentenceId) return
-    const prevId = getPrevPlaybackSentenceId(visiblePlaylistIds, playerSentenceId)
+    const prevId = getPrevPlaybackSentenceId(activePlaylistIds, playerSentenceId)
     if (!prevId) return
     if (playerStatus === 'playing') {
       playSentenceById(prevId)
     } else {
-      const target = visiblePlaylistMap.get(prevId)
+      const target = activePlaylistMap.get(prevId)
       setPlayerSentenceId(prevId)
       if (target) scrollSentenceIntoView(target.id, target.paraId)
     }
   }, [
     playerSentenceId,
-    visiblePlaylistIds,
-    visiblePlaylistMap,
+    activePlaylistIds,
+    activePlaylistMap,
     playerStatus,
     playSentenceById,
     scrollSentenceIntoView,
@@ -971,19 +1057,19 @@ export function EssayModule({
 
   const handleNextSentence = useCallback(() => {
     if (!playerSentenceId) return
-    const nextId = getNextPlaybackSentenceId(visiblePlaylistIds, playerSentenceId, false)
+    const nextId = getNextPlaybackSentenceId(activePlaylistIds, playerSentenceId, false)
     if (!nextId) return
     if (playerStatus === 'playing') {
       playSentenceById(nextId)
     } else {
-      const target = visiblePlaylistMap.get(nextId)
+      const target = activePlaylistMap.get(nextId)
       setPlayerSentenceId(nextId)
       if (target) scrollSentenceIntoView(target.id, target.paraId)
     }
   }, [
     playerSentenceId,
-    visiblePlaylistIds,
-    visiblePlaylistMap,
+    activePlaylistIds,
+    activePlaylistMap,
     playerStatus,
     playSentenceById,
     scrollSentenceIntoView,
@@ -1000,6 +1086,8 @@ export function EssayModule({
       clearNextTimer()
       setPlayerStatus('idle')
       setPlayerSentenceId(null)
+      setPlayerScope('all')
+      setPlayerScopeParaId(null)
       setPlayerError(null)
     }
   }, [isVisible, essay, clearNextTimer])
@@ -1017,14 +1105,14 @@ export function EssayModule({
 
   // Stop cleanly if the currently active sentence is filtered out (e.g. toggling 生词句)
   useEffect(() => {
-    if (playerSentenceId && !visiblePlaylistMap.has(playerSentenceId)) {
+    if (playerSentenceId && !activePlaylistMap.has(playerSentenceId)) {
       stopPlayback()
     }
-  }, [playerSentenceId, visiblePlaylistMap, stopPlayback])
+  }, [playerSentenceId, activePlaylistMap, stopPlayback])
 
-  const currentPlaylistIndex = playerSentenceId ? visiblePlaylistIds.indexOf(playerSentenceId) : -1
+  const currentPlaylistIndex = playerSentenceId ? activePlaylistIds.indexOf(playerSentenceId) : -1
   const activePlaylistItem =
-    currentPlaylistIndex >= 0 ? visiblePlaylist[currentPlaylistIndex] : null
+    currentPlaylistIndex >= 0 ? activePlaylist[currentPlaylistIndex] : null
 
   // Keyboard shortcuts in Essay tab: `/` or Ctrl/Cmd+K focuses search, Space pauses/resumes active player, ← / → step word-by-word, Esc clears selection
   useEffect(() => {
@@ -1396,41 +1484,52 @@ export function EssayModule({
             <section
               className={`min-h-0 flex flex-col overflow-hidden rounded-2xl border backdrop-blur-xl ${tCfg.panelClass}`}
             >
-              {essay.paragraphs.length > 1 && (() => {
+              {essay.paragraphs.length > 0 && (() => {
                 const totalCh = essay.paragraphs.length
                 const currentIdx = Math.max(
                   0,
                   essay.paragraphs.findIndex((p) => p.id === activeParaId)
                 )
                 const currentPara = essay.paragraphs[currentIdx] ?? essay.paragraphs[0]
+                const isAllPlaying = playerScope === 'all' && playerStatus === 'playing'
+                const isAllPaused = playerScope === 'all' && playerStatus === 'paused'
                 return (
                   <div
                     ref={chapterMenuRef}
                     className={`relative shrink-0 px-4 sm:px-6 md:px-7 py-2 border-b flex items-center justify-between gap-2 z-20 ${tCfg.borderClass}`}
                   >
-                    <button
-                      type="button"
-                      onClick={() => setChapterMenuOpen((o) => !o)}
-                      className={`inline-flex items-center gap-2 px-2.5 py-1 rounded-lg text-xs font-semibold border transition cursor-pointer min-w-0 ${
-                        chapterMenuOpen ? tCfg.accentSoftClass : `${tCfg.subtleBgClass} ${tCfg.borderClass} ${tCfg.hoverBgClass}`
-                      }`}
-                      aria-expanded={chapterMenuOpen}
-                      aria-haspopup="menu"
-                      title="点击展开全部章节目录"
-                    >
-                      <List className="w-3.5 h-3.5 shrink-0" style={{ color: tCfg.swatch }} />
-                      <span className="font-mono text-[11px] opacity-75 shrink-0">
-                        {currentIdx + 1}/{totalCh}
-                      </span>
-                      <span className="truncate">
-                        {currentPara.titleZh.replace(/^[一二三四五六七八九十百]+、/, '')}
-                      </span>
-                      <ChevronDown
-                        className={`w-3.5 h-3.5 shrink-0 transition-transform duration-150 ${tCfg.mutedTextClass} ${
-                          chapterMenuOpen ? 'rotate-180' : ''
+                    {totalCh > 1 ? (
+                      <button
+                        type="button"
+                        onClick={() => setChapterMenuOpen((o) => !o)}
+                        className={`inline-flex items-center gap-2 px-2.5 py-1 rounded-lg text-xs font-semibold border transition cursor-pointer min-w-0 ${
+                          chapterMenuOpen ? tCfg.accentSoftClass : `${tCfg.subtleBgClass} ${tCfg.borderClass} ${tCfg.hoverBgClass}`
                         }`}
-                      />
-                    </button>
+                        aria-expanded={chapterMenuOpen}
+                        aria-haspopup="menu"
+                        title="点击展开全部章节目录"
+                      >
+                        <List className="w-3.5 h-3.5 shrink-0" style={{ color: tCfg.swatch }} />
+                        <span className="font-mono text-[11px] opacity-75 shrink-0">
+                          {currentIdx + 1}/{totalCh}
+                        </span>
+                        <span className="truncate">
+                          {currentPara.titleZh.replace(/^[一二三四五六七八九十百]+、/, '')}
+                        </span>
+                        <ChevronDown
+                          className={`w-3.5 h-3.5 shrink-0 transition-transform duration-150 ${tCfg.mutedTextClass} ${
+                            chapterMenuOpen ? 'rotate-180' : ''
+                          }`}
+                        />
+                      </button>
+                    ) : (
+                      <span className="inline-flex items-center gap-2 px-1 text-xs font-semibold min-w-0 truncate">
+                        <List className="w-3.5 h-3.5 shrink-0" style={{ color: tCfg.swatch }} />
+                        <span className="truncate">
+                          {currentPara.titleZh.replace(/^[一二三四五六七八九十百]+、/, '')}
+                        </span>
+                      </span>
+                    )}
 
                     <div className="flex items-center gap-1 shrink-0">
                       <span className={`hidden lg:inline text-[11px] font-mono mr-1 ${tCfg.mutedTextClass}`}>
@@ -1440,28 +1539,30 @@ export function EssayModule({
                       <button
                         type="button"
                         disabled={visiblePlaylist.length === 0}
-                        onClick={togglePlayPause}
+                        onClick={handleTopContinuousToggle}
                         className={`inline-flex items-center gap-1 px-2 py-1 rounded-lg border text-[11px] font-medium transition cursor-pointer disabled:opacity-35 disabled:cursor-not-allowed ${
-                          playerStatus !== 'idle'
+                          isAllPlaying || isAllPaused
                             ? `${tCfg.accentSoftClass} border-transparent font-semibold`
                             : `${tCfg.borderClass} ${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`
                         }`}
-                        aria-pressed={playerStatus === 'playing'}
+                        aria-pressed={isAllPlaying}
                         title={
-                          playerStatus === 'playing'
-                            ? '暂停连续朗读 (Space)'
-                            : playerStatus === 'paused'
-                              ? '继续连续朗读 (Space)'
-                              : '从当前句或本章开始连续朗读'
+                          isAllPlaying
+                            ? '暂停全篇连续朗读 (Space)'
+                            : isAllPaused
+                              ? '继续全篇连续朗读 (Space)'
+                              : '从当前句或本章开始全篇连续朗读'
                         }
                       >
-                        {playerStatus === 'playing' ? (
+                        {isAllPlaying ? (
                           <Pause className="w-3 h-3 shrink-0" />
+                        ) : isAllPaused ? (
+                          <Play className="w-3 h-3 shrink-0" />
                         ) : (
                           <Headphones className="w-3 h-3 shrink-0" />
                         )}
                         <span className="hidden sm:inline">
-                          {playerStatus === 'playing' ? '暂停' : playerStatus === 'paused' ? '继续' : '连播'}
+                          {isAllPlaying ? '暂停' : isAllPaused ? '继续' : '连播'}
                         </span>
                       </button>
 
@@ -1611,32 +1712,58 @@ export function EssayModule({
                         </span>
                       </h2>
                       {(() => {
-                        const isParaPlaying =
-                          playerStatus === 'playing' &&
-                          visibleSentences.some((s) => s.id === playerSentenceId)
+                        const isThisParaScope =
+                          playerScope === 'para' &&
+                          playerScopeParaId === para.id &&
+                          playerStatus !== 'idle'
+                        const isThisParaPlaying = isThisParaScope && playerStatus === 'playing'
+                        const isThisParaPaused = isThisParaScope && playerStatus === 'paused'
                         return (
                           <button
                             type="button"
                             onClick={() => {
-                              if (isParaPlaying) {
+                              if (isThisParaPlaying) {
                                 togglePlayPause()
+                              } else if (
+                                isThisParaPaused &&
+                                playerSentenceId &&
+                                visibleSentences.some((s) => s.id === playerSentenceId)
+                              ) {
+                                playSentenceById(playerSentenceId, {
+                                  scope: 'para',
+                                  scopeParaId: para.id,
+                                })
                               } else if (visibleSentences[0]) {
-                                playSentenceById(visibleSentences[0].id)
+                                playSentenceById(visibleSentences[0].id, {
+                                  scope: 'para',
+                                  scopeParaId: para.id,
+                                  resetLoop: true,
+                                })
                               }
                             }}
                             className={`inline-flex items-center gap-1 text-[11px] px-2 py-1 rounded-lg transition cursor-pointer ${
-                              isParaPlaying
+                              isThisParaScope
                                 ? tCfg.accentSoftClass
                                 : `${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`
                             }`}
-                            title={isParaPlaying ? '暂停连续朗读 (Space)' : '从本段首句开始连续朗读'}
+                            title={
+                              isThisParaPlaying
+                                ? '暂停本段朗读 (Space)'
+                                : isThisParaPaused
+                                  ? '从暂停句继续本段朗读 (Space)'
+                                  : '仅朗读本段（读完自动停止）'
+                            }
                           >
-                            {isParaPlaying ? (
+                            {isThisParaPlaying ? (
                               <Pause className="w-3.5 h-3.5" />
+                            ) : isThisParaPaused ? (
+                              <Play className="w-3.5 h-3.5" />
                             ) : (
                               <Volume2 className="w-3.5 h-3.5" />
                             )}
-                            <span>{isParaPlaying ? '暂停' : '朗读'}</span>
+                            <span>
+                              {isThisParaPlaying ? '暂停' : isThisParaPaused ? '继续' : '朗读本段'}
+                            </span>
                           </button>
                         )
                       })()}
@@ -1791,43 +1918,71 @@ export function EssayModule({
                                 })}
                               </p>
 
-                              <button
-                                type="button"
-                                onClick={() => {
-                                  if (isPlayerPlayingThis) {
-                                    togglePlayPause()
-                                  } else {
-                                    playSentenceById(sentence.id)
-                                  }
-                                }}
-                                className={`mt-1 shrink-0 p-1.5 rounded-lg transition cursor-pointer ${
-                                  isPlayerCurrent
-                                    ? `${tCfg.accentSoftClass} opacity-100`
-                                    : `opacity-70 md:opacity-45 md:group-hover:opacity-100 md:focus:opacity-100 ${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`
-                                }`}
-                                title={
-                                  isPlayerPlayingThis
-                                    ? '暂停连续朗读 (Space)'
-                                    : isPlayerCurrent
-                                      ? '继续连续朗读 (Space)'
-                                      : '从此句开始连续朗读'
-                                }
-                                aria-label={
-                                  isPlayerPlayingThis
-                                    ? '暂停连续朗读'
-                                    : isPlayerCurrent
-                                      ? '继续连续朗读'
-                                      : '从此句开始连续朗读'
-                                }
-                              >
-                                {isPlayerPlayingThis ? (
-                                  <Pause className="w-3.5 h-3.5" />
-                                ) : isPlayerCurrent ? (
-                                  <Play className="w-3.5 h-3.5" />
-                                ) : (
-                                  <Volume2 className="w-3.5 h-3.5" />
-                                )}
-                              </button>
+                              {(() => {
+                                const sentKey = `essay-sent:${sentence.id}`
+                                const isSingleSpeaking = activeSpeechKey === sentKey
+                                return (
+                                  <div className="mt-1 shrink-0 flex items-center gap-0.5">
+                                    <button
+                                      type="button"
+                                      onClick={() =>
+                                        speakWord(sentence.en, sentKey, speechAccent, {
+                                          rate: speechRate,
+                                        })
+                                      }
+                                      className={`p-1.5 rounded-lg transition cursor-pointer ${
+                                        isSingleSpeaking
+                                          ? `${tCfg.accentSoftClass} opacity-100`
+                                          : `opacity-70 md:opacity-45 md:group-hover:opacity-100 md:focus:opacity-100 ${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`
+                                      }`}
+                                      title={isSingleSpeaking ? '停止朗读此句' : '仅朗读此句（读完即停）'}
+                                      aria-label={isSingleSpeaking ? '停止朗读此句' : '仅朗读此句'}
+                                    >
+                                      <Volume2
+                                        className={`w-3.5 h-3.5 ${isSingleSpeaking ? 'animate-pulse' : ''}`}
+                                      />
+                                    </button>
+                                    <button
+                                      type="button"
+                                      onClick={() => {
+                                        if (isPlayerCurrent) {
+                                          togglePlayPause()
+                                        } else {
+                                          playSentenceById(sentence.id, {
+                                            scope: 'all',
+                                            resetLoop: true,
+                                          })
+                                        }
+                                      }}
+                                      className={`p-1.5 rounded-lg transition cursor-pointer ${
+                                        isPlayerCurrent
+                                          ? `${tCfg.accentSoftClass} opacity-100`
+                                          : `opacity-70 md:opacity-45 md:group-hover:opacity-100 md:focus:opacity-100 ${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`
+                                      }`}
+                                      title={
+                                        isPlayerPlayingThis
+                                          ? '暂停连续朗读 (Space)'
+                                          : isPlayerCurrent
+                                            ? '继续连续朗读 (Space)'
+                                            : '从此句开始连播至结尾'
+                                      }
+                                      aria-label={
+                                        isPlayerPlayingThis
+                                          ? '暂停连续朗读'
+                                          : isPlayerCurrent
+                                            ? '继续连续朗读'
+                                            : '从此句开始连播至结尾'
+                                      }
+                                    >
+                                      {isPlayerPlayingThis ? (
+                                        <Pause className="w-3.5 h-3.5" />
+                                      ) : (
+                                        <Play className="w-3.5 h-3.5" />
+                                      )}
+                                    </button>
+                                  </div>
+                                )
+                              })()}
                             </div>
 
                             <p
@@ -1855,8 +2010,9 @@ export function EssayModule({
                 <EssayAudioBar
                   theme={theme}
                   status={playerStatus}
+                  scope={playerScope}
                   currentIndex={currentPlaylistIndex}
-                  totalCount={visiblePlaylist.length}
+                  totalCount={activePlaylist.length}
                   chapterLabel={activePlaylistItem.chapterLabel}
                   rate={speechRate}
                   accent={speechAccent}

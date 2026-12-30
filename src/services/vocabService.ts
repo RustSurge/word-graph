@@ -335,6 +335,7 @@ export const vocabService: VocabDataProvider = new JsonVocabProvider(DEFAULT_VOC
 
 export type SpeechAccent = 'us' | 'uk'
 export type SpeechRate = 0.75 | 1 | 1.25
+export type PlaybackScope = 'all' | 'para'
 
 export const SPEECH_RATE_OPTIONS: readonly SpeechRate[] = [0.75, 1, 1.25]
 
@@ -372,6 +373,17 @@ export function getPrevPlaybackSentenceId(
 ): string | null {
   const idx = playlistIds.indexOf(currentId)
   return idx > 0 ? playlistIds[idx - 1] : null
+}
+
+export function buildScopedPlaylistIds<T extends { id: string; paraId: string }>(
+  items: readonly T[],
+  scope: PlaybackScope,
+  scopeParaId: string | null
+): string[] {
+  if (scope === 'para' && scopeParaId) {
+    return items.filter((item) => item.paraId === scopeParaId).map((item) => item.id)
+  }
+  return items.map((item) => item.id)
 }
 
 export function loadSavedSpeechRate(): SpeechRate {

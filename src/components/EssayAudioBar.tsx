@@ -2,6 +2,7 @@ import { Pause, Play, Repeat1, SkipBack, SkipForward, X } from 'lucide-react'
 import { getThemeConfig } from '../constants/themes'
 import {
   SPEECH_RATE_OPTIONS,
+  type PlaybackScope,
   type SpeechAccent,
   type SpeechRate,
 } from '../services/vocabService'
@@ -10,6 +11,7 @@ import type { ThemeMode } from '../types/vocab'
 interface EssayAudioBarProps {
   theme: ThemeMode
   status: 'playing' | 'paused'
+  scope: PlaybackScope
   currentIndex: number
   totalCount: number
   chapterLabel?: string
@@ -33,6 +35,7 @@ function formatRateLabel(rate: SpeechRate): string {
 export function EssayAudioBar({
   theme,
   status,
+  scope,
   currentIndex,
   totalCount,
   chapterLabel,
@@ -100,6 +103,15 @@ export function EssayAudioBar({
           />
           <span className="font-mono text-[11px] font-semibold tabular-nums shrink-0">
             第 {currentIndex + 1} / {totalCount} 句
+          </span>
+          <span
+            className={`px-1.5 py-0.5 rounded text-[10px] font-medium shrink-0 ${
+              loopSentence
+                ? tCfg.accentSoftClass
+                : `border ${tCfg.borderClass} ${tCfg.mutedTextClass}`
+            }`}
+          >
+            {loopSentence ? '单句循环' : scope === 'para' ? '本段' : '全篇'}
           </span>
           {chapterLabel && (
             <span className={`hidden xl:inline text-[11px] truncate max-w-[160px] ${tCfg.mutedTextClass}`}>

@@ -353,6 +353,7 @@ export function App() {
               progressMap={authProgress.progressMap}
               userToolbar={userToolbar}
               onToggleWordStatus={authProgress.toggleWordStatus}
+              onSetWordStatus={authProgress.setWordStatus}
               onClearPendingFocus={handleClearPendingEssayFocus}
               onChangeModule={handleChangeModule}
               onChangeDeck={handleChangeDeck}

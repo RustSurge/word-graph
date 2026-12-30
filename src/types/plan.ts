@@ -64,6 +64,8 @@ export interface PlanEssayFocus {
   autoPlay: boolean
   rate?: SpeechRate
   focusId?: number
+  clozeMode?: boolean
+  clozeWordKeys?: string[]
 }
 
 export interface PlanVocabSession {

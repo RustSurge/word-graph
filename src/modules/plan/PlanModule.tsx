@@ -14,6 +14,7 @@ import {
   Keyboard,
   Loader2,
   Network,
+  PenLine,
   Repeat1,
   RotateCcw,
   Settings2,
@@ -403,6 +404,15 @@ export function PlanModule({
       0,
       20
     )
+  }, [selectedDay, progressMap])
+
+  const clozeWordKeysForDay = useMemo(() => {
+    if (!selectedDay) return []
+    if (selectedDay.isReviewDay) return selectedDay.reviewWordKeys
+    const newOnes = selectedDay.newWordKeys.filter((wk) => progressMap[wk]?.status === 'new')
+    const unmarked = selectedDay.newWordKeys.filter((wk) => !progressMap[wk]?.status)
+    const unmastered = [...newOnes, ...unmarked]
+    return unmastered.length > 0 ? unmastered : selectedDay.newWordKeys
   }, [selectedDay, progressMap])
 
   const step3Review = useMemo(() => {
@@ -1158,6 +1168,8 @@ export function PlanModule({
                                     : selectedDay.sentenceIds,
                                   autoPlay: true,
                                   rate: 0.75,
+                                  clozeMode: false,
+                                  clozeWordKeys: clozeWordKeysForDay,
                                 })
                               }
                               className={`inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs font-semibold transition cursor-pointer hover:opacity-90 ${tCfg.accentBtnClass}`}
@@ -1176,6 +1188,8 @@ export function PlanModule({
                                     : selectedDay.sentenceIds,
                                   autoPlay: true,
                                   rate: 1,
+                                  clozeMode: false,
+                                  clozeWordKeys: clozeWordKeysForDay,
                                 })
                               }
                               className={`inline-flex items-center gap-1 px-3 py-1.5 rounded-lg border text-xs font-medium transition cursor-pointer ${tCfg.borderClass} ${tCfg.hoverBgClass}`}
@@ -1423,6 +1437,30 @@ export function PlanModule({
                     </div>
 
                     <div className="flex items-center gap-2 flex-wrap">
+                      {(selectedDay.isReviewDay ? recentReviewSentenceIds : selectedDay.sentenceIds)
+                        .length > 0 &&
+                        clozeWordKeysForDay.length > 0 && (
+                          <button
+                            type="button"
+                            onClick={() =>
+                              onOpenPlanEssay({
+                                deckId: activePlan.deckId,
+                                dayIndex: selectedDay.dayIndex,
+                                sentenceIds: selectedDay.isReviewDay
+                                  ? recentReviewSentenceIds
+                                  : selectedDay.sentenceIds,
+                                autoPlay: true,
+                                rate: 0.75,
+                                clozeMode: true,
+                                clozeWordKeys: clozeWordKeysForDay,
+                              })
+                            }
+                            className={`inline-flex items-center gap-1 px-3 py-2 rounded-xl border text-xs font-medium transition cursor-pointer ${tCfg.borderClass} ${tCfg.hoverBgClass}`}
+                          >
+                            <PenLine className="w-3.5 h-3.5" />
+                            <span>语境挖空填空</span>
+                          </button>
+                        )}
                       {dictationWordKeys.length > 0 && (
                         <button
                           type="button"

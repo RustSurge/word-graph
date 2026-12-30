@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState, type ChangeEvent } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState, type ChangeEvent } from 'react'
 import {
   BarChart3,
   BookMarked,
@@ -195,21 +195,24 @@ export function VocabBookModal({
   const currentCard = reviewQueue[cardIdx] ?? null
   const isRoundFinished = tab === 'flashcard' && reviewQueue.length > 0 && cardIdx >= reviewQueue.length
 
-  const handleReviewDecision = (outcome: 'again' | 'mastered') => {
-    if (!currentCard) return
-    stopSpeaking()
-    if (outcome === 'mastered') {
-      onSetWordStatus(currentCard.wordKey, 'known')
-      setMasteredInRound((c) => c + 1)
-    } else {
-      if (currentCard.status !== 'new') {
-        onSetWordStatus(currentCard.wordKey, 'new')
+  const handleReviewDecision = useCallback(
+    (outcome: 'again' | 'mastered') => {
+      if (!currentCard) return
+      stopSpeaking()
+      if (outcome === 'mastered') {
+        onSetWordStatus(currentCard.wordKey, 'known')
+        setMasteredInRound((c) => c + 1)
+      } else {
+        if (currentCard.status !== 'new') {
+          onSetWordStatus(currentCard.wordKey, 'new')
+        }
+        setAgainInRound((c) => c + 1)
       }
-      setAgainInRound((c) => c + 1)
-    }
-    setCardRevealed(false)
-    setCardIdx((idx) => idx + 1)
-  }
+      setCardRevealed(false)
+      setCardIdx((idx) => idx + 1)
+    },
+    [currentCard, onSetWordStatus]
+  )
 
   // Flashcard keyboard shortcuts (Space reveal, 1/ArrowLeft again, 2/ArrowRight mastered)
   useEffect(() => {
@@ -229,7 +232,7 @@ export function VocabBookModal({
     }
     window.addEventListener('keydown', onKeyDown)
     return () => window.removeEventListener('keydown', onKeyDown)
-  })
+  }, [open, tab, isRoundFinished, currentCard, handleReviewDecision])
 
   if (!open) return null
 

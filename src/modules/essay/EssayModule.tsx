@@ -404,8 +404,9 @@ export function EssayModule({
   }, [])
 
   const handlePickEssaySearch = (item: (typeof searchableWords)[number]) => {
+    const wasFiltered = onlyNewSentences
     setInitialized(true)
-    setOnlyNewSentences(false)
+    if (wasFiltered) setOnlyNewSentences(false)
     const ownerPara = essay?.paragraphs.find((p) => p.sentences.some((s) => s.id === item.sentenceId))
     if (ownerPara) {
       programmaticTargetTopRef.current = null
@@ -421,11 +422,28 @@ export function EssayModule({
     setSearchFocused(false)
     setSearchActiveIdx(0)
     searchInputRef.current?.blur()
-    requestAnimationFrame(() => {
+    if (scrollRafRef.current !== null) {
+      cancelAnimationFrame(scrollRafRef.current)
+      scrollRafRef.current = null
+    }
+    const performScroll = () => {
       document
         .getElementById(`essay-sentence-${item.sentenceId}`)
         ?.scrollIntoView({ behavior: 'smooth', block: 'center' })
-    })
+    }
+    if (wasFiltered) {
+      scrollRafRef.current = requestAnimationFrame(() => {
+        scrollRafRef.current = requestAnimationFrame(() => {
+          scrollRafRef.current = null
+          performScroll()
+        })
+      })
+    } else {
+      scrollRafRef.current = requestAnimationFrame(() => {
+        scrollRafRef.current = null
+        performScroll()
+      })
+    }
   }
 
   const handlePickGlobalEssaySearch = (match: GlobalSearchMatch) => {

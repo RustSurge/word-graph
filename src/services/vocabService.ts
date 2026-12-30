@@ -49,11 +49,12 @@ export interface VocabDataProvider {
   loadAllDecks(): Promise<DeckSearchEntry[]>
 }
 
-const DEFAULT_VOCAB_URL = `${import.meta.env.BASE_URL}data/words-351.json`
+const DEFAULT_VOCAB_URL = VOCAB_DECKS[0].vocabUrl
 
 class JsonVocabProvider implements VocabDataProvider {
   private readonly defaultUrl: string
   private readonly cache = new Map<string, VocabDataset>()
+  private readonly inFlight = new Map<string, Promise<VocabDataset>>()
   private allDecksCache: DeckSearchEntry[] | null = null
   private allDecksPromise: Promise<DeckSearchEntry[]> | null = null
 
@@ -68,13 +69,24 @@ class JsonVocabProvider implements VocabDataProvider {
   async loadDataset(url = this.defaultUrl): Promise<VocabDataset> {
     const cached = this.cache.get(url)
     if (cached) return cached
-    const res = await fetch(url)
-    if (!res.ok) {
-      throw new Error(`加载词库数据失败 (${res.status})`)
-    }
-    const data = (await res.json()) as VocabDataset
-    this.cache.set(url, data)
-    return data
+    const pending = this.inFlight.get(url)
+    if (pending) return pending
+
+    const request = fetch(url)
+      .then(async (res) => {
+        if (!res.ok) {
+          throw new Error(`加载词库数据失败 (${res.status})`)
+        }
+        const data = (await res.json()) as VocabDataset
+        this.cache.set(url, data)
+        return data
+      })
+      .finally(() => {
+        this.inFlight.delete(url)
+      })
+
+    this.inFlight.set(url, request)
+    return request
   }
 
   async getWordDetail(id: string, url = this.defaultUrl): Promise<VocabNode | null> {
@@ -409,6 +421,7 @@ export function stopSpeaking(): void {
     pendingTimer = null
   }
   if (activeAudio) {
+    activeAudio.onplaying = null
     activeAudio.onended = null
     activeAudio.onerror = null
     activeAudio.pause()
@@ -459,34 +472,25 @@ function speakViaWebSpeech(
 
       // Keep strong reference so Chromium doesn't GC long utterances mid-playback
       activeUtterance = utterance
-      utterance.onend = () => {
-        if (session === speechSessionId) {
-          if (activeUtterance) {
-    activeUtterance.onend = null
-    activeUtterance.onerror = null
-    activeUtterance = null
-  }
-          emitSpeechState(null)
+      const clearUtterance = () => {
+        if (session !== speechSessionId) return
+        if (activeUtterance) {
+          activeUtterance.onend = null
+          activeUtterance.onerror = null
+          activeUtterance = null
         }
+        emitSpeechState(null)
       }
-      utterance.onerror = () => {
-        if (session === speechSessionId) {
-          if (activeUtterance) {
-    activeUtterance.onend = null
-    activeUtterance.onerror = null
-    activeUtterance = null
-  }
-          emitSpeechState(null)
-        }
-      }
+      utterance.onend = clearUtterance
+      utterance.onerror = clearUtterance
       synth.speak(utterance)
     } catch {
       if (session === speechSessionId) {
         if (activeUtterance) {
-    activeUtterance.onend = null
-    activeUtterance.onerror = null
-    activeUtterance = null
-  }
+          activeUtterance.onend = null
+          activeUtterance.onerror = null
+          activeUtterance = null
+        }
         emitSpeechState(null)
       }
     }

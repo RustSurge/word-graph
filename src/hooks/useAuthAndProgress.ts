@@ -226,7 +226,7 @@ export function useAuthAndProgress() {
         setSyncing(true)
         try {
           const merged = await mergeServerProgress(importedItems)
-          setProgressMap(merged)
+          setProgressMap(applyPendingSyncLocal(merged, loadPendingSync(user.id)))
           return { importedCount }
         } catch (err) {
           if (err instanceof ApiHttpError && err.status === 401) {
@@ -252,19 +252,17 @@ export function useAuthAndProgress() {
     [user]
   )
 
-  const changePassword = useCallback(
-    async (currentPassword: string, newPassword: string) => {
-      try {
-        await changeAccountPassword(currentPassword, newPassword)
-      } catch (err) {
-        if (err instanceof ApiHttpError && err.status === 401 && !user) {
-          setUser(null)
-        }
-        throw err
+  const changePassword = useCallback(async (currentPassword: string, newPassword: string) => {
+    try {
+      await changeAccountPassword(currentPassword, newPassword)
+    } catch (err) {
+      if (err instanceof ApiHttpError && err.status === 401) {
+        setUser(null)
+        setProgressMap(loadGuestProgress())
       }
-    },
-    [user]
-  )
+      throw err
+    }
+  }, [])
 
   const stats = useMemo(() => summarizeProgress(progressMap), [progressMap])
 

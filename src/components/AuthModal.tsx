@@ -39,10 +39,26 @@ export function AuthModal({
   const [successMsg, setSuccessMsg] = useState<string | null>(null)
   const usernameRef = useRef<HTMLInputElement | null>(null)
   const currentPassRef = useRef<HTMLInputElement | null>(null)
+  const closeTimerRef = useRef<number | null>(null)
   const tCfg = getThemeConfig(theme)
 
   useEffect(() => {
-    if (!open) return
+    return () => {
+      if (closeTimerRef.current !== null) {
+        window.clearTimeout(closeTimerRef.current)
+        closeTimerRef.current = null
+      }
+    }
+  }, [])
+
+  useEffect(() => {
+    if (!open) {
+      if (closeTimerRef.current !== null) {
+        window.clearTimeout(closeTimerRef.current)
+        closeTimerRef.current = null
+      }
+      return
+    }
     setMode(initialMode)
     setError(null)
     setSuccessMsg(null)
@@ -102,7 +118,11 @@ export function AuthModal({
         setNewPassword('')
         setConfirmPassword('')
         setSuccessMsg('密码已更新，其他设备登录态已自动注销。')
-        window.setTimeout(() => {
+        if (closeTimerRef.current !== null) {
+          window.clearTimeout(closeTimerRef.current)
+        }
+        closeTimerRef.current = window.setTimeout(() => {
+          closeTimerRef.current = null
           onClose()
         }, 900)
       } catch (err) {

@@ -18,6 +18,8 @@ export interface VocabDeck {
 }
 
 const BASE = import.meta.env.BASE_URL
+const DATA_QUERY =
+  typeof __DATA_VERSION__ === 'string' && __DATA_VERSION__ ? `?v=${__DATA_VERSION__}` : ''
 
 export const VOCAB_DECKS: VocabDeck[] = [
   {
@@ -29,8 +31,8 @@ export const VOCAB_DECKS: VocabDeck[] = [
     wordCount: 351,
     groupCount: 10,
     sentenceCount: 56,
-    vocabUrl: `${BASE}data/words-351.json`,
-    essayUrl: `${BASE}data/essay-351.json`,
+    vocabUrl: `${BASE}data/words-351.json${DATA_QUERY}`,
+    essayUrl: `${BASE}data/essay-351.json${DATA_QUERY}`,
   },
   {
     id: 'cet4-02',
@@ -41,8 +43,8 @@ export const VOCAB_DECKS: VocabDeck[] = [
     wordCount: 507,
     groupCount: 12,
     sentenceCount: 80,
-    vocabUrl: `${BASE}data/words-507.json`,
-    essayUrl: `${BASE}data/essay-507.json`,
+    vocabUrl: `${BASE}data/words-507.json${DATA_QUERY}`,
+    essayUrl: `${BASE}data/essay-507.json${DATA_QUERY}`,
   },
   {
     id: 'oxford-a1',
@@ -54,8 +56,8 @@ export const VOCAB_DECKS: VocabDeck[] = [
     wordCount: 900,
     groupCount: 14,
     sentenceCount: 132,
-    vocabUrl: `${BASE}data/words-a1.json`,
-    essayUrl: `${BASE}data/essay-a1.json`,
+    vocabUrl: `${BASE}data/words-a1.json${DATA_QUERY}`,
+    essayUrl: `${BASE}data/essay-a1.json${DATA_QUERY}`,
   },
   {
     id: 'oxford-a2',
@@ -67,8 +69,8 @@ export const VOCAB_DECKS: VocabDeck[] = [
     wordCount: 793,
     groupCount: 13,
     sentenceCount: 120,
-    vocabUrl: `${BASE}data/words-a2.json`,
-    essayUrl: `${BASE}data/essay-a2.json`,
+    vocabUrl: `${BASE}data/words-a2.json${DATA_QUERY}`,
+    essayUrl: `${BASE}data/essay-a2.json${DATA_QUERY}`,
   },
   {
     id: 'oxford-b1',
@@ -80,8 +82,8 @@ export const VOCAB_DECKS: VocabDeck[] = [
     wordCount: 690,
     groupCount: 12,
     sentenceCount: 110,
-    vocabUrl: `${BASE}data/words-b1.json`,
-    essayUrl: `${BASE}data/essay-b1.json`,
+    vocabUrl: `${BASE}data/words-b1.json${DATA_QUERY}`,
+    essayUrl: `${BASE}data/essay-b1.json${DATA_QUERY}`,
   },
   {
     id: 'oxford-b2-1',
@@ -93,8 +95,8 @@ export const VOCAB_DECKS: VocabDeck[] = [
     wordCount: 652,
     groupCount: 12,
     sentenceCount: 99,
-    vocabUrl: `${BASE}data/words-b2-1.json`,
-    essayUrl: `${BASE}data/essay-b2-1.json`,
+    vocabUrl: `${BASE}data/words-b2-1.json${DATA_QUERY}`,
+    essayUrl: `${BASE}data/essay-b2-1.json${DATA_QUERY}`,
   },
   {
     id: 'oxford-b2-2',
@@ -106,8 +108,8 @@ export const VOCAB_DECKS: VocabDeck[] = [
     wordCount: 646,
     groupCount: 12,
     sentenceCount: 99,
-    vocabUrl: `${BASE}data/words-b2-2.json`,
-    essayUrl: `${BASE}data/essay-b2-2.json`,
+    vocabUrl: `${BASE}data/words-b2-2.json${DATA_QUERY}`,
+    essayUrl: `${BASE}data/essay-b2-2.json${DATA_QUERY}`,
   },
   {
     id: 'oxford-c1-1',
@@ -119,8 +121,8 @@ export const VOCAB_DECKS: VocabDeck[] = [
     wordCount: 643,
     groupCount: 12,
     sentenceCount: 99,
-    vocabUrl: `${BASE}data/words-c1-1.json`,
-    essayUrl: `${BASE}data/essay-c1-1.json`,
+    vocabUrl: `${BASE}data/words-c1-1.json${DATA_QUERY}`,
+    essayUrl: `${BASE}data/essay-c1-1.json${DATA_QUERY}`,
   },
   {
     id: 'oxford-c1-2',
@@ -132,8 +134,8 @@ export const VOCAB_DECKS: VocabDeck[] = [
     wordCount: 633,
     groupCount: 12,
     sentenceCount: 99,
-    vocabUrl: `${BASE}data/words-c1-2.json`,
-    essayUrl: `${BASE}data/essay-c1-2.json`,
+    vocabUrl: `${BASE}data/words-c1-2.json${DATA_QUERY}`,
+    essayUrl: `${BASE}data/essay-c1-2.json${DATA_QUERY}`,
   },
 ]
 

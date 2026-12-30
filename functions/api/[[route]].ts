@@ -265,7 +265,8 @@ app.post('/auth/password', async (c) => {
 
   const ok = await verifyPassword(currentPassword, userRow.password_hash)
   if (!ok) {
-    return c.json({ error: '当前密码不正确' }, 401)
+    // Use 403 so clients only treat 401 as an expired/missing session
+    return c.json({ error: '当前密码不正确' }, 403)
   }
 
   const nextHash = await hashPassword(newPassword)
@@ -319,11 +320,23 @@ app.put('/progress/:wordKey', async (c) => {
   }
 
   if (body.status === null) {
-    await c.env.DB.prepare(
-      'DELETE FROM user_word_progress WHERE user_id = ?1 AND word_key = ?2'
-    )
-      .bind(user.id, wordKey)
-      .run()
+    if (
+      typeof body.updatedAt === 'number' &&
+      Number.isFinite(body.updatedAt) &&
+      body.updatedAt > 0
+    ) {
+      await c.env.DB.prepare(
+        'DELETE FROM user_word_progress WHERE user_id = ?1 AND word_key = ?2 AND updated_at <= ?3'
+      )
+        .bind(user.id, wordKey, Math.floor(body.updatedAt))
+        .run()
+    } else {
+      await c.env.DB.prepare(
+        'DELETE FROM user_word_progress WHERE user_id = ?1 AND word_key = ?2'
+      )
+        .bind(user.id, wordKey)
+        .run()
+    }
     return c.json({ ok: true, wordKey, status: null })
   }
 

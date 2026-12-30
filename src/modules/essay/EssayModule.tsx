@@ -1147,7 +1147,10 @@ export function EssayModule({
         activeEl instanceof HTMLTextAreaElement ||
         (activeEl as HTMLElement | null)?.isContentEditable
 
-      if ((e.key === '/' && !isTyping) || ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k')) {
+      if (
+        (e.key === '/' && !isTyping && !e.ctrlKey && !e.metaKey && !e.altKey) ||
+        ((e.ctrlKey || e.metaKey) && !e.altKey && e.key.toLowerCase() === 'k')
+      ) {
         e.preventDefault()
         searchInputRef.current?.focus()
         searchInputRef.current?.select()
@@ -1174,7 +1177,12 @@ export function EssayModule({
         return
       }
 
-      if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+      if (
+        (e.key === 'ArrowLeft' || e.key === 'ArrowRight') &&
+        !e.ctrlKey &&
+        !e.metaKey &&
+        !e.altKey
+      ) {
         const currentSentence = selection
           ? sentenceMap.get(selection.sentenceId)
           : essay.paragraphs[0]?.sentences[0]

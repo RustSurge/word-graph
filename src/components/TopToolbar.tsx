@@ -69,7 +69,10 @@ export function TopToolbar({
         activeEl instanceof HTMLTextAreaElement ||
         (activeEl as HTMLElement | null)?.isContentEditable
 
-      if ((e.key === '/' && !isTyping) || ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k')) {
+      if (
+        (e.key === '/' && !isTyping && !e.ctrlKey && !e.metaKey && !e.altKey) ||
+        ((e.ctrlKey || e.metaKey) && !e.altKey && e.key.toLowerCase() === 'k')
+      ) {
         e.preventDefault()
         inputRef.current?.focus()
         inputRef.current?.select()

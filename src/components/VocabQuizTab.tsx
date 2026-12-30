@@ -192,17 +192,18 @@ export function VocabQuizTab({
   useEffect(() => {
     if (!currentItem || isFinished || quizKind !== 'choice') return
     const onKey = (e: KeyboardEvent) => {
+      if (e.ctrlKey || e.metaKey || e.altKey) return
       if (e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement) return
       if (pickedChoiceIdx === null) {
         const n = Number(e.key)
         if (n >= 1 && n <= choiceOptions.length) {
           e.preventDefault()
-          handlePickChoice(n - 1)
+          if (!e.repeat) handlePickChoice(n - 1)
         }
       } else if (e.key === 'Enter' || e.key === ' ') {
         if (e.target instanceof HTMLButtonElement) return
         e.preventDefault()
-        handleNext()
+        if (!e.repeat) handleNext()
       }
     }
     window.addEventListener('keydown', onKey)

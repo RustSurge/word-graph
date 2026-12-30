@@ -28,6 +28,7 @@ import {
   formatDeckFraction,
   getDeckById,
   groupDecksBySeries,
+  VOCAB_DECKS,
 } from '../../constants/decks'
 import { formatPosAbbr, getThemeConfig } from '../../constants/themes'
 import { essayService } from '../../services/essayService'
@@ -92,6 +93,7 @@ interface PlanModuleProps {
 }
 
 function getDeckRecommendTag(deckId: string): string | null {
+  if (deckId === 'story-a1') return '追剧零基础'
   if (deckId === 'cet4-01') return '轻松起步'
   if (deckId === 'oxford-a1') return '零基础推荐'
   return null
@@ -526,7 +528,7 @@ export function PlanModule({
                       <span>{existingDraftPlan ? '调整学习计划' : '制定你的语境学习计划'}</span>
                     </h1>
                     <p className={`mt-1 text-xs sm:text-sm leading-relaxed ${tCfg.mutedTextClass}`}>
-                      全站 9 套词库任选、天数自由调节（7–120 天）。系统会用动态规划按<strong>每日新词均衡</strong>自动切分连续短文句子，底子弱也不会前几天被单词淹没。
+                      全站 {VOCAB_DECKS.length} 套词库任选、天数自由调节（7–120 天）。系统会用动态规划按<strong>每日新词均衡</strong>自动切分连续短文句子，底子弱也不会前几天被单词淹没。
                     </p>
                   </div>
                   {activePlan && (

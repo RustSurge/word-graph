@@ -321,6 +321,66 @@ const SEMANTIC_SLOT_MAP: Record<string, string> = {
   advance: 'slot_emerald',
   control: 'slot_crimson',
   scale: 'slot_sky',
+  family: 'slot_blue',
+  greet: 'slot_emerald',
+  feel: 'slot_magenta',
+  verb: 'slot_crimson',
+  pronoun: 'slot_sky',
+  link: 'slot_slate',
+  room: 'slot_orange',
+  item: 'slot_indigo',
+  kitchen: 'slot_olive',
+  dining: 'slot_amber',
+  body: 'slot_coral',
+  state: 'slot_magenta',
+  routine: 'slot_sky',
+  clothes: 'slot_coral',
+  style: 'slot_plum',
+  city: 'slot_blue',
+  transport: 'slot_sky',
+  direction: 'slot_teal',
+  trip: 'slot_emerald',
+  move: 'slot_crimson',
+  study: 'slot_blue',
+  money: 'slot_olive',
+  talk: 'slot_coral',
+  think: 'slot_teal',
+  logic: 'slot_slate',
+  media: 'slot_plum',
+  char: 'slot_coral',
+  eco: 'slot_emerald',
+  act: 'slot_crimson',
+  rhythm: 'slot_slate',
+  team: 'slot_blue',
+  ops: 'slot_indigo',
+  market: 'slot_orange',
+  exec: 'slot_crimson',
+  comm: 'slot_sky',
+  qual: 'slot_amber',
+  rel: 'slot_blue',
+  mood: 'slot_magenta',
+  edu: 'slot_purple',
+  art: 'slot_amber',
+  eval: 'slot_teal',
+  sci: 'slot_blue',
+  eng: 'slot_indigo',
+  med: 'slot_emerald',
+  diet: 'slot_olive',
+  build: 'slot_orange',
+  cog: 'slot_purple',
+  prec: 'slot_teal',
+  soc: 'slot_blue',
+  gov: 'slot_purple',
+  sec: 'slot_crimson',
+  debate: 'slot_orange',
+  probe: 'slot_indigo',
+  pros: 'slot_magenta',
+  conn: 'slot_slate',
+  geo: 'slot_olive',
+  voyage: 'slot_sky',
+  era: 'slot_amber',
+  macro: 'slot_purple',
+  sum: 'slot_slate',
 }
 
 const GROUP_SLOT_OVERRIDES: Record<string, string> = {
@@ -329,6 +389,10 @@ const GROUP_SLOT_OVERRIDES: Record<string, string> = {
   gb2a_thinking: 'slot_teal',
   gb2b_thinking: 'slot_purple',
   gb2b_sport: 'slot_emerald',
+  sa1_life: 'slot_orange',
+  sa3_scale: 'slot_amber',
+  sb2_media: 'slot_sky',
+  sb3_item: 'slot_amber',
 }
 
 export function resolveGroupColor(groupId: string | undefined, defaultColor: string, theme: ThemeMode): string {
@@ -337,7 +401,7 @@ export function resolveGroupColor(groupId: string | undefined, defaultColor: str
   if (colors[groupId]) return colors[groupId]
   const overrideSlot = GROUP_SLOT_OVERRIDES[groupId]
   if (overrideSlot && colors[overrideSlot]) return colors[overrideSlot]
-  const suffix = groupId.replace(/^g[a-z0-9]*_/, '')
+  const suffix = groupId.replace(/^(?:g|sa|sb)[a-z0-9]*_/, '')
   const slotKey = SEMANTIC_SLOT_MAP[suffix]
   if (slotKey && colors[slotKey]) return colors[slotKey]
   return defaultColor

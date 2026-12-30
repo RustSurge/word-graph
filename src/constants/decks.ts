@@ -137,6 +137,19 @@ export const VOCAB_DECKS: VocabDeck[] = [
     vocabUrl: `${BASE}data/words-c1-2.json${DATA_QUERY}`,
     essayUrl: `${BASE}data/essay-c1-2.json${DATA_QUERY}`,
   },
+  {
+    id: 'story-a1',
+    series: '情景剧 A 阶 · 生活通关',
+    shortSeries: '生活剧',
+    index: 1,
+    badgeText: 'A-01',
+    subtitle: '初来乍到 · 开口破冰',
+    wordCount: 319,
+    groupCount: 8,
+    sentenceCount: 100,
+    vocabUrl: `${BASE}data/words-story-a1.json${DATA_QUERY}`,
+    essayUrl: `${BASE}data/essay-story-a1.json${DATA_QUERY}`,
+  },
 ]
 
 export const DEFAULT_DECK_ID = VOCAB_DECKS[0].id

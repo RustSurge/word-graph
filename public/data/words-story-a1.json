@@ -1,0 +1,9136 @@
+{
+  "meta": {
+    "title": "A-01 初来乍到 · 开口破冰（生活剧图谱）",
+    "version": "2.0",
+    "totalWords": 319,
+    "totalGroups": 8,
+    "totalEdges": 311
+  },
+  "groups": [
+    {
+      "id": "sa1_family",
+      "name": "家人称呼",
+      "nameEn": "Family & People",
+      "shortName": "家人",
+      "centerWordId": "family",
+      "color": "#366DBE",
+      "wordCount": 31
+    },
+    {
+      "id": "sa1_greet",
+      "name": "问候与社交",
+      "nameEn": "Hello & Social",
+      "shortName": "社交",
+      "centerWordId": "friend",
+      "color": "#B54566",
+      "wordCount": 24
+    },
+    {
+      "id": "sa1_feel",
+      "name": "喜怒与需求",
+      "nameEn": "Feel & Need",
+      "shortName": "心情",
+      "centerWordId": "happy",
+      "color": "#2A824A",
+      "wordCount": 26
+    },
+    {
+      "id": "sa1_time",
+      "name": "数字与时刻",
+      "nameEn": "Numbers & Time",
+      "shortName": "时间",
+      "centerWordId": "time",
+      "color": "#AD5010",
+      "wordCount": 41
+    },
+    {
+      "id": "sa1_life",
+      "name": "生活起手高频词",
+      "nameEn": "Starter Life",
+      "shortName": "日常",
+      "centerWordId": "home",
+      "color": "#7E57B1",
+      "wordCount": 68
+    },
+    {
+      "id": "sa1_verb",
+      "name": "万能高频动词",
+      "nameEn": "Core Verbs",
+      "shortName": "动作",
+      "centerWordId": "make",
+      "color": "#19799B",
+      "wordCount": 45
+    },
+    {
+      "id": "sa1_pronoun",
+      "name": "代词与万能提问",
+      "nameEn": "Pronouns & WH",
+      "shortName": "代词",
+      "centerWordId": "who",
+      "color": "#8F4796",
+      "wordCount": 37
+    },
+    {
+      "id": "sa1_link",
+      "name": "基础连接与介词",
+      "nameEn": "Links & Preps",
+      "shortName": "连接",
+      "centerWordId": "with",
+      "color": "#647920",
+      "wordCount": 47
+    }
+  ],
+  "nodes": [
+    {
+      "id": "age",
+      "word": "age",
+      "phonetic": "/eɪdʒ/",
+      "phoneticUs": "/eɪdʒ/",
+      "phoneticUk": "/eɪdʒ/",
+      "pos": "n. / v.",
+      "meaning": "年龄；时代；时期；变老；使成熟",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "年龄；时代；时期"
+        },
+        {
+          "pos": "v.",
+          "def": "变老；使成熟"
+        }
+      ],
+      "groupId": "sa1_family",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1651.9,
+      "y": -903.8
+    },
+    {
+      "id": "aunt",
+      "word": "aunt",
+      "phonetic": "/ænt/",
+      "phoneticUs": "/ænt/",
+      "phoneticUk": "/ɑːnt/",
+      "pos": "n.",
+      "meaning": "阿姨；姑母；姨母；伯母",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "阿姨；姑母；姨母；伯母"
+        }
+      ],
+      "groupId": "sa1_family",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1725.4,
+      "y": -796
+    },
+    {
+      "id": "baby",
+      "word": "baby",
+      "phonetic": "/ˈbeɪbi/",
+      "phoneticUs": "/ˈbeɪbi/",
+      "phoneticUk": "/ˈbeɪbi/",
+      "pos": "n.",
+      "meaning": "婴儿；宝宝；幼崽",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "婴儿；宝宝；幼崽"
+        }
+      ],
+      "groupId": "sa1_family",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1651,
+      "y": -362.1
+    },
+    {
+      "id": "born",
+      "word": "born",
+      "phonetic": "/bɔːrn/",
+      "phoneticUs": "/bɔːrn/",
+      "phoneticUk": "/bɔːn/",
+      "pos": "v. / adj.",
+      "meaning": "出生；诞生（bear 的过去分词）；天生的",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "出生；诞生（bear 的过去分词）"
+        },
+        {
+          "pos": "adj.",
+          "def": "天生的"
+        }
+      ],
+      "groupId": "sa1_family",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1625.4,
+      "y": -193.5
+    },
+    {
+      "id": "boy",
+      "word": "boy",
+      "phonetic": "/bɔɪ/",
+      "phoneticUs": "/bɔɪ/",
+      "phoneticUk": "/bɔɪ/",
+      "pos": "n.",
+      "meaning": "男孩；少年",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "男孩；少年"
+        }
+      ],
+      "groupId": "sa1_family",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1248.5,
+      "y": -641.1
+    },
+    {
+      "id": "brother",
+      "word": "brother",
+      "phonetic": "/ˈbrʌðər/",
+      "phoneticUs": "/ˈbrʌðər/",
+      "phoneticUk": "/ˈbrʌðə/",
+      "pos": "n.",
+      "meaning": "兄弟；哥哥；弟弟",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "兄弟；哥哥；弟弟"
+        }
+      ],
+      "groupId": "sa1_family",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1509.2,
+      "y": -356
+    },
+    {
+      "id": "child",
+      "word": "child",
+      "phonetic": "/tʃaɪld/",
+      "phoneticUs": "/tʃaɪld/",
+      "phoneticUk": "/tʃaɪld/",
+      "pos": "n.",
+      "meaning": "儿童；小孩；子女",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "儿童；小孩；子女"
+        }
+      ],
+      "groupId": "sa1_family",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1568.3,
+      "y": -520.6
+    },
+    {
+      "id": "cousin",
+      "word": "cousin",
+      "phonetic": "/ˈkʌzn/",
+      "phoneticUs": "/ˈkʌzn/",
+      "phoneticUk": "/ˈkʌzn/",
+      "pos": "n.",
+      "meaning": "堂兄弟姐妹；表兄弟姐妹",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "堂兄弟姐妹；表兄弟姐妹"
+        }
+      ],
+      "groupId": "sa1_family",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1370.4,
+      "y": -417.8
+    },
+    {
+      "id": "dad",
+      "word": "dad",
+      "phonetic": "/dæd/",
+      "phoneticUs": "/dæd/",
+      "phoneticUk": "/dæd/",
+      "pos": "n.",
+      "meaning": "爸爸；父亲（口语）",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "爸爸；父亲（口语）"
+        }
+      ],
+      "groupId": "sa1_family",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2298.9,
+      "y": -648.3
+    },
+    {
+      "id": "daughter",
+      "word": "daughter",
+      "phonetic": "/ˈdɔːtər/",
+      "phoneticUs": "/ˈdɔːtər/",
+      "phoneticUk": "/ˈdɔːtə/",
+      "pos": "n.",
+      "meaning": "女儿",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "女儿"
+        }
+      ],
+      "groupId": "sa1_family",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1356.7,
+      "y": -513.7
+    },
+    {
+      "id": "family",
+      "word": "family",
+      "phonetic": "/ˈfæməli/",
+      "phoneticUs": "/ˈfæməli/",
+      "phoneticUk": "/ˈfæməli/",
+      "pos": "n.",
+      "meaning": "家庭；家人；家属",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "家庭；家人；家属"
+        }
+      ],
+      "groupId": "sa1_family",
+      "isCenter": true,
+      "cefr": "A1",
+      "x": -1674.2,
+      "y": -704.4
+    },
+    {
+      "id": "father",
+      "word": "father",
+      "phonetic": "/ˈfɑːðər/",
+      "phoneticUs": "/ˈfɑːðər/",
+      "phoneticUk": "/ˈfɑːðə/",
+      "pos": "n.",
+      "meaning": "父亲；爸爸",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "父亲；爸爸"
+        }
+      ],
+      "groupId": "sa1_family",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2100,
+      "y": -652.5
+    },
+    {
+      "id": "girl",
+      "word": "girl",
+      "phonetic": "/ɡɜːrl/",
+      "phoneticUs": "/ɡɜːrl/",
+      "phoneticUk": "/ɡɜːl/",
+      "pos": "n.",
+      "meaning": "女孩；少女",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "女孩；少女"
+        }
+      ],
+      "groupId": "sa1_family",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1236,
+      "y": -747.5
+    },
+    {
+      "id": "grandfather",
+      "word": "grandfather",
+      "phonetic": "/ˈɡrænfɑːðər/",
+      "phoneticUs": "/ˈɡrænfɑːðər/",
+      "phoneticUk": "/ˈɡrænfɑːðə/",
+      "pos": "n.",
+      "meaning": "祖父；外祖父",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "祖父；外祖父"
+        }
+      ],
+      "groupId": "sa1_family",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1781.4,
+      "y": -884.6
+    },
+    {
+      "id": "grandmother",
+      "word": "grandmother",
+      "phonetic": "/ˈɡrænmʌðər/",
+      "phoneticUs": "/ˈɡrænmʌðər/",
+      "phoneticUk": "/ˈɡrænmʌðə/",
+      "pos": "n.",
+      "meaning": "祖母；外祖母",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "祖母；外祖母"
+        }
+      ],
+      "groupId": "sa1_family",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1932.3,
+      "y": -947
+    },
+    {
+      "id": "husband",
+      "word": "husband",
+      "phonetic": "/ˈhʌzbənd/",
+      "phoneticUs": "/ˈhʌzbənd/",
+      "phoneticUk": "/ˈhʌzbənd/",
+      "pos": "n.",
+      "meaning": "丈夫",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "丈夫"
+        }
+      ],
+      "groupId": "sa1_family",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1794.9,
+      "y": -546.6
+    },
+    {
+      "id": "man",
+      "word": "man",
+      "phonetic": "/mæn/",
+      "phoneticUs": "/mæn/",
+      "phoneticUk": "/mæn/",
+      "pos": "n.",
+      "meaning": "男人；男子；人类（泛指）",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "男人；男子；人类（泛指）"
+        }
+      ],
+      "groupId": "sa1_family",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1413.6,
+      "y": -922.4
+    },
+    {
+      "id": "married",
+      "word": "married",
+      "phonetic": "/ˈmærid/",
+      "phoneticUs": "/ˈmærid/",
+      "phoneticUk": "/ˈmærid/",
+      "pos": "adj.",
+      "meaning": "已婚的；婚姻的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "已婚的；婚姻的"
+        }
+      ],
+      "groupId": "sa1_family",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2186.6,
+      "y": -523.3
+    },
+    {
+      "id": "marry",
+      "word": "marry",
+      "phonetic": "/ˈmæri/",
+      "phoneticUs": "/ˈmæri/",
+      "phoneticUk": "/ˈmæri/",
+      "pos": "v.",
+      "meaning": "结婚；嫁；娶",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "结婚；嫁；娶"
+        }
+      ],
+      "groupId": "sa1_family",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1988.7,
+      "y": -547.3
+    },
+    {
+      "id": "mother",
+      "word": "mother",
+      "phonetic": "/ˈmʌðər/",
+      "phoneticUs": "/ˈmʌðər/",
+      "phoneticUk": "/ˈmʌðə/",
+      "pos": "n.",
+      "meaning": "母亲；妈妈",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "母亲；妈妈"
+        }
+      ],
+      "groupId": "sa1_family",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2132.3,
+      "y": -786.7
+    },
+    {
+      "id": "mum",
+      "word": "mum",
+      "phonetic": "/mʌm/",
+      "phoneticUs": "/mʌm/",
+      "phoneticUk": "/mʌm/",
+      "pos": "n.",
+      "meaning": "妈妈（口语）",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "妈妈（口语）"
+        }
+      ],
+      "groupId": "sa1_family",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2333,
+      "y": -792.7
+    },
+    {
+      "id": "name",
+      "word": "name",
+      "phonetic": "/neɪm/",
+      "phoneticUs": "/neɪm/",
+      "phoneticUk": "/neɪm/",
+      "pos": "n. / v.",
+      "meaning": "名字；姓名；名声；命名；说出……的名字",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "名字；姓名；名声"
+        },
+        {
+          "pos": "v.",
+          "def": "命名；说出……的名字"
+        }
+      ],
+      "groupId": "sa1_family",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1537.1,
+      "y": -840.7
+    },
+    {
+      "id": "old",
+      "word": "old",
+      "phonetic": "/oʊld/",
+      "phoneticUs": "/oʊld/",
+      "phoneticUk": "/əʊld/",
+      "pos": "adj.",
+      "meaning": "年长的；老的；旧的；……岁的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "年长的；老的；旧的；……岁的"
+        }
+      ],
+      "groupId": "sa1_family",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1558.5,
+      "y": -1056.1
+    },
+    {
+      "id": "parent",
+      "word": "parent",
+      "phonetic": "/ˈperənt/",
+      "phoneticUs": "/ˈperənt/",
+      "phoneticUk": "/ˈpeərənt/",
+      "pos": "n.",
+      "meaning": "父亲或母亲；双亲（复数 parents）",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "父亲或母亲；双亲（复数 parents）"
+        }
+      ],
+      "groupId": "sa1_family",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1921.2,
+      "y": -766.9
+    },
+    {
+      "id": "person",
+      "word": "person",
+      "phonetic": "/ˈpɜːrsn/",
+      "phoneticUs": "/ˈpɜːrsn/",
+      "phoneticUk": "/ˈpɜːsn/",
+      "pos": "n.",
+      "meaning": "人；个人",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "人；个人"
+        }
+      ],
+      "groupId": "sa1_family",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1437.5,
+      "y": -754.6
+    },
+    {
+      "id": "sister",
+      "word": "sister",
+      "phonetic": "/ˈsɪstər/",
+      "phoneticUs": "/ˈsɪstər/",
+      "phoneticUk": "/ˈsɪstə/",
+      "pos": "n.",
+      "meaning": "姐姐；妹妹",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "姐姐；妹妹"
+        }
+      ],
+      "groupId": "sa1_family",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1382.6,
+      "y": -611.5
+    },
+    {
+      "id": "son",
+      "word": "son",
+      "phonetic": "/sʌn/",
+      "phoneticUs": "/sʌn/",
+      "phoneticUk": "/sʌn/",
+      "pos": "n.",
+      "meaning": "儿子",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "儿子"
+        }
+      ],
+      "groupId": "sa1_family",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1508,
+      "y": -677.7
+    },
+    {
+      "id": "uncle",
+      "word": "uncle",
+      "phonetic": "/ˈʌŋkl/",
+      "phoneticUs": "/ˈʌŋkl/",
+      "phoneticUk": "/ˈʌŋkl/",
+      "pos": "n.",
+      "meaning": "叔叔；伯父；舅父；姑父",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "叔叔；伯父；舅父；姑父"
+        }
+      ],
+      "groupId": "sa1_family",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2068,
+      "y": -900.6
+    },
+    {
+      "id": "wife",
+      "word": "wife",
+      "phonetic": "/waɪf/",
+      "phoneticUs": "/waɪf/",
+      "phoneticUk": "/waɪf/",
+      "pos": "n.",
+      "meaning": "妻子；太太",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "妻子；太太"
+        }
+      ],
+      "groupId": "sa1_family",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1614,
+      "y": -606.7
+    },
+    {
+      "id": "woman",
+      "word": "woman",
+      "phonetic": "/ˈwʊmən/",
+      "phoneticUs": "/ˈwʊmən/",
+      "phoneticUk": "/ˈwʊmən/",
+      "pos": "n.",
+      "meaning": "女人；女性",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "女人；女性"
+        }
+      ],
+      "groupId": "sa1_family",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1253.8,
+      "y": -863.9
+    },
+    {
+      "id": "young",
+      "word": "young",
+      "phonetic": "/jʌŋ/",
+      "phoneticUs": "/jʌŋ/",
+      "phoneticUk": "/jʌŋ/",
+      "pos": "adj.",
+      "meaning": "年轻的；幼小的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "年轻的；幼小的"
+        }
+      ],
+      "groupId": "sa1_family",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1722.8,
+      "y": -1067.2
+    },
+    {
+      "id": "all right",
+      "word": "all right",
+      "phonetic": "/ˌɔːl ˈraɪt/",
+      "phoneticUs": "/ˌɔːl ˈraɪt/",
+      "phoneticUk": "/ˌɔːl ˈraɪt/",
+      "pos": "adj. / adv. / int.",
+      "meaning": "令人满意的；安好的；顺利地；好地；好吧；行",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "令人满意的；安好的"
+        },
+        {
+          "pos": "adv.",
+          "def": "顺利地；好地"
+        },
+        {
+          "pos": "int.",
+          "def": "好吧；行"
+        }
+      ],
+      "groupId": "sa1_greet",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -149.5,
+      "y": -811.5
+    },
+    {
+      "id": "bye",
+      "word": "bye",
+      "phonetic": "/baɪ/",
+      "phoneticUs": "/baɪ/",
+      "phoneticUk": "/baɪ/",
+      "pos": "int.",
+      "meaning": "再见；拜拜",
+      "meanings": [
+        {
+          "pos": "int.",
+          "def": "再见；拜拜"
+        }
+      ],
+      "groupId": "sa1_greet",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -607.3,
+      "y": -385.4
+    },
+    {
+      "id": "dear",
+      "word": "dear",
+      "phonetic": "/dɪr/",
+      "phoneticUs": "/dɪr/",
+      "phoneticUk": "/dɪə/",
+      "pos": "adj. / int.",
+      "meaning": "亲爱的；昂贵的；哎呀",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "亲爱的；昂贵的"
+        },
+        {
+          "pos": "int.",
+          "def": "哎呀"
+        }
+      ],
+      "groupId": "sa1_greet",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -996.3,
+      "y": -598.5
+    },
+    {
+      "id": "everyone",
+      "word": "everyone",
+      "phonetic": "/ˈevriwʌn/",
+      "phoneticUs": "/ˈevriwʌn/",
+      "phoneticUk": "/ˈevriwʌn/",
+      "pos": "pron.",
+      "meaning": "每个人；所有人；大家",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "每个人；所有人；大家"
+        }
+      ],
+      "groupId": "sa1_greet",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1033.5,
+      "y": -702
+    },
+    {
+      "id": "friend",
+      "word": "friend",
+      "phonetic": "/frend/",
+      "phoneticUs": "/frend/",
+      "phoneticUk": "/frend/",
+      "pos": "n.",
+      "meaning": "朋友；友人",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "朋友；友人"
+        }
+      ],
+      "groupId": "sa1_greet",
+      "isCenter": true,
+      "cefr": "A1",
+      "x": -585,
+      "y": -566.1
+    },
+    {
+      "id": "friendly",
+      "word": "friendly",
+      "phonetic": "/ˈfrendli/",
+      "phoneticUs": "/ˈfrendli/",
+      "phoneticUk": "/ˈfrendli/",
+      "pos": "adj.",
+      "meaning": "友善的；友好的；有利于……的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "友善的；友好的；有利于……的"
+        }
+      ],
+      "groupId": "sa1_greet",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -476.8,
+      "y": -404.6
+    },
+    {
+      "id": "guest",
+      "word": "guest",
+      "phonetic": "/ɡest/",
+      "phoneticUs": "/ɡest/",
+      "phoneticUk": "/ɡest/",
+      "pos": "n.",
+      "meaning": "客人；宾客",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "客人；宾客"
+        }
+      ],
+      "groupId": "sa1_greet",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -809.3,
+      "y": -669.3
+    },
+    {
+      "id": "guy",
+      "word": "guy",
+      "phonetic": "/ɡaɪ/",
+      "phoneticUs": "/ɡaɪ/",
+      "phoneticUk": "/ɡaɪ/",
+      "pos": "n.",
+      "meaning": "家伙；伙计；年轻人",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "家伙；伙计；年轻人"
+        }
+      ],
+      "groupId": "sa1_greet",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -934.8,
+      "y": -775.2
+    },
+    {
+      "id": "hello",
+      "word": "hello",
+      "phonetic": "/həˈloʊ/",
+      "phoneticUs": "/həˈloʊ/",
+      "phoneticUk": "/həˈləʊ/",
+      "pos": "int.",
+      "meaning": "你好；喂",
+      "meanings": [
+        {
+          "pos": "int.",
+          "def": "你好；喂"
+        }
+      ],
+      "groupId": "sa1_greet",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -489.8,
+      "y": -721.2
+    },
+    {
+      "id": "hi",
+      "word": "hi",
+      "phonetic": "/haɪ/",
+      "phoneticUs": "/haɪ/",
+      "phoneticUk": "/haɪ/",
+      "pos": "int.",
+      "meaning": "嗨；你好",
+      "meanings": [
+        {
+          "pos": "int.",
+          "def": "嗨；你好"
+        }
+      ],
+      "groupId": "sa1_greet",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -293.6,
+      "y": -691.9
+    },
+    {
+      "id": "invite",
+      "word": "invite",
+      "phonetic": "/ɪnˈvaɪt/",
+      "phoneticUs": "/ɪnˈvaɪt/",
+      "phoneticUk": "/ɪnˈvaɪt/",
+      "pos": "v.",
+      "meaning": "邀请；招致",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "邀请；招致"
+        }
+      ],
+      "groupId": "sa1_greet",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -735.8,
+      "y": -429.7
+    },
+    {
+      "id": "lady",
+      "word": "lady",
+      "phonetic": "/ˈleɪdi/",
+      "phoneticUs": "/ˈleɪdi/",
+      "phoneticUk": "/ˈleɪdi/",
+      "pos": "n.",
+      "meaning": "女士；淑女；夫人",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "女士；淑女；夫人"
+        }
+      ],
+      "groupId": "sa1_greet",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -904.3,
+      "y": -505.2
+    },
+    {
+      "id": "meet",
+      "word": "meet",
+      "phonetic": "/miːt/",
+      "phoneticUs": "/miːt/",
+      "phoneticUk": "/miːt/",
+      "pos": "v.",
+      "meaning": "见面；认识；遇见；满足（需求）",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "见面；认识；遇见；满足（需求）"
+        }
+      ],
+      "groupId": "sa1_greet",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -517.3,
+      "y": -890.2
+    },
+    {
+      "id": "neighbour",
+      "word": "neighbour",
+      "phonetic": "/ˈneɪbər/",
+      "phoneticUs": "/ˈneɪbər/",
+      "phoneticUk": "/ˈneɪbə/",
+      "pos": "n.",
+      "meaning": "邻居；邻国",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "邻居；邻国"
+        }
+      ],
+      "groupId": "sa1_greet",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -789.7,
+      "y": -572.6
+    },
+    {
+      "id": "nice",
+      "word": "nice",
+      "phonetic": "/naɪs/",
+      "phoneticUs": "/naɪs/",
+      "phoneticUk": "/naɪs/",
+      "pos": "adj.",
+      "meaning": "令人愉快的；友好的；漂亮的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "令人愉快的；友好的；漂亮的"
+        }
+      ],
+      "groupId": "sa1_greet",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -535.6,
+      "y": -239.4
+    },
+    {
+      "id": "no",
+      "word": "no",
+      "phonetic": "/noʊ/",
+      "phoneticUs": "/noʊ/",
+      "phoneticUk": "/nəʊ/",
+      "pos": "adv. / det.",
+      "meaning": "不；否；毫不；没有；毫无",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "不；否；毫不"
+        },
+        {
+          "pos": "det.",
+          "def": "没有；毫无"
+        }
+      ],
+      "groupId": "sa1_greet",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -249.6,
+      "y": -356.1
+    },
+    {
+      "id": "oh",
+      "word": "oh",
+      "phonetic": "/oʊ/",
+      "phoneticUs": "/oʊ/",
+      "phoneticUk": "/əʊ/",
+      "pos": "int.",
+      "meaning": "哦；啊",
+      "meanings": [
+        {
+          "pos": "int.",
+          "def": "哦；啊"
+        }
+      ],
+      "groupId": "sa1_greet",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -197.4,
+      "y": -967.6
+    },
+    {
+      "id": "ok",
+      "word": "OK",
+      "phonetic": "/oʊˈkeɪ/",
+      "phoneticUs": "/oʊˈkeɪ/",
+      "phoneticUk": "/əʊˈkeɪ/",
+      "pos": "adj. / adv. / int.",
+      "meaning": "好的；不错的；好；行；好吧",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "好的；不错的"
+        },
+        {
+          "pos": "adv.",
+          "def": "好；行"
+        },
+        {
+          "pos": "int.",
+          "def": "好吧；行"
+        }
+      ],
+      "groupId": "sa1_greet",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -352.9,
+      "y": -1021.3
+    },
+    {
+      "id": "please",
+      "word": "please",
+      "phonetic": "/pliːz/",
+      "phoneticUs": "/pliːz/",
+      "phoneticUk": "/pliːz/",
+      "pos": "int. / v.",
+      "meaning": "请；使高兴；取悦",
+      "meanings": [
+        {
+          "pos": "int.",
+          "def": "请"
+        },
+        {
+          "pos": "v.",
+          "def": "使高兴；取悦"
+        }
+      ],
+      "groupId": "sa1_greet",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -636.8,
+      "y": -745.4
+    },
+    {
+      "id": "sir",
+      "word": "sir",
+      "phonetic": "/sɜːr/",
+      "phoneticUs": "/sɜːr/",
+      "phoneticUk": "/sɜː(r)/",
+      "pos": "n.",
+      "meaning": "先生；阁下；爵士",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "先生；阁下；爵士"
+        }
+      ],
+      "groupId": "sa1_greet",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -938.5,
+      "y": -848.1
+    },
+    {
+      "id": "sorry",
+      "word": "sorry",
+      "phonetic": "/ˈsɑːri/",
+      "phoneticUs": "/ˈsɑːri/",
+      "phoneticUk": "/ˈsɒri/",
+      "pos": "adj.",
+      "meaning": "抱歉的；遗憾的；难过的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "抱歉的；遗憾的；难过的"
+        }
+      ],
+      "groupId": "sa1_greet",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -814.5,
+      "y": -835.9
+    },
+    {
+      "id": "thank",
+      "word": "thank",
+      "phonetic": "/θæŋk/",
+      "phoneticUs": "/θæŋk/",
+      "phoneticUk": "/θæŋk/",
+      "pos": "v.",
+      "meaning": "感谢；道谢",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "感谢；道谢"
+        }
+      ],
+      "groupId": "sa1_greet",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -724.4,
+      "y": -911.2
+    },
+    {
+      "id": "welcome",
+      "word": "welcome",
+      "phonetic": "/ˈwelkəm/",
+      "phoneticUs": "/ˈwelkəm/",
+      "phoneticUk": "/ˈwelkəm/",
+      "pos": "int. / v. / adj.",
+      "meaning": "欢迎；受欢迎的",
+      "meanings": [
+        {
+          "pos": "int.",
+          "def": "欢迎"
+        },
+        {
+          "pos": "v.",
+          "def": "欢迎"
+        },
+        {
+          "pos": "adj.",
+          "def": "受欢迎的"
+        }
+      ],
+      "groupId": "sa1_greet",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -362.7,
+      "y": -852.8
+    },
+    {
+      "id": "yes",
+      "word": "yes",
+      "phonetic": "/jes/",
+      "phoneticUs": "/jes/",
+      "phoneticUk": "/jes/",
+      "pos": "adv. / n.",
+      "meaning": "是；好的；赞成；肯定回答；赞成票",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "是；好的；赞成"
+        },
+        {
+          "pos": "n.",
+          "def": "肯定回答；赞成票"
+        }
+      ],
+      "groupId": "sa1_greet",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -375,
+      "y": -495.7
+    },
+    {
+      "id": "afraid",
+      "word": "afraid",
+      "phonetic": "/əˈfreɪd/",
+      "phoneticUs": "/əˈfreɪd/",
+      "phoneticUk": "/əˈfreɪd/",
+      "pos": "adj.",
+      "meaning": "害怕的；担心的；恐怕的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "害怕的；担心的；恐怕的"
+        }
+      ],
+      "groupId": "sa1_feel",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 745.9,
+      "y": -775.3
+    },
+    {
+      "id": "angry",
+      "word": "angry",
+      "phonetic": "/ˈæŋɡri/",
+      "phoneticUs": "/ˈæŋɡri/",
+      "phoneticUk": "/ˈæŋɡri/",
+      "pos": "adj.",
+      "meaning": "生气的；愤怒的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "生气的；愤怒的"
+        }
+      ],
+      "groupId": "sa1_feel",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 842.4,
+      "y": -479.1
+    },
+    {
+      "id": "bad",
+      "word": "bad",
+      "phonetic": "/bæd/",
+      "phoneticUs": "/bæd/",
+      "phoneticUk": "/bæd/",
+      "pos": "adj.",
+      "meaning": "坏的；不良的；糟糕的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "坏的；不良的；糟糕的"
+        }
+      ],
+      "groupId": "sa1_feel",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 896.7,
+      "y": -567.3
+    },
+    {
+      "id": "bored",
+      "word": "bored",
+      "phonetic": "/bɔːrd/",
+      "phoneticUs": "/bɔːrd/",
+      "phoneticUk": "/bɔːd/",
+      "pos": "adj.",
+      "meaning": "感到无聊的；厌倦的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "感到无聊的；厌倦的"
+        }
+      ],
+      "groupId": "sa1_feel",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 950.7,
+      "y": -731.8
+    },
+    {
+      "id": "cry",
+      "word": "cry",
+      "phonetic": "/kraɪ/",
+      "phoneticUs": "/kraɪ/",
+      "phoneticUk": "/kraɪ/",
+      "pos": "v.",
+      "meaning": "哭泣；大喊",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "哭泣；大喊"
+        }
+      ],
+      "groupId": "sa1_feel",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 658.9,
+      "y": -893.1
+    },
+    {
+      "id": "excited",
+      "word": "excited",
+      "phonetic": "/ɪkˈsaɪtɪd/",
+      "phoneticUs": "/ɪkˈsaɪtɪd/",
+      "phoneticUk": "/ɪkˈsaɪtɪd/",
+      "pos": "adj.",
+      "meaning": "兴奋的；激动的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "兴奋的；激动的"
+        }
+      ],
+      "groupId": "sa1_feel",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 477.3,
+      "y": -412.9
+    },
+    {
+      "id": "feel",
+      "word": "feel",
+      "phonetic": "/fiːl/",
+      "phoneticUs": "/fiːl/",
+      "phoneticUk": "/fiːl/",
+      "pos": "v.",
+      "meaning": "感觉；觉得；摸起来；触摸",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "感觉；觉得；摸起来；触摸"
+        }
+      ],
+      "groupId": "sa1_feel",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 354.6,
+      "y": -444.5
+    },
+    {
+      "id": "fine",
+      "word": "fine",
+      "phonetic": "/faɪn/",
+      "phoneticUs": "/faɪn/",
+      "phoneticUk": "/faɪn/",
+      "pos": "adj. / n.",
+      "meaning": "很好的；晴朗的；精细的；罚款",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "很好的；晴朗的；精细的"
+        },
+        {
+          "pos": "n.",
+          "def": "罚款"
+        }
+      ],
+      "groupId": "sa1_feel",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 67.8,
+      "y": -516.2
+    },
+    {
+      "id": "fun",
+      "word": "fun",
+      "phonetic": "/fʌn/",
+      "phoneticUs": "/fʌn/",
+      "phoneticUk": "/fʌn/",
+      "pos": "n. / adj.",
+      "meaning": "乐趣；娱乐；有趣的；好玩的",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "乐趣；娱乐"
+        },
+        {
+          "pos": "adj.",
+          "def": "有趣的；好玩的"
+        }
+      ],
+      "groupId": "sa1_feel",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 819.2,
+      "y": -646.8
+    },
+    {
+      "id": "funny",
+      "word": "funny",
+      "phonetic": "/ˈfʌni/",
+      "phoneticUs": "/ˈfʌni/",
+      "phoneticUk": "/ˈfʌni/",
+      "pos": "adj.",
+      "meaning": "滑稽的；好笑的；有趣的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "滑稽的；好笑的；有趣的"
+        }
+      ],
+      "groupId": "sa1_feel",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1023.7,
+      "y": -607.7
+    },
+    {
+      "id": "good",
+      "word": "good",
+      "phonetic": "/ɡʊd/",
+      "phoneticUs": "/ɡʊd/",
+      "phoneticUk": "/ɡʊd/",
+      "pos": "adj.",
+      "meaning": "好的；有益的；良好的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "好的；有益的；良好的"
+        }
+      ],
+      "groupId": "sa1_feel",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 259.7,
+      "y": -626.9
+    },
+    {
+      "id": "great",
+      "word": "great",
+      "phonetic": "/ɡreɪt/",
+      "phoneticUs": "/ɡreɪt/",
+      "phoneticUk": "/ɡreɪt/",
+      "pos": "adj.",
+      "meaning": "极好的；伟大的；重大的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "极好的；伟大的；重大的"
+        }
+      ],
+      "groupId": "sa1_feel",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 57,
+      "y": -677.2
+    },
+    {
+      "id": "happy",
+      "word": "happy",
+      "phonetic": "/ˈhæpi/",
+      "phoneticUs": "/ˈhæpi/",
+      "phoneticUk": "/ˈhæpi/",
+      "pos": "adj.",
+      "meaning": "快乐的；幸福的；乐意的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "快乐的；幸福的；乐意的"
+        }
+      ],
+      "groupId": "sa1_feel",
+      "isCenter": true,
+      "cefr": "A1",
+      "x": 485.2,
+      "y": -588.2
+    },
+    {
+      "id": "hate",
+      "word": "hate",
+      "phonetic": "/heɪt/",
+      "phoneticUs": "/heɪt/",
+      "phoneticUk": "/heɪt/",
+      "pos": "v. / n.",
+      "meaning": "讨厌；厌恶；憎恨",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "讨厌；厌恶；憎恨"
+        },
+        {
+          "pos": "n.",
+          "def": "厌恶；憎恨"
+        }
+      ],
+      "groupId": "sa1_feel",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 719.7,
+      "y": -327.3
+    },
+    {
+      "id": "hope",
+      "word": "hope",
+      "phonetic": "/hoʊp/",
+      "phoneticUs": "/hoʊp/",
+      "phoneticUk": "/həʊp/",
+      "pos": "v. / n.",
+      "meaning": "希望；期望；期盼",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "希望；期望"
+        },
+        {
+          "pos": "n.",
+          "def": "希望；期盼"
+        }
+      ],
+      "groupId": "sa1_feel",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 304.2,
+      "y": -543.9
+    },
+    {
+      "id": "kind",
+      "word": "kind",
+      "phonetic": "/kaɪnd/",
+      "phoneticUs": "/kaɪnd/",
+      "phoneticUk": "/kaɪnd/",
+      "pos": "adj. / n.",
+      "meaning": "友善的；体贴的；和蔼的；种类；类型",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "友善的；体贴的；和蔼的"
+        },
+        {
+          "pos": "n.",
+          "def": "种类；类型"
+        }
+      ],
+      "groupId": "sa1_feel",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 216.6,
+      "y": -452.5
+    },
+    {
+      "id": "laugh",
+      "word": "laugh",
+      "phonetic": "/læf/",
+      "phoneticUs": "/læf/",
+      "phoneticUk": "/lɑːf/",
+      "pos": "v. / n.",
+      "meaning": "笑；大笑；笑声",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "笑；大笑"
+        },
+        {
+          "pos": "n.",
+          "def": "笑；笑声"
+        }
+      ],
+      "groupId": "sa1_feel",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 508.4,
+      "y": -933.4
+    },
+    {
+      "id": "like",
+      "word": "like",
+      "phonetic": "/laɪk/",
+      "phoneticUs": "/laɪk/",
+      "phoneticUk": "/laɪk/",
+      "pos": "v. / prep.",
+      "meaning": "喜欢；喜爱；想要；像；如同；例如",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "喜欢；喜爱；想要"
+        },
+        {
+          "pos": "prep.",
+          "def": "像；如同；例如"
+        }
+      ],
+      "groupId": "sa1_feel",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 858.4,
+      "y": -371.3
+    },
+    {
+      "id": "love",
+      "word": "love",
+      "phonetic": "/lʌv/",
+      "phoneticUs": "/lʌv/",
+      "phoneticUk": "/lʌv/",
+      "pos": "n. / v.",
+      "meaning": "爱；热爱；亲情；非常喜欢",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "爱；热爱；亲情"
+        },
+        {
+          "pos": "v.",
+          "def": "爱；热爱；非常喜欢"
+        }
+      ],
+      "groupId": "sa1_feel",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 697,
+      "y": -499
+    },
+    {
+      "id": "miss",
+      "word": "miss",
+      "phonetic": "/mɪs/",
+      "phoneticUs": "/mɪs/",
+      "phoneticUk": "/mɪs/",
+      "pos": "v.",
+      "meaning": "错过；遗漏；思念",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "错过；遗漏；思念"
+        }
+      ],
+      "groupId": "sa1_feel",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 596.4,
+      "y": -353.1
+    },
+    {
+      "id": "need",
+      "word": "need",
+      "phonetic": "/niːd/",
+      "phoneticUs": "/niːd/",
+      "phoneticUk": "/niːd/",
+      "pos": "v. / n.",
+      "meaning": "需要；必需；需求；困境",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "需要；必需"
+        },
+        {
+          "pos": "n.",
+          "def": "需要；需求；困境"
+        }
+      ],
+      "groupId": "sa1_feel",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 149.2,
+      "y": -595.5
+    },
+    {
+      "id": "sad",
+      "word": "sad",
+      "phonetic": "/sæd/",
+      "phoneticUs": "/sæd/",
+      "phoneticUk": "/sæd/",
+      "pos": "adj.",
+      "meaning": "悲伤的；难过的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "悲伤的；难过的"
+        }
+      ],
+      "groupId": "sa1_feel",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 695.5,
+      "y": -611.2
+    },
+    {
+      "id": "smile",
+      "word": "smile",
+      "phonetic": "/smaɪl/",
+      "phoneticUs": "/smaɪl/",
+      "phoneticUk": "/smaɪl/",
+      "pos": "v. / n.",
+      "meaning": "微笑；露齿而笑；笑容",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "微笑；露齿而笑"
+        },
+        {
+          "pos": "n.",
+          "def": "微笑；笑容"
+        }
+      ],
+      "groupId": "sa1_feel",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 515,
+      "y": -763.8
+    },
+    {
+      "id": "tired",
+      "word": "tired",
+      "phonetic": "/ˈtaɪərd/",
+      "phoneticUs": "/ˈtaɪərd/",
+      "phoneticUk": "/ˈtaɪəd/",
+      "pos": "adj.",
+      "meaning": "疲倦的；累的；厌倦的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "疲倦的；累的；厌倦的"
+        }
+      ],
+      "groupId": "sa1_feel",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 936.3,
+      "y": -849.6
+    },
+    {
+      "id": "want",
+      "word": "want",
+      "phonetic": "/wɑːnt/",
+      "phoneticUs": "/wɑːnt/",
+      "phoneticUk": "/wɒnt/",
+      "pos": "v.",
+      "meaning": "想要；希望；需要",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "想要；希望；需要"
+        }
+      ],
+      "groupId": "sa1_feel",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 321,
+      "y": -716.2
+    },
+    {
+      "id": "well",
+      "word": "well",
+      "phonetic": "/wel/",
+      "phoneticUs": "/wel/",
+      "phoneticUk": "/wel/",
+      "pos": "adv. / adj.",
+      "meaning": "很好地；充分地；恰当地；健康的；良好的",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "很好地；充分地；恰当地"
+        },
+        {
+          "pos": "adj.",
+          "def": "健康的；良好的"
+        }
+      ],
+      "groupId": "sa1_feel",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 140.7,
+      "y": -772
+    },
+    {
+      "id": "afternoon",
+      "word": "afternoon",
+      "phonetic": "/ˌæftərˈnuːn/",
+      "phoneticUs": "/ˌæftərˈnuːn/",
+      "phoneticUk": "/ˌɑːftəˈnuːn/",
+      "pos": "n.",
+      "meaning": "下午；午后",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "下午；午后"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1923.1,
+      "y": -351.4
+    },
+    {
+      "id": "always",
+      "word": "always",
+      "phonetic": "/ˈɔːlweɪz/",
+      "phoneticUs": "/ˈɔːlweɪz/",
+      "phoneticUk": "/ˈɔːlweɪz/",
+      "pos": "adv.",
+      "meaning": "总是；一直；向来",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "总是；一直；向来"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2100.2,
+      "y": -499.9
+    },
+    {
+      "id": "day",
+      "word": "day",
+      "phonetic": "/deɪ/",
+      "phoneticUs": "/deɪ/",
+      "phoneticUk": "/deɪ/",
+      "pos": "n.",
+      "meaning": "一天；白天；日子",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "一天；白天；日子"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1776.6,
+      "y": -483.4
+    },
+    {
+      "id": "early",
+      "word": "early",
+      "phonetic": "/ˈɜːrli/",
+      "phoneticUs": "/ˈɜːrli/",
+      "phoneticUk": "/ˈɜːli/",
+      "pos": "adv. / adj.",
+      "meaning": "早地；提早；在初期；早期的；早到的；初期的",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "早地；提早；在初期"
+        },
+        {
+          "pos": "adj.",
+          "def": "早期的；早到的；初期的"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2092.7,
+      "y": -588.4
+    },
+    {
+      "id": "eight",
+      "word": "eight",
+      "phonetic": "/eɪt/",
+      "phoneticUs": "/eɪt/",
+      "phoneticUk": "/eɪt/",
+      "pos": "num.",
+      "meaning": "八",
+      "meanings": [
+        {
+          "pos": "num.",
+          "def": "八"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1595.4,
+      "y": -917.4
+    },
+    {
+      "id": "evening",
+      "word": "evening",
+      "phonetic": "/ˈiːvnɪŋ/",
+      "phoneticUs": "/ˈiːvnɪŋ/",
+      "phoneticUk": "/ˈiːvnɪŋ/",
+      "pos": "n.",
+      "meaning": "傍晚；晚上",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "傍晚；晚上"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1791.6,
+      "y": -302.6
+    },
+    {
+      "id": "first",
+      "word": "first",
+      "phonetic": "/fɜːrst/",
+      "phoneticUs": "/fɜːrst/",
+      "phoneticUk": "/fɜːst/",
+      "pos": "adv. / num.",
+      "meaning": "首先；最初；第一次；第一；首要的",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "首先；最初；第一次"
+        },
+        {
+          "pos": "num.",
+          "def": "第一；首要的"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1441.3,
+      "y": -575.1
+    },
+    {
+      "id": "five",
+      "word": "five",
+      "phonetic": "/faɪv/",
+      "phoneticUs": "/faɪv/",
+      "phoneticUk": "/faɪv/",
+      "pos": "num.",
+      "meaning": "五；五个",
+      "meanings": [
+        {
+          "pos": "num.",
+          "def": "五；五个"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1369.4,
+      "y": -502.2
+    },
+    {
+      "id": "four",
+      "word": "four",
+      "phonetic": "/fɔːr/",
+      "phoneticUs": "/fɔːr/",
+      "phoneticUk": "/fɔː/",
+      "pos": "num.",
+      "meaning": "四；四个",
+      "meanings": [
+        {
+          "pos": "num.",
+          "def": "四；四个"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1234.4,
+      "y": -562.8
+    },
+    {
+      "id": "friday",
+      "word": "Friday",
+      "phonetic": "/ˈfraɪdeɪ/",
+      "phoneticUs": "/ˈfraɪdeɪ/",
+      "phoneticUk": "/ˈfraɪdeɪ/",
+      "pos": "n.",
+      "meaning": "星期五",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "星期五"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2204.6,
+      "y": -659
+    },
+    {
+      "id": "hour",
+      "word": "hour",
+      "phonetic": "/ˈaʊər/",
+      "phoneticUs": "/ˈaʊər/",
+      "phoneticUk": "/ˈaʊə/",
+      "pos": "n.",
+      "meaning": "小时；时刻",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "小时；时刻"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2084.8,
+      "y": -714.3
+    },
+    {
+      "id": "late",
+      "word": "late",
+      "phonetic": "/leɪt/",
+      "phoneticUs": "/leɪt/",
+      "phoneticUk": "/leɪt/",
+      "pos": "adj. / adv.",
+      "meaning": "迟到的；晚期的；最近的；迟；晚；在后期",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "迟到的；晚期的；最近的"
+        },
+        {
+          "pos": "adv.",
+          "def": "迟；晚；在后期"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2300,
+      "y": -580.6
+    },
+    {
+      "id": "minute",
+      "word": "minute",
+      "phonetic": "/ˈmɪnɪt/",
+      "phoneticUs": "/ˈmɪnɪt/",
+      "phoneticUk": "/ˈmɪnɪt/",
+      "pos": "n.",
+      "meaning": "分钟；一会儿；片刻",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "分钟；一会儿；片刻"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2115,
+      "y": -886.4
+    },
+    {
+      "id": "monday",
+      "word": "Monday",
+      "phonetic": "/ˈmʌndeɪ/",
+      "phoneticUs": "/ˈmʌndeɪ/",
+      "phoneticUk": "/ˈmʌndeɪ/",
+      "pos": "n.",
+      "meaning": "星期一",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "星期一"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1984.7,
+      "y": -958.1
+    },
+    {
+      "id": "morning",
+      "word": "morning",
+      "phonetic": "/ˈmɔːrnɪŋ/",
+      "phoneticUs": "/ˈmɔːrnɪŋ/",
+      "phoneticUk": "/ˈmɔːnɪŋ/",
+      "pos": "n.",
+      "meaning": "早晨；上午",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "早晨；上午"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1670.9,
+      "y": -332.7
+    },
+    {
+      "id": "never",
+      "word": "never",
+      "phonetic": "/ˈnevər/",
+      "phoneticUs": "/ˈnevər/",
+      "phoneticUk": "/ˈnevə/",
+      "pos": "adv.",
+      "meaning": "从不；绝不；从来没有",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "从不；绝不；从来没有"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2218.3,
+      "y": -356.5
+    },
+    {
+      "id": "night",
+      "word": "night",
+      "phonetic": "/naɪt/",
+      "phoneticUs": "/naɪt/",
+      "phoneticUk": "/naɪt/",
+      "pos": "n.",
+      "meaning": "夜晚；黑夜；夜间",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "夜晚；黑夜；夜间"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1763.7,
+      "y": -671.3
+    },
+    {
+      "id": "nine",
+      "word": "nine",
+      "phonetic": "/naɪn/",
+      "phoneticUs": "/naɪn/",
+      "phoneticUk": "/naɪn/",
+      "pos": "num.",
+      "meaning": "九",
+      "meanings": [
+        {
+          "pos": "num.",
+          "def": "九"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1462,
+      "y": -957
+    },
+    {
+      "id": "now",
+      "word": "now",
+      "phonetic": "/naʊ/",
+      "phoneticUs": "/naʊ/",
+      "phoneticUk": "/naʊ/",
+      "pos": "adv.",
+      "meaning": "现在；如今；此时",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "现在；如今；此时"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1925.6,
+      "y": -465.1
+    },
+    {
+      "id": "number",
+      "word": "number",
+      "phonetic": "/ˈnʌmbər/",
+      "phoneticUs": "/ˈnʌmbər/",
+      "phoneticUk": "/ˈnʌmbə/",
+      "pos": "n.",
+      "meaning": "数量；数字；编号",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "数量；数字；编号"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1637.1,
+      "y": -662.4
+    },
+    {
+      "id": "o'clock",
+      "word": "o'clock",
+      "phonetic": "/əˈklɑːk/",
+      "phoneticUs": "/əˈklɑːk/",
+      "phoneticUk": "/əˈklɒk/",
+      "pos": "adv.",
+      "meaning": "……点钟",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "……点钟"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1947.9,
+      "y": -857.2
+    },
+    {
+      "id": "once",
+      "word": "once",
+      "phonetic": "/wʌns/",
+      "phoneticUs": "/wʌns/",
+      "phoneticUk": "/wʌns/",
+      "pos": "adv. / conj.",
+      "meaning": "一次；曾经；一旦……就……",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "一次；曾经"
+        },
+        {
+          "pos": "conj.",
+          "def": "一旦……就……"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2071.8,
+      "y": -334.4
+    },
+    {
+      "id": "one",
+      "word": "one",
+      "phonetic": "/wʌn/",
+      "phoneticUs": "/wʌn/",
+      "phoneticUk": "/wʌn/",
+      "pos": "num. / pron.",
+      "meaning": "一；一个；一个人；某人；泛指的那个",
+      "meanings": [
+        {
+          "pos": "num.",
+          "def": "一；一个"
+        },
+        {
+          "pos": "pron.",
+          "def": "一个人；某人；泛指的那个"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1419.6,
+      "y": -671.2
+    },
+    {
+      "id": "saturday",
+      "word": "Saturday",
+      "phonetic": "/ˈsætərdeɪ/",
+      "phoneticUs": "/ˈsætərdeɪ/",
+      "phoneticUk": "/ˈsætədeɪ/",
+      "pos": "n.",
+      "meaning": "星期六",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "星期六"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2285.1,
+      "y": -734.4
+    },
+    {
+      "id": "second",
+      "word": "second",
+      "phonetic": "/ˈsekənd/",
+      "phoneticUs": "/ˈsekənd/",
+      "phoneticUk": "/ˈsekənd/",
+      "pos": "adv. / num. / n.",
+      "meaning": "其次；第二；第二的；次要的；秒；片刻",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "其次；第二"
+        },
+        {
+          "pos": "num.",
+          "def": "第二的；次要的"
+        },
+        {
+          "pos": "n.",
+          "def": "秒；片刻"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1250.2,
+      "y": -455.1
+    },
+    {
+      "id": "seven",
+      "word": "seven",
+      "phonetic": "/ˈsevn/",
+      "phoneticUs": "/ˈsevn/",
+      "phoneticUk": "/ˈsevn/",
+      "pos": "num.",
+      "meaning": "七",
+      "meanings": [
+        {
+          "pos": "num.",
+          "def": "七"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1332,
+      "y": -932.5
+    },
+    {
+      "id": "six",
+      "word": "six",
+      "phonetic": "/sɪks/",
+      "phoneticUs": "/sɪks/",
+      "phoneticUk": "/sɪks/",
+      "pos": "num.",
+      "meaning": "六；六个",
+      "meanings": [
+        {
+          "pos": "num.",
+          "def": "六；六个"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1451.6,
+      "y": -788.5
+    },
+    {
+      "id": "sometimes",
+      "word": "sometimes",
+      "phonetic": "/ˈsʌmtaɪmz/",
+      "phoneticUs": "/ˈsʌmtaɪmz/",
+      "phoneticUk": "/ˈsʌmtaɪmz/",
+      "pos": "adv.",
+      "meaning": "有时；间或",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "有时；间或"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2320.5,
+      "y": -474.7
+    },
+    {
+      "id": "sunday",
+      "word": "Sunday",
+      "phonetic": "/ˈsʌndeɪ/",
+      "phoneticUs": "/ˈsʌndeɪ/",
+      "phoneticUk": "/ˈsʌndeɪ/",
+      "pos": "n.",
+      "meaning": "星期日",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "星期日"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2246.3,
+      "y": -815.3
+    },
+    {
+      "id": "ten",
+      "word": "ten",
+      "phonetic": "/ten/",
+      "phoneticUs": "/ten/",
+      "phoneticUk": "/ten/",
+      "pos": "num.",
+      "meaning": "十；十个",
+      "meanings": [
+        {
+          "pos": "num.",
+          "def": "十；十个"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1250.2,
+      "y": -845.5
+    },
+    {
+      "id": "third",
+      "word": "third",
+      "phonetic": "/θɜːrd/",
+      "phoneticUs": "/θɜːrd/",
+      "phoneticUk": "/θɜːd/",
+      "pos": "adv. / num.",
+      "meaning": "第三；再次；三分之一",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "第三；再次"
+        },
+        {
+          "pos": "num.",
+          "def": "第三；三分之一"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1429.3,
+      "y": -401.9
+    },
+    {
+      "id": "three",
+      "word": "three",
+      "phonetic": "/θriː/",
+      "phoneticUs": "/θriː/",
+      "phoneticUk": "/θriː/",
+      "pos": "num.",
+      "meaning": "三；三个",
+      "meanings": [
+        {
+          "pos": "num.",
+          "def": "三；三个"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1217.7,
+      "y": -655.9
+    },
+    {
+      "id": "time",
+      "word": "time",
+      "phonetic": "/taɪm/",
+      "phoneticUs": "/taɪm/",
+      "phoneticUk": "/taɪm/",
+      "pos": "n.",
+      "meaning": "时间；次数；时代",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "时间；次数；时代"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": true,
+      "cefr": "A1",
+      "x": 1890.9,
+      "y": -634.7
+    },
+    {
+      "id": "today",
+      "word": "today",
+      "phonetic": "/təˈdeɪ/",
+      "phoneticUs": "/təˈdeɪ/",
+      "phoneticUk": "/təˈdeɪ/",
+      "pos": "adv. / n.",
+      "meaning": "今天；如今；现今；当今；现代",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "今天；如今；现今"
+        },
+        {
+          "pos": "n.",
+          "def": "今天；当今；现代"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1582.6,
+      "y": -404.5
+    },
+    {
+      "id": "tomorrow",
+      "word": "tomorrow",
+      "phonetic": "/təˈmɔːroʊ/",
+      "phoneticUs": "/təˈmɔːroʊ/",
+      "phoneticUk": "/təˈmɒrəʊ/",
+      "pos": "n. / adv.",
+      "meaning": "明天；未来；在明天",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "明天；未来"
+        },
+        {
+          "pos": "adv.",
+          "def": "在明天"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1577.9,
+      "y": -490.6
+    },
+    {
+      "id": "tonight",
+      "word": "tonight",
+      "phonetic": "/təˈnaɪt/",
+      "phoneticUs": "/təˈnaɪt/",
+      "phoneticUk": "/təˈnaɪt/",
+      "pos": "adv. / n.",
+      "meaning": "在今晚；今晚；今夜",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "在今晚"
+        },
+        {
+          "pos": "n.",
+          "def": "今晚；今夜"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1793.9,
+      "y": -845.9
+    },
+    {
+      "id": "two",
+      "word": "two",
+      "phonetic": "/tuː/",
+      "phoneticUs": "/tuː/",
+      "phoneticUk": "/tuː/",
+      "pos": "num.",
+      "meaning": "二；两个",
+      "meanings": [
+        {
+          "pos": "num.",
+          "def": "二；两个"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1226.8,
+      "y": -747.7
+    },
+    {
+      "id": "week",
+      "word": "week",
+      "phonetic": "/wiːk/",
+      "phoneticUs": "/wiːk/",
+      "phoneticUk": "/wiːk/",
+      "pos": "n.",
+      "meaning": "周；星期",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "周；星期"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2058.7,
+      "y": -789.4
+    },
+    {
+      "id": "weekend",
+      "word": "weekend",
+      "phonetic": "/ˈwiːkend/",
+      "phoneticUs": "/ˈwiːkend/",
+      "phoneticUk": "/ˌwiːkˈend/",
+      "pos": "n.",
+      "meaning": "周末",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "周末"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2255.9,
+      "y": -904.7
+    },
+    {
+      "id": "yesterday",
+      "word": "yesterday",
+      "phonetic": "/ˈjestərdeɪ/",
+      "phoneticUs": "/ˈjestərdeɪ/",
+      "phoneticUk": "/ˈjestədeɪ/",
+      "pos": "adv. / n.",
+      "meaning": "在昨天；昨天",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "在昨天"
+        },
+        {
+          "pos": "n.",
+          "def": "昨天"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1577.9,
+      "y": -578.6
+    },
+    {
+      "id": "zero",
+      "word": "zero",
+      "phonetic": "/ˈzɪroʊ/",
+      "phoneticUs": "/ˈzɪroʊ/",
+      "phoneticUk": "/ˈzɪərəʊ/",
+      "pos": "num.",
+      "meaning": "零",
+      "meanings": [
+        {
+          "pos": "num.",
+          "def": "零"
+        }
+      ],
+      "groupId": "sa1_time",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1659.7,
+      "y": -820.2
+    },
+    {
+      "id": "apple",
+      "word": "apple",
+      "phonetic": "/ˈæpl/",
+      "phoneticUs": "/ˈæpl/",
+      "phoneticUk": "/ˈæpl/",
+      "pos": "n.",
+      "meaning": "苹果",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "苹果"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1494.1,
+      "y": 646.1
+    },
+    {
+      "id": "bag",
+      "word": "bag",
+      "phonetic": "/bæɡ/",
+      "phoneticUs": "/bæɡ/",
+      "phoneticUk": "/bæɡ/",
+      "pos": "n.",
+      "meaning": "袋子；书包；手提包",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "袋子；书包；手提包"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2276.4,
+      "y": 529.5
+    },
+    {
+      "id": "bed",
+      "word": "bed",
+      "phonetic": "/bed/",
+      "phoneticUs": "/bed/",
+      "phoneticUk": "/bed/",
+      "pos": "n.",
+      "meaning": "床；床位",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "床；床位"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2347.8,
+      "y": 459.1
+    },
+    {
+      "id": "big",
+      "word": "big",
+      "phonetic": "/bɪɡ/",
+      "phoneticUs": "/bɪɡ/",
+      "phoneticUk": "/bɪɡ/",
+      "pos": "adj.",
+      "meaning": "大的；大量的；重大的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "大的；大量的；重大的"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2143.4,
+      "y": 857.1
+    },
+    {
+      "id": "black",
+      "word": "black",
+      "phonetic": "/blæk/",
+      "phoneticUs": "/blæk/",
+      "phoneticUk": "/blæk/",
+      "pos": "adj. / n.",
+      "meaning": "黑色的；黑色",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "黑色的"
+        },
+        {
+          "pos": "n.",
+          "def": "黑色"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2041.1,
+      "y": 517.6
+    },
+    {
+      "id": "blue",
+      "word": "blue",
+      "phonetic": "/bluː/",
+      "phoneticUs": "/bluː/",
+      "phoneticUk": "/bluː/",
+      "pos": "adj.",
+      "meaning": "蓝色的；蔚蓝的；忧郁的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "蓝色的；蔚蓝的；忧郁的"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2440.6,
+      "y": 533.2
+    },
+    {
+      "id": "book",
+      "word": "book",
+      "phonetic": "/bʊk/",
+      "phoneticUs": "/bʊk/",
+      "phoneticUk": "/bʊk/",
+      "pos": "n. / v.",
+      "meaning": "书；书籍；卷；预订；预约",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "书；书籍；卷"
+        },
+        {
+          "pos": "v.",
+          "def": "预订；预约"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2046.7,
+      "y": 424.6
+    },
+    {
+      "id": "box",
+      "word": "box",
+      "phonetic": "/bɑːks/",
+      "phoneticUs": "/bɑːks/",
+      "phoneticUk": "/bɒks/",
+      "pos": "n.",
+      "meaning": "盒子；箱子；方框",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "盒子；箱子；方框"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2313.6,
+      "y": 365.7
+    },
+    {
+      "id": "bread",
+      "word": "bread",
+      "phonetic": "/bred/",
+      "phoneticUs": "/bred/",
+      "phoneticUk": "/bred/",
+      "pos": "n.",
+      "meaning": "面包",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "面包"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1483.4,
+      "y": 560.3
+    },
+    {
+      "id": "bus",
+      "word": "bus",
+      "phonetic": "/bʌs/",
+      "phoneticUs": "/bʌs/",
+      "phoneticUk": "/bʌs/",
+      "pos": "n.",
+      "meaning": "公共汽车；巴士",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "公共汽车；巴士"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2264.7,
+      "y": 825.2
+    },
+    {
+      "id": "car",
+      "word": "car",
+      "phonetic": "/kɑːr/",
+      "phoneticUs": "/kɑːr/",
+      "phoneticUk": "/kɑː/",
+      "pos": "n.",
+      "meaning": "汽车；小轿车",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "汽车；小轿车"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2479.2,
+      "y": 935.2
+    },
+    {
+      "id": "chair",
+      "word": "chair",
+      "phonetic": "/tʃer/",
+      "phoneticUs": "/tʃer/",
+      "phoneticUk": "/tʃeə/",
+      "pos": "n. / v.",
+      "meaning": "椅子；席位；主持（会议）",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "椅子；席位"
+        },
+        {
+          "pos": "v.",
+          "def": "主持（会议）"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2413.4,
+      "y": 300.7
+    },
+    {
+      "id": "clean",
+      "word": "clean",
+      "phonetic": "/kliːn/",
+      "phoneticUs": "/kliːn/",
+      "phoneticUk": "/kliːn/",
+      "pos": "adj. / v.",
+      "meaning": "干净的；洁净的；清爽的；打扫；清洗；弄干净",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "干净的；洁净的；清爽的"
+        },
+        {
+          "pos": "v.",
+          "def": "打扫；清洗；弄干净"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1539.6,
+      "y": 125.5
+    },
+    {
+      "id": "clock",
+      "word": "clock",
+      "phonetic": "/klɑːk/",
+      "phoneticUs": "/klɑːk/",
+      "phoneticUk": "/klɒk/",
+      "pos": "n.",
+      "meaning": "时钟；挂钟",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "时钟；挂钟"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2423.1,
+      "y": 389.7
+    },
+    {
+      "id": "close",
+      "word": "close",
+      "phonetic": "/kloʊs/",
+      "phoneticUs": "/kloʊs/",
+      "phoneticUk": "/kləʊs/",
+      "pos": "adj. / v.",
+      "meaning": "亲密的；近的；紧密的；关闭；结束",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "亲密的；近的；紧密的"
+        },
+        {
+          "pos": "v.",
+          "def": "关闭；结束"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1403.7,
+      "y": 1067.2
+    },
+    {
+      "id": "coffee",
+      "word": "coffee",
+      "phonetic": "/ˈkɔːfi/",
+      "phoneticUs": "/ˈkɔːfi/",
+      "phoneticUk": "/ˈkɒfi/",
+      "pos": "n.",
+      "meaning": "咖啡",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "咖啡"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1572.2,
+      "y": 403
+    },
+    {
+      "id": "cold",
+      "word": "cold",
+      "phonetic": "/koʊld/",
+      "phoneticUs": "/koʊld/",
+      "phoneticUk": "/kəʊld/",
+      "pos": "adj. / n.",
+      "meaning": "寒冷的；冷淡的；寒冷；感冒",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "寒冷的；冷淡的"
+        },
+        {
+          "pos": "n.",
+          "def": "寒冷；感冒"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2203.4,
+      "y": 1033.6
+    },
+    {
+      "id": "cook",
+      "word": "cook",
+      "phonetic": "/kʊk/",
+      "phoneticUs": "/kʊk/",
+      "phoneticUk": "/kʊk/",
+      "pos": "v. / n.",
+      "meaning": "烹饪；做饭；煮；厨师",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "烹饪；做饭；煮"
+        },
+        {
+          "pos": "n.",
+          "def": "厨师"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2363.1,
+      "y": 767
+    },
+    {
+      "id": "door",
+      "word": "door",
+      "phonetic": "/dɔːr/",
+      "phoneticUs": "/dɔːr/",
+      "phoneticUk": "/dɔː/",
+      "pos": "n.",
+      "meaning": "门；机会之门；出路",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "门；机会之门；出路"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1609.5,
+      "y": 974.2
+    },
+    {
+      "id": "drink",
+      "word": "drink",
+      "phonetic": "/drɪŋk/",
+      "phoneticUs": "/drɪŋk/",
+      "phoneticUk": "/drɪŋk/",
+      "pos": "v. / n.",
+      "meaning": "喝；饮；饮料；一杯饮品",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "喝；饮"
+        },
+        {
+          "pos": "n.",
+          "def": "饮料；一杯饮品"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1762.1,
+      "y": 328.4
+    },
+    {
+      "id": "eat",
+      "word": "eat",
+      "phonetic": "/iːt/",
+      "phoneticUs": "/iːt/",
+      "phoneticUk": "/iːt/",
+      "pos": "v.",
+      "meaning": "吃；进食",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "吃；进食"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2082.2,
+      "y": 771
+    },
+    {
+      "id": "egg",
+      "word": "egg",
+      "phonetic": "/eɡ/",
+      "phoneticUs": "/eɡ/",
+      "phoneticUk": "/eɡ/",
+      "pos": "n.",
+      "meaning": "蛋；鸡蛋；卵",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "蛋；鸡蛋；卵"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1466.4,
+      "y": 474.4
+    },
+    {
+      "id": "fast",
+      "word": "fast",
+      "phonetic": "/fæst/",
+      "phoneticUs": "/fæst/",
+      "phoneticUk": "/fɑːst/",
+      "pos": "adj. / adv.",
+      "meaning": "快速的；迅速变化的；快速地；迅速地",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "快速的；迅速变化的"
+        },
+        {
+          "pos": "adv.",
+          "def": "快速地；迅速地"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1985.4,
+      "y": 1007.8
+    },
+    {
+      "id": "food",
+      "word": "food",
+      "phonetic": "/fuːd/",
+      "phoneticUs": "/fuːd/",
+      "phoneticUk": "/fuːd/",
+      "pos": "n.",
+      "meaning": "食物；食品",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "食物；食品"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1697.1,
+      "y": 516.4
+    },
+    {
+      "id": "green",
+      "word": "green",
+      "phonetic": "/ɡriːn/",
+      "phoneticUs": "/ɡriːn/",
+      "phoneticUk": "/ɡriːn/",
+      "pos": "adj. / n.",
+      "meaning": "绿色的；环保的；青涩的；绿色",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "绿色的；环保的；青涩的"
+        },
+        {
+          "pos": "n.",
+          "def": "绿色"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2367.7,
+      "y": 598.6
+    },
+    {
+      "id": "here",
+      "word": "here",
+      "phonetic": "/hɪr/",
+      "phoneticUs": "/hɪr/",
+      "phoneticUk": "/hɪə/",
+      "pos": "adv.",
+      "meaning": "这里；就在这儿",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "这里；就在这儿"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1753.9,
+      "y": 588.4
+    },
+    {
+      "id": "home",
+      "word": "home",
+      "phonetic": "/hoʊm/",
+      "phoneticUs": "/hoʊm/",
+      "phoneticUk": "/həʊm/",
+      "pos": "n. / adv.",
+      "meaning": "家；家园；住所；在家；回家；到家",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "家；家园；住所"
+        },
+        {
+          "pos": "adv.",
+          "def": "在家；回家；到家"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": true,
+      "cefr": "A1",
+      "x": -1973.4,
+      "y": 660.3
+    },
+    {
+      "id": "hot",
+      "word": "hot",
+      "phonetic": "/hɑːt/",
+      "phoneticUs": "/hɑːt/",
+      "phoneticUk": "/hɒt/",
+      "pos": "adj.",
+      "meaning": "热的；辣的；热门的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "热的；辣的；热门的"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1924.7,
+      "y": 921.6
+    },
+    {
+      "id": "house",
+      "word": "house",
+      "phonetic": "/haʊs/",
+      "phoneticUs": "/haʊs/",
+      "phoneticUk": "/haʊs/",
+      "pos": "n.",
+      "meaning": "房子；住宅",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "房子；住宅"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1757.8,
+      "y": 810.4
+    },
+    {
+      "id": "job",
+      "word": "job",
+      "phonetic": "/dʒɑːb/",
+      "phoneticUs": "/dʒɑːb/",
+      "phoneticUk": "/dʒɒb/",
+      "pos": "n.",
+      "meaning": "工作；职位；一项任务",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "工作；职位；一项任务"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1850.7,
+      "y": 705.9
+    },
+    {
+      "id": "key",
+      "word": "key",
+      "phonetic": "/kiː/",
+      "phoneticUs": "/kiː/",
+      "phoneticUk": "/kiː/",
+      "pos": "adj. / n.",
+      "meaning": "关键的；核心的；钥匙；关键；按键",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "关键的；核心的"
+        },
+        {
+          "pos": "n.",
+          "def": "钥匙；关键；按键"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2306.2,
+      "y": 246.7
+    },
+    {
+      "id": "left",
+      "word": "left",
+      "phonetic": "/left/",
+      "phoneticUs": "/left/",
+      "phoneticUk": "/left/",
+      "pos": "v. / adj.",
+      "meaning": "被落下的；剩下的（leave 的过去分词）；左边的；左侧的",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "被落下的；剩下的（leave 的过去分词）"
+        },
+        {
+          "pos": "adj.",
+          "def": "左边的；左侧的"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1937,
+      "y": 480.6
+    },
+    {
+      "id": "long",
+      "word": "long",
+      "phonetic": "/lɔːŋ/",
+      "phoneticUs": "/lɔːŋ/",
+      "phoneticUk": "/lɒŋ/",
+      "pos": "adj. / adv.",
+      "meaning": "长的；长期的；漫长的；长久地；长期地",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "长的；长期的；漫长的"
+        },
+        {
+          "pos": "adv.",
+          "def": "长久地；长期地"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2310.6,
+      "y": 1009.4
+    },
+    {
+      "id": "milk",
+      "word": "milk",
+      "phonetic": "/mɪlk/",
+      "phoneticUs": "/mɪlk/",
+      "phoneticUk": "/mɪlk/",
+      "pos": "n. / v.",
+      "meaning": "牛奶；奶；挤奶",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "牛奶；奶"
+        },
+        {
+          "pos": "v.",
+          "def": "挤奶"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1547.9,
+      "y": 296.2
+    },
+    {
+      "id": "money",
+      "word": "money",
+      "phonetic": "/ˈmʌni/",
+      "phoneticUs": "/ˈmʌni/",
+      "phoneticUk": "/ˈmʌni/",
+      "pos": "n.",
+      "meaning": "钱；资金；货币",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "钱；资金；货币"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1741.2,
+      "y": 675.8
+    },
+    {
+      "id": "new",
+      "word": "new",
+      "phonetic": "/nuː/",
+      "phoneticUs": "/nuː/",
+      "phoneticUk": "/njuː/",
+      "pos": "adj.",
+      "meaning": "新的；崭新的；新出现的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "新的；崭新的；新出现的"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2341.2,
+      "y": 932.3
+    },
+    {
+      "id": "open",
+      "word": "open",
+      "phonetic": "/ˈoʊpən/",
+      "phoneticUs": "/ˈoʊpən/",
+      "phoneticUk": "/ˈəʊpən/",
+      "pos": "v. / adj.",
+      "meaning": "打开；开启；展开；敞开的；开放的；坦诚的",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "打开；开启；展开"
+        },
+        {
+          "pos": "adj.",
+          "def": "敞开的；开放的；坦诚的"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1388.6,
+      "y": 934.1
+    },
+    {
+      "id": "park",
+      "word": "park",
+      "phonetic": "/pɑːrk/",
+      "phoneticUs": "/pɑːrk/",
+      "phoneticUk": "/pɑːk/",
+      "pos": "n. / v.",
+      "meaning": "公园；园区；停车；停放",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "公园；园区"
+        },
+        {
+          "pos": "v.",
+          "def": "停车；停放"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1556.8,
+      "y": 891.7
+    },
+    {
+      "id": "pen",
+      "word": "pen",
+      "phonetic": "/pen/",
+      "phoneticUs": "/pen/",
+      "phoneticUk": "/pen/",
+      "pos": "n.",
+      "meaning": "钢笔；笔",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "钢笔；笔"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2161.9,
+      "y": 302.8
+    },
+    {
+      "id": "phone",
+      "word": "phone",
+      "phonetic": "/foʊn/",
+      "phoneticUs": "/foʊn/",
+      "phoneticUk": "/fəʊn/",
+      "pos": "n. / v.",
+      "meaning": "电话；手机；给……打电话",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "电话；手机"
+        },
+        {
+          "pos": "v.",
+          "def": "给……打电话"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2119.6,
+      "y": 220
+    },
+    {
+      "id": "play",
+      "word": "play",
+      "phonetic": "/pleɪ/",
+      "phoneticUs": "/pleɪ/",
+      "phoneticUk": "/pleɪ/",
+      "pos": "v. / n.",
+      "meaning": "玩耍；演奏；起（作用）；游戏；戏剧；比赛",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "玩耍；演奏；起（作用）"
+        },
+        {
+          "pos": "n.",
+          "def": "游戏；戏剧；比赛"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2195.7,
+      "y": 759.8
+    },
+    {
+      "id": "read",
+      "word": "read",
+      "phonetic": "/riːd/",
+      "phoneticUs": "/riːd/",
+      "phoneticUk": "/riːd/",
+      "pos": "v.",
+      "meaning": "阅读；朗读；读懂",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "阅读；朗读；读懂"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2094.9,
+      "y": 131.9
+    },
+    {
+      "id": "red",
+      "word": "red",
+      "phonetic": "/red/",
+      "phoneticUs": "/red/",
+      "phoneticUk": "/red/",
+      "pos": "adj. / n.",
+      "meaning": "红色的；红色",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "红色的"
+        },
+        {
+          "pos": "n.",
+          "def": "红色"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2174.6,
+      "y": 655
+    },
+    {
+      "id": "right",
+      "word": "right",
+      "phonetic": "/raɪt/",
+      "phoneticUs": "/raɪt/",
+      "phoneticUk": "/raɪt/",
+      "pos": "adv. / adj. / n.",
+      "meaning": "正确地；妥当地；正好；正确的；右边的；恰当的；权利；右边",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "正确地；妥当地；正好"
+        },
+        {
+          "pos": "adj.",
+          "def": "正确的；右边的；恰当的"
+        },
+        {
+          "pos": "n.",
+          "def": "权利；右边"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1928.4,
+      "y": 578.4
+    },
+    {
+      "id": "room",
+      "word": "room",
+      "phonetic": "/ruːm/",
+      "phoneticUs": "/ruːm/",
+      "phoneticUk": "/ruːm/",
+      "pos": "n.",
+      "meaning": "房间；空间；余地",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "房间；空间；余地"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2153.9,
+      "y": 392
+    },
+    {
+      "id": "run",
+      "word": "run",
+      "phonetic": "/rʌn/",
+      "phoneticUs": "/rʌn/",
+      "phoneticUk": "/rʌn/",
+      "pos": "v. / n.",
+      "meaning": "跑；经营；运行；持续；跑步；一段时期",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "跑；经营；运行；持续"
+        },
+        {
+          "pos": "n.",
+          "def": "跑步；运行；一段时期"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2504.8,
+      "y": 828
+    },
+    {
+      "id": "school",
+      "word": "school",
+      "phonetic": "/skuːl/",
+      "phoneticUs": "/skuːl/",
+      "phoneticUk": "/skuːl/",
+      "pos": "n.",
+      "meaning": "学校；中小学；学派",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "学校；中小学；学派"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1932.6,
+      "y": 288.9
+    },
+    {
+      "id": "shop",
+      "word": "shop",
+      "phonetic": "/ʃɑːp/",
+      "phoneticUs": "/ʃɑːp/",
+      "phoneticUk": "/ʃɒp/",
+      "pos": "v. / n.",
+      "meaning": "购物；买东西；商店；店铺",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "购物；买东西"
+        },
+        {
+          "pos": "n.",
+          "def": "商店；店铺"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1529.5,
+      "y": 805.3
+    },
+    {
+      "id": "short",
+      "word": "short",
+      "phonetic": "/ʃɔːrt/",
+      "phoneticUs": "/ʃɔːrt/",
+      "phoneticUk": "/ʃɔːt/",
+      "pos": "adj.",
+      "meaning": "短的；短暂的；矮的；缺乏的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "短的；短暂的；矮的；缺乏的"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2355.4,
+      "y": 678.6
+    },
+    {
+      "id": "sit",
+      "word": "sit",
+      "phonetic": "/sɪt/",
+      "phoneticUs": "/sɪt/",
+      "phoneticUk": "/sɪt/",
+      "pos": "v.",
+      "meaning": "坐；坐落；参加（考试）",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "坐；坐落；参加（考试）"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2063.6,
+      "y": 600
+    },
+    {
+      "id": "sleep",
+      "word": "sleep",
+      "phonetic": "/sliːp/",
+      "phoneticUs": "/sliːp/",
+      "phoneticUk": "/sliːp/",
+      "pos": "n. / v.",
+      "meaning": "睡眠；睡觉；入睡",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "睡眠；睡觉"
+        },
+        {
+          "pos": "v.",
+          "def": "睡觉；入睡"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2153.2,
+      "y": 553.5
+    },
+    {
+      "id": "slow",
+      "word": "slow",
+      "phonetic": "/sloʊ/",
+      "phoneticUs": "/sloʊ/",
+      "phoneticUk": "/sləʊ/",
+      "pos": "adj. / v.",
+      "meaning": "慢的；缓慢的；放慢；减速",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "慢的；缓慢的"
+        },
+        {
+          "pos": "v.",
+          "def": "放慢；减速"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2096.7,
+      "y": 1064.3
+    },
+    {
+      "id": "small",
+      "word": "small",
+      "phonetic": "/smɔːl/",
+      "phoneticUs": "/smɔːl/",
+      "phoneticUk": "/smɔːl/",
+      "pos": "adj.",
+      "meaning": "小的；少量的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "小的；少量的"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2376.2,
+      "y": 853.2
+    },
+    {
+      "id": "stand",
+      "word": "stand",
+      "phonetic": "/stænd/",
+      "phoneticUs": "/stænd/",
+      "phoneticUk": "/stænd/",
+      "pos": "v. / n.",
+      "meaning": "站立；忍受；位于；代表；立场；摊位；看台",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "站立；忍受；位于；代表"
+        },
+        {
+          "pos": "n.",
+          "def": "立场；摊位；看台"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2270.5,
+      "y": 707
+    },
+    {
+      "id": "street",
+      "word": "street",
+      "phonetic": "/striːt/",
+      "phoneticUs": "/striːt/",
+      "phoneticUk": "/striːt/",
+      "pos": "n.",
+      "meaning": "街道；大街",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "街道；大街"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1576.2,
+      "y": 723.5
+    },
+    {
+      "id": "table",
+      "word": "table",
+      "phonetic": "/ˈteɪbl/",
+      "phoneticUs": "/ˈteɪbl/",
+      "phoneticUk": "/ˈteɪbl/",
+      "pos": "n.",
+      "meaning": "桌子；表格；目录",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "桌子；表格；目录"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2229.2,
+      "y": 177
+    },
+    {
+      "id": "tea",
+      "word": "tea",
+      "phonetic": "/tiː/",
+      "phoneticUs": "/tiː/",
+      "phoneticUk": "/tiː/",
+      "pos": "n.",
+      "meaning": "茶；茶叶；茶水",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "茶；茶叶；茶水"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1648.8,
+      "y": 191
+    },
+    {
+      "id": "there",
+      "word": "there",
+      "phonetic": "/ðer/",
+      "phoneticUs": "/ðer/",
+      "phoneticUk": "/ðeə/",
+      "pos": "adv. / pron.",
+      "meaning": "那里；在那里；存在（there be）；引导存在句（无实义）",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "那里；在那里；存在（there be）"
+        },
+        {
+          "pos": "pron.",
+          "def": "引导存在句（无实义）"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1768.7,
+      "y": 412.5
+    },
+    {
+      "id": "train",
+      "word": "train",
+      "phonetic": "/treɪn/",
+      "phoneticUs": "/treɪn/",
+      "phoneticUk": "/treɪn/",
+      "pos": "n. / v.",
+      "meaning": "火车；列车；训练；培训",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "火车；列车"
+        },
+        {
+          "pos": "v.",
+          "def": "训练；培训"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2492.1,
+      "y": 745.4
+    },
+    {
+      "id": "wake",
+      "word": "wake",
+      "phonetic": "/weɪk/",
+      "phoneticUs": "/weɪk/",
+      "phoneticUk": "/weɪk/",
+      "pos": "v.",
+      "meaning": "醒来；唤醒",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "醒来；唤醒"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2256.8,
+      "y": 608.9
+    },
+    {
+      "id": "walk",
+      "word": "walk",
+      "phonetic": "/wɔːk/",
+      "phoneticUs": "/wɔːk/",
+      "phoneticUk": "/wɔːk/",
+      "pos": "v. / n.",
+      "meaning": "步行；散步；遛（狗）；小径",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "步行；散步；遛（狗）"
+        },
+        {
+          "pos": "n.",
+          "def": "散步；步行；小径"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2469.5,
+      "y": 667.4
+    },
+    {
+      "id": "wash",
+      "word": "wash",
+      "phonetic": "/wɑːʃ/",
+      "phoneticUs": "/wɑːʃ/",
+      "phoneticUk": "/wɒʃ/",
+      "pos": "v. / n.",
+      "meaning": "洗；洗涤；清洗",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "洗；洗涤"
+        },
+        {
+          "pos": "n.",
+          "def": "清洗"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1653.2,
+      "y": -3.5
+    },
+    {
+      "id": "water",
+      "word": "water",
+      "phonetic": "/ˈwɔːtər/",
+      "phoneticUs": "/ˈwɔːtər/",
+      "phoneticUk": "/ˈwɔːtə/",
+      "pos": "n. / v.",
+      "meaning": "水；水域；雨水；浇水；给……喝水",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "水；水域；雨水"
+        },
+        {
+          "pos": "v.",
+          "def": "浇水；给……喝水"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1768.9,
+      "y": 147.2
+    },
+    {
+      "id": "where",
+      "word": "where",
+      "phonetic": "/wer/",
+      "phoneticUs": "/wer/",
+      "phoneticUk": "/weə/",
+      "pos": "adv. / conj.",
+      "meaning": "在哪里；在……的地方",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "在哪里；在……的地方"
+        },
+        {
+          "pos": "conj.",
+          "def": "在……的地方"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1887.8,
+      "y": 405.9
+    },
+    {
+      "id": "white",
+      "word": "white",
+      "phonetic": "/waɪt/",
+      "phoneticUs": "/waɪt/",
+      "phoneticUk": "/waɪt/",
+      "pos": "adj. / n.",
+      "meaning": "白色的；苍白的；白色",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "白色的；苍白的"
+        },
+        {
+          "pos": "n.",
+          "def": "白色"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2170.2,
+      "y": 468.9
+    },
+    {
+      "id": "window",
+      "word": "window",
+      "phonetic": "/ˈwɪndoʊ/",
+      "phoneticUs": "/ˈwɪndoʊ/",
+      "phoneticUk": "/ˈwɪndəʊ/",
+      "pos": "n.",
+      "meaning": "窗户；窗口",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "窗户；窗口"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1629.3,
+      "y": 639.6
+    },
+    {
+      "id": "work",
+      "word": "work",
+      "phonetic": "/wɜːrk/",
+      "phoneticUs": "/wɜːrk/",
+      "phoneticUk": "/wɜːk/",
+      "pos": "n. / v.",
+      "meaning": "工作；劳动；作品；运转；起作用",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "工作；劳动；作品"
+        },
+        {
+          "pos": "v.",
+          "def": "工作；运转；起作用"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1830.9,
+      "y": 502.2
+    },
+    {
+      "id": "write",
+      "word": "write",
+      "phonetic": "/raɪt/",
+      "phoneticUs": "/raɪt/",
+      "phoneticUk": "/raɪt/",
+      "pos": "v.",
+      "meaning": "写；撰写；记下",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "写；撰写；记下"
+        }
+      ],
+      "groupId": "sa1_life",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1974.7,
+      "y": 101
+    },
+    {
+      "id": "be",
+      "word": "be",
+      "phonetic": "/biː/",
+      "phoneticUs": "/biː/",
+      "phoneticUk": "/biː/",
+      "pos": "v.",
+      "meaning": "是；成为；处于（某种状态）",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "是；成为；处于（某种状态）"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -376.6,
+      "y": 731
+    },
+    {
+      "id": "become",
+      "word": "become",
+      "phonetic": "/bɪˈkʌm/",
+      "phoneticUs": "/bɪˈkʌm/",
+      "phoneticUk": "/bɪˈkʌm/",
+      "pos": "v.",
+      "meaning": "变成；成为",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "变成；成为"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -216.3,
+      "y": 866.2
+    },
+    {
+      "id": "begin",
+      "word": "begin",
+      "phonetic": "/bɪˈɡɪn/",
+      "phoneticUs": "/bɪˈɡɪn/",
+      "phoneticUk": "/bɪˈɡɪn/",
+      "pos": "v.",
+      "meaning": "开始；着手",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "开始；着手"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -701.2,
+      "y": 1049.8
+    },
+    {
+      "id": "bring",
+      "word": "bring",
+      "phonetic": "/brɪŋ/",
+      "phoneticUs": "/brɪŋ/",
+      "phoneticUk": "/brɪŋ/",
+      "pos": "v.",
+      "meaning": "带来；引起；拿来",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "带来；引起；拿来"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -907.1,
+      "y": 153.5
+    },
+    {
+      "id": "buy",
+      "word": "buy",
+      "phonetic": "/baɪ/",
+      "phoneticUs": "/baɪ/",
+      "phoneticUk": "/baɪ/",
+      "pos": "v.",
+      "meaning": "购买；买；相信（口语）",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "购买；买；相信（口语）"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -347.7,
+      "y": 651.5
+    },
+    {
+      "id": "call",
+      "word": "call",
+      "phonetic": "/kɔːl/",
+      "phoneticUs": "/kɔːl/",
+      "phoneticUk": "/kɔːl/",
+      "pos": "v. / n.",
+      "meaning": "打电话；呼叫；称作；通话；呼唤；呼吁",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "打电话；呼叫；称作"
+        },
+        {
+          "pos": "n.",
+          "def": "通话；呼唤；呼吁"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -90.2,
+      "y": 596.3
+    },
+    {
+      "id": "can",
+      "word": "can",
+      "phonetic": "/kæn/",
+      "phoneticUs": "/kæn/",
+      "phoneticUk": "/kæn/",
+      "pos": "modal",
+      "meaning": "能；可以；可能",
+      "meanings": [
+        {
+          "pos": "modal",
+          "def": "能；可以；可能"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -791.3,
+      "y": 529
+    },
+    {
+      "id": "cannot",
+      "word": "cannot",
+      "phonetic": "/ˈkænɑːt/",
+      "phoneticUs": "/ˈkænɑːt/",
+      "phoneticUk": "/ˈkænɒt/",
+      "pos": "modal",
+      "meaning": "不能；无法（can not 的标准合写）",
+      "meanings": [
+        {
+          "pos": "modal",
+          "def": "不能；无法（can not 的标准合写）"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -722.9,
+      "y": 675.5
+    },
+    {
+      "id": "come",
+      "word": "come",
+      "phonetic": "/kʌm/",
+      "phoneticUs": "/kʌm/",
+      "phoneticUk": "/kʌm/",
+      "pos": "v.",
+      "meaning": "来；来到；过来",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "来；来到；过来"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -421.7,
+      "y": 258.5
+    },
+    {
+      "id": "could",
+      "word": "could",
+      "phonetic": "/kʊd/",
+      "phoneticUs": "/kʊd/",
+      "phoneticUk": "/kʊd/",
+      "pos": "modal",
+      "meaning": "能够；可以（can 的过去式/委婉语气）",
+      "meanings": [
+        {
+          "pos": "modal",
+          "def": "能够；可以（can 的过去式/委婉语气）"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1001.3,
+      "y": 536.4
+    },
+    {
+      "id": "do",
+      "word": "do",
+      "phonetic": "/duː/",
+      "phoneticUs": "/duː/",
+      "phoneticUk": "/duː/",
+      "pos": "v. / aux.",
+      "meaning": "做；干；办理；构成疑问、否定或强调",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "做；干；办理"
+        },
+        {
+          "pos": "aux.",
+          "def": "构成疑问、否定或强调"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -553,
+      "y": 737.9
+    },
+    {
+      "id": "end",
+      "word": "end",
+      "phonetic": "/end/",
+      "phoneticUs": "/end/",
+      "phoneticUk": "/end/",
+      "pos": "v. / n.",
+      "meaning": "结束；终止；终点；末端；结局",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "结束；终止"
+        },
+        {
+          "pos": "n.",
+          "def": "终点；末端；结局"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -509.5,
+      "y": 1060.9
+    },
+    {
+      "id": "find",
+      "word": "find",
+      "phonetic": "/faɪnd/",
+      "phoneticUs": "/faɪnd/",
+      "phoneticUk": "/faɪnd/",
+      "pos": "v.",
+      "meaning": "找到；发现；觉得",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "找到；发现；觉得"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -80,
+      "y": 498.4
+    },
+    {
+      "id": "finish",
+      "word": "finish",
+      "phonetic": "/ˈfɪnɪʃ/",
+      "phoneticUs": "/ˈfɪnɪʃ/",
+      "phoneticUk": "/ˈfɪnɪʃ/",
+      "pos": "v. / n.",
+      "meaning": "完成；结束；结尾",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "完成；结束"
+        },
+        {
+          "pos": "n.",
+          "def": "结尾；完成"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -462.1,
+      "y": 894.7
+    },
+    {
+      "id": "get",
+      "word": "get",
+      "phonetic": "/ɡet/",
+      "phoneticUs": "/ɡet/",
+      "phoneticUk": "/ɡet/",
+      "pos": "v.",
+      "meaning": "得到；找到；获得；变得；到达",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "得到；找到；获得；变得；到达"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -297.3,
+      "y": 490.3
+    },
+    {
+      "id": "give",
+      "word": "give",
+      "phonetic": "/ɡɪv/",
+      "phoneticUs": "/ɡɪv/",
+      "phoneticUk": "/ɡɪv/",
+      "pos": "v.",
+      "meaning": "放弃（give up）；给予；提供",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "放弃（give up）；给予；提供"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -649.7,
+      "y": 264.6
+    },
+    {
+      "id": "go",
+      "word": "go",
+      "phonetic": "/ɡoʊ/",
+      "phoneticUs": "/ɡoʊ/",
+      "phoneticUk": "/ɡəʊ/",
+      "pos": "v.",
+      "meaning": "经历；度过（go through）；去；进展",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "经历；度过（go through）；去；进展"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -573.8,
+      "y": 345.6
+    },
+    {
+      "id": "have",
+      "word": "have",
+      "phonetic": "/hæv/",
+      "phoneticUs": "/hæv/",
+      "phoneticUk": "/hæv/",
+      "pos": "v. / aux.",
+      "meaning": "拥有；具备；吃喝；必须（have to）；构成完成时态",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "拥有；具备；吃喝；必须（have to）"
+        },
+        {
+          "pos": "aux.",
+          "def": "构成完成时态"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -714.7,
+      "y": 419
+    },
+    {
+      "id": "have to",
+      "word": "have to",
+      "phonetic": "/ˈhæv tə/",
+      "phoneticUs": "/ˈhæv tə/",
+      "phoneticUk": "/ˈhæv tə/",
+      "pos": "modal v.",
+      "meaning": "必须；不得不",
+      "meanings": [
+        {
+          "pos": "modal v.",
+          "def": "必须；不得不"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -776.4,
+      "y": 253.9
+    },
+    {
+      "id": "help",
+      "word": "help",
+      "phonetic": "/help/",
+      "phoneticUs": "/help/",
+      "phoneticUk": "/help/",
+      "pos": "v. / n.",
+      "meaning": "帮助；有助于；改善；援助",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "帮助；有助于；改善"
+        },
+        {
+          "pos": "n.",
+          "def": "帮助；援助"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -413,
+      "y": 183.6
+    },
+    {
+      "id": "join",
+      "word": "join",
+      "phonetic": "/dʒɔɪn/",
+      "phoneticUs": "/dʒɔɪn/",
+      "phoneticUk": "/dʒɔɪn/",
+      "pos": "v.",
+      "meaning": "加入；参加；连接",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "加入；参加；连接"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -98,
+      "y": 413.4
+    },
+    {
+      "id": "keep",
+      "word": "keep",
+      "phonetic": "/kiːp/",
+      "phoneticUs": "/kiːp/",
+      "phoneticUk": "/kiːp/",
+      "pos": "v.",
+      "meaning": "保持；继续；保存",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "保持；继续；保存"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -161.6,
+      "y": 780.4
+    },
+    {
+      "id": "know",
+      "word": "know",
+      "phonetic": "/noʊ/",
+      "phoneticUs": "/noʊ/",
+      "phoneticUk": "/nəʊ/",
+      "pos": "v.",
+      "meaning": "知道；懂得；认识",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "知道；懂得；认识"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -182.8,
+      "y": 341.8
+    },
+    {
+      "id": "let",
+      "word": "let",
+      "phonetic": "/let/",
+      "phoneticUs": "/let/",
+      "phoneticUk": "/let/",
+      "pos": "v.",
+      "meaning": "让；允许；出租",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "让；允许；出租"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -206.3,
+      "y": 174.3
+    },
+    {
+      "id": "live",
+      "word": "live",
+      "phonetic": "/lɪv/",
+      "phoneticUs": "/lɪv/",
+      "phoneticUk": "/lɪv/",
+      "pos": "v. / adj.",
+      "meaning": "生活；居住；活着；现场直播的；活的",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "生活；居住；活着"
+        },
+        {
+          "pos": "adj.",
+          "def": "现场直播的；活的"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -172.1,
+      "y": 696.3
+    },
+    {
+      "id": "look",
+      "word": "look",
+      "phonetic": "/lʊk/",
+      "phoneticUs": "/lʊk/",
+      "phoneticUk": "/lʊk/",
+      "pos": "v. / n.",
+      "meaning": "看；看起来；寻找；外表；神情",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "看；看起来；寻找"
+        },
+        {
+          "pos": "n.",
+          "def": "看；外表；神情"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -309.1,
+      "y": 258.5
+    },
+    {
+      "id": "make",
+      "word": "make",
+      "phonetic": "/meɪk/",
+      "phoneticUs": "/meɪk/",
+      "phoneticUk": "/meɪk/",
+      "pos": "v.",
+      "meaning": "制造；取得；使成为",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "制造；取得；使成为"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": true,
+      "cefr": "A1",
+      "x": -539.5,
+      "y": 550.3
+    },
+    {
+      "id": "may",
+      "word": "May",
+      "phonetic": "/meɪ/",
+      "phoneticUs": "/meɪ/",
+      "phoneticUk": "/meɪ/",
+      "pos": "modal",
+      "meaning": "可能；也许；可以",
+      "meanings": [
+        {
+          "pos": "modal",
+          "def": "可能；也许；可以"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -869.2,
+      "y": 686.8
+    },
+    {
+      "id": "mean",
+      "word": "mean",
+      "phonetic": "/miːn/",
+      "phoneticUs": "/miːn/",
+      "phoneticUk": "/miːn/",
+      "pos": "v. / adj.",
+      "meaning": "意味着；意思是；打算；吝啬的；刻薄的",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "意味着；意思是；打算"
+        },
+        {
+          "pos": "adj.",
+          "def": "吝啬的；刻薄的"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -227.1,
+      "y": 612.3
+    },
+    {
+      "id": "must",
+      "word": "must",
+      "phonetic": "/mʌst/",
+      "phoneticUs": "/mʌst/",
+      "phoneticUk": "/mʌst/",
+      "pos": "modal",
+      "meaning": "必须；一定",
+      "meanings": [
+        {
+          "pos": "modal",
+          "def": "必须；一定"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -985.3,
+      "y": 437.5
+    },
+    {
+      "id": "pay",
+      "word": "pay",
+      "phonetic": "/peɪ/",
+      "phoneticUs": "/peɪ/",
+      "phoneticUk": "/peɪ/",
+      "pos": "v. / n.",
+      "meaning": "支付；付款；付出代价；薪水；报酬",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "支付；付款；付出代价"
+        },
+        {
+          "pos": "n.",
+          "def": "薪水；报酬"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -195.1,
+      "y": 527.2
+    },
+    {
+      "id": "put",
+      "word": "put",
+      "phonetic": "/pʊt/",
+      "phoneticUs": "/pʊt/",
+      "phoneticUk": "/pʊt/",
+      "pos": "v.",
+      "meaning": "放；投入；放置；表达",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "放；投入；放置；表达"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1097.6,
+      "y": 316.7
+    },
+    {
+      "id": "see",
+      "word": "see",
+      "phonetic": "/siː/",
+      "phoneticUs": "/siː/",
+      "phoneticUk": "/siː/",
+      "pos": "v.",
+      "meaning": "看见；明白；会面",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "看见；明白；会面"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -440.9,
+      "y": 397.7
+    },
+    {
+      "id": "should",
+      "word": "should",
+      "phonetic": "/ʃʊd/",
+      "phoneticUs": "/ʃʊd/",
+      "phoneticUk": "/ʃʊd/",
+      "pos": "modal",
+      "meaning": "应该；应当",
+      "meanings": [
+        {
+          "pos": "modal",
+          "def": "应该；应当"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1187.9,
+      "y": 467.1
+    },
+    {
+      "id": "start",
+      "word": "start",
+      "phonetic": "/stɑːrt/",
+      "phoneticUs": "/stɑːrt/",
+      "phoneticUk": "/stɑːt/",
+      "pos": "v. / n.",
+      "meaning": "出发；开始；启动；起点；开端",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "出发；开始；启动"
+        },
+        {
+          "pos": "n.",
+          "def": "起点；开端"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -594.9,
+      "y": 904.5
+    },
+    {
+      "id": "stay",
+      "word": "stay",
+      "phonetic": "/steɪ/",
+      "phoneticUs": "/steɪ/",
+      "phoneticUk": "/steɪ/",
+      "pos": "v. / n.",
+      "meaning": "停留；待在；保持；逗留",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "停留；待在；保持"
+        },
+        {
+          "pos": "n.",
+          "def": "停留；逗留"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -395.7,
+      "y": 564.8
+    },
+    {
+      "id": "stop",
+      "word": "stop",
+      "phonetic": "/stɑːp/",
+      "phoneticUs": "/stɑːp/",
+      "phoneticUk": "/stɒp/",
+      "pos": "v. / n.",
+      "meaning": "停下来；停止；阻止；站点；停顿",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "停下来；停止；阻止"
+        },
+        {
+          "pos": "n.",
+          "def": "站点；停顿"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -642.9,
+      "y": 165.3
+    },
+    {
+      "id": "take",
+      "word": "take",
+      "phonetic": "/teɪk/",
+      "phoneticUs": "/teɪk/",
+      "phoneticUk": "/teɪk/",
+      "pos": "v.",
+      "meaning": "吸（一口气）；采取；拿；花费",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "吸（一口气）；采取；拿；花费"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -902,
+      "y": 323.4
+    },
+    {
+      "id": "tell",
+      "word": "tell",
+      "phonetic": "/tel/",
+      "phoneticUs": "/tel/",
+      "phoneticUk": "/tel/",
+      "pos": "v.",
+      "meaning": "告诉；叮嘱；讲述；分辨",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "告诉；叮嘱；讲述；分辨"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -296.7,
+      "y": 338.2
+    },
+    {
+      "id": "try",
+      "word": "try",
+      "phonetic": "/traɪ/",
+      "phoneticUs": "/traɪ/",
+      "phoneticUk": "/traɪ/",
+      "pos": "v. / n.",
+      "meaning": "尝试；努力；试图",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "尝试；努力；试图"
+        },
+        {
+          "pos": "n.",
+          "def": "尝试；努力"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -720.8,
+      "y": 864.5
+    },
+    {
+      "id": "turn",
+      "word": "turn",
+      "phonetic": "/tɜːrn/",
+      "phoneticUs": "/tɜːrn/",
+      "phoneticUk": "/tɜːn/",
+      "pos": "v. / n.",
+      "meaning": "转变；转化；转动；轮次；转弯；变化",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "转变；转化；转动"
+        },
+        {
+          "pos": "n.",
+          "def": "轮次；转弯；变化"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -529.5,
+      "y": 175.9
+    },
+    {
+      "id": "use",
+      "word": "use",
+      "phonetic": "/juːz/",
+      "phoneticUs": "/juːz/",
+      "phoneticUk": "/juːz/",
+      "pos": "v. / n.",
+      "meaning": "使用；利用；运用；用途；益处",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "使用；利用；运用"
+        },
+        {
+          "pos": "n.",
+          "def": "用途；使用；益处"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -746.6,
+      "y": 771.9
+    },
+    {
+      "id": "wait",
+      "word": "wait",
+      "phonetic": "/weɪt/",
+      "phoneticUs": "/weɪt/",
+      "phoneticUk": "/weɪt/",
+      "pos": "v. / n.",
+      "meaning": "等待；等候",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "等待；等候"
+        },
+        {
+          "pos": "n.",
+          "def": "等待"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -578.1,
+      "y": 2.8
+    },
+    {
+      "id": "will",
+      "word": "will",
+      "phonetic": "/wɪl/",
+      "phoneticUs": "/wɪl/",
+      "phoneticUk": "/wɪl/",
+      "pos": "aux. / modal",
+      "meaning": "将会；将要（构成将来时）；愿意；总是；意志",
+      "meanings": [
+        {
+          "pos": "aux.",
+          "def": "将会；将要（构成将来时）"
+        },
+        {
+          "pos": "modal",
+          "def": "愿意；总是；意志"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -986.2,
+      "y": 628.9
+    },
+    {
+      "id": "would",
+      "word": "would",
+      "phonetic": "/wʊd/",
+      "phoneticUs": "/wʊd/",
+      "phoneticUk": "/wʊd/",
+      "pos": "modal",
+      "meaning": "会；常常（过去习惯）；愿意（will 的过去式）",
+      "meanings": [
+        {
+          "pos": "modal",
+          "def": "会；常常（过去习惯）；愿意（will 的过去式）"
+        }
+      ],
+      "groupId": "sa1_verb",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1194.6,
+      "y": 617.3
+    },
+    {
+      "id": "a",
+      "word": "a",
+      "phonetic": "/ə/",
+      "phoneticUs": "/ə/",
+      "phoneticUk": "/ə/",
+      "pos": "art.",
+      "meaning": "一（个）；任一",
+      "meanings": [
+        {
+          "pos": "art.",
+          "def": "一（个）；任一"
+        }
+      ],
+      "groupId": "sa1_pronoun",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 683.5,
+      "y": 502.1
+    },
+    {
+      "id": "an",
+      "word": "an",
+      "phonetic": "/æn/",
+      "phoneticUs": "/æn/",
+      "phoneticUk": "/æn/",
+      "pos": "art.",
+      "meaning": "一（个）（用于元音音素前）",
+      "meanings": [
+        {
+          "pos": "art.",
+          "def": "一（个）（用于元音音素前）"
+        }
+      ],
+      "groupId": "sa1_pronoun",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 749.1,
+      "y": 406.4
+    },
+    {
+      "id": "anyone",
+      "word": "anyone",
+      "phonetic": "/ˈeniwʌn/",
+      "phoneticUs": "/ˈeniwʌn/",
+      "phoneticUk": "/ˈeniwʌn/",
+      "pos": "pron.",
+      "meaning": "任何人",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "任何人"
+        }
+      ],
+      "groupId": "sa1_pronoun",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 743.9,
+      "y": 320.9
+    },
+    {
+      "id": "he",
+      "word": "he",
+      "phonetic": "/hiː/",
+      "phoneticUs": "/hiː/",
+      "phoneticUk": "/hiː/",
+      "pos": "pron.",
+      "meaning": "他（主格）",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "他（主格）"
+        }
+      ],
+      "groupId": "sa1_pronoun",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 462.3,
+      "y": 465.1
+    },
+    {
+      "id": "her",
+      "word": "her",
+      "phonetic": "/hɜːr/",
+      "phoneticUs": "/hɜːr/",
+      "phoneticUk": "/hɜː/",
+      "pos": "pron.",
+      "meaning": "她的（形容词性物主代词）；她（宾格）",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "她的（形容词性物主代词）；她（宾格）"
+        }
+      ],
+      "groupId": "sa1_pronoun",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1025.2,
+      "y": 615.6
+    },
+    {
+      "id": "hers",
+      "word": "hers",
+      "phonetic": "/hɜːrz/",
+      "phoneticUs": "/hɜːrz/",
+      "phoneticUk": "/hɜːz/",
+      "pos": "pron.",
+      "meaning": "她的（名词性物主代词）",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "她的（名词性物主代词）"
+        }
+      ],
+      "groupId": "sa1_pronoun",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 925.6,
+      "y": 531.1
+    },
+    {
+      "id": "him",
+      "word": "him",
+      "phonetic": "/hɪm/",
+      "phoneticUs": "/hɪm/",
+      "phoneticUk": "/hɪm/",
+      "pos": "pron.",
+      "meaning": "他（he 的宾格）",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "他（he 的宾格）"
+        }
+      ],
+      "groupId": "sa1_pronoun",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 273.4,
+      "y": 485
+    },
+    {
+      "id": "his",
+      "word": "his",
+      "phonetic": "/hɪz/",
+      "phoneticUs": "/hɪz/",
+      "phoneticUk": "/hɪz/",
+      "pos": "pron.",
+      "meaning": "他的",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "他的"
+        }
+      ],
+      "groupId": "sa1_pronoun",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 278.5,
+      "y": 368.1
+    },
+    {
+      "id": "how",
+      "word": "how",
+      "phonetic": "/haʊ/",
+      "phoneticUs": "/haʊ/",
+      "phoneticUk": "/haʊ/",
+      "pos": "adv. / conj.",
+      "meaning": "如何；怎样；多么；……的方式",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "如何；怎样；多么"
+        },
+        {
+          "pos": "conj.",
+          "def": "如何；……的方式"
+        }
+      ],
+      "groupId": "sa1_pronoun",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 279.9,
+      "y": 722.8
+    },
+    {
+      "id": "i",
+      "word": "I",
+      "phonetic": "/aɪ/",
+      "phoneticUs": "/aɪ/",
+      "phoneticUk": "/aɪ/",
+      "pos": "pron.",
+      "meaning": "我（主格）",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "我（主格）"
+        }
+      ],
+      "groupId": "sa1_pronoun",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 761.1,
+      "y": 752.4
+    },
+    {
+      "id": "it",
+      "word": "it",
+      "phonetic": "/ɪt/",
+      "phoneticUs": "/ɪt/",
+      "phoneticUk": "/ɪt/",
+      "pos": "pron.",
+      "meaning": "它；这（形式主语）",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "它；这（形式主语）"
+        }
+      ],
+      "groupId": "sa1_pronoun",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 641.7,
+      "y": 788.1
+    },
+    {
+      "id": "its",
+      "word": "its",
+      "phonetic": "/ɪts/",
+      "phoneticUs": "/ɪts/",
+      "phoneticUk": "/ɪts/",
+      "pos": "pron.",
+      "meaning": "它的（无撇号！）",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "它的（无撇号！）"
+        }
+      ],
+      "groupId": "sa1_pronoun",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 703.7,
+      "y": 954.3
+    },
+    {
+      "id": "me",
+      "word": "me",
+      "phonetic": "/miː/",
+      "phoneticUs": "/miː/",
+      "phoneticUk": "/miː/",
+      "pos": "pron.",
+      "meaning": "我（I 的宾格）",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "我（I 的宾格）"
+        }
+      ],
+      "groupId": "sa1_pronoun",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 952.4,
+      "y": 845.6
+    },
+    {
+      "id": "mine",
+      "word": "mine",
+      "phonetic": "/maɪn/",
+      "phoneticUs": "/maɪn/",
+      "phoneticUk": "/maɪn/",
+      "pos": "pron.",
+      "meaning": "我的（名词性物主代词）",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "我的（名词性物主代词）"
+        }
+      ],
+      "groupId": "sa1_pronoun",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 968.5,
+      "y": 742.9
+    },
+    {
+      "id": "my",
+      "word": "my",
+      "phonetic": "/maɪ/",
+      "phoneticUs": "/maɪ/",
+      "phoneticUk": "/maɪ/",
+      "pos": "pron.",
+      "meaning": "我的",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "我的"
+        }
+      ],
+      "groupId": "sa1_pronoun",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 917.4,
+      "y": 639.9
+    },
+    {
+      "id": "no one",
+      "word": "no one",
+      "phonetic": "/ˈnoʊ wʌn/",
+      "phoneticUs": "/ˈnoʊ wʌn/",
+      "phoneticUk": "/ˈnəʊ wʌn/",
+      "pos": "pron.",
+      "meaning": "没有人；无人",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "没有人；无人"
+        }
+      ],
+      "groupId": "sa1_pronoun",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 493.2,
+      "y": 109.4
+    },
+    {
+      "id": "nobody",
+      "word": "nobody",
+      "phonetic": "/ˈnoʊbɑːdi/",
+      "phoneticUs": "/ˈnoʊbɑːdi/",
+      "phoneticUk": "/ˈnəʊbədi/",
+      "pos": "pron.",
+      "meaning": "没有人；无人",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "没有人；无人"
+        }
+      ],
+      "groupId": "sa1_pronoun",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 365.2,
+      "y": 265.4
+    },
+    {
+      "id": "our",
+      "word": "our",
+      "phonetic": "/ˈaʊər/",
+      "phoneticUs": "/ˈaʊər/",
+      "phoneticUk": "/ˈaʊə/",
+      "pos": "pron.",
+      "meaning": "我们的",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "我们的"
+        }
+      ],
+      "groupId": "sa1_pronoun",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 261.3,
+      "y": 887.2
+    },
+    {
+      "id": "she",
+      "word": "she",
+      "phonetic": "/ʃiː/",
+      "phoneticUs": "/ʃiː/",
+      "phoneticUk": "/ʃiː/",
+      "pos": "pron.",
+      "meaning": "她（主格）",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "她（主格）"
+        }
+      ],
+      "groupId": "sa1_pronoun",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 801.3,
+      "y": 658.2
+    },
+    {
+      "id": "someone",
+      "word": "someone",
+      "phonetic": "/ˈsʌmwʌn/",
+      "phoneticUs": "/ˈsʌmwʌn/",
+      "phoneticUk": "/ˈsʌmwʌn/",
+      "pos": "pron.",
+      "meaning": "某人；有人",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "某人；有人"
+        }
+      ],
+      "groupId": "sa1_pronoun",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 709.4,
+      "y": 241.7
+    },
+    {
+      "id": "that",
+      "word": "that",
+      "phonetic": "/ðæt/",
+      "phoneticUs": "/ðæt/",
+      "phoneticUk": "/ðæt/",
+      "pos": "conj. / pron.",
+      "meaning": "引导宾语、定语或同位语从句；那；那个",
+      "meanings": [
+        {
+          "pos": "conj.",
+          "def": "引导宾语、定语或同位语从句"
+        },
+        {
+          "pos": "pron.",
+          "def": "那；那个"
+        }
+      ],
+      "groupId": "sa1_pronoun",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 571.1,
+      "y": 213.9
+    },
+    {
+      "id": "the",
+      "word": "the",
+      "phonetic": "/ðə/",
+      "phoneticUs": "/ðə/",
+      "phoneticUk": "/ðə/",
+      "pos": "art.",
+      "meaning": "这；那（定冠词，表特指或独一无二）",
+      "meanings": [
+        {
+          "pos": "art.",
+          "def": "这；那（定冠词，表特指或独一无二）"
+        }
+      ],
+      "groupId": "sa1_pronoun",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 549.3,
+      "y": 378.6
+    },
+    {
+      "id": "their",
+      "word": "their",
+      "phonetic": "/ðer/",
+      "phoneticUs": "/ðer/",
+      "phoneticUk": "/ðeə/",
+      "pos": "pron.",
+      "meaning": "他们的；她们的；它们的",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "他们的；她们的；它们的"
+        }
+      ],
+      "groupId": "sa1_pronoun",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 556.6,
+      "y": 950.4
+    },
+    {
+      "id": "them",
+      "word": "them",
+      "phonetic": "/ðem/",
+      "phoneticUs": "/ðem/",
+      "phoneticUk": "/ðem/",
+      "pos": "pron.",
+      "meaning": "他们；它们（they 的宾格）",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "他们；它们（they 的宾格）"
+        }
+      ],
+      "groupId": "sa1_pronoun",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 417.7,
+      "y": 931.3
+    },
+    {
+      "id": "they",
+      "word": "they",
+      "phonetic": "/ðeɪ/",
+      "phoneticUs": "/ðeɪ/",
+      "phoneticUk": "/ðeɪ/",
+      "pos": "pron.",
+      "meaning": "他们；她们；它们（主格）",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "他们；她们；它们（主格）"
+        }
+      ],
+      "groupId": "sa1_pronoun",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 521.9,
+      "y": 781.1
+    },
+    {
+      "id": "this",
+      "word": "this",
+      "phonetic": "/ðɪs/",
+      "phoneticUs": "/ðɪs/",
+      "phoneticUk": "/ðɪs/",
+      "pos": "det. / pron.",
+      "meaning": "这；这个（近指单数）；这个",
+      "meanings": [
+        {
+          "pos": "det.",
+          "def": "这；这个（近指单数）"
+        },
+        {
+          "pos": "pron.",
+          "def": "这；这个"
+        }
+      ],
+      "groupId": "sa1_pronoun",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 439.4,
+      "y": 196.5
+    },
+    {
+      "id": "us",
+      "word": "us",
+      "phonetic": "/ʌs/",
+      "phoneticUs": "/ʌs/",
+      "phoneticUk": "/ʌs/",
+      "pos": "pron.",
+      "meaning": "我们（we 的宾格）",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "我们（we 的宾格）"
+        }
+      ],
+      "groupId": "sa1_pronoun",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 186.6,
+      "y": 799.4
+    },
+    {
+      "id": "we",
+      "word": "we",
+      "phonetic": "/wiː/",
+      "phoneticUs": "/wiː/",
+      "phoneticUk": "/wiː/",
+      "pos": "pron.",
+      "meaning": "我们（主格）",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "我们（主格）"
+        }
+      ],
+      "groupId": "sa1_pronoun",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 396.7,
+      "y": 746.2
+    },
+    {
+      "id": "what",
+      "word": "what",
+      "phonetic": "/wɑːt/",
+      "phoneticUs": "/wɑːt/",
+      "phoneticUk": "/wɒt/",
+      "pos": "pron. / det.",
+      "meaning": "什么；所……的事物；多么",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "什么；所……的事物"
+        },
+        {
+          "pos": "det.",
+          "def": "什么；多么"
+        }
+      ],
+      "groupId": "sa1_pronoun",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 347.8,
+      "y": 573.2
+    },
+    {
+      "id": "when",
+      "word": "when",
+      "phonetic": "/wen/",
+      "phoneticUs": "/wen/",
+      "phoneticUk": "/wen/",
+      "pos": "conj. / adv.",
+      "meaning": "当……时候；既然；什么时候；在何时",
+      "meanings": [
+        {
+          "pos": "conj.",
+          "def": "当……时候；既然"
+        },
+        {
+          "pos": "adv.",
+          "def": "什么时候；在何时"
+        }
+      ],
+      "groupId": "sa1_pronoun",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 116.5,
+      "y": 695.5
+    },
+    {
+      "id": "which",
+      "word": "which",
+      "phonetic": "/wɪtʃ/",
+      "phoneticUs": "/wɪtʃ/",
+      "phoneticUk": "/wɪtʃ/",
+      "pos": "det. / pron.",
+      "meaning": "哪一个；哪条；那个（关系代词）",
+      "meanings": [
+        {
+          "pos": "det.",
+          "def": "哪一个；哪条"
+        },
+        {
+          "pos": "pron.",
+          "def": "哪一个；那个（关系代词）"
+        }
+      ],
+      "groupId": "sa1_pronoun",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 200.5,
+      "y": 631
+    },
+    {
+      "id": "who",
+      "word": "who",
+      "phonetic": "/huː/",
+      "phoneticUs": "/huː/",
+      "phoneticUk": "/huː/",
+      "pos": "pron.",
+      "meaning": "谁；……的人（引导定语从句指人）",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "谁；……的人（引导定语从句指人）"
+        }
+      ],
+      "groupId": "sa1_pronoun",
+      "isCenter": true,
+      "cefr": "A1",
+      "x": 583.8,
+      "y": 605.2
+    },
+    {
+      "id": "whose",
+      "word": "whose",
+      "phonetic": "/huːz/",
+      "phoneticUs": "/huːz/",
+      "phoneticUk": "/huːz/",
+      "pos": "pron.",
+      "meaning": "谁的（关系/疑问代词）",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "谁的（关系/疑问代词）"
+        }
+      ],
+      "groupId": "sa1_pronoun",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 132.3,
+      "y": 554
+    },
+    {
+      "id": "why",
+      "word": "why",
+      "phonetic": "/waɪ/",
+      "phoneticUs": "/waɪ/",
+      "phoneticUk": "/waɪ/",
+      "pos": "adv.",
+      "meaning": "为什么；……的原因",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "为什么；……的原因"
+        }
+      ],
+      "groupId": "sa1_pronoun",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 153,
+      "y": 459.3
+    },
+    {
+      "id": "you",
+      "word": "you",
+      "phonetic": "/juː/",
+      "phoneticUs": "/juː/",
+      "phoneticUk": "/juː/",
+      "pos": "pron.",
+      "meaning": "你；你们（主格/宾格同形）",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "你；你们（主格/宾格同形）"
+        }
+      ],
+      "groupId": "sa1_pronoun",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 807,
+      "y": 520.8
+    },
+    {
+      "id": "your",
+      "word": "your",
+      "phonetic": "/jʊr/",
+      "phoneticUs": "/jʊr/",
+      "phoneticUk": "/jɔː/",
+      "pos": "pron.",
+      "meaning": "你的；你们的",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "你的；你们的"
+        }
+      ],
+      "groupId": "sa1_pronoun",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1020.5,
+      "y": 459.7
+    },
+    {
+      "id": "yours",
+      "word": "yours",
+      "phonetic": "/jʊrz/",
+      "phoneticUs": "/jʊrz/",
+      "phoneticUk": "/jɔːz/",
+      "pos": "pron.",
+      "meaning": "你的；你们的（名词性物主代词）",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "你的；你们的（名词性物主代词）"
+        }
+      ],
+      "groupId": "sa1_pronoun",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 912.8,
+      "y": 372.9
+    },
+    {
+      "id": "about",
+      "word": "about",
+      "phonetic": "/əˈbaʊt/",
+      "phoneticUs": "/əˈbaʊt/",
+      "phoneticUk": "/əˈbaʊt/",
+      "pos": "prep. / adv.",
+      "meaning": "关于；对于；在……周围；大约；左右；到处",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "关于；对于；在……周围"
+        },
+        {
+          "pos": "adv.",
+          "def": "大约；左右；到处"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2183.9,
+      "y": 396.8
+    },
+    {
+      "id": "after",
+      "word": "after",
+      "phonetic": "/ˈæftər/",
+      "phoneticUs": "/ˈæftər/",
+      "phoneticUk": "/ˈɑːftə/",
+      "pos": "prep. / conj.",
+      "meaning": "在……之后；追随",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "在……之后；追随"
+        },
+        {
+          "pos": "conj.",
+          "def": "在……之后"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1971.4,
+      "y": 956.5
+    },
+    {
+      "id": "all",
+      "word": "all",
+      "phonetic": "/ɔːl/",
+      "phoneticUs": "/ɔːl/",
+      "phoneticUk": "/ɔːl/",
+      "pos": "det. / pron.",
+      "meaning": "全部的；所有的；整整；全部；全体；一切",
+      "meanings": [
+        {
+          "pos": "det.",
+          "def": "全部的；所有的；整整"
+        },
+        {
+          "pos": "pron.",
+          "def": "全部；全体；一切"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2059.5,
+      "y": 770.9
+    },
+    {
+      "id": "also",
+      "word": "also",
+      "phonetic": "/ˈɔːlsoʊ/",
+      "phoneticUs": "/ˈɔːlsoʊ/",
+      "phoneticUk": "/ˈɔːlsəʊ/",
+      "pos": "adv.",
+      "meaning": "也；同样；而且",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "也；同样；而且"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1583.1,
+      "y": 544.5
+    },
+    {
+      "id": "and",
+      "word": "and",
+      "phonetic": "/ænd/",
+      "phoneticUs": "/ænd/",
+      "phoneticUk": "/ænd/",
+      "pos": "conj.",
+      "meaning": "和；并且；然后",
+      "meanings": [
+        {
+          "pos": "conj.",
+          "def": "和；并且；然后"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1745.9,
+      "y": 428.3
+    },
+    {
+      "id": "any",
+      "word": "any",
+      "phonetic": "/ˈeni/",
+      "phoneticUs": "/ˈeni/",
+      "phoneticUk": "/ˈeni/",
+      "pos": "det. / pron.",
+      "meaning": "任何的；一些（多用于疑问或否定句）；任何；任一；一些",
+      "meanings": [
+        {
+          "pos": "det.",
+          "def": "任何的；一些（多用于疑问或否定句）"
+        },
+        {
+          "pos": "pron.",
+          "def": "任何；任一；一些"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2190.5,
+      "y": 944.3
+    },
+    {
+      "id": "as",
+      "word": "as",
+      "phonetic": "/æz/",
+      "phoneticUs": "/æz/",
+      "phoneticUk": "/æz/",
+      "pos": "conj. / prep.",
+      "meaning": "当……时；因为；正如；作为；如同；像……一样",
+      "meanings": [
+        {
+          "pos": "conj.",
+          "def": "当……时；因为；正如"
+        },
+        {
+          "pos": "prep.",
+          "def": "作为；如同；像……一样"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1548.7,
+      "y": 435.9
+    },
+    {
+      "id": "at",
+      "word": "at",
+      "phonetic": "/æt/",
+      "phoneticUs": "/æt/",
+      "phoneticUk": "/æt/",
+      "pos": "prep.",
+      "meaning": "在（某点/某时刻/某年龄）",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "在（某点/某时刻/某年龄）"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1876.4,
+      "y": 802
+    },
+    {
+      "id": "before",
+      "word": "before",
+      "phonetic": "/bɪˈfɔːr/",
+      "phoneticUs": "/bɪˈfɔːr/",
+      "phoneticUk": "/bɪˈfɔː/",
+      "pos": "prep. / conj. / adv.",
+      "meaning": "在……之前；在……面前；以免；以前；从前",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "在……之前；在……面前"
+        },
+        {
+          "pos": "conj.",
+          "def": "在……之前；以免"
+        },
+        {
+          "pos": "adv.",
+          "def": "以前；从前"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1846.5,
+      "y": 975.4
+    },
+    {
+      "id": "both",
+      "word": "both",
+      "phonetic": "/boʊθ/",
+      "phoneticUs": "/boʊθ/",
+      "phoneticUk": "/bəʊθ/",
+      "pos": "det. / pron. / conj.",
+      "meaning": "两者的；双方的；两者；双方；既……又……（both ... and ...）",
+      "meanings": [
+        {
+          "pos": "det.",
+          "def": "两者的；双方的"
+        },
+        {
+          "pos": "pron.",
+          "def": "两者；双方"
+        },
+        {
+          "pos": "conj.",
+          "def": "既……又……（both ... and ...）"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2088,
+      "y": 916.7
+    },
+    {
+      "id": "but",
+      "word": "but",
+      "phonetic": "/bʌt/",
+      "phoneticUs": "/bʌt/",
+      "phoneticUk": "/bʌt/",
+      "pos": "conj. / prep.",
+      "meaning": "但是；而是；然而；除……之外",
+      "meanings": [
+        {
+          "pos": "conj.",
+          "def": "但是；而是；然而"
+        },
+        {
+          "pos": "prep.",
+          "def": "除……之外"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1559.3,
+      "y": 329
+    },
+    {
+      "id": "by",
+      "word": "by",
+      "phonetic": "/baɪ/",
+      "phoneticUs": "/baɪ/",
+      "phoneticUk": "/baɪ/",
+      "pos": "prep.",
+      "meaning": "通过；在……旁；逐一；被",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "通过；在……旁；逐一；被"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1983.7,
+      "y": 332.5
+    },
+    {
+      "id": "down",
+      "word": "down",
+      "phonetic": "/daʊn/",
+      "phoneticUs": "/daʊn/",
+      "phoneticUk": "/daʊn/",
+      "pos": "adv. / prep.",
+      "meaning": "向下；落笔写下；降低；沿着……向下",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "向下；落笔写下；降低"
+        },
+        {
+          "pos": "prep.",
+          "def": "沿着……向下"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1723.3,
+      "y": 812.1
+    },
+    {
+      "id": "each",
+      "word": "each",
+      "phonetic": "/iːtʃ/",
+      "phoneticUs": "/iːtʃ/",
+      "phoneticUk": "/iːtʃ/",
+      "pos": "det. / pron.",
+      "meaning": "每个的；各自的；每个；各自",
+      "meanings": [
+        {
+          "pos": "det.",
+          "def": "每个的；各自的"
+        },
+        {
+          "pos": "pron.",
+          "def": "每个；各自"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2113.6,
+      "y": 592.4
+    },
+    {
+      "id": "every",
+      "word": "every",
+      "phonetic": "/ˈevri/",
+      "phoneticUs": "/ˈevri/",
+      "phoneticUk": "/ˈevri/",
+      "pos": "det.",
+      "meaning": "每一个；全部的",
+      "meanings": [
+        {
+          "pos": "det.",
+          "def": "每一个；全部的"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2355.4,
+      "y": 661.5
+    },
+    {
+      "id": "for",
+      "word": "for",
+      "phonetic": "/fɔːr/",
+      "phoneticUs": "/fɔːr/",
+      "phoneticUk": "/fɔː/",
+      "pos": "prep.",
+      "meaning": "为了；对于；持续（一段时间）",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "为了；对于；持续（一段时间）"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1679.4,
+      "y": 729.1
+    },
+    {
+      "id": "from",
+      "word": "from",
+      "phonetic": "/frʌm/",
+      "phoneticUs": "/frʌm/",
+      "phoneticUk": "/frʌm/",
+      "pos": "prep.",
+      "meaning": "从；来自；由……起",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "从；来自；由……起"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2083,
+      "y": 345.9
+    },
+    {
+      "id": "if",
+      "word": "if",
+      "phonetic": "/ɪf/",
+      "phoneticUs": "/ɪf/",
+      "phoneticUk": "/ɪf/",
+      "pos": "conj.",
+      "meaning": "如果；是否",
+      "meanings": [
+        {
+          "pos": "conj.",
+          "def": "如果；是否"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1942.7,
+      "y": 117.9
+    },
+    {
+      "id": "in",
+      "word": "in",
+      "phonetic": "/ɪn/",
+      "phoneticUs": "/ɪn/",
+      "phoneticUk": "/ɪn/",
+      "pos": "prep.",
+      "meaning": "在……里面；在（某时间段）内；在……方面",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "在……里面；在（某时间段）内；在……方面"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2047.5,
+      "y": 510.2
+    },
+    {
+      "id": "into",
+      "word": "into",
+      "phonetic": "/ˈɪntuː/",
+      "phoneticUs": "/ˈɪntuː/",
+      "phoneticUk": "/ˈɪntuː/",
+      "pos": "prep.",
+      "meaning": "进入；陷入；变成",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "进入；陷入；变成"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2266.3,
+      "y": 596.6
+    },
+    {
+      "id": "just",
+      "word": "just",
+      "phonetic": "/dʒʌst/",
+      "phoneticUs": "/dʒʌst/",
+      "phoneticUk": "/dʒʌst/",
+      "pos": "adv. / adj.",
+      "meaning": "只是；仅仅；刚刚；正好；公正的；合理的",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "只是；仅仅；刚刚；正好"
+        },
+        {
+          "pos": "adj.",
+          "def": "公正的；合理的"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2251.2,
+      "y": 530
+    },
+    {
+      "id": "more",
+      "word": "more",
+      "phonetic": "/mɔːr/",
+      "phoneticUs": "/mɔːr/",
+      "phoneticUk": "/mɔː/",
+      "pos": "det. / adv.",
+      "meaning": "更多的（much/many 的比较级）；更；更加；超过（more than）",
+      "meanings": [
+        {
+          "pos": "det.",
+          "def": "更多的（much/many 的比较级）"
+        },
+        {
+          "pos": "adv.",
+          "def": "更；更加；超过（more than）"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1959.9,
+      "y": 254.3
+    },
+    {
+      "id": "most",
+      "word": "most",
+      "phonetic": "/moʊst/",
+      "phoneticUs": "/moʊst/",
+      "phoneticUk": "/məʊst/",
+      "pos": "adv. / det.",
+      "meaning": "最；非常（构成最高级）；大多数的；最多的",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "最；非常（构成最高级）"
+        },
+        {
+          "pos": "det.",
+          "def": "大多数的；最多的"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2104,
+      "y": 126.6
+    },
+    {
+      "id": "next to",
+      "word": "next to",
+      "phonetic": "/ˈnekst tə/",
+      "phoneticUs": "/ˈnekst tə/",
+      "phoneticUk": "/ˈnekst tə/",
+      "pos": "prep.",
+      "meaning": "紧挨着；在……旁边；几乎",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "紧挨着；在……旁边；几乎"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1564.5,
+      "y": 819.3
+    },
+    {
+      "id": "not",
+      "word": "not",
+      "phonetic": "/nɑːt/",
+      "phoneticUs": "/nɑːt/",
+      "phoneticUk": "/nɒt/",
+      "pos": "adv.",
+      "meaning": "不；没有",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "不；没有"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2292.5,
+      "y": 877.2
+    },
+    {
+      "id": "of",
+      "word": "of",
+      "phonetic": "/ʌv/",
+      "phoneticUs": "/ʌv/",
+      "phoneticUk": "/ɒv/",
+      "pos": "prep.",
+      "meaning": "……的；属于；表示数量（a lot of）",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "……的；属于；表示数量（a lot of）"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1858.8,
+      "y": 473.2
+    },
+    {
+      "id": "on",
+      "word": "on",
+      "phonetic": "/ɑːn/",
+      "phoneticUs": "/ɑːn/",
+      "phoneticUk": "/ɒn/",
+      "pos": "prep. / adv.",
+      "meaning": "在……上；关于；在（具体某天）；继续；向前；开着",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "在……上；关于；在（具体某天）"
+        },
+        {
+          "pos": "adv.",
+          "def": "继续；向前；开着"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1627.9,
+      "y": 652.2
+    },
+    {
+      "id": "only",
+      "word": "only",
+      "phonetic": "/ˈoʊnli/",
+      "phoneticUs": "/ˈoʊnli/",
+      "phoneticUk": "/ˈəʊnli/",
+      "pos": "adv. / adj.",
+      "meaning": "只需；仅仅；不过；唯一的；仅有的",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "只需；仅仅；不过"
+        },
+        {
+          "pos": "adj.",
+          "def": "唯一的；仅有的"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2216.8,
+      "y": 466.4
+    },
+    {
+      "id": "or",
+      "word": "or",
+      "phonetic": "/ɔːr/",
+      "phoneticUs": "/ɔːr/",
+      "phoneticUk": "/ɔː/",
+      "pos": "conj.",
+      "meaning": "或者；还是；否则",
+      "meanings": [
+        {
+          "pos": "conj.",
+          "def": "或者；还是；否则"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1814.7,
+      "y": 259.4
+    },
+    {
+      "id": "other",
+      "word": "other",
+      "phonetic": "/ˈʌðər/",
+      "phoneticUs": "/ˈʌðər/",
+      "phoneticUk": "/ˈʌðə/",
+      "pos": "pron. / adj.",
+      "meaning": "彼此（each other）；另一个；其他的；另外的",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "彼此（each other）；另一个"
+        },
+        {
+          "pos": "adj.",
+          "def": "其他的；另外的"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2306,
+      "y": 791.7
+    },
+    {
+      "id": "out",
+      "word": "out",
+      "phonetic": "/aʊt/",
+      "phoneticUs": "/aʊt/",
+      "phoneticUk": "/aʊt/",
+      "pos": "adv. / prep.",
+      "meaning": "在外；出来；被排除在外；从……出来；在……之外",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "在外；出来；被排除在外"
+        },
+        {
+          "pos": "prep.",
+          "def": "从……出来；在……之外"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1876.1,
+      "y": 382.3
+    },
+    {
+      "id": "over",
+      "word": "over",
+      "phonetic": "/ˈoʊvər/",
+      "phoneticUs": "/ˈoʊvər/",
+      "phoneticUk": "/ˈəʊvə/",
+      "pos": "prep. / adv.",
+      "meaning": "超过；在……期间；翻越；在上方；过来；结束；越过",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "超过；在……期间；翻越；在上方"
+        },
+        {
+          "pos": "adv.",
+          "def": "过来；结束；越过"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1424.6,
+      "y": 571.6
+    },
+    {
+      "id": "really",
+      "word": "really",
+      "phonetic": "/ˈriːəli/",
+      "phoneticUs": "/ˈriːəli/",
+      "phoneticUk": "/ˈrɪəli/",
+      "pos": "adv.",
+      "meaning": "真正地；实际上；非常",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "真正地；实际上；非常"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2286,
+      "y": 362.8
+    },
+    {
+      "id": "same",
+      "word": "same",
+      "phonetic": "/seɪm/",
+      "phoneticUs": "/seɪm/",
+      "phoneticUk": "/seɪm/",
+      "pos": "adj. / pron.",
+      "meaning": "相同的；同一个的；同样的事物",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "相同的；同一个的"
+        },
+        {
+          "pos": "pron.",
+          "def": "同样的事物"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2197.9,
+      "y": 813.9
+    },
+    {
+      "id": "so",
+      "word": "so",
+      "phonetic": "/soʊ/",
+      "phoneticUs": "/soʊ/",
+      "phoneticUk": "/səʊ/",
+      "pos": "adv. / conj.",
+      "meaning": "如此；这么；非常；所以；因此；以便（so that）",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "如此；这么；非常"
+        },
+        {
+          "pos": "conj.",
+          "def": "所以；因此；以便（so that）"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1687.4,
+      "y": 257.3
+    },
+    {
+      "id": "some",
+      "word": "some",
+      "phonetic": "/sʌm/",
+      "phoneticUs": "/sʌm/",
+      "phoneticUk": "/sʌm/",
+      "pos": "det. / pron.",
+      "meaning": "一些；某些；大约；部分人或物",
+      "meanings": [
+        {
+          "pos": "det.",
+          "def": "一些；某些；大约"
+        },
+        {
+          "pos": "pron.",
+          "def": "一些；部分人或物"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2248.9,
+      "y": 722.2
+    },
+    {
+      "id": "such",
+      "word": "such",
+      "phonetic": "/sʌtʃ/",
+      "phoneticUs": "/sʌtʃ/",
+      "phoneticUk": "/sʌtʃ/",
+      "pos": "det. / pron.",
+      "meaning": "这样的；如此的；这样的人或事物",
+      "meanings": [
+        {
+          "pos": "det.",
+          "def": "这样的；如此的"
+        },
+        {
+          "pos": "pron.",
+          "def": "这样的人或事物"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2158.6,
+      "y": 658.4
+    },
+    {
+      "id": "than",
+      "word": "than",
+      "phonetic": "/ðæn/",
+      "phoneticUs": "/ðæn/",
+      "phoneticUk": "/ðæn/",
+      "pos": "conj. / prep.",
+      "meaning": "比（引导比较对象）；比；超过",
+      "meanings": [
+        {
+          "pos": "conj.",
+          "def": "比（引导比较对象）"
+        },
+        {
+          "pos": "prep.",
+          "def": "比；超过"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1806.6,
+      "y": 88.7
+    },
+    {
+      "id": "then",
+      "word": "then",
+      "phonetic": "/ðen/",
+      "phoneticUs": "/ðen/",
+      "phoneticUk": "/ðen/",
+      "pos": "adv.",
+      "meaning": "随后；然后；那时；那么",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "随后；然后；那时；那么"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1659.7,
+      "y": 88.3
+    },
+    {
+      "id": "to",
+      "word": "to",
+      "phonetic": "/tuː/",
+      "phoneticUs": "/tuː/",
+      "phoneticUk": "/tuː/",
+      "pos": "inf. / prep.",
+      "meaning": "构成动词不定式（to do）；去；向；到；对于",
+      "meanings": [
+        {
+          "pos": "inf.",
+          "def": "构成动词不定式（to do）"
+        },
+        {
+          "pos": "prep.",
+          "def": "去；向；到；对于"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2485.8,
+      "y": 571.8
+    },
+    {
+      "id": "together",
+      "word": "together",
+      "phonetic": "/təˈɡeðər/",
+      "phoneticUs": "/təˈɡeðər/",
+      "phoneticUk": "/təˈɡeðə/",
+      "pos": "adv.",
+      "meaning": "一起；共同；携手",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "一起；共同；携手"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1475.1,
+      "y": 668.3
+    },
+    {
+      "id": "too",
+      "word": "too",
+      "phonetic": "/tuː/",
+      "phoneticUs": "/tuː/",
+      "phoneticUk": "/tuː/",
+      "pos": "adv.",
+      "meaning": "也（放句尾）；太；过于",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "也（放句尾）；太；过于"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2194.5,
+      "y": 283.6
+    },
+    {
+      "id": "under",
+      "word": "under",
+      "phonetic": "/ˈʌndər/",
+      "phoneticUs": "/ˈʌndər/",
+      "phoneticUk": "/ˈʌndə/",
+      "pos": "prep.",
+      "meaning": "在……下面；低于；在……领导下",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "在……下面；低于；在……领导下"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1221.7,
+      "y": 592
+    },
+    {
+      "id": "up",
+      "word": "up",
+      "phonetic": "/ʌp/",
+      "phoneticUs": "/ʌp/",
+      "phoneticUk": "/ʌp/",
+      "pos": "adv. / prep.",
+      "meaning": "向上；起来；彻底；沿着……向上",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "向上；起来；彻底"
+        },
+        {
+          "pos": "prep.",
+          "def": "沿着……向上"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1432.3,
+      "y": 761.1
+    },
+    {
+      "id": "very",
+      "word": "very",
+      "phonetic": "/ˈveri/",
+      "phoneticUs": "/ˈveri/",
+      "phoneticUk": "/ˈveri/",
+      "pos": "adv. / adj.",
+      "meaning": "非常；很；极其；正是的；最起码的（强调）",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "非常；很；极其"
+        },
+        {
+          "pos": "adj.",
+          "def": "正是的；最起码的（强调）"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2047.6,
+      "y": 430
+    },
+    {
+      "id": "with",
+      "word": "with",
+      "phonetic": "/wɪð/",
+      "phoneticUs": "/wɪð/",
+      "phoneticUk": "/wɪð/",
+      "pos": "prep.",
+      "meaning": "具有；带有；和……一起；用",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "具有；带有；和……一起；用"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": true,
+      "cefr": "A1",
+      "x": 1868.8,
+      "y": 610.2
+    },
+    {
+      "id": "without",
+      "word": "without",
+      "phonetic": "/wɪˈðaʊt/",
+      "phoneticUs": "/wɪˈðaʊt/",
+      "phoneticUk": "/wɪˈðaʊt/",
+      "pos": "prep.",
+      "meaning": "没有；缺乏（with 的反义词）",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "没有；缺乏（with 的反义词）"
+        }
+      ],
+      "groupId": "sa1_link",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1711.2,
+      "y": 928.6
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_1",
+      "source": "family",
+      "target": "parent",
+      "groupId": "sa1_family",
+      "relation": "topic"
+    },
+    {
+      "id": "e_2",
+      "source": "family",
+      "target": "child",
+      "groupId": "sa1_family",
+      "relation": "topic"
+    },
+    {
+      "id": "e_3",
+      "source": "family",
+      "target": "husband",
+      "groupId": "sa1_family",
+      "relation": "topic"
+    },
+    {
+      "id": "e_4",
+      "source": "family",
+      "target": "person",
+      "groupId": "sa1_family",
+      "relation": "topic"
+    },
+    {
+      "id": "e_5",
+      "source": "family",
+      "target": "age",
+      "groupId": "sa1_family",
+      "relation": "topic"
+    },
+    {
+      "id": "e_6",
+      "source": "family",
+      "target": "name",
+      "groupId": "sa1_family",
+      "relation": "topic"
+    },
+    {
+      "id": "e_7",
+      "source": "parent",
+      "target": "father",
+      "groupId": "sa1_family",
+      "relation": "topic"
+    },
+    {
+      "id": "e_8",
+      "source": "parent",
+      "target": "mother",
+      "groupId": "sa1_family",
+      "relation": "topic"
+    },
+    {
+      "id": "e_9",
+      "source": "parent",
+      "target": "grandfather",
+      "groupId": "sa1_family",
+      "relation": "topic"
+    },
+    {
+      "id": "e_10",
+      "source": "parent",
+      "target": "grandmother",
+      "groupId": "sa1_family",
+      "relation": "topic"
+    },
+    {
+      "id": "e_11",
+      "source": "parent",
+      "target": "aunt",
+      "groupId": "sa1_family",
+      "relation": "topic"
+    },
+    {
+      "id": "e_12",
+      "source": "parent",
+      "target": "uncle",
+      "groupId": "sa1_family",
+      "relation": "topic"
+    },
+    {
+      "id": "e_13",
+      "source": "child",
+      "target": "son",
+      "groupId": "sa1_family",
+      "relation": "topic"
+    },
+    {
+      "id": "e_14",
+      "source": "child",
+      "target": "daughter",
+      "groupId": "sa1_family",
+      "relation": "topic"
+    },
+    {
+      "id": "e_15",
+      "source": "child",
+      "target": "brother",
+      "groupId": "sa1_family",
+      "relation": "topic"
+    },
+    {
+      "id": "e_16",
+      "source": "child",
+      "target": "sister",
+      "groupId": "sa1_family",
+      "relation": "topic"
+    },
+    {
+      "id": "e_17",
+      "source": "child",
+      "target": "cousin",
+      "groupId": "sa1_family",
+      "relation": "topic"
+    },
+    {
+      "id": "e_18",
+      "source": "child",
+      "target": "baby",
+      "groupId": "sa1_family",
+      "relation": "topic"
+    },
+    {
+      "id": "e_19",
+      "source": "husband",
+      "target": "wife",
+      "groupId": "sa1_family",
+      "relation": "topic"
+    },
+    {
+      "id": "e_20",
+      "source": "husband",
+      "target": "marry",
+      "groupId": "sa1_family",
+      "relation": "topic"
+    },
+    {
+      "id": "e_21",
+      "source": "person",
+      "target": "man",
+      "groupId": "sa1_family",
+      "relation": "topic"
+    },
+    {
+      "id": "e_22",
+      "source": "person",
+      "target": "woman",
+      "groupId": "sa1_family",
+      "relation": "topic"
+    },
+    {
+      "id": "e_23",
+      "source": "person",
+      "target": "boy",
+      "groupId": "sa1_family",
+      "relation": "topic"
+    },
+    {
+      "id": "e_24",
+      "source": "person",
+      "target": "girl",
+      "groupId": "sa1_family",
+      "relation": "topic"
+    },
+    {
+      "id": "e_25",
+      "source": "age",
+      "target": "young",
+      "groupId": "sa1_family",
+      "relation": "topic"
+    },
+    {
+      "id": "e_26",
+      "source": "age",
+      "target": "old",
+      "groupId": "sa1_family",
+      "relation": "topic"
+    },
+    {
+      "id": "e_27",
+      "source": "father",
+      "target": "dad",
+      "groupId": "sa1_family",
+      "relation": "topic"
+    },
+    {
+      "id": "e_28",
+      "source": "mother",
+      "target": "mum",
+      "groupId": "sa1_family",
+      "relation": "topic"
+    },
+    {
+      "id": "e_29",
+      "source": "baby",
+      "target": "born",
+      "groupId": "sa1_family",
+      "relation": "topic"
+    },
+    {
+      "id": "e_30",
+      "source": "marry",
+      "target": "married",
+      "groupId": "sa1_family",
+      "relation": "topic"
+    },
+    {
+      "id": "e_31",
+      "source": "friend",
+      "target": "friendly",
+      "groupId": "sa1_greet",
+      "relation": "topic"
+    },
+    {
+      "id": "e_32",
+      "source": "friend",
+      "target": "neighbour",
+      "groupId": "sa1_greet",
+      "relation": "topic"
+    },
+    {
+      "id": "e_33",
+      "source": "friend",
+      "target": "guest",
+      "groupId": "sa1_greet",
+      "relation": "topic"
+    },
+    {
+      "id": "e_34",
+      "source": "friend",
+      "target": "hello",
+      "groupId": "sa1_greet",
+      "relation": "topic"
+    },
+    {
+      "id": "e_35",
+      "source": "friend",
+      "target": "bye",
+      "groupId": "sa1_greet",
+      "relation": "topic"
+    },
+    {
+      "id": "e_36",
+      "source": "friend",
+      "target": "please",
+      "groupId": "sa1_greet",
+      "relation": "topic"
+    },
+    {
+      "id": "e_37",
+      "source": "friend",
+      "target": "invite",
+      "groupId": "sa1_greet",
+      "relation": "topic"
+    },
+    {
+      "id": "e_38",
+      "source": "friend",
+      "target": "yes",
+      "groupId": "sa1_greet",
+      "relation": "topic"
+    },
+    {
+      "id": "e_39",
+      "source": "friendly",
+      "target": "nice",
+      "groupId": "sa1_greet",
+      "relation": "topic"
+    },
+    {
+      "id": "e_40",
+      "source": "guest",
+      "target": "guy",
+      "groupId": "sa1_greet",
+      "relation": "topic"
+    },
+    {
+      "id": "e_41",
+      "source": "guest",
+      "target": "lady",
+      "groupId": "sa1_greet",
+      "relation": "topic"
+    },
+    {
+      "id": "e_42",
+      "source": "guest",
+      "target": "sir",
+      "groupId": "sa1_greet",
+      "relation": "topic"
+    },
+    {
+      "id": "e_43",
+      "source": "guest",
+      "target": "dear",
+      "groupId": "sa1_greet",
+      "relation": "topic"
+    },
+    {
+      "id": "e_44",
+      "source": "guest",
+      "target": "everyone",
+      "groupId": "sa1_greet",
+      "relation": "topic"
+    },
+    {
+      "id": "e_45",
+      "source": "hello",
+      "target": "hi",
+      "groupId": "sa1_greet",
+      "relation": "topic"
+    },
+    {
+      "id": "e_46",
+      "source": "hello",
+      "target": "meet",
+      "groupId": "sa1_greet",
+      "relation": "topic"
+    },
+    {
+      "id": "e_47",
+      "source": "hello",
+      "target": "welcome",
+      "groupId": "sa1_greet",
+      "relation": "topic"
+    },
+    {
+      "id": "e_48",
+      "source": "please",
+      "target": "sorry",
+      "groupId": "sa1_greet",
+      "relation": "topic"
+    },
+    {
+      "id": "e_49",
+      "source": "please",
+      "target": "thank",
+      "groupId": "sa1_greet",
+      "relation": "topic"
+    },
+    {
+      "id": "e_50",
+      "source": "yes",
+      "target": "no",
+      "groupId": "sa1_greet",
+      "relation": "topic"
+    },
+    {
+      "id": "e_51",
+      "source": "welcome",
+      "target": "ok",
+      "groupId": "sa1_greet",
+      "relation": "topic"
+    },
+    {
+      "id": "e_52",
+      "source": "welcome",
+      "target": "all right",
+      "groupId": "sa1_greet",
+      "relation": "topic"
+    },
+    {
+      "id": "e_53",
+      "source": "welcome",
+      "target": "oh",
+      "groupId": "sa1_greet",
+      "relation": "topic"
+    },
+    {
+      "id": "e_54",
+      "source": "happy",
+      "target": "excited",
+      "groupId": "sa1_feel",
+      "relation": "topic"
+    },
+    {
+      "id": "e_55",
+      "source": "happy",
+      "target": "smile",
+      "groupId": "sa1_feel",
+      "relation": "topic"
+    },
+    {
+      "id": "e_56",
+      "source": "happy",
+      "target": "love",
+      "groupId": "sa1_feel",
+      "relation": "topic"
+    },
+    {
+      "id": "e_57",
+      "source": "happy",
+      "target": "good",
+      "groupId": "sa1_feel",
+      "relation": "topic"
+    },
+    {
+      "id": "e_58",
+      "source": "happy",
+      "target": "sad",
+      "groupId": "sa1_feel",
+      "relation": "topic"
+    },
+    {
+      "id": "e_59",
+      "source": "happy",
+      "target": "want",
+      "groupId": "sa1_feel",
+      "relation": "topic"
+    },
+    {
+      "id": "e_60",
+      "source": "happy",
+      "target": "feel",
+      "groupId": "sa1_feel",
+      "relation": "topic"
+    },
+    {
+      "id": "e_61",
+      "source": "smile",
+      "target": "laugh",
+      "groupId": "sa1_feel",
+      "relation": "topic"
+    },
+    {
+      "id": "e_62",
+      "source": "smile",
+      "target": "cry",
+      "groupId": "sa1_feel",
+      "relation": "topic"
+    },
+    {
+      "id": "e_63",
+      "source": "love",
+      "target": "like",
+      "groupId": "sa1_feel",
+      "relation": "topic"
+    },
+    {
+      "id": "e_64",
+      "source": "love",
+      "target": "hate",
+      "groupId": "sa1_feel",
+      "relation": "topic"
+    },
+    {
+      "id": "e_65",
+      "source": "love",
+      "target": "miss",
+      "groupId": "sa1_feel",
+      "relation": "topic"
+    },
+    {
+      "id": "e_66",
+      "source": "love",
+      "target": "fun",
+      "groupId": "sa1_feel",
+      "relation": "topic"
+    },
+    {
+      "id": "e_67",
+      "source": "good",
+      "target": "great",
+      "groupId": "sa1_feel",
+      "relation": "topic"
+    },
+    {
+      "id": "e_68",
+      "source": "good",
+      "target": "fine",
+      "groupId": "sa1_feel",
+      "relation": "topic"
+    },
+    {
+      "id": "e_69",
+      "source": "good",
+      "target": "well",
+      "groupId": "sa1_feel",
+      "relation": "topic"
+    },
+    {
+      "id": "e_70",
+      "source": "good",
+      "target": "kind",
+      "groupId": "sa1_feel",
+      "relation": "topic"
+    },
+    {
+      "id": "e_71",
+      "source": "sad",
+      "target": "angry",
+      "groupId": "sa1_feel",
+      "relation": "topic"
+    },
+    {
+      "id": "e_72",
+      "source": "sad",
+      "target": "afraid",
+      "groupId": "sa1_feel",
+      "relation": "topic"
+    },
+    {
+      "id": "e_73",
+      "source": "sad",
+      "target": "bad",
+      "groupId": "sa1_feel",
+      "relation": "topic"
+    },
+    {
+      "id": "e_74",
+      "source": "want",
+      "target": "need",
+      "groupId": "sa1_feel",
+      "relation": "topic"
+    },
+    {
+      "id": "e_75",
+      "source": "want",
+      "target": "hope",
+      "groupId": "sa1_feel",
+      "relation": "topic"
+    },
+    {
+      "id": "e_76",
+      "source": "fun",
+      "target": "funny",
+      "groupId": "sa1_feel",
+      "relation": "topic"
+    },
+    {
+      "id": "e_77",
+      "source": "afraid",
+      "target": "tired",
+      "groupId": "sa1_feel",
+      "relation": "topic"
+    },
+    {
+      "id": "e_78",
+      "source": "afraid",
+      "target": "bored",
+      "groupId": "sa1_feel",
+      "relation": "topic"
+    },
+    {
+      "id": "e_79",
+      "source": "time",
+      "target": "number",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_80",
+      "source": "time",
+      "target": "day",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_81",
+      "source": "time",
+      "target": "week",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_82",
+      "source": "time",
+      "target": "hour",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_83",
+      "source": "time",
+      "target": "now",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_84",
+      "source": "time",
+      "target": "always",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_85",
+      "source": "time",
+      "target": "early",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_86",
+      "source": "number",
+      "target": "zero",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_87",
+      "source": "number",
+      "target": "one",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_88",
+      "source": "number",
+      "target": "six",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_89",
+      "source": "number",
+      "target": "first",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_90",
+      "source": "day",
+      "target": "morning",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_91",
+      "source": "day",
+      "target": "afternoon",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_92",
+      "source": "day",
+      "target": "evening",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_93",
+      "source": "day",
+      "target": "night",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_94",
+      "source": "day",
+      "target": "today",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_95",
+      "source": "day",
+      "target": "yesterday",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_96",
+      "source": "day",
+      "target": "tomorrow",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_97",
+      "source": "week",
+      "target": "weekend",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_98",
+      "source": "week",
+      "target": "monday",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_99",
+      "source": "week",
+      "target": "friday",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_100",
+      "source": "week",
+      "target": "saturday",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_101",
+      "source": "week",
+      "target": "sunday",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_102",
+      "source": "hour",
+      "target": "minute",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_103",
+      "source": "hour",
+      "target": "o'clock",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_104",
+      "source": "always",
+      "target": "sometimes",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_105",
+      "source": "always",
+      "target": "never",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_106",
+      "source": "always",
+      "target": "once",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_107",
+      "source": "early",
+      "target": "late",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_108",
+      "source": "one",
+      "target": "two",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_109",
+      "source": "one",
+      "target": "three",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_110",
+      "source": "one",
+      "target": "four",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_111",
+      "source": "one",
+      "target": "five",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_112",
+      "source": "six",
+      "target": "seven",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_113",
+      "source": "six",
+      "target": "eight",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_114",
+      "source": "six",
+      "target": "nine",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_115",
+      "source": "six",
+      "target": "ten",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_116",
+      "source": "first",
+      "target": "second",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_117",
+      "source": "first",
+      "target": "third",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_118",
+      "source": "night",
+      "target": "tonight",
+      "groupId": "sa1_time",
+      "relation": "topic"
+    },
+    {
+      "id": "e_119",
+      "source": "home",
+      "target": "house",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_120",
+      "source": "home",
+      "target": "room",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_121",
+      "source": "home",
+      "target": "food",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_122",
+      "source": "home",
+      "target": "work",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_123",
+      "source": "home",
+      "target": "bus",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_124",
+      "source": "home",
+      "target": "big",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_125",
+      "source": "home",
+      "target": "red",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_126",
+      "source": "home",
+      "target": "eat",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_127",
+      "source": "home",
+      "target": "here",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_128",
+      "source": "house",
+      "target": "door",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_129",
+      "source": "house",
+      "target": "window",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_130",
+      "source": "house",
+      "target": "street",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_131",
+      "source": "house",
+      "target": "park",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_132",
+      "source": "house",
+      "target": "shop",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_133",
+      "source": "room",
+      "target": "bed",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_134",
+      "source": "room",
+      "target": "table",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_135",
+      "source": "room",
+      "target": "chair",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_136",
+      "source": "room",
+      "target": "clock",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_137",
+      "source": "room",
+      "target": "key",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_138",
+      "source": "room",
+      "target": "bag",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_139",
+      "source": "room",
+      "target": "box",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_140",
+      "source": "food",
+      "target": "bread",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_141",
+      "source": "food",
+      "target": "egg",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_142",
+      "source": "food",
+      "target": "apple",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_143",
+      "source": "food",
+      "target": "drink",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_144",
+      "source": "work",
+      "target": "job",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_145",
+      "source": "work",
+      "target": "money",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_146",
+      "source": "work",
+      "target": "school",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_147",
+      "source": "bus",
+      "target": "car",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_148",
+      "source": "bus",
+      "target": "train",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_149",
+      "source": "bus",
+      "target": "walk",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_150",
+      "source": "bus",
+      "target": "run",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_151",
+      "source": "big",
+      "target": "small",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_152",
+      "source": "big",
+      "target": "long",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_153",
+      "source": "big",
+      "target": "short",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_154",
+      "source": "big",
+      "target": "new",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_155",
+      "source": "big",
+      "target": "fast",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_156",
+      "source": "big",
+      "target": "slow",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_157",
+      "source": "big",
+      "target": "hot",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_158",
+      "source": "big",
+      "target": "cold",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_159",
+      "source": "red",
+      "target": "blue",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_160",
+      "source": "red",
+      "target": "green",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_161",
+      "source": "red",
+      "target": "white",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_162",
+      "source": "red",
+      "target": "black",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_163",
+      "source": "eat",
+      "target": "cook",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_164",
+      "source": "eat",
+      "target": "sleep",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_165",
+      "source": "eat",
+      "target": "wake",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_166",
+      "source": "eat",
+      "target": "sit",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_167",
+      "source": "eat",
+      "target": "stand",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_168",
+      "source": "eat",
+      "target": "play",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_169",
+      "source": "here",
+      "target": "there",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_170",
+      "source": "here",
+      "target": "where",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_171",
+      "source": "here",
+      "target": "left",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_172",
+      "source": "here",
+      "target": "right",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_173",
+      "source": "door",
+      "target": "open",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_174",
+      "source": "door",
+      "target": "close",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_175",
+      "source": "drink",
+      "target": "water",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_176",
+      "source": "drink",
+      "target": "tea",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_177",
+      "source": "drink",
+      "target": "coffee",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_178",
+      "source": "drink",
+      "target": "milk",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_179",
+      "source": "school",
+      "target": "book",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_180",
+      "source": "school",
+      "target": "pen",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_181",
+      "source": "school",
+      "target": "phone",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_182",
+      "source": "school",
+      "target": "read",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_183",
+      "source": "school",
+      "target": "write",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_184",
+      "source": "water",
+      "target": "clean",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_185",
+      "source": "water",
+      "target": "wash",
+      "groupId": "sa1_life",
+      "relation": "topic"
+    },
+    {
+      "id": "e_186",
+      "source": "make",
+      "target": "be",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_187",
+      "source": "make",
+      "target": "do",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_188",
+      "source": "make",
+      "target": "have",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_189",
+      "source": "make",
+      "target": "get",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_190",
+      "source": "make",
+      "target": "go",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_191",
+      "source": "make",
+      "target": "see",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_192",
+      "source": "make",
+      "target": "can",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_193",
+      "source": "make",
+      "target": "buy",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_194",
+      "source": "be",
+      "target": "become",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_195",
+      "source": "be",
+      "target": "mean",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_196",
+      "source": "be",
+      "target": "keep",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_197",
+      "source": "be",
+      "target": "live",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_198",
+      "source": "be",
+      "target": "stay",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_199",
+      "source": "do",
+      "target": "start",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_200",
+      "source": "do",
+      "target": "try",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_201",
+      "source": "do",
+      "target": "use",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_202",
+      "source": "do",
+      "target": "finish",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_203",
+      "source": "have",
+      "target": "have to",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_204",
+      "source": "have",
+      "target": "give",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_205",
+      "source": "have",
+      "target": "take",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_206",
+      "source": "get",
+      "target": "find",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_207",
+      "source": "get",
+      "target": "know",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_208",
+      "source": "get",
+      "target": "call",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_209",
+      "source": "get",
+      "target": "tell",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_210",
+      "source": "get",
+      "target": "join",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_211",
+      "source": "go",
+      "target": "come",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_212",
+      "source": "go",
+      "target": "turn",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_213",
+      "source": "go",
+      "target": "stop",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_214",
+      "source": "go",
+      "target": "help",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_215",
+      "source": "see",
+      "target": "look",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_216",
+      "source": "can",
+      "target": "cannot",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_217",
+      "source": "can",
+      "target": "could",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_218",
+      "source": "can",
+      "target": "will",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_219",
+      "source": "can",
+      "target": "may",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_220",
+      "source": "can",
+      "target": "must",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_221",
+      "source": "buy",
+      "target": "pay",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_222",
+      "source": "start",
+      "target": "begin",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_223",
+      "source": "finish",
+      "target": "end",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_224",
+      "source": "take",
+      "target": "bring",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_225",
+      "source": "take",
+      "target": "put",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_226",
+      "source": "stop",
+      "target": "wait",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_227",
+      "source": "help",
+      "target": "let",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_228",
+      "source": "could",
+      "target": "would",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_229",
+      "source": "must",
+      "target": "should",
+      "groupId": "sa1_verb",
+      "relation": "topic"
+    },
+    {
+      "id": "e_230",
+      "source": "who",
+      "target": "i",
+      "groupId": "sa1_pronoun",
+      "relation": "topic"
+    },
+    {
+      "id": "e_231",
+      "source": "who",
+      "target": "you",
+      "groupId": "sa1_pronoun",
+      "relation": "topic"
+    },
+    {
+      "id": "e_232",
+      "source": "who",
+      "target": "he",
+      "groupId": "sa1_pronoun",
+      "relation": "topic"
+    },
+    {
+      "id": "e_233",
+      "source": "who",
+      "target": "she",
+      "groupId": "sa1_pronoun",
+      "relation": "topic"
+    },
+    {
+      "id": "e_234",
+      "source": "who",
+      "target": "it",
+      "groupId": "sa1_pronoun",
+      "relation": "topic"
+    },
+    {
+      "id": "e_235",
+      "source": "who",
+      "target": "we",
+      "groupId": "sa1_pronoun",
+      "relation": "topic"
+    },
+    {
+      "id": "e_236",
+      "source": "who",
+      "target": "they",
+      "groupId": "sa1_pronoun",
+      "relation": "topic"
+    },
+    {
+      "id": "e_237",
+      "source": "who",
+      "target": "what",
+      "groupId": "sa1_pronoun",
+      "relation": "topic"
+    },
+    {
+      "id": "e_238",
+      "source": "who",
+      "target": "the",
+      "groupId": "sa1_pronoun",
+      "relation": "topic"
+    },
+    {
+      "id": "e_239",
+      "source": "i",
+      "target": "me",
+      "groupId": "sa1_pronoun",
+      "relation": "topic"
+    },
+    {
+      "id": "e_240",
+      "source": "i",
+      "target": "my",
+      "groupId": "sa1_pronoun",
+      "relation": "topic"
+    },
+    {
+      "id": "e_241",
+      "source": "i",
+      "target": "mine",
+      "groupId": "sa1_pronoun",
+      "relation": "topic"
+    },
+    {
+      "id": "e_242",
+      "source": "you",
+      "target": "your",
+      "groupId": "sa1_pronoun",
+      "relation": "topic"
+    },
+    {
+      "id": "e_243",
+      "source": "you",
+      "target": "yours",
+      "groupId": "sa1_pronoun",
+      "relation": "topic"
+    },
+    {
+      "id": "e_244",
+      "source": "he",
+      "target": "him",
+      "groupId": "sa1_pronoun",
+      "relation": "topic"
+    },
+    {
+      "id": "e_245",
+      "source": "he",
+      "target": "his",
+      "groupId": "sa1_pronoun",
+      "relation": "topic"
+    },
+    {
+      "id": "e_246",
+      "source": "she",
+      "target": "her",
+      "groupId": "sa1_pronoun",
+      "relation": "topic"
+    },
+    {
+      "id": "e_247",
+      "source": "she",
+      "target": "hers",
+      "groupId": "sa1_pronoun",
+      "relation": "topic"
+    },
+    {
+      "id": "e_248",
+      "source": "it",
+      "target": "its",
+      "groupId": "sa1_pronoun",
+      "relation": "topic"
+    },
+    {
+      "id": "e_249",
+      "source": "we",
+      "target": "us",
+      "groupId": "sa1_pronoun",
+      "relation": "topic"
+    },
+    {
+      "id": "e_250",
+      "source": "we",
+      "target": "our",
+      "groupId": "sa1_pronoun",
+      "relation": "topic"
+    },
+    {
+      "id": "e_251",
+      "source": "they",
+      "target": "them",
+      "groupId": "sa1_pronoun",
+      "relation": "topic"
+    },
+    {
+      "id": "e_252",
+      "source": "they",
+      "target": "their",
+      "groupId": "sa1_pronoun",
+      "relation": "topic"
+    },
+    {
+      "id": "e_253",
+      "source": "what",
+      "target": "which",
+      "groupId": "sa1_pronoun",
+      "relation": "topic"
+    },
+    {
+      "id": "e_254",
+      "source": "what",
+      "target": "when",
+      "groupId": "sa1_pronoun",
+      "relation": "topic"
+    },
+    {
+      "id": "e_255",
+      "source": "what",
+      "target": "why",
+      "groupId": "sa1_pronoun",
+      "relation": "topic"
+    },
+    {
+      "id": "e_256",
+      "source": "what",
+      "target": "how",
+      "groupId": "sa1_pronoun",
+      "relation": "topic"
+    },
+    {
+      "id": "e_257",
+      "source": "what",
+      "target": "whose",
+      "groupId": "sa1_pronoun",
+      "relation": "topic"
+    },
+    {
+      "id": "e_258",
+      "source": "the",
+      "target": "a",
+      "groupId": "sa1_pronoun",
+      "relation": "topic"
+    },
+    {
+      "id": "e_259",
+      "source": "the",
+      "target": "an",
+      "groupId": "sa1_pronoun",
+      "relation": "topic"
+    },
+    {
+      "id": "e_260",
+      "source": "the",
+      "target": "this",
+      "groupId": "sa1_pronoun",
+      "relation": "topic"
+    },
+    {
+      "id": "e_261",
+      "source": "the",
+      "target": "that",
+      "groupId": "sa1_pronoun",
+      "relation": "topic"
+    },
+    {
+      "id": "e_262",
+      "source": "the",
+      "target": "anyone",
+      "groupId": "sa1_pronoun",
+      "relation": "topic"
+    },
+    {
+      "id": "e_263",
+      "source": "the",
+      "target": "someone",
+      "groupId": "sa1_pronoun",
+      "relation": "topic"
+    },
+    {
+      "id": "e_264",
+      "source": "the",
+      "target": "nobody",
+      "groupId": "sa1_pronoun",
+      "relation": "topic"
+    },
+    {
+      "id": "e_265",
+      "source": "nobody",
+      "target": "no one",
+      "groupId": "sa1_pronoun",
+      "relation": "topic"
+    },
+    {
+      "id": "e_266",
+      "source": "with",
+      "target": "and",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_267",
+      "source": "with",
+      "target": "in",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_268",
+      "source": "with",
+      "target": "on",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_269",
+      "source": "with",
+      "target": "at",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_270",
+      "source": "with",
+      "target": "for",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_271",
+      "source": "with",
+      "target": "very",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_272",
+      "source": "with",
+      "target": "all",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_273",
+      "source": "and",
+      "target": "or",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_274",
+      "source": "and",
+      "target": "but",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_275",
+      "source": "and",
+      "target": "so",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_276",
+      "source": "and",
+      "target": "as",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_277",
+      "source": "and",
+      "target": "also",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_278",
+      "source": "in",
+      "target": "into",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_279",
+      "source": "in",
+      "target": "out",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_280",
+      "source": "in",
+      "target": "from",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_281",
+      "source": "in",
+      "target": "of",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_282",
+      "source": "in",
+      "target": "by",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_283",
+      "source": "in",
+      "target": "about",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_284",
+      "source": "on",
+      "target": "up",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_285",
+      "source": "on",
+      "target": "down",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_286",
+      "source": "on",
+      "target": "over",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_287",
+      "source": "on",
+      "target": "next to",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_288",
+      "source": "at",
+      "target": "before",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_289",
+      "source": "at",
+      "target": "after",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_290",
+      "source": "at",
+      "target": "without",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_291",
+      "source": "for",
+      "target": "together",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_292",
+      "source": "very",
+      "target": "really",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_293",
+      "source": "very",
+      "target": "too",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_294",
+      "source": "very",
+      "target": "only",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_295",
+      "source": "very",
+      "target": "just",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_296",
+      "source": "very",
+      "target": "more",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_297",
+      "source": "all",
+      "target": "any",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_298",
+      "source": "all",
+      "target": "some",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_299",
+      "source": "all",
+      "target": "each",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_300",
+      "source": "all",
+      "target": "both",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_301",
+      "source": "all",
+      "target": "other",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_302",
+      "source": "all",
+      "target": "same",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_303",
+      "source": "all",
+      "target": "such",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_304",
+      "source": "all",
+      "target": "not",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_305",
+      "source": "or",
+      "target": "if",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_306",
+      "source": "or",
+      "target": "than",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_307",
+      "source": "so",
+      "target": "then",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_308",
+      "source": "into",
+      "target": "to",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_309",
+      "source": "over",
+      "target": "under",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_310",
+      "source": "more",
+      "target": "most",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    },
+    {
+      "id": "e_311",
+      "source": "each",
+      "target": "every",
+      "groupId": "sa1_link",
+      "relation": "topic"
+    }
+  ]
+}

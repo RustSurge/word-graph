@@ -28,6 +28,17 @@ export function DeckPicker({ activeDeckId, theme, progressMap, onChangeDeck }: D
   const activeFraction = formatDeckFraction(activeDeck)
   const seriesGroups = useMemo(() => groupDecksBySeries(), [])
   const totalStats = useMemo(() => summarizeProgress(progressMap), [progressMap])
+  const [expandedSeries, setExpandedSeries] = useState<Record<string, boolean>>(() => ({
+    [activeDeck.series]: true,
+  }))
+
+  useEffect(() => {
+    if (open) {
+      setExpandedSeries((prev) =>
+        prev[activeDeck.series] ? prev : { [activeDeck.series]: true }
+      )
+    }
+  }, [open, activeDeck.series])
 
   useEffect(() => {
     if (!open || totalStats.totalCount === 0) return
@@ -166,27 +177,49 @@ export function DeckPicker({ activeDeckId, theme, progressMap, onChangeDeck }: D
         <div
           className={`absolute left-0 mt-2 w-72 max-h-[75vh] overflow-y-auto thin-scrollbar rounded-2xl border backdrop-blur-xl p-1.5 z-50 ${tCfg.panelSolidClass}`}
         >
-          <div className="space-y-2">
-            {seriesGroups.map((group, gIdx) => (
-              <div key={group.series}>
-                {gIdx > 0 && <div className={`my-1.5 mx-2 border-t ${tCfg.borderClass}`} />}
-                <div
-                  className={`px-2.5 pt-1 pb-1 flex items-center justify-between gap-2 text-[11px] ${tCfg.mutedTextClass}`}
-                >
-                  <span className="font-semibold truncate">{group.series}</span>
-                  <span className="font-mono text-[10px] tabular-nums inline-flex items-center shrink-0">
-                    {group.decks.length > 1 && (
-                      <>
-                        <span>{group.decks.length} 辑</span>
-                        <span className="mx-1 opacity-60">·</span>
-                      </>
-                    )}
-                    <span className="min-w-[44px] text-right">{group.totalWords} 词</span>
-                  </span>
+          <div className="space-y-1.5">
+            {seriesGroups.map((group, gIdx) => {
+              const isExpanded = Boolean(expandedSeries[group.series])
+              return (
+                <div key={group.series}>
+                  {gIdx > 0 && <div className={`my-1 mx-2 border-t ${tCfg.borderClass}`} />}
+                  <button
+                    type="button"
+                    aria-expanded={isExpanded}
+                    onClick={() =>
+                      setExpandedSeries((prev) => ({
+                        ...prev,
+                        [group.series]: !prev[group.series],
+                      }))
+                    }
+                    className={`w-full px-2.5 py-1.5 rounded-xl flex items-center justify-between gap-2 text-[11px] transition cursor-pointer ${
+                      isExpanded ? tCfg.subtleBgClass : ''
+                    } ${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`}
+                  >
+                    <span className="flex items-center gap-1.5 min-w-0">
+                      <ChevronDown
+                        className={`w-3 h-3 shrink-0 transition-transform duration-150 ${
+                          isExpanded ? 'rotate-0' : '-rotate-90'
+                        }`}
+                      />
+                      <span className="font-semibold truncate">{group.series}</span>
+                    </span>
+                    <span className="font-mono text-[10px] tabular-nums inline-flex items-center shrink-0">
+                      {group.decks.length > 1 && (
+                        <>
+                          <span>{group.decks.length} 辑</span>
+                          <span className="mx-1 opacity-60">·</span>
+                        </>
+                      )}
+                      <span className="min-w-[44px] text-right">{group.totalWords} 词</span>
+                    </span>
+                  </button>
+                  {isExpanded && (
+                    <div className="mt-1 space-y-0.5">{group.decks.map(renderDeckItem)}</div>
+                  )}
                 </div>
-                <div className="space-y-0.5">{group.decks.map(renderDeckItem)}</div>
-              </div>
-            ))}
+              )
+            })}
           </div>
         </div>
       )}

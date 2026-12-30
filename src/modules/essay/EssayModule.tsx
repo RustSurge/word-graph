@@ -147,7 +147,7 @@ function tokenizeSentenceText(
 ): TextSegment[] {
   const splitAlpha = (chunk: string): TextSegment[] => {
     const out: TextSegment[] = []
-    for (const part of chunk.split(/([A-Za-z]+)/g)) {
+    for (const part of chunk.split(/((?<=[A-Za-z])['’]s(?![A-Za-z])|[A-Za-z]+)/g)) {
       if (!part) continue
       const isWord = /^[A-Za-z]+$/.test(part)
       out.push({
@@ -317,22 +317,27 @@ export function EssayModule({
     setChapterMenuOpen(false)
   }, [essay])
 
-  // Only once on very first open (desktop): pre-select the very first word of Sentence 1
+  // Only once on very first open (desktop): pre-select the first mapped word of Sentence 1
   useEffect(() => {
     if (!essay || !isVisible || initialized || pendingFocusWordId || matchingPlanFocus) return
     setInitialized(true)
     if (typeof window !== 'undefined' && window.innerWidth >= 1024) {
       const firstSentence = essay.paragraphs[0]?.sentences[0]
       if (firstSentence) {
-        const firstWord = tokenizeSentenceText(firstSentence.en, compoundMatcher).find(
-          (seg) => seg.isWord
-        )?.lookupKey
-        if (firstWord) {
-          setSelection({ word: firstWord, sentenceId: firstSentence.id, wordIndex: 0 })
+        const wordSegs = tokenizeSentenceText(firstSentence.en, compoundMatcher).filter(
+          (seg) => seg.isWord && seg.lookupKey
+        )
+        const mappedIdx = wordSegs.findIndex(
+          (seg) => seg.lookupKey! in essay.wordDetails || nodeMap.has(seg.lookupKey!)
+        )
+        const chosenIdx = mappedIdx >= 0 ? mappedIdx : 0
+        const chosenWord = wordSegs[chosenIdx]?.lookupKey
+        if (chosenWord) {
+          setSelection({ word: chosenWord, sentenceId: firstSentence.id, wordIndex: chosenIdx })
         }
       }
     }
-  }, [essay, isVisible, initialized, pendingFocusWordId, matchingPlanFocus, compoundMatcher])
+  }, [essay, isVisible, initialized, pendingFocusWordId, matchingPlanFocus, compoundMatcher, nodeMap])
 
   // Handle cross-module jump from Graph -> Essay: locate sentence containing the word & scroll smoothly
   useEffect(() => {
@@ -491,6 +496,7 @@ export function EssayModule({
           seen.add(lower)
           const detail = essay.wordDetails[lower]
           const vocab = nodeMap.get(lower)
+          if (!detail && !vocab) continue
           items.push({
             word: detail?.word ?? vocab?.word ?? lower,
             meaning: detail?.meaning ?? vocab?.meaning ?? '',

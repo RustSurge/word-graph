@@ -19,7 +19,7 @@ import {
   Volume2,
   X,
 } from 'lucide-react'
-import { formatDeckFraction } from '../constants/decks'
+import { formatDeckFraction, VOCAB_DECKS } from '../constants/decks'
 import { getThemeConfig, resolveMeaningRows } from '../constants/themes'
 import { parseProgressBackupJson } from '../services/progressService'
 import {
@@ -575,7 +575,7 @@ export function VocabBookModal({
           {loadingDecks ? (
             <div className="h-full flex flex-col items-center justify-center gap-2.5">
               <Loader2 className="w-6 h-6 animate-spin" style={{ color: tCfg.swatch }} />
-              <p className={`text-xs ${tCfg.mutedTextClass}`}>正在聚合全系列 9 个词库信息...</p>
+              <p className={`text-xs ${tCfg.mutedTextClass}`}>正在聚合全系列 {VOCAB_DECKS.length} 个词库信息...</p>
             </div>
           ) : loadError ? (
             <div className="h-full flex items-center justify-center text-sm text-rose-500">

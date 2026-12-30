@@ -27,6 +27,7 @@ import {
   POS_LEGEND_ITEMS,
   resolveMeaningRows,
   resolvePosColor,
+  type PosCategory,
 } from '../../constants/themes'
 import { useEssayData } from '../../hooks/useEssayData'
 import { useGlobalDeckSearch } from '../../hooks/useGlobalDeckSearch'
@@ -77,6 +78,19 @@ interface TextSegment {
   isWord: boolean
   /** Normalized lookup key (handles phrases with collapsed spaces) */
   lookupKey?: string
+}
+
+interface RenderedToken extends TextSegment {
+  wordIndex: number
+  hasDeepDetail: boolean
+  posCat: PosCategory
+}
+
+interface WordHoverMeta {
+  word: string
+  phonetic: string
+  meaningRows: PosMeaningItem[]
+  summaryMeaning: string
 }
 
 function escapeRegExp(str: string): string {
@@ -312,6 +326,69 @@ export function EssayModule({
     return ordered
   }, [essay, compoundMatcher])
 
+  const renderedTokensBySentence = useMemo(() => {
+    const map = new Map<string, RenderedToken[]>()
+    if (!essay) return map
+    for (const p of essay.paragraphs) {
+      for (const s of p.sentences) {
+        const isDetailedSentence = Boolean(s.detailed)
+        const roleMap = essay.sentenceRoles?.[s.id]
+        let wordCounter = -1
+        const rendered: RenderedToken[] = tokenizeSentenceText(s.en, compoundMatcher).map((seg) => {
+          if (!seg.isWord || !seg.lookupKey) {
+            return {
+              text: seg.text,
+              isWord: false,
+              wordIndex: -1,
+              hasDeepDetail: false,
+              posCat: 'func',
+            }
+          }
+          wordCounter += 1
+          const lower = seg.lookupKey
+          const detail = essay.wordDetails[lower]
+          const vocab = nodeMap.get(lower)
+          const rolePos = roleMap?.[lower]?.posInSentence
+          return {
+            text: seg.text,
+            isWord: true,
+            lookupKey: lower,
+            wordIndex: wordCounter,
+            hasDeepDetail:
+              lower in essay.wordDetails && (isDetailedSentence || Boolean(roleMap?.[lower])),
+            posCat: classifyPosCategory(rolePos ?? detail?.pos ?? vocab?.pos),
+          }
+        })
+        map.set(s.id, rendered)
+      }
+    }
+    return map
+  }, [essay, compoundMatcher, nodeMap])
+
+  const wordHoverMetaMap = useMemo(() => {
+    const map = new Map<string, WordHoverMeta>()
+    if (!essay) return map
+    const addKey = (lower: string) => {
+      if (map.has(lower)) return
+      const detail = essay.wordDetails[lower]
+      const vocab = nodeMap.get(lower)
+      const meaningRows = resolveMeaningRows(
+        detail?.meanings ?? vocab?.meanings,
+        detail?.pos ?? vocab?.pos,
+        detail?.meaning ?? vocab?.meaning ?? ''
+      )
+      map.set(lower, {
+        word: detail?.word ?? vocab?.word ?? lower,
+        phonetic: detail?.phoneticUs ?? vocab?.phoneticUs ?? detail?.phonetic ?? vocab?.phonetic ?? '',
+        meaningRows,
+        summaryMeaning: meaningRows.map((r) => r.def).join('；'),
+      })
+    }
+    for (const key of Object.keys(essay.wordDetails)) addKey(key.toLowerCase())
+    for (const key of nodeMap.keys()) addKey(key.toLowerCase())
+    return map
+  }, [essay, nodeMap])
+
   const searchableWords = useMemo(() => {
     if (!essay) return []
     const seen = new Set<string>()
@@ -324,10 +401,9 @@ export function EssayModule({
     }> = []
     for (const p of essay.paragraphs) {
       for (const s of p.sentences) {
-        let wordCounter = -1
-        for (const seg of tokenizeSentenceText(s.en, compoundMatcher)) {
+        const tokens = renderedTokensBySentence.get(s.id) ?? []
+        for (const seg of tokens) {
           if (!seg.isWord || !seg.lookupKey) continue
-          wordCounter += 1
           const lower = seg.lookupKey
           if (seen.has(lower)) continue
           seen.add(lower)
@@ -338,13 +414,13 @@ export function EssayModule({
             meaning: detail?.meaning ?? vocab?.meaning ?? '',
             pos: detail?.pos ?? vocab?.pos ?? '',
             sentenceId: s.id,
-            wordIndex: wordCounter,
+            wordIndex: seg.wordIndex,
           })
         }
       }
     }
     return items
-  }, [essay, compoundMatcher, nodeMap])
+  }, [essay, renderedTokensBySentence, nodeMap])
 
   const normalizedEssayQuery = essayQuery.trim().replace(/^[/／、]+/, '').toLowerCase()
 
@@ -526,24 +602,23 @@ export function EssayModule({
 
     for (const para of essay.paragraphs) {
       for (const s of para.sentences) {
-        let wordCounter = -1
-        for (const seg of tokenizeSentenceText(s.en, compoundMatcher)) {
+        const tokens = renderedTokensBySentence.get(s.id) ?? []
+        for (const seg of tokens) {
           if (!seg.isWord || !seg.lookupKey) continue
-          wordCounter += 1
           if (progressMap[seg.lookupKey]?.status === 'new') {
             sentencesWithNew.add(s.id)
             newOccurrences.push({
               word: seg.lookupKey,
               sentenceId: s.id,
               paraId: para.id,
-              wordIndex: wordCounter,
+              wordIndex: seg.wordIndex,
             })
           }
         }
       }
     }
     return { sentencesWithNew, newOccurrences }
-  }, [essay, compoundMatcher, progressMap])
+  }, [essay, renderedTokensBySentence, progressMap])
 
   useEffect(() => {
     if (onlyNewSentences && essayNewState.sentencesWithNew.size === 0) {
@@ -573,7 +648,12 @@ export function EssayModule({
       sentenceId: nextItem.sentenceId,
       wordIndex: nextItem.wordIndex,
     })
-    requestAnimationFrame(() => {
+    if (scrollRafRef.current !== null) {
+      cancelAnimationFrame(scrollRafRef.current)
+      scrollRafRef.current = null
+    }
+    scrollRafRef.current = requestAnimationFrame(() => {
+      scrollRafRef.current = null
       document
         .getElementById(`essay-sentence-${nextItem.sentenceId}`)
         ?.scrollIntoView({ behavior: 'smooth', block: 'center' })
@@ -688,7 +768,7 @@ export function EssayModule({
           : essay.paragraphs[0]?.sentences[0]
         if (!currentSentence) return
 
-        const words = tokenizeSentenceText(currentSentence.en, compoundMatcher)
+        const words = (renderedTokensBySentence.get(currentSentence.id) ?? [])
           .filter((seg) => seg.isWord && seg.lookupKey)
           .map((seg) => seg.lookupKey as string)
         if (words.length === 0) return
@@ -721,7 +801,7 @@ export function EssayModule({
     }
     window.addEventListener('keydown', handleKeyDown)
     return () => window.removeEventListener('keydown', handleKeyDown)
-  }, [isVisible, essay, selection, sentenceMap, compoundMatcher])
+  }, [isVisible, essay, selection, sentenceMap, renderedTokensBySentence])
 
   return (
     <div className="w-full h-full flex flex-col overflow-hidden">
@@ -1230,10 +1310,8 @@ export function EssayModule({
 
                     <div className="space-y-3">
                       {visibleSentences.map((sentence) => {
-                        const isDetailedSentence = Boolean(sentence.detailed)
-                        const tokens = tokenizeSentenceText(sentence.en, compoundMatcher)
+                        const tokens = renderedTokensBySentence.get(sentence.id) ?? []
 
-                        let wordCounter = -1
                         return (
                           <div
                             key={sentence.id}
@@ -1247,8 +1325,7 @@ export function EssayModule({
                                     return <span key={idx}>{seg.text}</span>
                                   }
 
-                                  wordCounter += 1
-                                  const currentWordIdx = wordCounter
+                                  const currentWordIdx = seg.wordIndex
                                   const token = seg.text
                                   const lower = seg.lookupKey
                                   const isSelected =
@@ -1256,28 +1333,30 @@ export function EssayModule({
                                     (typeof selection.wordIndex === 'number'
                                       ? selection.wordIndex === currentWordIdx
                                       : selection.word.toLowerCase() === lower)
-                                  const hasDeepDetail =
-                                    lower in essay.wordDetails &&
-                                    (isDetailedSentence || Boolean(essay.sentenceRoles?.[sentence.id]?.[lower]))
-                                  const vocab = nodeMap.get(lower)
-                                  const detail = essay.wordDetails[lower]
-                                  const role = essay.sentenceRoles?.[sentence.id]?.[lower]
-                                  const rolePos = role?.posInSentence
-                                  const posCat = classifyPosCategory(rolePos ?? detail?.pos ?? vocab?.pos)
+                                  const hasDeepDetail = seg.hasDeepDetail
+                                  const posCat = seg.posCat
                                   const underlineColor = resolvePosColor(posCat, theme)
                                   const isFuncWord = posCat === 'func'
                                   const isHovered =
                                     hoveredWord?.sentenceId === sentence.id &&
                                     hoveredWord.wordIndex === currentWordIdx
-                                  const hoverWord = detail?.word ?? vocab?.word ?? token
-                                  const hoverPhonetic =
-                                    detail?.phoneticUs ?? vocab?.phoneticUs ?? detail?.phonetic ?? vocab?.phonetic ?? ''
-                                  const hoverMeaningRows = resolveMeaningRows(
-                                    detail?.meanings ?? vocab?.meanings,
-                                    detail?.pos ?? vocab?.pos ?? rolePos,
-                                    detail?.meaning ?? vocab?.meaning ?? role?.meaningInSentence ?? ''
-                                  )
-                                  const hoverSummaryMeaning = hoverMeaningRows.map((r) => r.def).join('；')
+                                  const wordMeta = wordHoverMetaMap.get(lower)
+                                  const role = essay.sentenceRoles?.[sentence.id]?.[lower]
+                                  const hoverWord = wordMeta?.word ?? token
+                                  const hoverPhonetic = wordMeta?.phonetic ?? ''
+                                  const hoverMeaningRows =
+                                    wordMeta && wordMeta.meaningRows.length > 0
+                                      ? wordMeta.meaningRows
+                                      : role?.meaningInSentence
+                                        ? resolveMeaningRows(
+                                            undefined,
+                                            role.posInSentence,
+                                            role.meaningInSentence
+                                          )
+                                        : []
+                                  const hoverSummaryMeaning =
+                                    wordMeta?.summaryMeaning ||
+                                    hoverMeaningRows.map((r) => r.def).join('；')
 
                                   const wordProgressStatus = progressMap[lower]?.status ?? null
                                   const wordStyle = isSelected

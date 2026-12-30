@@ -309,6 +309,18 @@ const SEMANTIC_SLOT_MAP: Record<string, string> = {
   feeling: 'slot_magenta',
   thinking: 'slot_indigo',
   health: 'slot_emerald',
+  politics: 'slot_purple',
+  law: 'slot_teal',
+  security: 'slot_crimson',
+  life: 'slot_coral',
+  business: 'slot_orange',
+  finance: 'slot_olive',
+  computing: 'slot_blue',
+  science: 'slot_teal',
+  inquiry: 'slot_purple',
+  advance: 'slot_emerald',
+  control: 'slot_crimson',
+  scale: 'slot_sky',
 }
 
 export function resolveGroupColor(groupId: string | undefined, defaultColor: string, theme: ThemeMode): string {
@@ -366,14 +378,22 @@ export function formatPosAbbr(posText: string): string {
       pushUnique(part)
       continue
     }
-    if (part.includes('动名词')) {
+    if (part.includes('动名词') || part.includes('现在分词')) {
       pushUnique('v-ing')
-    } else if (part.includes('情态动词')) {
+    } else if (part.includes('过去分词')) {
+      pushUnique('v-ed')
+    } else if (part.includes('分词')) {
+      pushUnique(/v\.?-?ed\b/i.test(posText) ? 'v-ed' : 'v-ing')
+    } else if (part.includes('情态动词') || part.includes('情态短语')) {
       pushUnique('modal v.')
     } else if (part.includes('助动词')) {
       pushUnique('aux.')
-    } else if (part.includes('不定式符号')) {
+    } else if (part.includes('不定式')) {
       pushUnique('inf.')
+    } else if (part.includes('感叹词')) {
+      pushUnique('int.')
+    } else if (part.includes('小品词')) {
+      pushUnique('part.')
     } else if (part.includes('代词')) {
       pushUnique('pron.')
     } else if (part.includes('冠词')) {
@@ -392,7 +412,7 @@ export function formatPosAbbr(posText: string): string {
       pushUnique('adv.')
     } else if (part.includes('动词') || part.includes('系动词')) {
       pushUnique('v.')
-    } else if (part.includes('名词')) {
+    } else if (part.includes('名词') || part.includes('称谓') || part.includes('缩写')) {
       pushUnique('n.')
     } else {
       pushUnique(part)
@@ -442,10 +462,12 @@ export function classifyPosCategory(posText: string | undefined): PosCategory {
     s.includes('连词') ||
     s.includes('冠词') ||
     s.includes('限定词') ||
-    s.includes('不定式符号') ||
+    s.includes('不定式') ||
+    s.includes('小品词') ||
+    s.includes('感叹词') ||
     s.includes('固定短语') ||
     s.includes('数词') ||
-    /\b(pron|prep|conj|art|det|num)\b/.test(lower)
+    /\b(pron|prep|conj|art|det|num|inf|part|int)\b/.test(lower)
   ) {
     return 'func'
   }
@@ -454,9 +476,11 @@ export function classifyPosCategory(posText: string | undefined): PosCategory {
   if (s.includes('副词') || /\badv\b/.test(lower)) return 'adv'
   if (
     s.includes('动词') ||
+    s.includes('分词') ||
     s.includes('助动词') ||
     s.includes('系动词') ||
-    /\b(v|vi|vt|aux|modal)\b/.test(lower)
+    s.includes('情态短语') ||
+    /\b(v|vi|vt|aux|modal|v-ing|v-ed)\b/.test(lower)
   ) {
     return 'verb'
   }

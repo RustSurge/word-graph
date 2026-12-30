@@ -95,45 +95,58 @@ function getDeckRecommendTag(deckId: string): string | null {
   return null
 }
 
-function getCachedDeckBundle(deckId: string | null): DeckBundle | null {
-  if (!deckId) return null
-  const deck = getDeckById(deckId)
-  if (!deck.essayUrl) return null
-  const dataset = vocabService.getCachedDataset(deck.vocabUrl)
-  const essay = essayService.getCachedEssay(deck.essayUrl)
-  if (!dataset || !essay) return null
-  return { deckId, dataset, essay }
-}
-
 function useDeckBundle(deckId: string | null) {
-  const [bundleState, setBundleState] = useState<DeckBundle | null>(() =>
-    getCachedDeckBundle(deckId)
-  )
+  const [bundleState, setBundleState] = useState<DeckBundle | null>(() => {
+    if (!deckId) return null
+    const d = getDeckById(deckId)
+    if (!d.essayUrl) return null
+    const ds = vocabService.getCachedDataset(d.vocabUrl)
+    const es = essayService.getCachedEssay(d.essayUrl)
+    return ds && es ? { deckId, dataset: ds, essay: es } : null
+  })
   const [errorState, setErrorState] = useState<{ deckId: string; error: string } | null>(null)
 
-  const cachedBundle = getCachedDeckBundle(deckId)
-  const bundle =
-    deckId && cachedBundle
-      ? cachedBundle
-      : deckId && bundleState?.deckId === deckId
-        ? bundleState
-        : null
-  const deckMissingEssay = Boolean(deckId && !getDeckById(deckId).essayUrl)
+  const deck = deckId ? getDeckById(deckId) : null
+  const cachedDataset = deck ? vocabService.getCachedDataset(deck.vocabUrl) : null
+  const cachedEssay = deck?.essayUrl ? essayService.getCachedEssay(deck.essayUrl) : null
+  const resolvedDataset =
+    cachedDataset ?? (deckId && bundleState?.deckId === deckId ? bundleState.dataset : null)
+  const resolvedEssay =
+    cachedEssay ?? (deckId && bundleState?.deckId === deckId ? bundleState.essay : null)
+
+  const bundle = useMemo<DeckBundle | null>(
+    () =>
+      !deckId || !resolvedDataset || !resolvedEssay
+        ? null
+        : { deckId, dataset: resolvedDataset, essay: resolvedEssay },
+    [deckId, resolvedDataset, resolvedEssay]
+  )
+  const deckMissingEssay = Boolean(deck && !deck.essayUrl)
   const error = deckMissingEssay
     ? '当前词库暂未配套语境短文'
-    : deckId && errorState?.deckId === deckId
-      ? errorState.error
-      : null
+    : bundle
+      ? null
+      : deckId && errorState?.deckId === deckId
+        ? errorState.error
+        : null
   const loading = Boolean(deckId) && !bundle && !error
 
   useEffect(() => {
     if (!deckId) return
-    const deck = getDeckById(deckId)
-    if (!deck.essayUrl) return
-    if (getCachedDeckBundle(deckId)) return
+    const targetDeck = getDeckById(deckId)
+    if (!targetDeck.essayUrl) return
+    if (
+      vocabService.getCachedDataset(targetDeck.vocabUrl) &&
+      essayService.getCachedEssay(targetDeck.essayUrl)
+    ) {
+      return
+    }
 
     let active = true
-    Promise.all([vocabService.loadDataset(deck.vocabUrl), essayService.loadEssay(deck.essayUrl)])
+    Promise.all([
+      vocabService.loadDataset(targetDeck.vocabUrl),
+      essayService.loadEssay(targetDeck.essayUrl),
+    ])
       .then(([dataset, essay]) => {
         if (!active) return
         setBundleState({ deckId, dataset, essay })

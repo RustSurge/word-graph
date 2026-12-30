@@ -24,7 +24,7 @@ export function useVocabData(vocabUrl: string): UseVocabDataResult {
 
   const cached = vocabService.getCachedDataset(vocabUrl)
   const dataset = cached ?? (state.url === vocabUrl ? state.dataset : null)
-  const error = state.url === vocabUrl ? state.error : null
+  const error = cached ? null : state.url === vocabUrl ? state.error : null
   const loading = !dataset && !error
 
   useEffect(() => {

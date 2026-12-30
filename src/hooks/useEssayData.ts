@@ -15,7 +15,7 @@ export function useEssayData(essayUrl: string | null) {
 
   const cached = essayUrl ? essayService.getCachedEssay(essayUrl) : null
   const essay = essayUrl ? cached ?? (state.url === essayUrl ? state.essay : null) : null
-  const error = essayUrl && state.url === essayUrl ? state.error : null
+  const error = !essayUrl || cached ? null : state.url === essayUrl ? state.error : null
   const loading = Boolean(essayUrl) && !essay && !error
 
   useEffect(() => {

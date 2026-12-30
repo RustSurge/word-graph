@@ -3,6 +3,7 @@ import type { EssayDataset } from '../types/essay'
 
 export interface EssayDataProvider {
   loadEssay(url?: string): Promise<EssayDataset>
+  getCachedEssay(url: string): EssayDataset | null
 }
 
 const DEFAULT_ESSAY_URL = VOCAB_DECKS[0].essayUrl ?? `${import.meta.env.BASE_URL}data/essay-351.json`
@@ -14,6 +15,10 @@ class JsonEssayProvider implements EssayDataProvider {
 
   constructor(defaultUrl = DEFAULT_ESSAY_URL) {
     this.defaultUrl = defaultUrl
+  }
+
+  getCachedEssay(url: string): EssayDataset | null {
+    return this.cache.get(url) ?? null
   }
 
   async loadEssay(url = this.defaultUrl): Promise<EssayDataset> {

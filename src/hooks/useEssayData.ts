@@ -3,34 +3,38 @@ import { essayService } from '../services/essayService'
 import type { EssayDataset } from '../types/essay'
 
 export function useEssayData(essayUrl: string | null) {
-  const [essay, setEssay] = useState<EssayDataset | null>(null)
-  const [loading, setLoading] = useState(Boolean(essayUrl))
-  const [error, setError] = useState<string | null>(null)
+  const [state, setState] = useState<{
+    url: string | null
+    essay: EssayDataset | null
+    error: string | null
+  }>(() => ({
+    url: essayUrl,
+    essay: essayUrl ? essayService.getCachedEssay(essayUrl) : null,
+    error: null,
+  }))
+
+  const cached = essayUrl ? essayService.getCachedEssay(essayUrl) : null
+  const essay = essayUrl ? cached ?? (state.url === essayUrl ? state.essay : null) : null
+  const error = essayUrl && state.url === essayUrl ? state.error : null
+  const loading = Boolean(essayUrl) && !essay && !error
 
   useEffect(() => {
-    if (!essayUrl) {
-      setEssay(null)
-      setLoading(false)
-      setError(null)
-      return
-    }
+    if (!essayUrl) return
+    if (essayService.getCachedEssay(essayUrl)) return
     let active = true
-    setLoading(true)
-    setError(null)
     essayService
       .loadEssay(essayUrl)
       .then((data) => {
         if (!active) return
-        setEssay(data)
-        setError(null)
+        setState({ url: essayUrl, essay: data, error: null })
       })
       .catch((err: unknown) => {
         if (!active) return
-        setEssay(null)
-        setError(err instanceof Error ? err.message : '加载短文数据失败')
-      })
-      .finally(() => {
-        if (active) setLoading(false)
+        setState({
+          url: essayUrl,
+          essay: null,
+          error: err instanceof Error ? err.message : '加载短文数据失败',
+        })
       })
     return () => {
       active = false

@@ -173,8 +173,9 @@ export function VocabBookModal({
       if (!wordKey || seen.has(wordKey)) continue
       seen.add(wordKey)
       const occurrences = occIndex.get(wordKey) ?? []
+      const preferredDeckId = scopedSession.deckId ?? activeDeckId
       const primary =
-        occurrences.find((o) => o.deck.id === activeDeckId) ?? occurrences[0] ?? null
+        occurrences.find((o) => o.deck.id === preferredDeckId) ?? occurrences[0] ?? null
       const prog = progressMap[wordKey]
       out.push({
         wordKey,

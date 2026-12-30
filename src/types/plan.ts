@@ -67,6 +67,7 @@ export interface PlanEssayFocus {
 }
 
 export interface PlanVocabSession {
+  deckId?: string
   title: string
   wordKeys: string[]
   initialTab: 'flashcard' | 'quiz'

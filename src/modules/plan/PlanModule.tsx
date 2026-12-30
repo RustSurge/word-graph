@@ -42,9 +42,11 @@ import {
 } from '../../services/planService'
 import { summarizeDeckProgress } from '../../services/progressService'
 import {
+  loadSavedSpeechAccent,
   speakWord,
   useActiveSpeechKey,
   vocabService,
+  type SpeechAccent,
 } from '../../services/vocabService'
 import type { AppModule, EssayDataset, EssaySentence } from '../../types/essay'
 import type {
@@ -62,6 +64,7 @@ type WordFilterTab = 'all' | 'unmarked' | 'new' | 'known'
 const PRESET_DAYS = [14, 21, 30, 45, 60] as const
 
 interface DeckBundle {
+  deckId: string
   dataset: VocabDataset
   essay: EssayDataset
 }
@@ -92,41 +95,56 @@ function getDeckRecommendTag(deckId: string): string | null {
   return null
 }
 
+function getCachedDeckBundle(deckId: string | null): DeckBundle | null {
+  if (!deckId) return null
+  const deck = getDeckById(deckId)
+  if (!deck.essayUrl) return null
+  const dataset = vocabService.getCachedDataset(deck.vocabUrl)
+  const essay = essayService.getCachedEssay(deck.essayUrl)
+  if (!dataset || !essay) return null
+  return { deckId, dataset, essay }
+}
+
 function useDeckBundle(deckId: string | null) {
-  const [bundle, setBundle] = useState<DeckBundle | null>(null)
-  const [loading, setLoading] = useState(false)
-  const [error, setError] = useState<string | null>(null)
+  const [bundleState, setBundleState] = useState<DeckBundle | null>(() =>
+    getCachedDeckBundle(deckId)
+  )
+  const [errorState, setErrorState] = useState<{ deckId: string; error: string } | null>(null)
+
+  const cachedBundle = getCachedDeckBundle(deckId)
+  const bundle =
+    deckId && cachedBundle
+      ? cachedBundle
+      : deckId && bundleState?.deckId === deckId
+        ? bundleState
+        : null
+  const deckMissingEssay = Boolean(deckId && !getDeckById(deckId).essayUrl)
+  const error = deckMissingEssay
+    ? '当前词库暂未配套语境短文'
+    : deckId && errorState?.deckId === deckId
+      ? errorState.error
+      : null
+  const loading = Boolean(deckId) && !bundle && !error
 
   useEffect(() => {
-    if (!deckId) {
-      setBundle(null)
-      setLoading(false)
-      setError(null)
-      return
-    }
+    if (!deckId) return
     const deck = getDeckById(deckId)
-    if (!deck.essayUrl) {
-      setBundle(null)
-      setLoading(false)
-      setError('当前词库暂未配套语境短文')
-      return
-    }
+    if (!deck.essayUrl) return
+    if (getCachedDeckBundle(deckId)) return
+
     let active = true
-    setLoading(true)
-    setError(null)
     Promise.all([vocabService.loadDataset(deck.vocabUrl), essayService.loadEssay(deck.essayUrl)])
       .then(([dataset, essay]) => {
         if (!active) return
-        setBundle({ dataset, essay })
-        setError(null)
+        setBundleState({ deckId, dataset, essay })
+        setErrorState((prev) => (prev?.deckId === deckId ? null : prev))
       })
       .catch((err: unknown) => {
         if (!active) return
-        setBundle(null)
-        setError(err instanceof Error ? err.message : '加载词库与短文数据失败')
-      })
-      .finally(() => {
-        if (active) setLoading(false)
+        setErrorState({
+          deckId,
+          error: err instanceof Error ? err.message : '加载词库与短文数据失败',
+        })
       })
     return () => {
       active = false
@@ -176,10 +194,18 @@ export function PlanModule({
   const [confirmReset, setConfirmReset] = useState(false)
   const [selectedDayIndex, setSelectedDayIndex] = useState<number>(1)
   const [wordFilter, setWordFilter] = useState<WordFilterTab>('all')
+  const [preferredAccent, setPreferredAccent] = useState<SpeechAccent>(loadSavedSpeechAccent)
   const [, setCachedDeckReady] = useState(false)
   const userOpenedEditorRef = useRef(false)
   const prevHasActivePlanRef = useRef(Boolean(activePlan))
   const prevScheduleDeckIdRef = useRef<string | null>(null)
+
+  // Sync US/UK accent preference when returning from Essay audio controls
+  useEffect(() => {
+    if (activeModule === 'plan') {
+      setPreferredAccent(loadSavedSpeechAccent())
+    }
+  }, [activeModule])
 
   // Warm deck cache while setup panel is open so users see live "已掌握 X / Y" per deck
   useEffect(() => {
@@ -1046,7 +1072,11 @@ export function PlanModule({
                             <span>{selectedDay.newWordKeys.length} 个新词</span>
                           </>
                         )}
-                        <span>{selectedDay.reviewWordKeys.length} 个复习词</span>
+                        {selectedDay.reviewWordKeys.length > 0 ? (
+                          <span>{selectedDay.reviewWordKeys.length} 个复习词</span>
+                        ) : step3Review.isTodayFallback ? (
+                          <span>巩固今日 {step3Review.words.length} 词</span>
+                        ) : null}
                         <span className="inline-flex items-center gap-1">
                           <Clock className="w-3 h-3" />约 {selectedDay.estimatedMinutes} 分钟
                         </span>
@@ -1220,8 +1250,12 @@ export function PlanModule({
                             const node = nodeMap.get(wk)
                             const status = progressMap[wk]?.status ?? null
                             const displayWord = node?.word ?? wk
-                            const spKey = `plan-word:${wk}:us`
+                            const spKey = `plan-word:${wk}:${preferredAccent}`
                             const speaking = activeSpeechKey === spKey
+                            const ipa =
+                              preferredAccent === 'uk'
+                                ? (node?.phoneticUk ?? node?.phonetic)
+                                : (node?.phoneticUs ?? node?.phonetic)
                             return (
                               <div
                                 key={wk}
@@ -1229,14 +1263,14 @@ export function PlanModule({
                               >
                                 <div className="flex items-start justify-between gap-2">
                                   <div className="min-w-0">
-                                    <div className="flex items-center gap-1.5">
+                                    <div className="flex items-center gap-1.5 flex-wrap">
                                       <button
                                         type="button"
-                                        onClick={() => speakWord(displayWord, spKey, 'us')}
+                                        onClick={() => speakWord(displayWord, spKey, preferredAccent)}
                                         className={`inline-flex items-center gap-1 font-bold text-sm transition cursor-pointer hover:opacity-80 ${
                                           speaking ? 'underline' : ''
                                         }`}
-                                        title="点击朗读美音"
+                                        title={preferredAccent === 'uk' ? '点击朗读英音' : '点击朗读美音'}
                                       >
                                         <span>{displayWord}</span>
                                         <Volume2
@@ -1246,6 +1280,11 @@ export function PlanModule({
                                       {node?.pos && (
                                         <span className={`text-[10px] font-mono ${tCfg.mutedTextClass}`}>
                                           {formatPosAbbr(node.pos)}
+                                        </span>
+                                      )}
+                                      {ipa && (
+                                        <span className={`text-[10px] font-mono opacity-80 ${tCfg.mutedTextClass}`}>
+                                          {ipa}
                                         </span>
                                       )}
                                     </div>
@@ -1319,6 +1358,7 @@ export function PlanModule({
                         disabled={step3Review.words.length === 0}
                         onClick={() =>
                           onStartPlanReviewSession({
+                            deckId: activePlan.deckId,
                             title: step3Review.isTodayFallback
                               ? `Day ${selectedDay.dayIndex} 今日新词巩固`
                               : `Day ${selectedDay.dayIndex} 艾宾浩斯复习`,
@@ -1336,6 +1376,7 @@ export function PlanModule({
                         disabled={step3Review.words.length === 0}
                         onClick={() =>
                           onStartPlanReviewSession({
+                            deckId: activePlan.deckId,
                             title: step3Review.isTodayFallback
                               ? `Day ${selectedDay.dayIndex} 今日新词四选一`
                               : `Day ${selectedDay.dayIndex} 词义四选一`,
@@ -1374,6 +1415,7 @@ export function PlanModule({
                           type="button"
                           onClick={() =>
                             onStartPlanReviewSession({
+                              deckId: activePlan.deckId,
                               title: `Day ${selectedDay.dayIndex} 听音拼写收尾`,
                               wordKeys: dictationWordKeys,
                               initialTab: 'quiz',

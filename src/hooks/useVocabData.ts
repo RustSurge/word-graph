@@ -12,28 +12,37 @@ interface UseVocabDataResult {
 }
 
 export function useVocabData(vocabUrl: string): UseVocabDataResult {
-  const [dataset, setDataset] = useState<VocabDataset | null>(null)
-  const [loading, setLoading] = useState(true)
-  const [error, setError] = useState<string | null>(null)
+  const [state, setState] = useState<{
+    url: string
+    dataset: VocabDataset | null
+    error: string | null
+  }>(() => ({
+    url: vocabUrl,
+    dataset: vocabService.getCachedDataset(vocabUrl),
+    error: null,
+  }))
+
+  const cached = vocabService.getCachedDataset(vocabUrl)
+  const dataset = cached ?? (state.url === vocabUrl ? state.dataset : null)
+  const error = state.url === vocabUrl ? state.error : null
+  const loading = !dataset && !error
 
   useEffect(() => {
+    if (vocabService.getCachedDataset(vocabUrl)) return
     let active = true
-    setLoading(true)
-    setError(null)
     vocabService
       .loadDataset(vocabUrl)
       .then((data) => {
         if (!active) return
-        setDataset(data)
-        setError(null)
+        setState({ url: vocabUrl, dataset: data, error: null })
       })
       .catch((err: unknown) => {
         if (!active) return
-        setDataset(null)
-        setError(err instanceof Error ? err.message : '加载词库数据失败')
-      })
-      .finally(() => {
-        if (active) setLoading(false)
+        setState({
+          url: vocabUrl,
+          dataset: null,
+          error: err instanceof Error ? err.message : '加载词库数据失败',
+        })
       })
     return () => {
       active = false

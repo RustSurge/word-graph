@@ -1,0 +1,9143 @@
+{
+  "meta": {
+    "title": "A-03 出门闯荡 · 穿搭出行（生活剧图谱）",
+    "version": "2.0",
+    "totalWords": 320,
+    "totalGroups": 8,
+    "totalEdges": 312
+  },
+  "groups": [
+    {
+      "id": "sa3_clothes",
+      "name": "衣帽鞋袜",
+      "nameEn": "Clothes & Shoes",
+      "shortName": "衣帽",
+      "centerWordId": "clothes",
+      "color": "#366DBE",
+      "wordCount": 28
+    },
+    {
+      "id": "sa3_style",
+      "name": "体貌穿搭",
+      "nameEn": "Look & Style",
+      "shortName": "穿搭",
+      "centerWordId": "fashion",
+      "color": "#B54566",
+      "wordCount": 38
+    },
+    {
+      "id": "sa3_city",
+      "name": "城市地标建筑",
+      "nameEn": "City & Places",
+      "shortName": "地标",
+      "centerWordId": "city",
+      "color": "#2A824A",
+      "wordCount": 36
+    },
+    {
+      "id": "sa3_transport",
+      "name": "交通工具出行",
+      "nameEn": "Transport",
+      "shortName": "交通",
+      "centerWordId": "travel",
+      "color": "#AD5010",
+      "wordCount": 29
+    },
+    {
+      "id": "sa3_direction",
+      "name": "问路与方位",
+      "nameEn": "Ways & Places",
+      "shortName": "方位",
+      "centerWordId": "road",
+      "color": "#7E57B1",
+      "wordCount": 24
+    },
+    {
+      "id": "sa3_trip",
+      "name": "旅行日期与天气",
+      "nameEn": "Trip & Weather",
+      "shortName": "旅行",
+      "centerWordId": "trip",
+      "color": "#19799B",
+      "wordCount": 64
+    },
+    {
+      "id": "sa3_scale",
+      "name": "大小距离与数量",
+      "nameEn": "Size & Scale",
+      "shortName": "尺度",
+      "centerWordId": "level",
+      "color": "#8F4796",
+      "wordCount": 65
+    },
+    {
+      "id": "sa3_move",
+      "name": "移动与往返动作",
+      "nameEn": "Move & Go",
+      "shortName": "移动",
+      "centerWordId": "move",
+      "color": "#647920",
+      "wordCount": 36
+    }
+  ],
+  "nodes": [
+    {
+      "id": "belt",
+      "word": "belt",
+      "phonetic": "/belt/",
+      "phoneticUs": "/belt/",
+      "phoneticUk": "/belt/",
+      "pos": "n.",
+      "meaning": "腰带；皮带；地带",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "腰带；皮带；地带"
+        }
+      ],
+      "groupId": "sa3_clothes",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1469.5,
+      "y": -214.6
+    },
+    {
+      "id": "boot",
+      "word": "boot",
+      "phonetic": "/buːt/",
+      "phoneticUs": "/buːt/",
+      "phoneticUk": "/buːt/",
+      "pos": "n.",
+      "meaning": "靴子；长靴",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "靴子；长靴"
+        }
+      ],
+      "groupId": "sa3_clothes",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1988.4,
+      "y": -503.1
+    },
+    {
+      "id": "button",
+      "word": "button",
+      "phonetic": "/ˈbʌtn/",
+      "phoneticUs": "/ˈbʌtn/",
+      "phoneticUk": "/ˈbʌtn/",
+      "pos": "n.",
+      "meaning": "纽扣；按钮",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "纽扣；按钮"
+        }
+      ],
+      "groupId": "sa3_clothes",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1837.3,
+      "y": -961.9
+    },
+    {
+      "id": "clothes",
+      "word": "clothes",
+      "phonetic": "/kloʊðz/",
+      "phoneticUs": "/kloʊðz/",
+      "phoneticUk": "/kləʊðz/",
+      "pos": "n.",
+      "meaning": "衣服；服装（复数）",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "衣服；服装（复数）"
+        }
+      ],
+      "groupId": "sa3_clothes",
+      "isCenter": true,
+      "cefr": "A1",
+      "x": -1766.9,
+      "y": -670.3
+    },
+    {
+      "id": "clothing",
+      "word": "clothing",
+      "phonetic": "/ˈkloʊðɪŋ/",
+      "phoneticUs": "/ˈkloʊðɪŋ/",
+      "phoneticUk": "/ˈkləʊðɪŋ/",
+      "pos": "n.",
+      "meaning": "服装；衣服总称",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "服装；衣服总称"
+        }
+      ],
+      "groupId": "sa3_clothes",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1846.5,
+      "y": -499.4
+    },
+    {
+      "id": "coat",
+      "word": "coat",
+      "phonetic": "/koʊt/",
+      "phoneticUs": "/koʊt/",
+      "phoneticUk": "/kəʊt/",
+      "pos": "n. / v.",
+      "meaning": "外套；大衣；涂上；覆盖",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "外套；大衣"
+        },
+        {
+          "pos": "v.",
+          "def": "涂上；覆盖"
+        }
+      ],
+      "groupId": "sa3_clothes",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1553.2,
+      "y": -726.3
+    },
+    {
+      "id": "dress",
+      "word": "dress",
+      "phonetic": "/dres/",
+      "phoneticUs": "/dres/",
+      "phoneticUk": "/dres/",
+      "pos": "n. / v.",
+      "meaning": "连衣裙；服装；穿衣；打扮",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "连衣裙；服装"
+        },
+        {
+          "pos": "v.",
+          "def": "穿衣；打扮"
+        }
+      ],
+      "groupId": "sa3_clothes",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2162.9,
+      "y": -513.1
+    },
+    {
+      "id": "hat",
+      "word": "hat",
+      "phonetic": "/hæt/",
+      "phoneticUs": "/hæt/",
+      "phoneticUk": "/hæt/",
+      "pos": "n.",
+      "meaning": "帽子",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "帽子"
+        }
+      ],
+      "groupId": "sa3_clothes",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1360.9,
+      "y": -781.4
+    },
+    {
+      "id": "jacket",
+      "word": "jacket",
+      "phonetic": "/ˈdʒækɪt/",
+      "phoneticUs": "/ˈdʒækɪt/",
+      "phoneticUk": "/ˈdʒækɪt/",
+      "pos": "n.",
+      "meaning": "夹克；短外套",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "夹克；短外套"
+        }
+      ],
+      "groupId": "sa3_clothes",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1466.2,
+      "y": -881.4
+    },
+    {
+      "id": "jeans",
+      "word": "jeans",
+      "phonetic": "/dʒiːnz/",
+      "phoneticUs": "/dʒiːnz/",
+      "phoneticUk": "/dʒiːnz/",
+      "pos": "n.",
+      "meaning": "牛仔裤（复数）",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "牛仔裤（复数）"
+        }
+      ],
+      "groupId": "sa3_clothes",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1561.4,
+      "y": -365
+    },
+    {
+      "id": "jewellery",
+      "word": "jewellery",
+      "phonetic": "/ˈdʒuːəlri/",
+      "phoneticUs": "/ˈdʒuːəlri/",
+      "phoneticUk": "/ˈdʒuːəlri/",
+      "pos": "n.",
+      "meaning": "珠宝；首饰",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "珠宝；首饰"
+        }
+      ],
+      "groupId": "sa3_clothes",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1570.4,
+      "y": -984.2
+    },
+    {
+      "id": "pair",
+      "word": "pair",
+      "phonetic": "/per/",
+      "phoneticUs": "/per/",
+      "phoneticUk": "/peə/",
+      "pos": "n.",
+      "meaning": "一双；一对；一副",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "一双；一对；一副"
+        }
+      ],
+      "groupId": "sa3_clothes",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1647.4,
+      "y": -822.3
+    },
+    {
+      "id": "pants",
+      "word": "pants",
+      "phonetic": "/pænts/",
+      "phoneticUs": "/pænts/",
+      "phoneticUk": "/pænts/",
+      "pos": "n.",
+      "meaning": "裤子；短衬裤",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "裤子；短衬裤"
+        }
+      ],
+      "groupId": "sa3_clothes",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1802.7,
+      "y": -361.7
+    },
+    {
+      "id": "pocket",
+      "word": "pocket",
+      "phonetic": "/ˈpɑːkɪt/",
+      "phoneticUs": "/ˈpɑːkɪt/",
+      "phoneticUk": "/ˈpɒkɪt/",
+      "pos": "n.",
+      "meaning": "口袋；兜；袖珍型（作定语）",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "口袋；兜；袖珍型（作定语）"
+        }
+      ],
+      "groupId": "sa3_clothes",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1891.8,
+      "y": -603.8
+    },
+    {
+      "id": "ring",
+      "word": "ring",
+      "phonetic": "/rɪŋ/",
+      "phoneticUs": "/rɪŋ/",
+      "phoneticUk": "/rɪŋ/",
+      "pos": "n. / v.",
+      "meaning": "戒指；环；铃声；响铃；打电话",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "戒指；环；铃声"
+        },
+        {
+          "pos": "v.",
+          "def": "响铃；打电话"
+        }
+      ],
+      "groupId": "sa3_clothes",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1714.2,
+      "y": -976.9
+    },
+    {
+      "id": "shirt",
+      "word": "shirt",
+      "phonetic": "/ʃɜːrt/",
+      "phoneticUs": "/ʃɜːrt/",
+      "phoneticUk": "/ʃɜːt/",
+      "pos": "n.",
+      "meaning": "衬衫",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "衬衫"
+        }
+      ],
+      "groupId": "sa3_clothes",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1906.5,
+      "y": -789.9
+    },
+    {
+      "id": "shoe",
+      "word": "shoe",
+      "phonetic": "/ʃuː/",
+      "phoneticUs": "/ʃuː/",
+      "phoneticUk": "/ʃuː/",
+      "pos": "n.",
+      "meaning": "鞋；鞋子",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "鞋；鞋子"
+        }
+      ],
+      "groupId": "sa3_clothes",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1954.2,
+      "y": -683.1
+    },
+    {
+      "id": "skirt",
+      "word": "skirt",
+      "phonetic": "/skɜːrt/",
+      "phoneticUs": "/skɜːrt/",
+      "phoneticUk": "/skɜːt/",
+      "pos": "n.",
+      "meaning": "裙子；半身裙",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "裙子；半身裙"
+        }
+      ],
+      "groupId": "sa3_clothes",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2193.8,
+      "y": -659
+    },
+    {
+      "id": "sock",
+      "word": "sock",
+      "phonetic": "/sɑːk/",
+      "phoneticUs": "/sɑːk/",
+      "phoneticUk": "/sɒk/",
+      "pos": "n.",
+      "meaning": "短袜",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "短袜"
+        }
+      ],
+      "groupId": "sa3_clothes",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -2101.7,
+      "y": -567.3
+    },
+    {
+      "id": "suit",
+      "word": "suit",
+      "phonetic": "/suːt/",
+      "phoneticUs": "/suːt/",
+      "phoneticUk": "/sjuːt/",
+      "pos": "n.",
+      "meaning": "西装；套装",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "西装；套装"
+        }
+      ],
+      "groupId": "sa3_clothes",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -2242.4,
+      "y": -732.5
+    },
+    {
+      "id": "sweater",
+      "word": "sweater",
+      "phonetic": "/ˈswetər/",
+      "phoneticUs": "/ˈswetər/",
+      "phoneticUk": "/ˈswetə/",
+      "pos": "n.",
+      "meaning": "毛衣；套头运动衫",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "毛衣；套头运动衫"
+        }
+      ],
+      "groupId": "sa3_clothes",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1955.4,
+      "y": -955.5
+    },
+    {
+      "id": "t-shirt",
+      "word": "T-shirt",
+      "phonetic": "/ˈtiː ʃɜːrt/",
+      "phoneticUs": "/ˈtiː ʃɜːrt/",
+      "phoneticUk": "/ˈtiː ʃɜːt/",
+      "pos": "n.",
+      "meaning": "T 恤衫；短袖汗衫",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "T 恤衫；短袖汗衫"
+        }
+      ],
+      "groupId": "sa3_clothes",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2019.6,
+      "y": -629.9
+    },
+    {
+      "id": "tie",
+      "word": "tie",
+      "phonetic": "/taɪ/",
+      "phoneticUs": "/taɪ/",
+      "phoneticUk": "/taɪ/",
+      "pos": "v. / n.",
+      "meaning": "系；捆；打结；领带；平局",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "系；捆；打结"
+        },
+        {
+          "pos": "n.",
+          "def": "领带；平局"
+        }
+      ],
+      "groupId": "sa3_clothes",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -2277.9,
+      "y": -807.6
+    },
+    {
+      "id": "top",
+      "word": "top",
+      "phonetic": "/tɑːp/",
+      "phoneticUs": "/tɑːp/",
+      "phoneticUk": "/tɒp/",
+      "pos": "n. / adj.",
+      "meaning": "顶部；顶端；首位；顶尖的；最高的",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "顶部；顶端；首位"
+        },
+        {
+          "pos": "adj.",
+          "def": "顶尖的；最高的"
+        }
+      ],
+      "groupId": "sa3_clothes",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -2073.1,
+      "y": -904.1
+    },
+    {
+      "id": "trainer",
+      "word": "trainer",
+      "phonetic": "/ˈtreɪnər/",
+      "phoneticUs": "/ˈtreɪnər/",
+      "phoneticUk": "/ˈtreɪnə(r)/",
+      "pos": "n.",
+      "meaning": "运动鞋；教练",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "运动鞋；教练"
+        }
+      ],
+      "groupId": "sa3_clothes",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -2215.9,
+      "y": -592.3
+    },
+    {
+      "id": "trousers",
+      "word": "trousers",
+      "phonetic": "/ˈtraʊzərz/",
+      "phoneticUs": "/ˈtraʊzərz/",
+      "phoneticUk": "/ˈtraʊzəz/",
+      "pos": "n.",
+      "meaning": "裤子；长裤（复数）",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "裤子；长裤（复数）"
+        }
+      ],
+      "groupId": "sa3_clothes",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1682,
+      "y": -504.8
+    },
+    {
+      "id": "uniform",
+      "word": "uniform",
+      "phonetic": "/ˈjuːnɪfɔːrm/",
+      "phoneticUs": "/ˈjuːnɪfɔːrm/",
+      "phoneticUk": "/ˈjuːnɪfɔːm/",
+      "pos": "n.",
+      "meaning": "制服；校服",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "制服；校服"
+        }
+      ],
+      "groupId": "sa3_clothes",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -2186.3,
+      "y": -876.9
+    },
+    {
+      "id": "wear",
+      "word": "wear",
+      "phonetic": "/wer/",
+      "phoneticUs": "/wer/",
+      "phoneticUk": "/weə/",
+      "pos": "v.",
+      "meaning": "穿；戴；磨损",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "穿；戴；磨损"
+        }
+      ],
+      "groupId": "sa3_clothes",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2050.4,
+      "y": -734.5
+    },
+    {
+      "id": "amazing",
+      "word": "amazing",
+      "phonetic": "/əˈmeɪzɪŋ/",
+      "phoneticUs": "/əˈmeɪzɪŋ/",
+      "phoneticUk": "/əˈmeɪzɪŋ/",
+      "pos": "adj.",
+      "meaning": "令人惊叹的；了不起的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "令人惊叹的；了不起的"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -936.8,
+      "y": -414.9
+    },
+    {
+      "id": "appearance",
+      "word": "appearance",
+      "phonetic": "/əˈpɪrəns/",
+      "phoneticUs": "/əˈpɪrəns/",
+      "phoneticUk": "/əˈpɪərəns/",
+      "pos": "n.",
+      "meaning": "外貌；外观；出现",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "外貌；外观；出现"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -503.9,
+      "y": -515.7
+    },
+    {
+      "id": "attractive",
+      "word": "attractive",
+      "phonetic": "/əˈtræktɪv/",
+      "phoneticUs": "/əˈtræktɪv/",
+      "phoneticUk": "/əˈtræktɪv/",
+      "pos": "adj.",
+      "meaning": "有吸引力的；迷人的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "有吸引力的；迷人的"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -286.8,
+      "y": -652.7
+    },
+    {
+      "id": "beautiful",
+      "word": "beautiful",
+      "phonetic": "/ˈbjuːtɪfl/",
+      "phoneticUs": "/ˈbjuːtɪfl/",
+      "phoneticUk": "/ˈbjuːtɪfl/",
+      "pos": "adj.",
+      "meaning": "美丽的；漂亮的；极好的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "美丽的；漂亮的；极好的"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -60.6,
+      "y": -662.8
+    },
+    {
+      "id": "blonde",
+      "word": "blonde",
+      "phonetic": "/blɑːnd/",
+      "phoneticUs": "/blɑːnd/",
+      "phoneticUk": "/blɒnd/",
+      "pos": "adj.",
+      "meaning": "金发的；浅金色的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "金发的；浅金色的"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -324.6,
+      "y": -392.5
+    },
+    {
+      "id": "brilliant",
+      "word": "brilliant",
+      "phonetic": "/ˈbrɪliənt/",
+      "phoneticUs": "/ˈbrɪliənt/",
+      "phoneticUk": "/ˈbrɪliənt/",
+      "pos": "adj.",
+      "meaning": "极好的；才华横溢的；灿烂的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "极好的；才华横溢的；灿烂的"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1100.7,
+      "y": -288
+    },
+    {
+      "id": "careful",
+      "word": "careful",
+      "phonetic": "/ˈkerfəl/",
+      "phoneticUs": "/ˈkerfəl/",
+      "phoneticUk": "/ˈkeəfəl/",
+      "pos": "adj.",
+      "meaning": "细心的；仔细的；谨慎的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "细心的；仔细的；谨慎的"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -500.2,
+      "y": -774.2
+    },
+    {
+      "id": "carefully",
+      "word": "carefully",
+      "phonetic": "/ˈkerfəli/",
+      "phoneticUs": "/ˈkerfəli/",
+      "phoneticUk": "/ˈkeəfəli/",
+      "pos": "adv.",
+      "meaning": "仔细地；小心地；审慎地",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "仔细地；小心地；审慎地"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -559.6,
+      "y": -954.1
+    },
+    {
+      "id": "circle",
+      "word": "circle",
+      "phonetic": "/ˈsɜːrkl/",
+      "phoneticUs": "/ˈsɜːrkl/",
+      "phoneticUk": "/ˈsɜːkl/",
+      "pos": "n. / v.",
+      "meaning": "圆；圈子；盘旋；圈出",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "圆；圈子"
+        },
+        {
+          "pos": "v.",
+          "def": "盘旋；圈出"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -640.3,
+      "y": -809.5
+    },
+    {
+      "id": "clever",
+      "word": "clever",
+      "phonetic": "/ˈklevər/",
+      "phoneticUs": "/ˈklevər/",
+      "phoneticUk": "/ˈklevə(r)/",
+      "pos": "adj.",
+      "meaning": "聪明的；机灵的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "聪明的；机灵的"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1146.5,
+      "y": -389.9
+    },
+    {
+      "id": "crazy",
+      "word": "crazy",
+      "phonetic": "/ˈkreɪzi/",
+      "phoneticUs": "/ˈkreɪzi/",
+      "phoneticUk": "/ˈkreɪzi/",
+      "pos": "adj.",
+      "meaning": "疯狂的；着迷的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "疯狂的；着迷的"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -341.1,
+      "y": -510.1
+    },
+    {
+      "id": "creative",
+      "word": "creative",
+      "phonetic": "/kriˈeɪtɪv/",
+      "phoneticUs": "/kriˈeɪtɪv/",
+      "phoneticUk": "/kriˈeɪtɪv/",
+      "pos": "adj.",
+      "meaning": "有创造力的；创作的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "有创造力的；创作的"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -775.8,
+      "y": -293.9
+    },
+    {
+      "id": "curly",
+      "word": "curly",
+      "phonetic": "/ˈkɜːrli/",
+      "phoneticUs": "/ˈkɜːrli/",
+      "phoneticUk": "/ˈkɜːli/",
+      "pos": "adj.",
+      "meaning": "卷曲的；卷发的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "卷曲的；卷发的"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -466.5,
+      "y": -337.9
+    },
+    {
+      "id": "excellent",
+      "word": "excellent",
+      "phonetic": "/ˈeksələnt/",
+      "phoneticUs": "/ˈeksələnt/",
+      "phoneticUk": "/ˈeksələnt/",
+      "pos": "adj.",
+      "meaning": "极好的；优秀的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "极好的；优秀的"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -942.7,
+      "y": -244.8
+    },
+    {
+      "id": "expression",
+      "word": "expression",
+      "phonetic": "/ɪkˈspreʃn/",
+      "phoneticUs": "/ɪkˈspreʃn/",
+      "phoneticUk": "/ɪkˈspreʃn/",
+      "pos": "n.",
+      "meaning": "表达；表情；短语",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "表达；表情；短语"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -908.2,
+      "y": -924.6
+    },
+    {
+      "id": "fair",
+      "word": "fair",
+      "phonetic": "/fer/",
+      "phoneticUs": "/fer/",
+      "phoneticUk": "/feə/",
+      "pos": "adj. / n.",
+      "meaning": "公道的；公平的；合理的；集市；展览会",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "公道的；公平的；合理的"
+        },
+        {
+          "pos": "n.",
+          "def": "集市；展览会"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1133.9,
+      "y": -498.8
+    },
+    {
+      "id": "fashion",
+      "word": "fashion",
+      "phonetic": "/ˈfæʃn/",
+      "phoneticUs": "/ˈfæʃn/",
+      "phoneticUk": "/ˈfæʃn/",
+      "pos": "n.",
+      "meaning": "时尚；流行款式；方式",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "时尚；流行款式；方式"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": true,
+      "cefr": "A2",
+      "x": -777.9,
+      "y": -563.4
+    },
+    {
+      "id": "formal",
+      "word": "formal",
+      "phonetic": "/ˈfɔːrml/",
+      "phoneticUs": "/ˈfɔːrml/",
+      "phoneticUk": "/ˈfɔːml/",
+      "pos": "adj.",
+      "meaning": "正式的；正规的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "正式的；正规的"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -584.4,
+      "y": -678.7
+    },
+    {
+      "id": "gold",
+      "word": "gold",
+      "phonetic": "/ɡoʊld/",
+      "phoneticUs": "/ɡoʊld/",
+      "phoneticUk": "/ɡəʊld/",
+      "pos": "n. / adj.",
+      "meaning": "黄金；金色的",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "黄金"
+        },
+        {
+          "pos": "adj.",
+          "def": "金色的"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -700.7,
+      "y": -731.7
+    },
+    {
+      "id": "informal",
+      "word": "informal",
+      "phonetic": "/ɪnˈfɔːrml/",
+      "phoneticUs": "/ɪnˈfɔːrml/",
+      "phoneticUk": "/ɪnˈfɔːml/",
+      "pos": "adj.",
+      "meaning": "非正式的；随和的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "非正式的；随和的"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -646.8,
+      "y": -513.7
+    },
+    {
+      "id": "lazy",
+      "word": "lazy",
+      "phonetic": "/ˈleɪzi/",
+      "phoneticUs": "/ˈleɪzi/",
+      "phoneticUk": "/ˈleɪzi/",
+      "pos": "adj.",
+      "meaning": "懒惰的；慵懒的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "懒惰的；慵懒的"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -384.3,
+      "y": -589.1
+    },
+    {
+      "id": "lovely",
+      "word": "lovely",
+      "phonetic": "/ˈlʌvli/",
+      "phoneticUs": "/ˈlʌvli/",
+      "phoneticUk": "/ˈlʌvli/",
+      "pos": "adj.",
+      "meaning": "可爱的；令人愉快的；优美的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "可爱的；令人愉快的；优美的"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -150.2,
+      "y": -786.6
+    },
+    {
+      "id": "luck",
+      "word": "luck",
+      "phonetic": "/lʌk/",
+      "phoneticUs": "/lʌk/",
+      "phoneticUk": "/lʌk/",
+      "pos": "n.",
+      "meaning": "运气；好运",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "运气；好运"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -960.9,
+      "y": -576.4
+    },
+    {
+      "id": "lucky",
+      "word": "lucky",
+      "phonetic": "/ˈlʌki/",
+      "phoneticUs": "/ˈlʌki/",
+      "phoneticUk": "/ˈlʌki/",
+      "pos": "adj.",
+      "meaning": "幸运的；带来好运的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "幸运的；带来好运的"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1113.2,
+      "y": -698.9
+    },
+    {
+      "id": "material",
+      "word": "material",
+      "phonetic": "/məˈtɪriəl/",
+      "phoneticUs": "/məˈtɪriəl/",
+      "phoneticUk": "/məˈtɪəriəl/",
+      "pos": "n. / adj.",
+      "meaning": "材料；资料；素材；物质的；实质性的",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "材料；资料；素材"
+        },
+        {
+          "pos": "adj.",
+          "def": "物质的；实质性的"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1117.1,
+      "y": -609.2
+    },
+    {
+      "id": "model",
+      "word": "model",
+      "phonetic": "/ˈmɑːdl/",
+      "phoneticUs": "/ˈmɑːdl/",
+      "phoneticUk": "/ˈmɒdl/",
+      "pos": "n. / v.",
+      "meaning": "模型；模式；范例；模特；建模；模仿",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "模型；模式；范例；模特"
+        },
+        {
+          "pos": "v.",
+          "def": "建模；模仿"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1038.5,
+      "y": -882.7
+    },
+    {
+      "id": "pattern",
+      "word": "pattern",
+      "phonetic": "/ˈpætərn/",
+      "phoneticUs": "/ˈpætərn/",
+      "phoneticUk": "/ˈpætən/",
+      "pos": "n.",
+      "meaning": "图案；花样；模式",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "图案；花样；模式"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1085.8,
+      "y": -784.5
+    },
+    {
+      "id": "polite",
+      "word": "polite",
+      "phonetic": "/pəˈlaɪt/",
+      "phoneticUs": "/pəˈlaɪt/",
+      "phoneticUk": "/pəˈlaɪt/",
+      "pos": "adj.",
+      "meaning": "有礼貌的；彬彬有礼的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "有礼貌的；彬彬有礼的"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -554.9,
+      "y": -595.1
+    },
+    {
+      "id": "pretty",
+      "word": "pretty",
+      "phonetic": "/ˈprɪti/",
+      "phoneticUs": "/ˈprɪti/",
+      "phoneticUk": "/ˈprɪti/",
+      "pos": "adj. / adv.",
+      "meaning": "漂亮的；标致的；相当；颇",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "漂亮的；标致的"
+        },
+        {
+          "pos": "adv.",
+          "def": "相当；颇"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -174,
+      "y": -508
+    },
+    {
+      "id": "round",
+      "word": "round",
+      "phonetic": "/raʊnd/",
+      "phoneticUs": "/raʊnd/",
+      "phoneticUk": "/raʊnd/",
+      "pos": "adj. / adv. / prep.",
+      "meaning": "圆的；球形的；在周围；绕行；围绕；环绕",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "圆的；球形的"
+        },
+        {
+          "pos": "adv.",
+          "def": "在周围；绕行"
+        },
+        {
+          "pos": "prep.",
+          "def": "围绕；环绕"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -751.2,
+      "y": -879.8
+    },
+    {
+      "id": "rude",
+      "word": "rude",
+      "phonetic": "/ruːd/",
+      "phoneticUs": "/ruːd/",
+      "phoneticUk": "/ruːd/",
+      "pos": "adj.",
+      "meaning": "粗鲁的；无礼的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "粗鲁的；无礼的"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -458.2,
+      "y": -435.9
+    },
+    {
+      "id": "shape",
+      "word": "shape",
+      "phonetic": "/ʃeɪp/",
+      "phoneticUs": "/ʃeɪp/",
+      "phoneticUk": "/ʃeɪp/",
+      "pos": "v. / n.",
+      "meaning": "塑造；决定……的形成；形状；状态",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "塑造；决定……的形成"
+        },
+        {
+          "pos": "n.",
+          "def": "形状；状态"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -818,
+      "y": -708.7
+    },
+    {
+      "id": "silver",
+      "word": "silver",
+      "phonetic": "/ˈsɪlvər/",
+      "phoneticUs": "/ˈsɪlvər/",
+      "phoneticUk": "/ˈsɪlvə(r)/",
+      "pos": "n. / adj.",
+      "meaning": "银；银器；银色的；银制的",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "银；银器"
+        },
+        {
+          "pos": "adj.",
+          "def": "银色的；银制的"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -530.3,
+      "y": -866.8
+    },
+    {
+      "id": "size",
+      "word": "size",
+      "phonetic": "/saɪz/",
+      "phoneticUs": "/saɪz/",
+      "phoneticUk": "/saɪz/",
+      "pos": "n.",
+      "meaning": "尺寸；大小；规模",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "尺寸；大小；规模"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1166.9,
+      "y": -849.4
+    },
+    {
+      "id": "square",
+      "word": "square",
+      "phonetic": "/skwer/",
+      "phoneticUs": "/skwer/",
+      "phoneticUk": "/skweə(r)/",
+      "pos": "n.",
+      "meaning": "广场；正方形",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "广场；正方形"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -870,
+      "y": -847.3
+    },
+    {
+      "id": "stupid",
+      "word": "stupid",
+      "phonetic": "/ˈstuːpɪd/",
+      "phoneticUs": "/ˈstuːpɪd/",
+      "phoneticUk": "/ˈstjuːpɪd/",
+      "pos": "adj.",
+      "meaning": "愚蠢的；糊涂的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "愚蠢的；糊涂的"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -624.4,
+      "y": -431.4
+    },
+    {
+      "id": "style",
+      "word": "style",
+      "phonetic": "/staɪl/",
+      "phoneticUs": "/staɪl/",
+      "phoneticUk": "/staɪl/",
+      "pos": "n.",
+      "meaning": "风格；款式；文风",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "风格；款式；文风"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -933.8,
+      "y": -733.5
+    },
+    {
+      "id": "tall",
+      "word": "tall",
+      "phonetic": "/tɔːl/",
+      "phoneticUs": "/tɔːl/",
+      "phoneticUk": "/tɔːl/",
+      "pos": "adj.",
+      "meaning": "高的；高大的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "高的；高大的"
+        }
+      ],
+      "groupId": "sa3_style",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -591.9,
+      "y": -346.5
+    },
+    {
+      "id": "ancient",
+      "word": "ancient",
+      "phonetic": "/ˈeɪnʃənt/",
+      "phoneticUs": "/ˈeɪnʃənt/",
+      "phoneticUk": "/ˈeɪnʃənt/",
+      "pos": "adj.",
+      "meaning": "古代的；古老的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "古代的；古老的"
+        }
+      ],
+      "groupId": "sa3_city",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 691.4,
+      "y": -406.7
+    },
+    {
+      "id": "architecture",
+      "word": "architecture",
+      "phonetic": "/ˈɑːrkɪtektʃər/",
+      "phoneticUs": "/ˈɑːrkɪtektʃər/",
+      "phoneticUk": "/ˈɑːkɪtektʃə(r)/",
+      "pos": "n.",
+      "meaning": "建筑学；建筑风格",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "建筑学；建筑风格"
+        }
+      ],
+      "groupId": "sa3_city",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1073.9,
+      "y": -473.3
+    },
+    {
+      "id": "area",
+      "word": "area",
+      "phonetic": "/ˈeriə/",
+      "phoneticUs": "/ˈeriə/",
+      "phoneticUk": "/ˈeəriə/",
+      "pos": "n.",
+      "meaning": "地区；片区；领域；面积",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "地区；片区；领域；面积"
+        }
+      ],
+      "groupId": "sa3_city",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 757.6,
+      "y": -771.1
+    },
+    {
+      "id": "beach",
+      "word": "beach",
+      "phonetic": "/biːtʃ/",
+      "phoneticUs": "/biːtʃ/",
+      "phoneticUk": "/biːtʃ/",
+      "pos": "n.",
+      "meaning": "海滩；沙滩",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "海滩；沙滩"
+        }
+      ],
+      "groupId": "sa3_city",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 467.9,
+      "y": -773.7
+    },
+    {
+      "id": "bridge",
+      "word": "bridge",
+      "phonetic": "/brɪdʒ/",
+      "phoneticUs": "/brɪdʒ/",
+      "phoneticUk": "/brɪdʒ/",
+      "pos": "n. / v.",
+      "meaning": "桥；桥梁；纽带；架桥连接；弥合（差距）",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "桥；桥梁；纽带"
+        },
+        {
+          "pos": "v.",
+          "def": "架桥连接；弥合（差距）"
+        }
+      ],
+      "groupId": "sa3_city",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 951.3,
+      "y": -396.7
+    },
+    {
+      "id": "building",
+      "word": "building",
+      "phonetic": "/ˈbɪldɪŋ/",
+      "phoneticUs": "/ˈbɪldɪŋ/",
+      "phoneticUk": "/ˈbɪldɪŋ/",
+      "pos": "n.",
+      "meaning": "建筑物；大楼",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "建筑物；大楼"
+        }
+      ],
+      "groupId": "sa3_city",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 838.2,
+      "y": -545.9
+    },
+    {
+      "id": "capital",
+      "word": "capital",
+      "phonetic": "/ˈkæpɪtl/",
+      "phoneticUs": "/ˈkæpɪtl/",
+      "phoneticUk": "/ˈkæpɪtl/",
+      "pos": "n. / adj.",
+      "meaning": "首都；大写字母；资本；大写的；重要的",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "首都；大写字母；资本"
+        },
+        {
+          "pos": "adj.",
+          "def": "大写的；重要的"
+        }
+      ],
+      "groupId": "sa3_city",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 412.2,
+      "y": -458.9
+    },
+    {
+      "id": "castle",
+      "word": "castle",
+      "phonetic": "/ˈkæsl/",
+      "phoneticUs": "/ˈkæsl/",
+      "phoneticUk": "/ˈkɑːsl/",
+      "pos": "n.",
+      "meaning": "城堡；堡垒",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "城堡；堡垒"
+        }
+      ],
+      "groupId": "sa3_city",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 681.3,
+      "y": -239.2
+    },
+    {
+      "id": "centre",
+      "word": "centre",
+      "phonetic": "/ˈsentər/",
+      "phoneticUs": "/ˈsentər/",
+      "phoneticUk": "/ˈsentə/",
+      "pos": "n. / v.",
+      "meaning": "中心；中央；以……为中心；集中",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "中心；中央"
+        },
+        {
+          "pos": "v.",
+          "def": "以……为中心；集中"
+        }
+      ],
+      "groupId": "sa3_city",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 963.5,
+      "y": -832.6
+    },
+    {
+      "id": "church",
+      "word": "church",
+      "phonetic": "/tʃɜːrtʃ/",
+      "phoneticUs": "/tʃɜːrtʃ/",
+      "phoneticUk": "/tʃɜːtʃ/",
+      "pos": "n.",
+      "meaning": "教堂；礼拜",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "教堂；礼拜"
+        }
+      ],
+      "groupId": "sa3_city",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 541.1,
+      "y": -272.8
+    },
+    {
+      "id": "cinema",
+      "word": "cinema",
+      "phonetic": "/ˈsɪnəmə/",
+      "phoneticUs": "/ˈsɪnəmə/",
+      "phoneticUk": "/ˈsɪnəmə/",
+      "pos": "n.",
+      "meaning": "电影院",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "电影院"
+        }
+      ],
+      "groupId": "sa3_city",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 149.4,
+      "y": -727.7
+    },
+    {
+      "id": "city",
+      "word": "city",
+      "phonetic": "/ˈsɪti/",
+      "phoneticUs": "/ˈsɪti/",
+      "phoneticUk": "/ˈsɪti/",
+      "pos": "n.",
+      "meaning": "城市；都市",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "城市；都市"
+        }
+      ],
+      "groupId": "sa3_city",
+      "isCenter": true,
+      "cefr": "A1",
+      "x": 570.5,
+      "y": -620.7
+    },
+    {
+      "id": "club",
+      "word": "club",
+      "phonetic": "/klʌb/",
+      "phoneticUs": "/klʌb/",
+      "phoneticUk": "/klʌb/",
+      "pos": "n.",
+      "meaning": "社团；俱乐部",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "社团；俱乐部"
+        }
+      ],
+      "groupId": "sa3_city",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 434,
+      "y": -849.6
+    },
+    {
+      "id": "factory",
+      "word": "factory",
+      "phonetic": "/ˈfæktəri/",
+      "phoneticUs": "/ˈfæktəri/",
+      "phoneticUk": "/ˈfæktri/",
+      "pos": "n.",
+      "meaning": "工厂；制造厂",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "工厂；制造厂"
+        }
+      ],
+      "groupId": "sa3_city",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1058.3,
+      "y": -561.7
+    },
+    {
+      "id": "forest",
+      "word": "forest",
+      "phonetic": "/ˈfɔːrɪst/",
+      "phoneticUs": "/ˈfɔːrɪst/",
+      "phoneticUk": "/ˈfɒrɪst/",
+      "pos": "n.",
+      "meaning": "森林；林区",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "森林；林区"
+        }
+      ],
+      "groupId": "sa3_city",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 660.5,
+      "y": -697.6
+    },
+    {
+      "id": "gallery",
+      "word": "gallery",
+      "phonetic": "/ˈɡæləri/",
+      "phoneticUs": "/ˈɡæləri/",
+      "phoneticUk": "/ˈɡæləri/",
+      "pos": "n.",
+      "meaning": "美术馆；画廊",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "美术馆；画廊"
+        }
+      ],
+      "groupId": "sa3_city",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 309.2,
+      "y": -857
+    },
+    {
+      "id": "ground",
+      "word": "ground",
+      "phonetic": "/ɡraʊnd/",
+      "phoneticUs": "/ɡraʊnd/",
+      "phoneticUk": "/ɡraʊnd/",
+      "pos": "n.",
+      "meaning": "地面；土地；场地",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "地面；土地；场地"
+        }
+      ],
+      "groupId": "sa3_city",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 845.3,
+      "y": -885.2
+    },
+    {
+      "id": "gym",
+      "word": "gym",
+      "phonetic": "/dʒɪm/",
+      "phoneticUs": "/dʒɪm/",
+      "phoneticUk": "/dʒɪm/",
+      "pos": "n.",
+      "meaning": "健身房；体育馆；体育课",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "健身房；体育馆；体育课"
+        }
+      ],
+      "groupId": "sa3_city",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 218,
+      "y": -544.5
+    },
+    {
+      "id": "hill",
+      "word": "hill",
+      "phonetic": "/hɪl/",
+      "phoneticUs": "/hɪl/",
+      "phoneticUk": "/hɪl/",
+      "pos": "n.",
+      "meaning": "小山；山丘",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "小山；山丘"
+        }
+      ],
+      "groupId": "sa3_city",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 614.3,
+      "y": -894.6
+    },
+    {
+      "id": "island",
+      "word": "island",
+      "phonetic": "/ˈaɪlənd/",
+      "phoneticUs": "/ˈaɪlənd/",
+      "phoneticUk": "/ˈaɪlənd/",
+      "pos": "n.",
+      "meaning": "岛；岛屿",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "岛；岛屿"
+        }
+      ],
+      "groupId": "sa3_city",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 447,
+      "y": -606.3
+    },
+    {
+      "id": "lake",
+      "word": "lake",
+      "phonetic": "/leɪk/",
+      "phoneticUs": "/leɪk/",
+      "phoneticUk": "/leɪk/",
+      "pos": "n.",
+      "meaning": "湖；湖泊",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "湖；湖泊"
+        }
+      ],
+      "groupId": "sa3_city",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 649.1,
+      "y": -810.3
+    },
+    {
+      "id": "modern",
+      "word": "modern",
+      "phonetic": "/ˈmɑːdərn/",
+      "phoneticUs": "/ˈmɑːdərn/",
+      "phoneticUk": "/ˈmɒdn/",
+      "pos": "adj.",
+      "meaning": "现代的；当代的；新式的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "现代的；当代的；新式的"
+        }
+      ],
+      "groupId": "sa3_city",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 824.1,
+      "y": -434.1
+    },
+    {
+      "id": "museum",
+      "word": "museum",
+      "phonetic": "/mjuˈziːəm/",
+      "phoneticUs": "/mjuˈziːəm/",
+      "phoneticUk": "/mjuˈziːəm/",
+      "pos": "n.",
+      "meaning": "博物馆",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "博物馆"
+        }
+      ],
+      "groupId": "sa3_city",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 344.8,
+      "y": -690
+    },
+    {
+      "id": "palace",
+      "word": "palace",
+      "phonetic": "/ˈpæləs/",
+      "phoneticUs": "/ˈpæləs/",
+      "phoneticUk": "/ˈpæləs/",
+      "pos": "n.",
+      "meaning": "宫殿；王宫",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "宫殿；王宫"
+        }
+      ],
+      "groupId": "sa3_city",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 491.8,
+      "y": -363.2
+    },
+    {
+      "id": "place",
+      "word": "place",
+      "phonetic": "/pleɪs/",
+      "phoneticUs": "/pleɪs/",
+      "phoneticUk": "/pleɪs/",
+      "pos": "n. / v.",
+      "meaning": "地方；去处；位置；放置；安置",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "地方；去处；位置"
+        },
+        {
+          "pos": "v.",
+          "def": "放置；安置"
+        }
+      ],
+      "groupId": "sa3_city",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 861.9,
+      "y": -956.5
+    },
+    {
+      "id": "pool",
+      "word": "pool",
+      "phonetic": "/puːl/",
+      "phoneticUs": "/puːl/",
+      "phoneticUk": "/puːl/",
+      "pos": "n.",
+      "meaning": "水池；游泳池；水塘",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "水池；游泳池；水塘"
+        }
+      ],
+      "groupId": "sa3_city",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 145.9,
+      "y": -630.7
+    },
+    {
+      "id": "prison",
+      "word": "prison",
+      "phonetic": "/ˈprɪzn/",
+      "phoneticUs": "/ˈprɪzn/",
+      "phoneticUk": "/ˈprɪzn/",
+      "pos": "n.",
+      "meaning": "监狱；牢房",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "监狱；牢房"
+        }
+      ],
+      "groupId": "sa3_city",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1018.2,
+      "y": -641.3
+    },
+    {
+      "id": "river",
+      "word": "river",
+      "phonetic": "/ˈrɪvər/",
+      "phoneticUs": "/ˈrɪvər/",
+      "phoneticUk": "/ˈrɪvə/",
+      "pos": "n.",
+      "meaning": "河；江",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "河；江"
+        }
+      ],
+      "groupId": "sa3_city",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 505.7,
+      "y": -959.7
+    },
+    {
+      "id": "space",
+      "word": "space",
+      "phonetic": "/speɪs/",
+      "phoneticUs": "/speɪs/",
+      "phoneticUk": "/speɪs/",
+      "pos": "n.",
+      "meaning": "空间；空地；太空",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "空间；空地；太空"
+        }
+      ],
+      "groupId": "sa3_city",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 725.9,
+      "y": -945.6
+    },
+    {
+      "id": "station",
+      "word": "station",
+      "phonetic": "/ˈsteɪʃn/",
+      "phoneticUs": "/ˈsteɪʃn/",
+      "phoneticUk": "/ˈsteɪʃn/",
+      "pos": "n.",
+      "meaning": "车站；站；电视台",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "车站；站；电视台"
+        }
+      ],
+      "groupId": "sa3_city",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 978,
+      "y": -715.9
+    },
+    {
+      "id": "theatre",
+      "word": "theatre",
+      "phonetic": "/ˈθiːətər/",
+      "phoneticUs": "/ˈθiːətər/",
+      "phoneticUk": "/ˈθɪətə/",
+      "pos": "n.",
+      "meaning": "剧院；戏院；剧场",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "剧院；戏院；剧场"
+        }
+      ],
+      "groupId": "sa3_city",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 184.5,
+      "y": -819
+    },
+    {
+      "id": "tower",
+      "word": "tower",
+      "phonetic": "/ˈtaʊər/",
+      "phoneticUs": "/ˈtaʊər/",
+      "phoneticUk": "/ˈtaʊə(r)/",
+      "pos": "n.",
+      "meaning": "塔；高楼",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "塔；高楼"
+        }
+      ],
+      "groupId": "sa3_city",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 866.3,
+      "y": -700
+    },
+    {
+      "id": "town",
+      "word": "town",
+      "phonetic": "/taʊn/",
+      "phoneticUs": "/taʊn/",
+      "phoneticUk": "/taʊn/",
+      "pos": "n.",
+      "meaning": "城镇；小镇；市区",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "城镇；小镇；市区"
+        }
+      ],
+      "groupId": "sa3_city",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 529.1,
+      "y": -464.2
+    },
+    {
+      "id": "traditional",
+      "word": "traditional",
+      "phonetic": "/trəˈdɪʃənl/",
+      "phoneticUs": "/trəˈdɪʃənl/",
+      "phoneticUk": "/trəˈdɪʃənl/",
+      "pos": "adj.",
+      "meaning": "传统的；惯例的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "传统的；惯例的"
+        }
+      ],
+      "groupId": "sa3_city",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 706.6,
+      "y": -572.9
+    },
+    {
+      "id": "valley",
+      "word": "valley",
+      "phonetic": "/ˈvæli/",
+      "phoneticUs": "/ˈvæli/",
+      "phoneticUk": "/ˈvæli/",
+      "pos": "n.",
+      "meaning": "山谷；溪谷",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "山谷；溪谷"
+        }
+      ],
+      "groupId": "sa3_city",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 390.5,
+      "y": -940.6
+    },
+    {
+      "id": "village",
+      "word": "village",
+      "phonetic": "/ˈvɪlɪdʒ/",
+      "phoneticUs": "/ˈvɪlɪdʒ/",
+      "phoneticUk": "/ˈvɪlɪdʒ/",
+      "pos": "n.",
+      "meaning": "村庄；乡村",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "村庄；乡村"
+        }
+      ],
+      "groupId": "sa3_city",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 346.5,
+      "y": -536.8
+    },
+    {
+      "id": "airline",
+      "word": "airline",
+      "phonetic": "/ˈerlaɪn/",
+      "phoneticUs": "/ˈerlaɪn/",
+      "phoneticUk": "/ˈeəlaɪn/",
+      "pos": "n.",
+      "meaning": "航空公司；航线",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "航空公司；航线"
+        }
+      ],
+      "groupId": "sa3_transport",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1986,
+      "y": -414.6
+    },
+    {
+      "id": "bicycle",
+      "word": "bicycle",
+      "phonetic": "/ˈbaɪsɪkl/",
+      "phoneticUs": "/ˈbaɪsɪkl/",
+      "phoneticUk": "/ˈbaɪsɪkl/",
+      "pos": "n.",
+      "meaning": "自行车",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "自行车"
+        }
+      ],
+      "groupId": "sa3_transport",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2027.5,
+      "y": -647.6
+    },
+    {
+      "id": "bike",
+      "word": "bike",
+      "phonetic": "/baɪk/",
+      "phoneticUs": "/baɪk/",
+      "phoneticUk": "/baɪk/",
+      "pos": "n.",
+      "meaning": "自行车；骑行",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "自行车；骑行"
+        }
+      ],
+      "groupId": "sa3_transport",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2220.5,
+      "y": -525.6
+    },
+    {
+      "id": "boat",
+      "word": "boat",
+      "phonetic": "/boʊt/",
+      "phoneticUs": "/boʊt/",
+      "phoneticUk": "/bəʊt/",
+      "pos": "n.",
+      "meaning": "小船；船",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "小船；船"
+        }
+      ],
+      "groupId": "sa3_transport",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1883.9,
+      "y": -472.7
+    },
+    {
+      "id": "cycle",
+      "word": "cycle",
+      "phonetic": "/ˈsaɪkl/",
+      "phoneticUs": "/ˈsaɪkl/",
+      "phoneticUk": "/ˈsaɪkl/",
+      "pos": "v. / n.",
+      "meaning": "骑自行车；循环；周期",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "骑自行车；循环"
+        },
+        {
+          "pos": "n.",
+          "def": "循环；周期"
+        }
+      ],
+      "groupId": "sa3_transport",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2257.4,
+      "y": -627.5
+    },
+    {
+      "id": "drive",
+      "word": "drive",
+      "phonetic": "/draɪv/",
+      "phoneticUs": "/draɪv/",
+      "phoneticUk": "/draɪv/",
+      "pos": "v. / n.",
+      "meaning": "驾驶；开车；驱动；促使；驱车旅行；干劲；驱动力",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "驾驶；开车；驱动；促使"
+        },
+        {
+          "pos": "n.",
+          "def": "驱车旅行；干劲；驱动力"
+        }
+      ],
+      "groupId": "sa3_transport",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1929.2,
+      "y": -709.7
+    },
+    {
+      "id": "driver",
+      "word": "driver",
+      "phonetic": "/ˈdraɪvər/",
+      "phoneticUs": "/ˈdraɪvər/",
+      "phoneticUk": "/ˈdraɪvə/",
+      "pos": "n.",
+      "meaning": "司机；驾驶员；驱动因素",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "司机；驾驶员；驱动因素"
+        }
+      ],
+      "groupId": "sa3_transport",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2007.8,
+      "y": -549.2
+    },
+    {
+      "id": "driving",
+      "word": "driving",
+      "phonetic": "/ˈdraɪvɪŋ/",
+      "phoneticUs": "/ˈdraɪvɪŋ/",
+      "phoneticUk": "/ˈdraɪvɪŋ/",
+      "pos": "n. / adj.",
+      "meaning": "驾驶；开车；强劲的",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "驾驶；开车"
+        },
+        {
+          "pos": "adj.",
+          "def": "强劲的"
+        }
+      ],
+      "groupId": "sa3_transport",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2138.3,
+      "y": -603.8
+    },
+    {
+      "id": "flight",
+      "word": "flight",
+      "phonetic": "/flaɪt/",
+      "phoneticUs": "/flaɪt/",
+      "phoneticUk": "/flaɪt/",
+      "pos": "n.",
+      "meaning": "航班；飞行；航程",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "航班；飞行；航程"
+        }
+      ],
+      "groupId": "sa3_transport",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2115.6,
+      "y": -278
+    },
+    {
+      "id": "flying",
+      "word": "flying",
+      "phonetic": "/ˈflaɪɪŋ/",
+      "phoneticUs": "/ˈflaɪɪŋ/",
+      "phoneticUk": "/ˈflaɪɪŋ/",
+      "pos": "adj. / n.",
+      "meaning": "飞行的；飘扬的；飞行",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "飞行的；飘扬的"
+        },
+        {
+          "pos": "n.",
+          "def": "飞行"
+        }
+      ],
+      "groupId": "sa3_transport",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1955.1,
+      "y": -251
+    },
+    {
+      "id": "lorry",
+      "word": "lorry",
+      "phonetic": "/ˈlɔːri/",
+      "phoneticUs": "/ˈlɔːri/",
+      "phoneticUk": "/ˈlɒri/",
+      "pos": "n.",
+      "meaning": "卡车；货运汽车",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "卡车；货运汽车"
+        }
+      ],
+      "groupId": "sa3_transport",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2135.7,
+      "y": -698.3
+    },
+    {
+      "id": "motorcycle",
+      "word": "motorcycle",
+      "phonetic": "/ˈmoʊtərsaɪkl/",
+      "phoneticUs": "/ˈmoʊtərsaɪkl/",
+      "phoneticUk": "/ˈməʊtəsaɪkl/",
+      "pos": "n.",
+      "meaning": "摩托车",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "摩托车"
+        }
+      ],
+      "groupId": "sa3_transport",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2031.1,
+      "y": -842.8
+    },
+    {
+      "id": "passenger",
+      "word": "passenger",
+      "phonetic": "/ˈpæsɪndʒər/",
+      "phoneticUs": "/ˈpæsɪndʒər/",
+      "phoneticUk": "/ˈpæsɪndʒə(r)/",
+      "pos": "n.",
+      "meaning": "乘客；旅客",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "乘客；旅客"
+        }
+      ],
+      "groupId": "sa3_transport",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2146.9,
+      "y": -916
+    },
+    {
+      "id": "petrol",
+      "word": "petrol",
+      "phonetic": "/ˈpetrəl/",
+      "phoneticUs": "/ˈpetrəl/",
+      "phoneticUk": "/ˈpetrəl/",
+      "pos": "n.",
+      "meaning": "汽油",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "汽油"
+        }
+      ],
+      "groupId": "sa3_transport",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1292.4,
+      "y": -757
+    },
+    {
+      "id": "pilot",
+      "word": "pilot",
+      "phonetic": "/ˈpaɪlət/",
+      "phoneticUs": "/ˈpaɪlət/",
+      "phoneticUk": "/ˈpaɪlət/",
+      "pos": "n.",
+      "meaning": "飞行员；领航员",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "飞行员；领航员"
+        }
+      ],
+      "groupId": "sa3_transport",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1790.6,
+      "y": -345.7
+    },
+    {
+      "id": "plane",
+      "word": "plane",
+      "phonetic": "/pleɪn/",
+      "phoneticUs": "/pleɪn/",
+      "phoneticUk": "/pleɪn/",
+      "pos": "n.",
+      "meaning": "飞机；平面",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "飞机；平面"
+        }
+      ],
+      "groupId": "sa3_transport",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2206.7,
+      "y": -386.5
+    },
+    {
+      "id": "railway",
+      "word": "railway",
+      "phonetic": "/ˈreɪlweɪ/",
+      "phoneticUs": "/ˈreɪlweɪ/",
+      "phoneticUk": "/ˈreɪlweɪ/",
+      "pos": "n.",
+      "meaning": "铁路；铁道",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "铁路；铁道"
+        }
+      ],
+      "groupId": "sa3_transport",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2011.6,
+      "y": -771.2
+    },
+    {
+      "id": "ride",
+      "word": "ride",
+      "phonetic": "/raɪd/",
+      "phoneticUs": "/raɪd/",
+      "phoneticUk": "/raɪd/",
+      "pos": "v. / n.",
+      "meaning": "骑；乘车；骑行；乘车旅程",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "骑；乘车"
+        },
+        {
+          "pos": "n.",
+          "def": "骑行；乘车旅程"
+        }
+      ],
+      "groupId": "sa3_transport",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1821.8,
+      "y": -753
+    },
+    {
+      "id": "seat",
+      "word": "seat",
+      "phonetic": "/siːt/",
+      "phoneticUs": "/siːt/",
+      "phoneticUk": "/siːt/",
+      "pos": "n.",
+      "meaning": "座位；席位",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "座位；席位"
+        }
+      ],
+      "groupId": "sa3_transport",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1990.3,
+      "y": -947.8
+    },
+    {
+      "id": "ship",
+      "word": "ship",
+      "phonetic": "/ʃɪp/",
+      "phoneticUs": "/ʃɪp/",
+      "phoneticUk": "/ʃɪp/",
+      "pos": "n. / v.",
+      "meaning": "船；舰；运送；发货",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "船；舰"
+        },
+        {
+          "pos": "v.",
+          "def": "运送；发货"
+        }
+      ],
+      "groupId": "sa3_transport",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2097,
+      "y": -462.6
+    },
+    {
+      "id": "taxi",
+      "word": "taxi",
+      "phonetic": "/ˈtæksi/",
+      "phoneticUs": "/ˈtæksi/",
+      "phoneticUk": "/ˈtæksi/",
+      "pos": "n.",
+      "meaning": "出租车；的士",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "出租车；的士"
+        }
+      ],
+      "groupId": "sa3_transport",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1871.1,
+      "y": -872.5
+    },
+    {
+      "id": "traffic",
+      "word": "traffic",
+      "phonetic": "/ˈtræfɪk/",
+      "phoneticUs": "/ˈtræfɪk/",
+      "phoneticUk": "/ˈtræfɪk/",
+      "pos": "n.",
+      "meaning": "交通；车流；流量",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "交通；车流；流量"
+        }
+      ],
+      "groupId": "sa3_transport",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1624,
+      "y": -755.5
+    },
+    {
+      "id": "transport",
+      "word": "transport",
+      "phonetic": "/ˈtrænspɔːrt/",
+      "phoneticUs": "/ˈtrænspɔːrt/",
+      "phoneticUk": "/ˈtrænspɔːt/",
+      "pos": "n.",
+      "meaning": "交通运输；运输工具",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "交通运输；运输工具"
+        }
+      ],
+      "groupId": "sa3_transport",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1569.1,
+      "y": -598.9
+    },
+    {
+      "id": "travel",
+      "word": "travel",
+      "phonetic": "/ˈtrævl/",
+      "phoneticUs": "/ˈtrævl/",
+      "phoneticUk": "/ˈtrævl/",
+      "pos": "v. / n.",
+      "meaning": "旅行；游历；传播",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "旅行；游历；传播"
+        },
+        {
+          "pos": "n.",
+          "def": "旅行；游历"
+        }
+      ],
+      "groupId": "sa3_transport",
+      "isCenter": true,
+      "cefr": "A1",
+      "x": 1814.8,
+      "y": -598.8
+    },
+    {
+      "id": "truck",
+      "word": "truck",
+      "phonetic": "/trʌk/",
+      "phoneticUs": "/trʌk/",
+      "phoneticUk": "/trʌk/",
+      "pos": "n.",
+      "meaning": "卡车；货车",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "卡车；货车"
+        }
+      ],
+      "groupId": "sa3_transport",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2138.4,
+      "y": -773.7
+    },
+    {
+      "id": "underground",
+      "word": "underground",
+      "phonetic": "/ˌʌndərˈɡraʊnd/",
+      "phoneticUs": "/ˌʌndərˈɡraʊnd/",
+      "phoneticUk": "/ˌʌndəˈɡraʊnd/",
+      "pos": "adj. / adv.",
+      "meaning": "地下的；秘密的；在地下",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "地下的；秘密的"
+        },
+        {
+          "pos": "adv.",
+          "def": "在地下"
+        }
+      ],
+      "groupId": "sa3_transport",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2258.4,
+      "y": -830.9
+    },
+    {
+      "id": "van",
+      "word": "van",
+      "phonetic": "/væn/",
+      "phoneticUs": "/væn/",
+      "phoneticUk": "/væn/",
+      "pos": "n.",
+      "meaning": "厢式货车；面包车",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "厢式货车；面包车"
+        }
+      ],
+      "groupId": "sa3_transport",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1749.4,
+      "y": -837.3
+    },
+    {
+      "id": "vehicle",
+      "word": "vehicle",
+      "phonetic": "/ˈviːəkl/",
+      "phoneticUs": "/ˈviːəkl/",
+      "phoneticUk": "/ˈviːəkl/",
+      "pos": "n.",
+      "meaning": "车辆；交通工具；媒介",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "车辆；交通工具；媒介"
+        }
+      ],
+      "groupId": "sa3_transport",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1345.1,
+      "y": -593.8
+    },
+    {
+      "id": "wheel",
+      "word": "wheel",
+      "phonetic": "/wiːl/",
+      "phoneticUs": "/wiːl/",
+      "phoneticUk": "/wiːl/",
+      "pos": "n.",
+      "meaning": "轮子；车轮；方向盘",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "轮子；车轮；方向盘"
+        }
+      ],
+      "groupId": "sa3_transport",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1474,
+      "y": -753.3
+    },
+    {
+      "id": "above",
+      "word": "above",
+      "phonetic": "/əˈbʌv/",
+      "phoneticUs": "/əˈbʌv/",
+      "phoneticUk": "/əˈbʌv/",
+      "pos": "prep. / adv.",
+      "meaning": "在……上方；高于；在上面；以上",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "在……上方；高于"
+        },
+        {
+          "pos": "adv.",
+          "def": "在上面；以上"
+        }
+      ],
+      "groupId": "sa3_direction",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2176.1,
+      "y": 70
+    },
+    {
+      "id": "across",
+      "word": "across",
+      "phonetic": "/əˈkrɔːs/",
+      "phoneticUs": "/əˈkrɔːs/",
+      "phoneticUk": "/əˈkrɒs/",
+      "pos": "prep. / adv.",
+      "meaning": "穿过；横过；遍及；在对面",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "穿过；横过；遍及"
+        },
+        {
+          "pos": "adv.",
+          "def": "横过；在对面"
+        }
+      ],
+      "groupId": "sa3_direction",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1589.6,
+      "y": 524.7
+    },
+    {
+      "id": "anywhere",
+      "word": "anywhere",
+      "phonetic": "/ˈeniwer/",
+      "phoneticUs": "/ˈeniwer/",
+      "phoneticUk": "/ˈeniweə/",
+      "pos": "adv.",
+      "meaning": "任何地方；在任何地方",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "任何地方；在任何地方"
+        }
+      ],
+      "groupId": "sa3_direction",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -2234.6,
+      "y": 677.7
+    },
+    {
+      "id": "around",
+      "word": "around",
+      "phonetic": "/əˈraʊnd/",
+      "phoneticUs": "/əˈraʊnd/",
+      "phoneticUk": "/əˈraʊnd/",
+      "pos": "prep. / adv.",
+      "meaning": "在……周围；遍及；大约；在周围；到处",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "在……周围；遍及；大约"
+        },
+        {
+          "pos": "adv.",
+          "def": "在周围；到处；大约"
+        }
+      ],
+      "groupId": "sa3_direction",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1593.2,
+      "y": 409.6
+    },
+    {
+      "id": "behind",
+      "word": "behind",
+      "phonetic": "/bɪˈhaɪnd/",
+      "phoneticUs": "/bɪˈhaɪnd/",
+      "phoneticUk": "/bɪˈhaɪnd/",
+      "pos": "prep. / adv.",
+      "meaning": "在……后面；在……背后；在后；落后；留在身后",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "在……后面；在……背后"
+        },
+        {
+          "pos": "adv.",
+          "def": "在后；落后；留在身后"
+        }
+      ],
+      "groupId": "sa3_direction",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2011.6,
+      "y": 245.7
+    },
+    {
+      "id": "below",
+      "word": "below",
+      "phonetic": "/bɪˈloʊ/",
+      "phoneticUs": "/bɪˈloʊ/",
+      "phoneticUk": "/bɪˈləʊ/",
+      "pos": "prep. / adv.",
+      "meaning": "在……下方；低于；在下面",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "在……下方；低于"
+        },
+        {
+          "pos": "adv.",
+          "def": "在下面"
+        }
+      ],
+      "groupId": "sa3_direction",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2342.6,
+      "y": 135.3
+    },
+    {
+      "id": "between",
+      "word": "between",
+      "phonetic": "/bɪˈtwiːn/",
+      "phoneticUs": "/bɪˈtwiːn/",
+      "phoneticUk": "/bɪˈtwiːn/",
+      "pos": "prep.",
+      "meaning": "在……之间（常指两者）",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "在……之间（常指两者）"
+        }
+      ],
+      "groupId": "sa3_direction",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2306.3,
+      "y": 398.8
+    },
+    {
+      "id": "direction",
+      "word": "direction",
+      "phonetic": "/daɪˈrekʃn/",
+      "phoneticUs": "/daɪˈrekʃn/",
+      "phoneticUk": "/daɪˈrekʃn/",
+      "pos": "n.",
+      "meaning": "方向；方位；指导",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "方向；方位；指导"
+        }
+      ],
+      "groupId": "sa3_direction",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1922.3,
+      "y": 724.2
+    },
+    {
+      "id": "east",
+      "word": "east",
+      "phonetic": "/iːst/",
+      "phoneticUs": "/iːst/",
+      "phoneticUk": "/iːst/",
+      "pos": "n. / adj. / adv.",
+      "meaning": "东方；东部；东方的；向东",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "东方；东部"
+        },
+        {
+          "pos": "adj.",
+          "def": "东方的"
+        },
+        {
+          "pos": "adv.",
+          "def": "向东"
+        }
+      ],
+      "groupId": "sa3_direction",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1718.3,
+      "y": 802.2
+    },
+    {
+      "id": "everywhere",
+      "word": "everywhere",
+      "phonetic": "/ˈevriwer/",
+      "phoneticUs": "/ˈevriwer/",
+      "phoneticUk": "/ˈevriweə(r)/",
+      "pos": "adv.",
+      "meaning": "到处；处处",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "到处；处处"
+        }
+      ],
+      "groupId": "sa3_direction",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -2343.3,
+      "y": 830.6
+    },
+    {
+      "id": "far",
+      "word": "far",
+      "phonetic": "/fɑːr/",
+      "phoneticUs": "/fɑːr/",
+      "phoneticUk": "/fɑː/",
+      "pos": "adv. / adj.",
+      "meaning": "远；遥远地；……得多；遥远的",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "远；遥远地；……得多"
+        },
+        {
+          "pos": "adj.",
+          "def": "遥远的"
+        }
+      ],
+      "groupId": "sa3_direction",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1823.8,
+      "y": 322.7
+    },
+    {
+      "id": "front",
+      "word": "front",
+      "phonetic": "/frʌnt/",
+      "phoneticUs": "/frʌnt/",
+      "phoneticUk": "/frʌnt/",
+      "pos": "n. / adj.",
+      "meaning": "前面；正面；前面的；正面的",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "前面；正面"
+        },
+        {
+          "pos": "adj.",
+          "def": "前面的；正面的"
+        }
+      ],
+      "groupId": "sa3_direction",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2112.2,
+      "y": 398.8
+    },
+    {
+      "id": "map",
+      "word": "map",
+      "phonetic": "/mæp/",
+      "phoneticUs": "/mæp/",
+      "phoneticUk": "/mæp/",
+      "pos": "n. / v.",
+      "meaning": "地图；绘制地图",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "地图"
+        },
+        {
+          "pos": "v.",
+          "def": "绘制地图"
+        }
+      ],
+      "groupId": "sa3_direction",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1875.6,
+      "y": 423.5
+    },
+    {
+      "id": "near",
+      "word": "near",
+      "phonetic": "/nɪr/",
+      "phoneticUs": "/nɪr/",
+      "phoneticUk": "/nɪə/",
+      "pos": "prep. / adj. / adv.",
+      "meaning": "在……附近；接近；近的；在近处",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "在……附近；接近"
+        },
+        {
+          "pos": "adj.",
+          "def": "近的"
+        },
+        {
+          "pos": "adv.",
+          "def": "在近处"
+        }
+      ],
+      "groupId": "sa3_direction",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1788.9,
+      "y": 496.1
+    },
+    {
+      "id": "north",
+      "word": "north",
+      "phonetic": "/nɔːrθ/",
+      "phoneticUs": "/nɔːrθ/",
+      "phoneticUk": "/nɔːθ/",
+      "pos": "n. / adj. / adv.",
+      "meaning": "北方；北部；北方的；向北",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "北方；北部"
+        },
+        {
+          "pos": "adj.",
+          "def": "北方的"
+        },
+        {
+          "pos": "adv.",
+          "def": "向北"
+        }
+      ],
+      "groupId": "sa3_direction",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1853.4,
+      "y": 882.7
+    },
+    {
+      "id": "nowhere",
+      "word": "nowhere",
+      "phonetic": "/ˈnoʊwer/",
+      "phoneticUs": "/ˈnoʊwer/",
+      "phoneticUk": "/ˈnəʊweə(r)/",
+      "pos": "adv.",
+      "meaning": "无处；哪里都不",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "无处；哪里都不"
+        }
+      ],
+      "groupId": "sa3_direction",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -2443.2,
+      "y": 749.3
+    },
+    {
+      "id": "opposite",
+      "word": "opposite",
+      "phonetic": "/ˈɑːpəzɪt/",
+      "phoneticUs": "/ˈɑːpəzɪt/",
+      "phoneticUk": "/ˈɒpəzɪt/",
+      "pos": "prep. / adj. / n.",
+      "meaning": "在……对面；对面的；相反的；对立面",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "在……对面"
+        },
+        {
+          "pos": "adj.",
+          "def": "对面的；相反的"
+        },
+        {
+          "pos": "n.",
+          "def": "对立面"
+        }
+      ],
+      "groupId": "sa3_direction",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2312.4,
+      "y": 298.2
+    },
+    {
+      "id": "road",
+      "word": "road",
+      "phonetic": "/roʊd/",
+      "phoneticUs": "/roʊd/",
+      "phoneticUk": "/rəʊd/",
+      "pos": "n.",
+      "meaning": "道路；公路；途径",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "道路；公路；途径"
+        }
+      ],
+      "groupId": "sa3_direction",
+      "isCenter": true,
+      "cefr": "A1",
+      "x": -2015.1,
+      "y": 560.7
+    },
+    {
+      "id": "side",
+      "word": "side",
+      "phonetic": "/saɪd/",
+      "phoneticUs": "/saɪd/",
+      "phoneticUk": "/saɪd/",
+      "pos": "n.",
+      "meaning": "方面；侧面；一边；立场",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "方面；侧面；一边；立场"
+        }
+      ],
+      "groupId": "sa3_direction",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -2157.1,
+      "y": 235.7
+    },
+    {
+      "id": "somewhere",
+      "word": "somewhere",
+      "phonetic": "/ˈsʌmwer/",
+      "phoneticUs": "/ˈsʌmwer/",
+      "phoneticUk": "/ˈsʌmweə(r)/",
+      "pos": "adv. / pron.",
+      "meaning": "在某处；到某处；某地",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "在某处；到某处"
+        },
+        {
+          "pos": "pron.",
+          "def": "某地"
+        }
+      ],
+      "groupId": "sa3_direction",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -2454.3,
+      "y": 637
+    },
+    {
+      "id": "south",
+      "word": "south",
+      "phonetic": "/saʊθ/",
+      "phoneticUs": "/saʊθ/",
+      "phoneticUk": "/saʊθ/",
+      "pos": "n. / adj. / adv.",
+      "meaning": "南方；南部；南方的；向南",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "南方；南部"
+        },
+        {
+          "pos": "adj.",
+          "def": "南方的"
+        },
+        {
+          "pos": "adv.",
+          "def": "向南"
+        }
+      ],
+      "groupId": "sa3_direction",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1985.7,
+      "y": 889.6
+    },
+    {
+      "id": "through",
+      "word": "through",
+      "phonetic": "/θruː/",
+      "phoneticUs": "/θruː/",
+      "phoneticUk": "/θruː/",
+      "pos": "prep. / adv.",
+      "meaning": "穿过；熬过；通过；自始至终；彻底",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "穿过；熬过；通过"
+        },
+        {
+          "pos": "adv.",
+          "def": "自始至终；彻底；穿过"
+        }
+      ],
+      "groupId": "sa3_direction",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1698.5,
+      "y": 335.7
+    },
+    {
+      "id": "way",
+      "word": "way",
+      "phonetic": "/weɪ/",
+      "phoneticUs": "/weɪ/",
+      "phoneticUk": "/weɪ/",
+      "pos": "n.",
+      "meaning": "方式；方法；道路",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "方式；方法；道路"
+        }
+      ],
+      "groupId": "sa3_direction",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1992.3,
+      "y": 383.5
+    },
+    {
+      "id": "west",
+      "word": "west",
+      "phonetic": "/west/",
+      "phoneticUs": "/west/",
+      "phoneticUk": "/west/",
+      "pos": "n. / adj. / adv.",
+      "meaning": "西方；西部；西方的；向西",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "西方；西部"
+        },
+        {
+          "pos": "adj.",
+          "def": "西方的"
+        },
+        {
+          "pos": "adv.",
+          "def": "向西"
+        }
+      ],
+      "groupId": "sa3_direction",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2117.7,
+      "y": 819.5
+    },
+    {
+      "id": "abroad",
+      "word": "abroad",
+      "phonetic": "/əˈbrɔːd/",
+      "phoneticUs": "/əˈbrɔːd/",
+      "phoneticUk": "/əˈbrɔːd/",
+      "pos": "adv.",
+      "meaning": "在国外；到国外",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "在国外；到国外"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -704.5,
+      "y": 857
+    },
+    {
+      "id": "airport",
+      "word": "airport",
+      "phonetic": "/ˈerpɔːrt/",
+      "phoneticUs": "/ˈerpɔːrt/",
+      "phoneticUk": "/ˈeəpɔːt/",
+      "pos": "n.",
+      "meaning": "机场；航空港",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "机场；航空港"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1129.5,
+      "y": 450.7
+    },
+    {
+      "id": "april",
+      "word": "April",
+      "phonetic": "/ˈeɪprəl/",
+      "phoneticUs": "/ˈeɪprəl/",
+      "phoneticUk": "/ˈeɪprəl/",
+      "pos": "n.",
+      "meaning": "四月",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "四月"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -954.8,
+      "y": 416.3
+    },
+    {
+      "id": "august",
+      "word": "August",
+      "phonetic": "/ˈɔːɡəst/",
+      "phoneticUs": "/ˈɔːɡəst/",
+      "phoneticUk": "/ˈɔːɡəst/",
+      "pos": "n.",
+      "meaning": "八月",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "八月"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1175.1,
+      "y": 397.7
+    },
+    {
+      "id": "autumn",
+      "word": "autumn",
+      "phonetic": "/ˈɔːtəm/",
+      "phoneticUs": "/ˈɔːtəm/",
+      "phoneticUk": "/ˈɔːtəm/",
+      "pos": "n.",
+      "meaning": "秋天；秋季",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "秋天；秋季"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -528.3,
+      "y": 327.7
+    },
+    {
+      "id": "camp",
+      "word": "camp",
+      "phonetic": "/kæmp/",
+      "phoneticUs": "/kæmp/",
+      "phoneticUk": "/kæmp/",
+      "pos": "n. / v.",
+      "meaning": "营地；度假营；露营；扎营",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "营地；度假营"
+        },
+        {
+          "pos": "v.",
+          "def": "露营；扎营"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -845.6,
+      "y": 332.5
+    },
+    {
+      "id": "camping",
+      "word": "camping",
+      "phonetic": "/ˈkæmpɪŋ/",
+      "phoneticUs": "/ˈkæmpɪŋ/",
+      "phoneticUk": "/ˈkæmpɪŋ/",
+      "pos": "n.",
+      "meaning": "露营；野营活动",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "露营；野营活动"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -947.8,
+      "y": 234.3
+    },
+    {
+      "id": "clear",
+      "word": "clear",
+      "phonetic": "/klɪr/",
+      "phoneticUs": "/klɪr/",
+      "phoneticUk": "/klɪə/",
+      "pos": "adj. / v.",
+      "meaning": "清晰的；明确的；晴朗的；清理；清除；使明朗",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "清晰的；明确的；晴朗的"
+        },
+        {
+          "pos": "v.",
+          "def": "清理；清除；使明朗"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -357.7,
+      "y": 378.7
+    },
+    {
+      "id": "cloud",
+      "word": "cloud",
+      "phonetic": "/klaʊd/",
+      "phoneticUs": "/klaʊd/",
+      "phoneticUk": "/klaʊd/",
+      "pos": "n.",
+      "meaning": "云；云朵",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "云；云朵"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -297,
+      "y": 226.9
+    },
+    {
+      "id": "country",
+      "word": "country",
+      "phonetic": "/ˈkʌntri/",
+      "phoneticUs": "/ˈkʌntri/",
+      "phoneticUk": "/ˈkʌntri/",
+      "pos": "n.",
+      "meaning": "国家；乡村",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "国家；乡村"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -823.2,
+      "y": 825.7
+    },
+    {
+      "id": "crowded",
+      "word": "crowded",
+      "phonetic": "/ˈkraʊdɪd/",
+      "phoneticUs": "/ˈkraʊdɪd/",
+      "phoneticUk": "/ˈkraʊdɪd/",
+      "pos": "adj.",
+      "meaning": "拥挤的；挤满人的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "拥挤的；挤满人的"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1196.8,
+      "y": 616.7
+    },
+    {
+      "id": "date",
+      "word": "date",
+      "phonetic": "/deɪt/",
+      "phoneticUs": "/deɪt/",
+      "phoneticUk": "/deɪt/",
+      "pos": "n. / v.",
+      "meaning": "日期；约会；注明日期",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "日期；约会"
+        },
+        {
+          "pos": "v.",
+          "def": "注明日期；约会"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -939.9,
+      "y": 756.5
+    },
+    {
+      "id": "festival",
+      "word": "festival",
+      "phonetic": "/ˈfestɪvl/",
+      "phoneticUs": "/ˈfestɪvl/",
+      "phoneticUk": "/ˈfestɪvl/",
+      "pos": "n.",
+      "meaning": "节日；庆典",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "节日；庆典"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1061.6,
+      "y": 81.8
+    },
+    {
+      "id": "foreign",
+      "word": "foreign",
+      "phonetic": "/ˈfɔːrən/",
+      "phoneticUs": "/ˈfɔːrən/",
+      "phoneticUk": "/ˈfɒrən/",
+      "pos": "adj.",
+      "meaning": "外国的；外来的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "外国的；外来的"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -578.8,
+      "y": 822.8
+    },
+    {
+      "id": "guide",
+      "word": "guide",
+      "phonetic": "/ɡaɪd/",
+      "phoneticUs": "/ɡaɪd/",
+      "phoneticUk": "/ɡaɪd/",
+      "pos": "v. / n.",
+      "meaning": "引导；指导；领路；向导；指南；手册",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "引导；指导；领路"
+        },
+        {
+          "pos": "n.",
+          "def": "向导；指南；手册"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1048.6,
+      "y": 187.1
+    },
+    {
+      "id": "holiday",
+      "word": "holiday",
+      "phonetic": "/ˈhɑːlədeɪ/",
+      "phoneticUs": "/ˈhɑːlədeɪ/",
+      "phoneticUk": "/ˈhɒlədeɪ/",
+      "pos": "n.",
+      "meaning": "假期；假日；节日",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "假期；假日；节日"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -714.7,
+      "y": 676.7
+    },
+    {
+      "id": "hotel",
+      "word": "hotel",
+      "phonetic": "/hoʊˈtel/",
+      "phoneticUs": "/hoʊˈtel/",
+      "phoneticUk": "/həʊˈtel/",
+      "pos": "n.",
+      "meaning": "旅馆；酒店",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "旅馆；酒店"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1083.5,
+      "y": 641.9
+    },
+    {
+      "id": "international",
+      "word": "international",
+      "phonetic": "/ˌɪntərˈnæʃnəl/",
+      "phoneticUs": "/ˌɪntərˈnæʃnəl/",
+      "phoneticUk": "/ˌɪntəˈnæʃnəl/",
+      "pos": "adj.",
+      "meaning": "国际的；跨国的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "国际的；跨国的"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -499.5,
+      "y": 984.2
+    },
+    {
+      "id": "journey",
+      "word": "journey",
+      "phonetic": "/ˈdʒɜːrni/",
+      "phoneticUs": "/ˈdʒɜːrni/",
+      "phoneticUk": "/ˈdʒɜːni/",
+      "pos": "n.",
+      "meaning": "旅程；行程；旅行",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "旅程；行程；旅行"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -648.5,
+      "y": 578.3
+    },
+    {
+      "id": "july",
+      "word": "July",
+      "phonetic": "/dʒuˈlaɪ/",
+      "phoneticUs": "/dʒuˈlaɪ/",
+      "phoneticUk": "/dʒuˈlaɪ/",
+      "pos": "n.",
+      "meaning": "七月",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "七月"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1054.4,
+      "y": 381
+    },
+    {
+      "id": "june",
+      "word": "June",
+      "phonetic": "/dʒuːn/",
+      "phoneticUs": "/dʒuːn/",
+      "phoneticUk": "/dʒuːn/",
+      "pos": "n.",
+      "meaning": "六月",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "六月"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1044.1,
+      "y": 730.9
+    },
+    {
+      "id": "kilometre",
+      "word": "kilometre",
+      "phonetic": "/kɪˈlɑːmɪtər/",
+      "phoneticUs": "/kɪˈlɑːmɪtər/",
+      "phoneticUk": "/kɪˈlɒmɪtə/",
+      "pos": "n.",
+      "meaning": "公里；千米",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "公里；千米"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -940.2,
+      "y": 129.4
+    },
+    {
+      "id": "last",
+      "word": "last",
+      "phonetic": "/læst/",
+      "phoneticUs": "/læst/",
+      "phoneticUk": "/lɑːst/",
+      "pos": "adj. / v.",
+      "meaning": "最后的；上一个的；最近的；持续；维持",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "最后的；上一个的；最近的"
+        },
+        {
+          "pos": "v.",
+          "def": "持续；维持"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1226.1,
+      "y": 792.7
+    },
+    {
+      "id": "leave",
+      "word": "leave",
+      "phonetic": "/liːv/",
+      "phoneticUs": "/liːv/",
+      "phoneticUk": "/liːv/",
+      "pos": "v. / n.",
+      "meaning": "抛下（leave behind）；离开；留下；休假；许可",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "抛下（leave behind）；离开；留下"
+        },
+        {
+          "pos": "n.",
+          "def": "休假；许可"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1292.5,
+      "y": 700.3
+    },
+    {
+      "id": "lost",
+      "word": "lost",
+      "phonetic": "/lɔːst/",
+      "phoneticUs": "/lɔːst/",
+      "phoneticUk": "/lɒst/",
+      "pos": "adj.",
+      "meaning": "迷路的；遗失的；困惑的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "迷路的；遗失的；困惑的"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1305.5,
+      "y": 576
+    },
+    {
+      "id": "march",
+      "word": "March",
+      "phonetic": "/mɑːrtʃ/",
+      "phoneticUs": "/mɑːrtʃ/",
+      "phoneticUk": "/mɑːtʃ/",
+      "pos": "n. / v.",
+      "meaning": "三月；行进；游行",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "三月；行进"
+        },
+        {
+          "pos": "v.",
+          "def": "行进；游行"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1158.4,
+      "y": 713.4
+    },
+    {
+      "id": "metre",
+      "word": "metre",
+      "phonetic": "/ˈmiːtər/",
+      "phoneticUs": "/ˈmiːtər/",
+      "phoneticUk": "/ˈmiːtə/",
+      "pos": "n.",
+      "meaning": "米；公尺",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "米；公尺"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -680.8,
+      "y": 313.8
+    },
+    {
+      "id": "mile",
+      "word": "mile",
+      "phonetic": "/maɪl/",
+      "phoneticUs": "/maɪl/",
+      "phoneticUk": "/maɪl/",
+      "pos": "n.",
+      "meaning": "英里",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "英里"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -844.5,
+      "y": 165.6
+    },
+    {
+      "id": "month",
+      "word": "month",
+      "phonetic": "/mʌnθ/",
+      "phoneticUs": "/mʌnθ/",
+      "phoneticUk": "/mʌnθ/",
+      "pos": "n.",
+      "meaning": "月；月份",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "月；月份"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1030.4,
+      "y": 566.7
+    },
+    {
+      "id": "moon",
+      "word": "moon",
+      "phonetic": "/muːn/",
+      "phoneticUs": "/muːn/",
+      "phoneticUk": "/muːn/",
+      "pos": "n.",
+      "meaning": "月亮；月球",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "月亮；月球"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -248.2,
+      "y": 536.3
+    },
+    {
+      "id": "pack",
+      "word": "pack",
+      "phonetic": "/pæk/",
+      "phoneticUs": "/pæk/",
+      "phoneticUk": "/pæk/",
+      "pos": "v. / n.",
+      "meaning": "打包；收拾行李；包裹；一盒",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "打包；收拾行李"
+        },
+        {
+          "pos": "n.",
+          "def": "包裹；一盒"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1143.3,
+      "y": 527.6
+    },
+    {
+      "id": "parking",
+      "word": "parking",
+      "phonetic": "/ˈpɑːrkɪŋ/",
+      "phoneticUs": "/ˈpɑːrkɪŋ/",
+      "phoneticUk": "/ˈpɑːkɪŋ/",
+      "pos": "n.",
+      "meaning": "停车；停车场",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "停车；停车场"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1383.3,
+      "y": 424.8
+    },
+    {
+      "id": "passport",
+      "word": "passport",
+      "phonetic": "/ˈpæspɔːrt/",
+      "phoneticUs": "/ˈpæspɔːrt/",
+      "phoneticUk": "/ˈpɑːspɔːt/",
+      "pos": "n.",
+      "meaning": "护照；通行证",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "护照；通行证"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1319,
+      "y": 287.8
+    },
+    {
+      "id": "photo",
+      "word": "photo",
+      "phonetic": "/ˈfoʊtoʊ/",
+      "phoneticUs": "/ˈfoʊtoʊ/",
+      "phoneticUk": "/ˈfəʊtəʊ/",
+      "pos": "n.",
+      "meaning": "照片；相片",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "照片；相片"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -986.4,
+      "y": 308.5
+    },
+    {
+      "id": "photograph",
+      "word": "photograph",
+      "phonetic": "/ˈfoʊtəɡræf/",
+      "phoneticUs": "/ˈfoʊtəɡræf/",
+      "phoneticUk": "/ˈfəʊtəɡrɑːf/",
+      "pos": "n. / v.",
+      "meaning": "照片；相片；给……拍照",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "照片；相片"
+        },
+        {
+          "pos": "v.",
+          "def": "给……拍照"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1264.6,
+      "y": 184.3
+    },
+    {
+      "id": "picture",
+      "word": "picture",
+      "phonetic": "/ˈpɪktʃər/",
+      "phoneticUs": "/ˈpɪktʃər/",
+      "phoneticUk": "/ˈpɪktʃə/",
+      "pos": "n. / v.",
+      "meaning": "图片；图画；照片；情景；想象；描绘",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "图片；图画；照片；情景"
+        },
+        {
+          "pos": "v.",
+          "def": "想象；描绘"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1197.2,
+      "y": 326.1
+    },
+    {
+      "id": "platform",
+      "word": "platform",
+      "phonetic": "/ˈplætfɔːrm/",
+      "phoneticUs": "/ˈplætfɔːrm/",
+      "phoneticUk": "/ˈplætfɔːm/",
+      "pos": "n.",
+      "meaning": "站台；月台；平台",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "站台；月台；平台"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1386.1,
+      "y": 501.2
+    },
+    {
+      "id": "rain",
+      "word": "rain",
+      "phonetic": "/reɪn/",
+      "phoneticUs": "/reɪn/",
+      "phoneticUk": "/reɪn/",
+      "pos": "n. / v.",
+      "meaning": "雨；雨水；下雨",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "雨；雨水"
+        },
+        {
+          "pos": "v.",
+          "def": "下雨"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -654.6,
+      "y": 240.1
+    },
+    {
+      "id": "reception",
+      "word": "reception",
+      "phonetic": "/rɪˈsepʃn/",
+      "phoneticUs": "/rɪˈsepʃn/",
+      "phoneticUk": "/rɪˈsepʃn/",
+      "pos": "n.",
+      "meaning": "前台；接待处；招待会",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "前台；接待处；招待会"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1254.1,
+      "y": 487.2
+    },
+    {
+      "id": "region",
+      "word": "region",
+      "phonetic": "/ˈriːdʒən/",
+      "phoneticUs": "/ˈriːdʒən/",
+      "phoneticUk": "/ˈriːdʒən/",
+      "pos": "n.",
+      "meaning": "地区；区域；地带",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "地区；区域；地带"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -905.6,
+      "y": 669.2
+    },
+    {
+      "id": "route",
+      "word": "route",
+      "phonetic": "/ruːt/",
+      "phoneticUs": "/ruːt/",
+      "phoneticUk": "/ruːt/",
+      "pos": "n.",
+      "meaning": "路线；路途；途径",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "路线；路途；途径"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1301.8,
+      "y": 361.2
+    },
+    {
+      "id": "scene",
+      "word": "scene",
+      "phonetic": "/siːn/",
+      "phoneticUs": "/siːn/",
+      "phoneticUk": "/siːn/",
+      "pos": "n.",
+      "meaning": "场面；场景；（戏剧的）一场",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "场面；场景；（戏剧的）一场"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1096.8,
+      "y": 267.8
+    },
+    {
+      "id": "season",
+      "word": "season",
+      "phonetic": "/ˈsiːzn/",
+      "phoneticUs": "/ˈsiːzn/",
+      "phoneticUk": "/ˈsiːzn/",
+      "pos": "n.",
+      "meaning": "季节；赛季；时节",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "季节；赛季；时节"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -608.1,
+      "y": 168
+    },
+    {
+      "id": "single",
+      "word": "single",
+      "phonetic": "/ˈsɪŋɡl/",
+      "phoneticUs": "/ˈsɪŋɡl/",
+      "phoneticUk": "/ˈsɪŋɡl/",
+      "pos": "adj.",
+      "meaning": "单一的；单个的；单身的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "单一的；单个的；单身的"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1090.9,
+      "y": 822.4
+    },
+    {
+      "id": "sky",
+      "word": "sky",
+      "phonetic": "/skaɪ/",
+      "phoneticUs": "/skaɪ/",
+      "phoneticUk": "/skaɪ/",
+      "pos": "n.",
+      "meaning": "天空",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "天空"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -439,
+      "y": 477.9
+    },
+    {
+      "id": "snow",
+      "word": "snow",
+      "phonetic": "/snoʊ/",
+      "phoneticUs": "/snoʊ/",
+      "phoneticUk": "/snəʊ/",
+      "pos": "n. / v.",
+      "meaning": "雪；积雪；下雪",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "雪；积雪"
+        },
+        {
+          "pos": "v.",
+          "def": "下雪"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -720.9,
+      "y": 110.1
+    },
+    {
+      "id": "spring",
+      "word": "spring",
+      "phonetic": "/sprɪŋ/",
+      "phoneticUs": "/sprɪŋ/",
+      "phoneticUk": "/sprɪŋ/",
+      "pos": "n. / v.",
+      "meaning": "春天；泉水；弹簧；跳起；涌现",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "春天；泉水；弹簧"
+        },
+        {
+          "pos": "v.",
+          "def": "跳起；涌现"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -420.4,
+      "y": 162.1
+    },
+    {
+      "id": "star",
+      "word": "star",
+      "phonetic": "/stɑːr/",
+      "phoneticUs": "/stɑːr/",
+      "phoneticUk": "/stɑː/",
+      "pos": "n. / v.",
+      "meaning": "星星；恒星；明星；主演",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "星星；恒星；明星"
+        },
+        {
+          "pos": "v.",
+          "def": "主演"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -236.3,
+      "y": 417.8
+    },
+    {
+      "id": "storm",
+      "word": "storm",
+      "phonetic": "/stɔːrm/",
+      "phoneticUs": "/stɔːrm/",
+      "phoneticUk": "/stɔːm/",
+      "pos": "n.",
+      "meaning": "风暴；暴风雨；人生风浪",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "风暴；暴风雨；人生风浪"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -598.5,
+      "y": 75.6
+    },
+    {
+      "id": "summer",
+      "word": "summer",
+      "phonetic": "/ˈsʌmər/",
+      "phoneticUs": "/ˈsʌmər/",
+      "phoneticUk": "/ˈsʌmə/",
+      "pos": "n.",
+      "meaning": "夏天；夏季",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "夏天；夏季"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -484.1,
+      "y": 17.6
+    },
+    {
+      "id": "sun",
+      "word": "sun",
+      "phonetic": "/sʌn/",
+      "phoneticUs": "/sʌn/",
+      "phoneticUk": "/sʌn/",
+      "pos": "n.",
+      "meaning": "太阳；阳光",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "太阳；阳光"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -500.8,
+      "y": 236.6
+    },
+    {
+      "id": "sunny",
+      "word": "sunny",
+      "phonetic": "/ˈsʌni/",
+      "phoneticUs": "/ˈsʌni/",
+      "phoneticUk": "/ˈsʌni/",
+      "pos": "adj.",
+      "meaning": "晴朗的；阳光充足的；开朗的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "晴朗的；阳光充足的；开朗的"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -358.1,
+      "y": 87.5
+    },
+    {
+      "id": "ticket",
+      "word": "ticket",
+      "phonetic": "/ˈtɪkɪt/",
+      "phoneticUs": "/ˈtɪkɪt/",
+      "phoneticUk": "/ˈtɪkɪt/",
+      "pos": "n.",
+      "meaning": "票；车票；门票",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "票；车票；门票"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1180.5,
+      "y": 246.2
+    },
+    {
+      "id": "tourism",
+      "word": "tourism",
+      "phonetic": "/ˈtʊrɪzəm/",
+      "phoneticUs": "/ˈtʊrɪzəm/",
+      "phoneticUk": "/ˈtʊərɪzəm/",
+      "pos": "n.",
+      "meaning": "旅游业；观光",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "旅游业；观光"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -951.8,
+      "y": 44.3
+    },
+    {
+      "id": "tourist",
+      "word": "tourist",
+      "phonetic": "/ˈtʊrɪst/",
+      "phoneticUs": "/ˈtʊrɪst/",
+      "phoneticUk": "/ˈtʊərɪst/",
+      "pos": "n.",
+      "meaning": "游客；观光者",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "游客；观光者"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -826.5,
+      "y": 218.8
+    },
+    {
+      "id": "traveller",
+      "word": "traveller",
+      "phonetic": "/ˈtrævələr/",
+      "phoneticUs": "/ˈtrævələr/",
+      "phoneticUk": "/ˈtrævələ(r)/",
+      "pos": "n.",
+      "meaning": "旅行者；旅客",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "旅行者；旅客"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -844.8,
+      "y": -16.7
+    },
+    {
+      "id": "trip",
+      "word": "trip",
+      "phonetic": "/trɪp/",
+      "phoneticUs": "/trɪp/",
+      "phoneticUk": "/trɪp/",
+      "pos": "n. / v.",
+      "meaning": "旅行；短途出行；绊倒",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "旅行；短途出行"
+        },
+        {
+          "pos": "v.",
+          "def": "绊倒"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": true,
+      "cefr": "A1",
+      "x": -855.3,
+      "y": 475.2
+    },
+    {
+      "id": "vacation",
+      "word": "vacation",
+      "phonetic": "/veɪˈkeɪʃn/",
+      "phoneticUs": "/veɪˈkeɪʃn/",
+      "phoneticUk": "/vəˈkeɪʃn/",
+      "pos": "n.",
+      "meaning": "假期；休假",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "假期；休假"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -840.5,
+      "y": 561.3
+    },
+    {
+      "id": "view",
+      "word": "view",
+      "phonetic": "/vjuː/",
+      "phoneticUs": "/vjuː/",
+      "phoneticUk": "/vjuː/",
+      "pos": "n. / v.",
+      "meaning": "观点；看法；视野；风景；看待；观看",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "观点；看法；视野；风景"
+        },
+        {
+          "pos": "v.",
+          "def": "看待；观看"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1148.3,
+      "y": 145.7
+    },
+    {
+      "id": "visit",
+      "word": "visit",
+      "phonetic": "/ˈvɪzɪt/",
+      "phoneticUs": "/ˈvɪzɪt/",
+      "phoneticUk": "/ˈvɪzɪt/",
+      "pos": "v. / n.",
+      "meaning": "参观；拜访；访问；逗留",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "参观；拜访；访问"
+        },
+        {
+          "pos": "n.",
+          "def": "访问；参观；逗留"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -834.8,
+      "y": 64
+    },
+    {
+      "id": "visitor",
+      "word": "visitor",
+      "phonetic": "/ˈvɪzɪtər/",
+      "phoneticUs": "/ˈvɪzɪtər/",
+      "phoneticUk": "/ˈvɪzɪtə/",
+      "pos": "n.",
+      "meaning": "访客；参观者；游客",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "访客；参观者；游客"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -726.9,
+      "y": 38.9
+    },
+    {
+      "id": "weather",
+      "word": "weather",
+      "phonetic": "/ˈweðər/",
+      "phoneticUs": "/ˈweðər/",
+      "phoneticUk": "/ˈweðə/",
+      "pos": "n.",
+      "meaning": "天气；气象",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "天气；气象"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -635.3,
+      "y": 386.2
+    },
+    {
+      "id": "wind",
+      "word": "wind",
+      "phonetic": "/wɪnd/",
+      "phoneticUs": "/wɪnd/",
+      "phoneticUk": "/wɪnd/",
+      "pos": "n.",
+      "meaning": "风；气流",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "风；气流"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -422,
+      "y": 305.5
+    },
+    {
+      "id": "winter",
+      "word": "winter",
+      "phonetic": "/ˈwɪntər/",
+      "phoneticUs": "/ˈwɪntər/",
+      "phoneticUk": "/ˈwɪntə/",
+      "pos": "n.",
+      "meaning": "冬天；冬季",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "冬天；冬季"
+        }
+      ],
+      "groupId": "sa3_trip",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -609.9,
+      "y": -24.6
+    },
+    {
+      "id": "almost",
+      "word": "almost",
+      "phonetic": "/ˈɔːlmoʊst/",
+      "phoneticUs": "/ˈɔːlmoʊst/",
+      "phoneticUk": "/ˈɔːlməʊst/",
+      "pos": "adv.",
+      "meaning": "几乎；差不多",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "几乎；差不多"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 885,
+      "y": 504.6
+    },
+    {
+      "id": "already",
+      "word": "already",
+      "phonetic": "/ɔːlˈredi/",
+      "phoneticUs": "/ɔːlˈredi/",
+      "phoneticUk": "/ɔːlˈredi/",
+      "pos": "adv.",
+      "meaning": "已经；早已",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "已经；早已"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1062,
+      "y": 680.5
+    },
+    {
+      "id": "any more",
+      "word": "any more",
+      "phonetic": "/ˌeni ˈmɔːr/",
+      "phoneticUs": "/ˌeni ˈmɔːr/",
+      "phoneticUk": "/ˌeni ˈmɔː(r)/",
+      "pos": "adv.",
+      "meaning": "再也不；不再（用于否定或疑问句）",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "再也不；不再（用于否定或疑问句）"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1134.6,
+      "y": 558
+    },
+    {
+      "id": "anyway",
+      "word": "anyway",
+      "phonetic": "/ˈeniweɪ/",
+      "phoneticUs": "/ˈeniweɪ/",
+      "phoneticUk": "/ˈeniweɪ/",
+      "pos": "adv.",
+      "meaning": "无论如何；反正",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "无论如何；反正"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1008.8,
+      "y": 610.3
+    },
+    {
+      "id": "average",
+      "word": "average",
+      "phonetic": "/ˈævərɪdʒ/",
+      "phoneticUs": "/ˈævərɪdʒ/",
+      "phoneticUk": "/ˈævərɪdʒ/",
+      "pos": "adj. / n.",
+      "meaning": "平均的；普通的；平均数；平均水平",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "平均的；普通的"
+        },
+        {
+          "pos": "n.",
+          "def": "平均数；平均水平"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 492.5,
+      "y": 478.7
+    },
+    {
+      "id": "best",
+      "word": "best",
+      "phonetic": "/best/",
+      "phoneticUs": "/best/",
+      "phoneticUk": "/best/",
+      "pos": "adj. / adv. / n.",
+      "meaning": "最好的；最优秀的（good 的最高级）；最好地；最（well 的最高级）；最好的人或事物；最大努力",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "最好的；最优秀的（good 的最高级）"
+        },
+        {
+          "pos": "adv.",
+          "def": "最好地；最（well 的最高级）"
+        },
+        {
+          "pos": "n.",
+          "def": "最好的人或事物；最大努力"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1142,
+      "y": 364.4
+    },
+    {
+      "id": "better",
+      "word": "better",
+      "phonetic": "/ˈbetər/",
+      "phoneticUs": "/ˈbetər/",
+      "phoneticUk": "/ˈbetə/",
+      "pos": "adj. / adv.",
+      "meaning": "更好的；更优质的（good 的比较级）；更好地；更（well 的比较级）",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "更好的；更优质的（good 的比较级）"
+        },
+        {
+          "pos": "adv.",
+          "def": "更好地；更（well 的比较级）"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 887.5,
+      "y": 376.9
+    },
+    {
+      "id": "bit",
+      "word": "bit",
+      "phonetic": "/bɪt/",
+      "phoneticUs": "/bɪt/",
+      "phoneticUk": "/bɪt/",
+      "pos": "n.",
+      "meaning": "一点儿；少量；比特",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "一点儿；少量；比特"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 605.9,
+      "y": 188.4
+    },
+    {
+      "id": "bottom",
+      "word": "bottom",
+      "phonetic": "/ˈbɑːtəm/",
+      "phoneticUs": "/ˈbɑːtəm/",
+      "phoneticUk": "/ˈbɒtəm/",
+      "pos": "n. / adj.",
+      "meaning": "底部；末端；底部的",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "底部；末端"
+        },
+        {
+          "pos": "adj.",
+          "def": "底部的"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 832.4,
+      "y": 104.9
+    },
+    {
+      "id": "deep",
+      "word": "deep",
+      "phonetic": "/diːp/",
+      "phoneticUs": "/diːp/",
+      "phoneticUk": "/diːp/",
+      "pos": "adj. / adv.",
+      "meaning": "深的；深厚的；深沉的；深深地；在深处",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "深的；深厚的；深沉的"
+        },
+        {
+          "pos": "adv.",
+          "def": "深深地；在深处"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 939.5,
+      "y": 90.9
+    },
+    {
+      "id": "distance",
+      "word": "distance",
+      "phonetic": "/ˈdɪstəns/",
+      "phoneticUs": "/ˈdɪstəns/",
+      "phoneticUk": "/ˈdɪstəns/",
+      "pos": "n.",
+      "meaning": "距离；远方；遥远",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "距离；远方；遥远"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 263.6,
+      "y": 656.8
+    },
+    {
+      "id": "eighteen",
+      "word": "eighteen",
+      "phonetic": "/ˌeɪˈtiːn/",
+      "phoneticUs": "/ˌeɪˈtiːn/",
+      "phoneticUk": "/ˌeɪˈtiːn/",
+      "pos": "num.",
+      "meaning": "十八",
+      "meanings": [
+        {
+          "pos": "num.",
+          "def": "十八"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 264.6,
+      "y": 208.8
+    },
+    {
+      "id": "ending",
+      "word": "ending",
+      "phonetic": "/ˈendɪŋ/",
+      "phoneticUs": "/ˈendɪŋ/",
+      "phoneticUk": "/ˈendɪŋ/",
+      "pos": "n.",
+      "meaning": "结尾；结局；词尾",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "结尾；结局；词尾"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 704.6,
+      "y": 897.3
+    },
+    {
+      "id": "enormous",
+      "word": "enormous",
+      "phonetic": "/ɪˈnɔːrməs/",
+      "phoneticUs": "/ɪˈnɔːrməs/",
+      "phoneticUk": "/ɪˈnɔːməs/",
+      "pos": "adj.",
+      "meaning": "巨大的；庞大的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "巨大的；庞大的"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 678.8,
+      "y": 254.3
+    },
+    {
+      "id": "extra",
+      "word": "extra",
+      "phonetic": "/ˈekstrə/",
+      "phoneticUs": "/ˈekstrə/",
+      "phoneticUk": "/ˈekstrə/",
+      "pos": "adj. / adv.",
+      "meaning": "额外的；附加的；特别；额外地",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "额外的；附加的"
+        },
+        {
+          "pos": "adv.",
+          "def": "特别；额外地"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 470,
+      "y": 172.7
+    },
+    {
+      "id": "few",
+      "word": "few",
+      "phonetic": "/fjuː/",
+      "phoneticUs": "/fjuː/",
+      "phoneticUk": "/fjuː/",
+      "pos": "det. / pron.",
+      "meaning": "很少的；几乎没有的（修饰可数复数）；很少数；几乎没有",
+      "meanings": [
+        {
+          "pos": "det.",
+          "def": "很少的；几乎没有的（修饰可数复数）"
+        },
+        {
+          "pos": "pron.",
+          "def": "很少数；几乎没有"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 515.4,
+      "y": 404.3
+    },
+    {
+      "id": "fourteen",
+      "word": "fourteen",
+      "phonetic": "/ˌfɔːrˈtiːn/",
+      "phoneticUs": "/ˌfɔːrˈtiːn/",
+      "phoneticUk": "/ˌfɔːˈtiːn/",
+      "pos": "num.",
+      "meaning": "十四",
+      "meanings": [
+        {
+          "pos": "num.",
+          "def": "十四"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 128.8,
+      "y": 590.6
+    },
+    {
+      "id": "further",
+      "word": "further",
+      "phonetic": "/ˈfɜːrðər/",
+      "phoneticUs": "/ˈfɜːrðər/",
+      "phoneticUk": "/ˈfɜːðə/",
+      "pos": "adj. / adv.",
+      "meaning": "进一步的；更多的；进一步地；更远地",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "进一步的；更多的"
+        },
+        {
+          "pos": "adv.",
+          "def": "进一步地；更远地"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1113.7,
+      "y": 476.9
+    },
+    {
+      "id": "future",
+      "word": "future",
+      "phonetic": "/ˈfjuːtʃər/",
+      "phoneticUs": "/ˈfjuːtʃər/",
+      "phoneticUk": "/ˈfjuːtʃə/",
+      "pos": "adj. / n.",
+      "meaning": "未来的；将来的；未来；将来；前途",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "未来的；将来的"
+        },
+        {
+          "pos": "n.",
+          "def": "未来；将来；前途"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 562.7,
+      "y": 909.5
+    },
+    {
+      "id": "gap",
+      "word": "gap",
+      "phonetic": "/ɡæp/",
+      "phoneticUs": "/ɡæp/",
+      "phoneticUk": "/ɡæp/",
+      "pos": "n.",
+      "meaning": "缺口；差距；间隔",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "缺口；差距；间隔"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 818.2,
+      "y": 827.2
+    },
+    {
+      "id": "high",
+      "word": "high",
+      "phonetic": "/haɪ/",
+      "phoneticUs": "/haɪ/",
+      "phoneticUk": "/haɪ/",
+      "pos": "adj. / adv.",
+      "meaning": "高的；高水平的；高度的；高高地；高度地",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "高的；高水平的；高度的"
+        },
+        {
+          "pos": "adv.",
+          "def": "高高地；高度地"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 783.9,
+      "y": 278
+    },
+    {
+      "id": "huge",
+      "word": "huge",
+      "phonetic": "/hjuːdʒ/",
+      "phoneticUs": "/hjuːdʒ/",
+      "phoneticUk": "/hjuːdʒ/",
+      "pos": "adj.",
+      "meaning": "巨大的；庞大的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "巨大的；庞大的"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 572.7,
+      "y": 118.8
+    },
+    {
+      "id": "hundred",
+      "word": "hundred",
+      "phonetic": "/ˈhʌndrəd/",
+      "phoneticUs": "/ˈhʌndrəd/",
+      "phoneticUk": "/ˈhʌndrəd/",
+      "pos": "num.",
+      "meaning": "一百",
+      "meanings": [
+        {
+          "pos": "num.",
+          "def": "一百"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 42.9,
+      "y": 462
+    },
+    {
+      "id": "large",
+      "word": "large",
+      "phonetic": "/lɑːrdʒ/",
+      "phoneticUs": "/lɑːrdʒ/",
+      "phoneticUk": "/lɑːdʒ/",
+      "pos": "adj.",
+      "meaning": "大的；大规模的；宽敞的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "大的；大规模的；宽敞的"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 483.5,
+      "y": 330.1
+    },
+    {
+      "id": "least",
+      "word": "least",
+      "phonetic": "/liːst/",
+      "phoneticUs": "/liːst/",
+      "phoneticUk": "/liːst/",
+      "pos": "pron. / adj. / adv.",
+      "meaning": "最少；至少（at least）；最少的；最小的（little 的最高级）；最不",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "最少；至少（at least）"
+        },
+        {
+          "pos": "adj.",
+          "def": "最少的；最小的（little 的最高级）"
+        },
+        {
+          "pos": "adv.",
+          "def": "最少；最不"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1122.1,
+      "y": 282.7
+    },
+    {
+      "id": "less",
+      "word": "less",
+      "phonetic": "/les/",
+      "phoneticUs": "/les/",
+      "phoneticUk": "/les/",
+      "pos": "det. / adv.",
+      "meaning": "更少的；少一分（little 的比较级）；较少地；更少地",
+      "meanings": [
+        {
+          "pos": "det.",
+          "def": "更少的；少一分（little 的比较级）"
+        },
+        {
+          "pos": "adv.",
+          "def": "较少地；更少地"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1021.8,
+      "y": 215.4
+    },
+    {
+      "id": "level",
+      "word": "level",
+      "phonetic": "/ˈlevl/",
+      "phoneticUs": "/ˈlevl/",
+      "phoneticUk": "/ˈlevl/",
+      "pos": "n.",
+      "meaning": "水平；程度；层级；等级",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "水平；程度；层级；等级"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": true,
+      "cefr": "A2",
+      "x": 625.2,
+      "y": 458.1
+    },
+    {
+      "id": "little",
+      "word": "little",
+      "phonetic": "/ˈlɪtl/",
+      "phoneticUs": "/ˈlɪtl/",
+      "phoneticUk": "/ˈlɪtl/",
+      "pos": "det. / adj. / adv.",
+      "meaning": "一点儿（a little）；几乎没有；小的；幼小的；短暂的；稍微；很少",
+      "meanings": [
+        {
+          "pos": "det.",
+          "def": "一点儿（a little）；几乎没有"
+        },
+        {
+          "pos": "adj.",
+          "def": "小的；幼小的；短暂的"
+        },
+        {
+          "pos": "adv.",
+          "def": "稍微；很少"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 362.5,
+      "y": 248
+    },
+    {
+      "id": "lot",
+      "word": "lot",
+      "phonetic": "/lɑːt/",
+      "phoneticUs": "/lɑːt/",
+      "phoneticUk": "/lɒt/",
+      "pos": "n. / adv.",
+      "meaning": "大量；许多（a lot of）；很；非常（a lot）",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "大量；许多（a lot of）"
+        },
+        {
+          "pos": "adv.",
+          "def": "很；非常（a lot）"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 339,
+      "y": 483.5
+    },
+    {
+      "id": "low",
+      "word": "low",
+      "phonetic": "/loʊ/",
+      "phoneticUs": "/loʊ/",
+      "phoneticUk": "/ləʊ/",
+      "pos": "adj. / adv.",
+      "meaning": "低的；矮的；低落的；低地；低下地",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "低的；矮的；低落的"
+        },
+        {
+          "pos": "adv.",
+          "def": "低地；低下地"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 700.2,
+      "y": 119.8
+    },
+    {
+      "id": "major",
+      "word": "major",
+      "phonetic": "/ˈmeɪdʒər/",
+      "phoneticUs": "/ˈmeɪdʒər/",
+      "phoneticUk": "/ˈmeɪdʒə/",
+      "pos": "adj. / n. / v.",
+      "meaning": "主要的；重大的；专业；主修课程；主修",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "主要的；重大的"
+        },
+        {
+          "pos": "n.",
+          "def": "专业；主修课程"
+        },
+        {
+          "pos": "v.",
+          "def": "主修"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 591.3,
+      "y": 835.5
+    },
+    {
+      "id": "many",
+      "word": "many",
+      "phonetic": "/ˈmeni/",
+      "phoneticUs": "/ˈmeni/",
+      "phoneticUk": "/ˈmeni/",
+      "pos": "det. / pron.",
+      "meaning": "许多的；大量的（修饰可数复数）；许多人；许多事物",
+      "meanings": [
+        {
+          "pos": "det.",
+          "def": "许多的；大量的（修饰可数复数）"
+        },
+        {
+          "pos": "pron.",
+          "def": "许多人；许多事物"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 525.4,
+      "y": 261.5
+    },
+    {
+      "id": "middle",
+      "word": "middle",
+      "phonetic": "/ˈmɪdl/",
+      "phoneticUs": "/ˈmɪdl/",
+      "phoneticUk": "/ˈmɪdl/",
+      "pos": "n. / adj.",
+      "meaning": "中间；中部；中间的；中部的",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "中间；中部"
+        },
+        {
+          "pos": "adj.",
+          "def": "中间的；中部的"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 726.6,
+      "y": 45.1
+    },
+    {
+      "id": "missing",
+      "word": "missing",
+      "phonetic": "/ˈmɪsɪŋ/",
+      "phoneticUs": "/ˈmɪsɪŋ/",
+      "phoneticUk": "/ˈmɪsɪŋ/",
+      "pos": "adj.",
+      "meaning": "失踪的；缺少的；找不到的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "失踪的；缺少的；找不到的"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 436.3,
+      "y": 851.1
+    },
+    {
+      "id": "mostly",
+      "word": "mostly",
+      "phonetic": "/ˈmoʊstli/",
+      "phoneticUs": "/ˈmoʊstli/",
+      "phoneticUk": "/ˈməʊstli/",
+      "pos": "adv.",
+      "meaning": "主要地；通常；多半",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "主要地；通常；多半"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1001.3,
+      "y": 329.4
+    },
+    {
+      "id": "much",
+      "word": "much",
+      "phonetic": "/mʌtʃ/",
+      "phoneticUs": "/mʌtʃ/",
+      "phoneticUk": "/mʌtʃ/",
+      "pos": "adv. / det.",
+      "meaning": "……得多（修饰比较级）；非常；许多；大量（修饰不可数名词）",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "……得多（修饰比较级）；非常"
+        },
+        {
+          "pos": "det.",
+          "def": "许多；大量（修饰不可数名词）"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 555.4,
+      "y": 40
+    },
+    {
+      "id": "nearly",
+      "word": "nearly",
+      "phonetic": "/ˈnɪrli/",
+      "phoneticUs": "/ˈnɪrli/",
+      "phoneticUk": "/ˈnɪəli/",
+      "pos": "adv.",
+      "meaning": "几乎；差不多；将近",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "几乎；差不多；将近"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1036.2,
+      "y": 405.5
+    },
+    {
+      "id": "next",
+      "word": "next",
+      "phonetic": "/nekst/",
+      "phoneticUs": "/nekst/",
+      "phoneticUk": "/nekst/",
+      "pos": "adj. / adv.",
+      "meaning": "下一个的；紧邻的；接下来；然后",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "下一个的；紧邻的"
+        },
+        {
+          "pos": "adv.",
+          "def": "接下来；然后"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 466.6,
+      "y": 774.7
+    },
+    {
+      "id": "nineteen",
+      "word": "nineteen",
+      "phonetic": "/ˌnaɪnˈtiːn/",
+      "phoneticUs": "/ˌnaɪnˈtiːn/",
+      "phoneticUk": "/ˌnaɪnˈtiːn/",
+      "pos": "num.",
+      "meaning": "十九",
+      "meanings": [
+        {
+          "pos": "num.",
+          "def": "十九"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 0.8,
+      "y": 537.5
+    },
+    {
+      "id": "onto",
+      "word": "onto",
+      "phonetic": "/ˈɑːntu/",
+      "phoneticUs": "/ˈɑːntu/",
+      "phoneticUk": "/ˈɒntu/",
+      "pos": "prep.",
+      "meaning": "到……之上；朝……上面",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "到……之上；朝……上面"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 428.5,
+      "y": 695.1
+    },
+    {
+      "id": "part",
+      "word": "part",
+      "phonetic": "/pɑːrt/",
+      "phoneticUs": "/pɑːrt/",
+      "phoneticUk": "/pɑːt/",
+      "pos": "n.",
+      "meaning": "部分；角色；作用",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "部分；角色；作用"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 653.1,
+      "y": 700.1
+    },
+    {
+      "id": "past",
+      "word": "past",
+      "phonetic": "/pæst/",
+      "phoneticUs": "/pæst/",
+      "phoneticUk": "/pɑːst/",
+      "pos": "n. / adj. / prep.",
+      "meaning": "过去；往昔；过去的；经过；超过",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "过去；往昔"
+        },
+        {
+          "pos": "adj.",
+          "def": "过去的"
+        },
+        {
+          "pos": "prep.",
+          "def": "经过；超过"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 774.5,
+      "y": 499.8
+    },
+    {
+      "id": "per",
+      "word": "per",
+      "phonetic": "/pɜːr/",
+      "phoneticUs": "/pɜːr/",
+      "phoneticUk": "/pə(r)/",
+      "pos": "prep.",
+      "meaning": "每；每一",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "每；每一"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 676.6,
+      "y": 550.1
+    },
+    {
+      "id": "piece",
+      "word": "piece",
+      "phonetic": "/piːs/",
+      "phoneticUs": "/piːs/",
+      "phoneticUk": "/piːs/",
+      "pos": "n.",
+      "meaning": "一件；一块；一片；一篇（作品）",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "一件；一块；一片；一篇（作品）"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 572.6,
+      "y": 555.7
+    },
+    {
+      "id": "quantity",
+      "word": "quantity",
+      "phonetic": "/ˈkwɑːntəti/",
+      "phoneticUs": "/ˈkwɑːntəti/",
+      "phoneticUk": "/ˈkwɒntəti/",
+      "pos": "n.",
+      "meaning": "数量；数额",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "数量；数额"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 358.9,
+      "y": 356.5
+    },
+    {
+      "id": "quick",
+      "word": "quick",
+      "phonetic": "/kwɪk/",
+      "phoneticUs": "/kwɪk/",
+      "phoneticUk": "/kwɪk/",
+      "pos": "adj.",
+      "meaning": "快速的；短暂轻快的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "快速的；短暂轻快的"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 247.5,
+      "y": 568.2
+    },
+    {
+      "id": "quickly",
+      "word": "quickly",
+      "phonetic": "/ˈkwɪkli/",
+      "phoneticUs": "/ˈkwɪkli/",
+      "phoneticUk": "/ˈkwɪkli/",
+      "pos": "adv.",
+      "meaning": "迅速地；很快地",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "迅速地；很快地"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 245.4,
+      "y": 294.3
+    },
+    {
+      "id": "rate",
+      "word": "rate",
+      "phonetic": "/reɪt/",
+      "phoneticUs": "/reɪt/",
+      "phoneticUk": "/reɪt/",
+      "pos": "n. / v.",
+      "meaning": "比率；速度；价格；费用；评估；评级",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "比率；速度；价格；费用"
+        },
+        {
+          "pos": "v.",
+          "def": "评估；评级"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 132.2,
+      "y": 347
+    },
+    {
+      "id": "recent",
+      "word": "recent",
+      "phonetic": "/ˈriːsnt/",
+      "phoneticUs": "/ˈriːsnt/",
+      "phoneticUk": "/ˈriːsnt/",
+      "pos": "adj.",
+      "meaning": "最近的；近来的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "最近的；近来的"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 867.6,
+      "y": 735.8
+    },
+    {
+      "id": "recently",
+      "word": "recently",
+      "phonetic": "/ˈriːsntli/",
+      "phoneticUs": "/ˈriːsntli/",
+      "phoneticUk": "/ˈriːsntli/",
+      "pos": "adv.",
+      "meaning": "最近；近来",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "最近；近来"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 914.7,
+      "y": 919.6
+    },
+    {
+      "id": "seventeen",
+      "word": "seventeen",
+      "phonetic": "/ˌsevnˈtiːn/",
+      "phoneticUs": "/ˌsevnˈtiːn/",
+      "phoneticUk": "/ˌsevnˈtiːn/",
+      "pos": "num.",
+      "meaning": "十七",
+      "meanings": [
+        {
+          "pos": "num.",
+          "def": "十七"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -29.8,
+      "y": 390
+    },
+    {
+      "id": "seventy",
+      "word": "seventy",
+      "phonetic": "/ˈsevnti/",
+      "phoneticUs": "/ˈsevnti/",
+      "phoneticUk": "/ˈsevnti/",
+      "pos": "num.",
+      "meaning": "七十",
+      "meanings": [
+        {
+          "pos": "num.",
+          "def": "七十"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 156.9,
+      "y": 151.3
+    },
+    {
+      "id": "sixteen",
+      "word": "sixteen",
+      "phonetic": "/ˌsɪksˈtiːn/",
+      "phoneticUs": "/ˌsɪksˈtiːn/",
+      "phoneticUk": "/ˌsɪksˈtiːn/",
+      "pos": "num.",
+      "meaning": "十六",
+      "meanings": [
+        {
+          "pos": "num.",
+          "def": "十六"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 7.1,
+      "y": 307.2
+    },
+    {
+      "id": "sixty",
+      "word": "sixty",
+      "phonetic": "/ˈsɪksti/",
+      "phoneticUs": "/ˈsɪksti/",
+      "phoneticUk": "/ˈsɪksti/",
+      "pos": "num.",
+      "meaning": "六十",
+      "meanings": [
+        {
+          "pos": "num.",
+          "def": "六十"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 138.4,
+      "y": 246.5
+    },
+    {
+      "id": "speed",
+      "word": "speed",
+      "phonetic": "/spiːd/",
+      "phoneticUs": "/spiːd/",
+      "phoneticUk": "/spiːd/",
+      "pos": "n. / v.",
+      "meaning": "速度；速率；加速；超速行驶",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "速度；速率"
+        },
+        {
+          "pos": "v.",
+          "def": "加速；超速行驶"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 383.5,
+      "y": 430.7
+    },
+    {
+      "id": "step",
+      "word": "step",
+      "phonetic": "/step/",
+      "phoneticUs": "/step/",
+      "phoneticUk": "/step/",
+      "pos": "v. / n.",
+      "meaning": "迈步；踏入；脚步；步骤；措施",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "迈步；踏入"
+        },
+        {
+          "pos": "n.",
+          "def": "脚步；步骤；措施"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 371,
+      "y": 610
+    },
+    {
+      "id": "term",
+      "word": "term",
+      "phonetic": "/tɜːrm/",
+      "phoneticUs": "/tɜːrm/",
+      "phoneticUk": "/tɜːm/",
+      "pos": "n.",
+      "meaning": "期限；时期；术语；学期",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "期限；时期；术语；学期"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 470.7,
+      "y": 580
+    },
+    {
+      "id": "thirteen",
+      "word": "thirteen",
+      "phonetic": "/ˌθɜːrˈtiːn/",
+      "phoneticUs": "/ˌθɜːrˈtiːn/",
+      "phoneticUk": "/ˌθɜːˈtiːn/",
+      "pos": "num.",
+      "meaning": "十三",
+      "meanings": [
+        {
+          "pos": "num.",
+          "def": "十三"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 239.3,
+      "y": 396.6
+    },
+    {
+      "id": "thousand",
+      "word": "thousand",
+      "phonetic": "/ˈθaʊznd/",
+      "phoneticUs": "/ˈθaʊznd/",
+      "phoneticUk": "/ˈθaʊznd/",
+      "pos": "num.",
+      "meaning": "一千；千",
+      "meanings": [
+        {
+          "pos": "num.",
+          "def": "一千；千"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 31.4,
+      "y": 218.8
+    },
+    {
+      "id": "unit",
+      "word": "unit",
+      "phonetic": "/ˈjuːnɪt/",
+      "phoneticUs": "/ˈjuːnɪt/",
+      "phoneticUk": "/ˈjuːnɪt/",
+      "pos": "n.",
+      "meaning": "单元；单位；部件",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "单元；单位；部件"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 173.5,
+      "y": 486
+    },
+    {
+      "id": "variety",
+      "word": "variety",
+      "phonetic": "/vəˈraɪəti/",
+      "phoneticUs": "/vəˈraɪəti/",
+      "phoneticUk": "/vəˈraɪəti/",
+      "pos": "n.",
+      "meaning": "多样化；种类；品种",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "多样化；种类；品种"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 438.6,
+      "y": 68.7
+    },
+    {
+      "id": "whole",
+      "word": "whole",
+      "phonetic": "/hoʊl/",
+      "phoneticUs": "/hoʊl/",
+      "phoneticUk": "/həʊl/",
+      "pos": "adj. / n.",
+      "meaning": "全部的；整个的；完整的；整体；全部",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "全部的；整个的；完整的"
+        },
+        {
+          "pos": "n.",
+          "def": "整体；全部"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 365.6,
+      "y": 142.1
+    },
+    {
+      "id": "worse",
+      "word": "worse",
+      "phonetic": "/wɜːrs/",
+      "phoneticUs": "/wɜːrs/",
+      "phoneticUk": "/wɜːs/",
+      "pos": "adj.",
+      "meaning": "更糟的；更坏的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "更糟的；更坏的"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 916.8,
+      "y": 181.7
+    },
+    {
+      "id": "worst",
+      "word": "worst",
+      "phonetic": "/wɜːrst/",
+      "phoneticUs": "/wɜːrst/",
+      "phoneticUk": "/wɜːst/",
+      "pos": "adj.",
+      "meaning": "最糟的；最坏的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "最糟的；最坏的"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 808.3,
+      "y": 200.9
+    },
+    {
+      "id": "yet",
+      "word": "yet",
+      "phonetic": "/jet/",
+      "phoneticUs": "/jet/",
+      "phoneticUk": "/jet/",
+      "pos": "conj. / adv.",
+      "meaning": "然而；却；但是；还；尚；至今",
+      "meanings": [
+        {
+          "pos": "conj.",
+          "def": "然而；却；但是"
+        },
+        {
+          "pos": "adv.",
+          "def": "还；尚；至今"
+        }
+      ],
+      "groupId": "sa3_scale",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 894.3,
+      "y": 301.4
+    },
+    {
+      "id": "against",
+      "word": "against",
+      "phonetic": "/əˈɡenst/",
+      "phoneticUs": "/əˈɡenst/",
+      "phoneticUk": "/əˈɡenst/",
+      "pos": "prep.",
+      "meaning": "反对；违背；倚靠；对抗",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "反对；违背；倚靠；对抗"
+        }
+      ],
+      "groupId": "sa3_move",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2232.3,
+      "y": 817.1
+    },
+    {
+      "id": "along",
+      "word": "along",
+      "phonetic": "/əˈlɔːŋ/",
+      "phoneticUs": "/əˈlɔːŋ/",
+      "phoneticUk": "/əˈlɒŋ/",
+      "pos": "prep. / adv.",
+      "meaning": "沿着；顺着；向前；一起",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "沿着；顺着"
+        },
+        {
+          "pos": "adv.",
+          "def": "向前；一起"
+        }
+      ],
+      "groupId": "sa3_move",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2120.7,
+      "y": 650.3
+    },
+    {
+      "id": "among",
+      "word": "among",
+      "phonetic": "/əˈmʌŋ/",
+      "phoneticUs": "/əˈmʌŋ/",
+      "phoneticUk": "/əˈmʌŋ/",
+      "pos": "prep.",
+      "meaning": "在……之中（三者及以上）",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "在……之中（三者及以上）"
+        }
+      ],
+      "groupId": "sa3_move",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2103.1,
+      "y": 832.1
+    },
+    {
+      "id": "appear",
+      "word": "appear",
+      "phonetic": "/əˈpɪr/",
+      "phoneticUs": "/əˈpɪr/",
+      "phoneticUk": "/əˈpɪə/",
+      "pos": "v.",
+      "meaning": "出现；显现；似乎",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "出现；显现；似乎"
+        }
+      ],
+      "groupId": "sa3_move",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1565.9,
+      "y": 462.7
+    },
+    {
+      "id": "arrive",
+      "word": "arrive",
+      "phonetic": "/əˈraɪv/",
+      "phoneticUs": "/əˈraɪv/",
+      "phoneticUk": "/əˈraɪv/",
+      "pos": "v.",
+      "meaning": "到达；抵达",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "到达；抵达"
+        }
+      ],
+      "groupId": "sa3_move",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1776.9,
+      "y": 487
+    },
+    {
+      "id": "away",
+      "word": "away",
+      "phonetic": "/əˈweɪ/",
+      "phoneticUs": "/əˈweɪ/",
+      "phoneticUk": "/əˈweɪ/",
+      "pos": "adv.",
+      "meaning": "在远处；离开；远离",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "在远处；离开；远离"
+        }
+      ],
+      "groupId": "sa3_move",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1980.5,
+      "y": 792.5
+    },
+    {
+      "id": "back",
+      "word": "back",
+      "phonetic": "/bæk/",
+      "phoneticUs": "/bæk/",
+      "phoneticUk": "/bæk/",
+      "pos": "adv. / n.",
+      "meaning": "向后；回原处；回报；背部；后面；背面",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "向后；回原处；回报"
+        },
+        {
+          "pos": "n.",
+          "def": "背部；后面；背面"
+        }
+      ],
+      "groupId": "sa3_move",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1833.8,
+      "y": 361
+    },
+    {
+      "id": "catch",
+      "word": "catch",
+      "phonetic": "/kætʃ/",
+      "phoneticUs": "/kætʃ/",
+      "phoneticUk": "/kætʃ/",
+      "pos": "v.",
+      "meaning": "赶上；抓住",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "赶上；抓住"
+        }
+      ],
+      "groupId": "sa3_move",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2337.1,
+      "y": 630.9
+    },
+    {
+      "id": "climb",
+      "word": "climb",
+      "phonetic": "/klaɪm/",
+      "phoneticUs": "/klaɪm/",
+      "phoneticUk": "/klaɪm/",
+      "pos": "v. / n.",
+      "meaning": "攀升；攀登；上涨；上升",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "攀升；攀登；上涨"
+        },
+        {
+          "pos": "n.",
+          "def": "攀登；上升"
+        }
+      ],
+      "groupId": "sa3_move",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2400.3,
+      "y": 551.4
+    },
+    {
+      "id": "cross",
+      "word": "cross",
+      "phonetic": "/krɔːs/",
+      "phoneticUs": "/krɔːs/",
+      "phoneticUk": "/krɒs/",
+      "pos": "v. / n.",
+      "meaning": "穿过；交叉；十字形；叉号",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "穿过；交叉"
+        },
+        {
+          "pos": "n.",
+          "def": "十字形；叉号"
+        }
+      ],
+      "groupId": "sa3_move",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2298,
+      "y": 207.6
+    },
+    {
+      "id": "disappear",
+      "word": "disappear",
+      "phonetic": "/ˌdɪsəˈpɪr/",
+      "phoneticUs": "/ˌdɪsəˈpɪr/",
+      "phoneticUk": "/ˌdɪsəˈpɪə(r)/",
+      "pos": "v.",
+      "meaning": "消失；不见",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "消失；不见"
+        }
+      ],
+      "groupId": "sa3_move",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1349.6,
+      "y": 464.5
+    },
+    {
+      "id": "enter",
+      "word": "enter",
+      "phonetic": "/ˈentər/",
+      "phoneticUs": "/ˈentər/",
+      "phoneticUk": "/ˈentə(r)/",
+      "pos": "v.",
+      "meaning": "进入；参加；输入",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "进入；参加；输入"
+        }
+      ],
+      "groupId": "sa3_move",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1719.7,
+      "y": 655.3
+    },
+    {
+      "id": "fall",
+      "word": "fall",
+      "phonetic": "/fɔːl/",
+      "phoneticUs": "/fɔːl/",
+      "phoneticUk": "/fɔːl/",
+      "pos": "v. / n.",
+      "meaning": "落下；跌倒；陷入；秋季；下降；跌落",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "落下；跌倒；陷入"
+        },
+        {
+          "pos": "n.",
+          "def": "秋季；下降；跌落"
+        }
+      ],
+      "groupId": "sa3_move",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2444.6,
+      "y": 472.3
+    },
+    {
+      "id": "fly",
+      "word": "fly",
+      "phonetic": "/flaɪ/",
+      "phoneticUs": "/flaɪ/",
+      "phoneticUk": "/flaɪ/",
+      "pos": "v.",
+      "meaning": "乘飞机出行；飞翔；飞逝",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "乘飞机出行；飞翔；飞逝"
+        }
+      ],
+      "groupId": "sa3_move",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1847.7,
+      "y": 600.7
+    },
+    {
+      "id": "follow",
+      "word": "follow",
+      "phonetic": "/ˈfɑːloʊ/",
+      "phoneticUs": "/ˈfɑːloʊ/",
+      "phoneticUk": "/ˈfɒləʊ/",
+      "pos": "v.",
+      "meaning": "跟随；遵循；理解；关注",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "跟随；遵循；理解；关注"
+        }
+      ],
+      "groupId": "sa3_move",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2231.1,
+      "y": 586.3
+    },
+    {
+      "id": "forward",
+      "word": "forward",
+      "phonetic": "/ˈfɔːrwərd/",
+      "phoneticUs": "/ˈfɔːrwərd/",
+      "phoneticUk": "/ˈfɔːwəd/",
+      "pos": "adv. / adj.",
+      "meaning": "向前；前进；往后；向前的；前瞻的",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "向前；前进；往后"
+        },
+        {
+          "pos": "adj.",
+          "def": "向前的；前瞻的"
+        }
+      ],
+      "groupId": "sa3_move",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2426.5,
+      "y": 241.9
+    },
+    {
+      "id": "hide",
+      "word": "hide",
+      "phonetic": "/haɪd/",
+      "phoneticUs": "/haɪd/",
+      "phoneticUk": "/haɪd/",
+      "pos": "v.",
+      "meaning": "隐藏；躲藏；隐瞒",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "隐藏；躲藏；隐瞒"
+        }
+      ],
+      "groupId": "sa3_move",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2364.5,
+      "y": 398.7
+    },
+    {
+      "id": "hike",
+      "word": "hike",
+      "phonetic": "/haɪk/",
+      "phoneticUs": "/haɪk/",
+      "phoneticUk": "/haɪk/",
+      "pos": "n. / v.",
+      "meaning": "远足；徒步旅行；去远足",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "远足；徒步旅行"
+        },
+        {
+          "pos": "v.",
+          "def": "去远足"
+        }
+      ],
+      "groupId": "sa3_move",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2453.7,
+      "y": 641.2
+    },
+    {
+      "id": "hit",
+      "word": "hit",
+      "phonetic": "/hɪt/",
+      "phoneticUs": "/hɪt/",
+      "phoneticUk": "/hɪt/",
+      "pos": "v. / n.",
+      "meaning": "打；击中；撞击；一击；热门歌曲",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "打；击中；撞击"
+        },
+        {
+          "pos": "n.",
+          "def": "一击；热门歌曲"
+        }
+      ],
+      "groupId": "sa3_move",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2315.5,
+      "y": 304.8
+    },
+    {
+      "id": "jump",
+      "word": "jump",
+      "phonetic": "/dʒʌmp/",
+      "phoneticUs": "/dʒʌmp/",
+      "phoneticUk": "/dʒʌmp/",
+      "pos": "v. / n.",
+      "meaning": "跳；跳跃",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "跳；跳跃"
+        },
+        {
+          "pos": "n.",
+          "def": "跳跃"
+        }
+      ],
+      "groupId": "sa3_move",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2218.5,
+      "y": 478
+    },
+    {
+      "id": "lead",
+      "word": "lead",
+      "phonetic": "/liːd/",
+      "phoneticUs": "/liːd/",
+      "phoneticUk": "/liːd/",
+      "pos": "v. / n.",
+      "meaning": "主持；领导；带领；导致（lead to）；领先地位；榜样；线索",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "主持；领导；带领；导致（lead to）"
+        },
+        {
+          "pos": "n.",
+          "def": "领先地位；榜样；线索"
+        }
+      ],
+      "groupId": "sa3_move",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2397.6,
+      "y": 735.7
+    },
+    {
+      "id": "lose",
+      "word": "lose",
+      "phonetic": "/luːz/",
+      "phoneticUs": "/luːz/",
+      "phoneticUk": "/luːz/",
+      "pos": "v.",
+      "meaning": "失去；输掉；迷路；减少",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "失去；输掉；迷路；减少"
+        }
+      ],
+      "groupId": "sa3_move",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2102.8,
+      "y": 330.6
+    },
+    {
+      "id": "move",
+      "word": "move",
+      "phonetic": "/muːv/",
+      "phoneticUs": "/muːv/",
+      "phoneticUk": "/muːv/",
+      "pos": "v. / n.",
+      "meaning": "移动；活动；搬家；感动；举动；步骤",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "移动；活动；搬家；感动"
+        },
+        {
+          "pos": "n.",
+          "def": "举动；步骤；搬家"
+        }
+      ],
+      "groupId": "sa3_move",
+      "isCenter": true,
+      "cefr": "A1",
+      "x": 2015.7,
+      "y": 481.2
+    },
+    {
+      "id": "pass",
+      "word": "pass",
+      "phonetic": "/pæs/",
+      "phoneticUs": "/pæs/",
+      "phoneticUk": "/pɑːs/",
+      "pos": "v. / n.",
+      "meaning": "通过；传递；经过；通行证；及格；通道",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "通过；传递；经过"
+        },
+        {
+          "pos": "n.",
+          "def": "通行证；及格；通道"
+        }
+      ],
+      "groupId": "sa3_move",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2220.4,
+      "y": 365.7
+    },
+    {
+      "id": "race",
+      "word": "race",
+      "phonetic": "/reɪs/",
+      "phoneticUs": "/reɪs/",
+      "phoneticUk": "/reɪs/",
+      "pos": "n. / v.",
+      "meaning": "赛跑；竞争；种族；竞赛；疾驰",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "赛跑；竞争；种族"
+        },
+        {
+          "pos": "v.",
+          "def": "竞赛；疾驰"
+        }
+      ],
+      "groupId": "sa3_move",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2186,
+      "y": 186.7
+    },
+    {
+      "id": "reach",
+      "word": "reach",
+      "phonetic": "/riːtʃ/",
+      "phoneticUs": "/riːtʃ/",
+      "phoneticUk": "/riːtʃ/",
+      "pos": "v. / n.",
+      "meaning": "到达；达到；联系到；伸手够；范围；触及范围",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "到达；达到；联系到；伸手够"
+        },
+        {
+          "pos": "n.",
+          "def": "范围；触及范围"
+        }
+      ],
+      "groupId": "sa3_move",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1696.8,
+      "y": 326.6
+    },
+    {
+      "id": "return",
+      "word": "return",
+      "phonetic": "/rɪˈtɜːrn/",
+      "phoneticUs": "/rɪˈtɜːrn/",
+      "phoneticUk": "/rɪˈtɜːn/",
+      "pos": "v. / n.",
+      "meaning": "返回；归还；回报；收益",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "返回；归还；回报"
+        },
+        {
+          "pos": "n.",
+          "def": "返回；回报；收益"
+        }
+      ],
+      "groupId": "sa3_move",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1590.9,
+      "y": 600.8
+    },
+    {
+      "id": "running",
+      "word": "running",
+      "phonetic": "/ˈrʌnɪŋ/",
+      "phoneticUs": "/ˈrʌnɪŋ/",
+      "phoneticUk": "/ˈrʌnɪŋ/",
+      "pos": "v. / n.",
+      "meaning": "跑；奔跑（run 的现在分词）；跑步",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "跑；奔跑（run 的现在分词）"
+        },
+        {
+          "pos": "n.",
+          "def": "跑步"
+        }
+      ],
+      "groupId": "sa3_move",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2069.7,
+      "y": 231.1
+    },
+    {
+      "id": "sail",
+      "word": "sail",
+      "phonetic": "/seɪl/",
+      "phoneticUs": "/seɪl/",
+      "phoneticUk": "/seɪl/",
+      "pos": "v. / n.",
+      "meaning": "航行；乘船行驶；船帆；航程",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "航行；乘船行驶"
+        },
+        {
+          "pos": "n.",
+          "def": "船帆；航程"
+        }
+      ],
+      "groupId": "sa3_move",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2002.6,
+      "y": 127.5
+    },
+    {
+      "id": "sailing",
+      "word": "sailing",
+      "phonetic": "/ˈseɪlɪŋ/",
+      "phoneticUs": "/ˈseɪlɪŋ/",
+      "phoneticUk": "/ˈseɪlɪŋ/",
+      "pos": "n.",
+      "meaning": "帆船运动；航行",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "帆船运动；航行"
+        }
+      ],
+      "groupId": "sa3_move",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1859.8,
+      "y": 147
+    },
+    {
+      "id": "straight",
+      "word": "straight",
+      "phonetic": "/streɪt/",
+      "phoneticUs": "/streɪt/",
+      "phoneticUk": "/streɪt/",
+      "pos": "adv. / adj.",
+      "meaning": "笔直地；直接地；直的；坦率的",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "笔直地；直接地"
+        },
+        {
+          "pos": "adj.",
+          "def": "直的；坦率的"
+        }
+      ],
+      "groupId": "sa3_move",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2458.3,
+      "y": 333.6
+    },
+    {
+      "id": "swim",
+      "word": "swim",
+      "phonetic": "/swɪm/",
+      "phoneticUs": "/swɪm/",
+      "phoneticUk": "/swɪm/",
+      "pos": "v. / n.",
+      "meaning": "游泳；游动",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "游泳；游动"
+        },
+        {
+          "pos": "n.",
+          "def": "游泳"
+        }
+      ],
+      "groupId": "sa3_move",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1954.7,
+      "y": 300.6
+    },
+    {
+      "id": "tour",
+      "word": "tour",
+      "phonetic": "/tʊr/",
+      "phoneticUs": "/tʊr/",
+      "phoneticUk": "/tʊə(r)/",
+      "pos": "n.",
+      "meaning": "游览；观光；巡演",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "游览；观光；巡演"
+        }
+      ],
+      "groupId": "sa3_move",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2288.7,
+      "y": 733.1
+    },
+    {
+      "id": "towards",
+      "word": "towards",
+      "phonetic": "/tɔːrdz/",
+      "phoneticUs": "/tɔːrdz/",
+      "phoneticUk": "/təˈwɔːdz/",
+      "pos": "prep.",
+      "meaning": "朝；向；对于",
+      "meanings": [
+        {
+          "pos": "prep.",
+          "def": "朝；向；对于"
+        }
+      ],
+      "groupId": "sa3_move",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1906.8,
+      "y": 703.6
+    },
+    {
+      "id": "track",
+      "word": "track",
+      "phonetic": "/træk/",
+      "phoneticUs": "/træk/",
+      "phoneticUk": "/træk/",
+      "pos": "n. / v.",
+      "meaning": "轨道；轨迹；路径；追踪；跟踪",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "轨道；轨迹；路径"
+        },
+        {
+          "pos": "v.",
+          "def": "追踪；跟踪"
+        }
+      ],
+      "groupId": "sa3_move",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2156.5,
+      "y": 739.2
+    },
+    {
+      "id": "watch",
+      "word": "watch",
+      "phonetic": "/wɑːtʃ/",
+      "phoneticUs": "/wɑːtʃ/",
+      "phoneticUk": "/wɒtʃ/",
+      "pos": "v. / n.",
+      "meaning": "观看；注视；留意；手表；值班；观察",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "观看；注视；留意"
+        },
+        {
+          "pos": "n.",
+          "def": "手表；值班；观察"
+        }
+      ],
+      "groupId": "sa3_move",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2023.4,
+      "y": 695.6
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_1",
+      "source": "clothes",
+      "target": "clothing",
+      "groupId": "sa3_clothes",
+      "relation": "topic"
+    },
+    {
+      "id": "e_2",
+      "source": "clothes",
+      "target": "wear",
+      "groupId": "sa3_clothes",
+      "relation": "topic"
+    },
+    {
+      "id": "e_3",
+      "source": "clothes",
+      "target": "shirt",
+      "groupId": "sa3_clothes",
+      "relation": "topic"
+    },
+    {
+      "id": "e_4",
+      "source": "clothes",
+      "target": "trousers",
+      "groupId": "sa3_clothes",
+      "relation": "topic"
+    },
+    {
+      "id": "e_5",
+      "source": "clothes",
+      "target": "coat",
+      "groupId": "sa3_clothes",
+      "relation": "topic"
+    },
+    {
+      "id": "e_6",
+      "source": "clothes",
+      "target": "shoe",
+      "groupId": "sa3_clothes",
+      "relation": "topic"
+    },
+    {
+      "id": "e_7",
+      "source": "clothes",
+      "target": "pair",
+      "groupId": "sa3_clothes",
+      "relation": "topic"
+    },
+    {
+      "id": "e_8",
+      "source": "wear",
+      "target": "uniform",
+      "groupId": "sa3_clothes",
+      "relation": "topic"
+    },
+    {
+      "id": "e_9",
+      "source": "wear",
+      "target": "dress",
+      "groupId": "sa3_clothes",
+      "relation": "topic"
+    },
+    {
+      "id": "e_10",
+      "source": "wear",
+      "target": "skirt",
+      "groupId": "sa3_clothes",
+      "relation": "topic"
+    },
+    {
+      "id": "e_11",
+      "source": "wear",
+      "target": "suit",
+      "groupId": "sa3_clothes",
+      "relation": "topic"
+    },
+    {
+      "id": "e_12",
+      "source": "wear",
+      "target": "tie",
+      "groupId": "sa3_clothes",
+      "relation": "topic"
+    },
+    {
+      "id": "e_13",
+      "source": "shirt",
+      "target": "t-shirt",
+      "groupId": "sa3_clothes",
+      "relation": "topic"
+    },
+    {
+      "id": "e_14",
+      "source": "shirt",
+      "target": "sweater",
+      "groupId": "sa3_clothes",
+      "relation": "topic"
+    },
+    {
+      "id": "e_15",
+      "source": "shirt",
+      "target": "top",
+      "groupId": "sa3_clothes",
+      "relation": "topic"
+    },
+    {
+      "id": "e_16",
+      "source": "shirt",
+      "target": "button",
+      "groupId": "sa3_clothes",
+      "relation": "topic"
+    },
+    {
+      "id": "e_17",
+      "source": "shirt",
+      "target": "pocket",
+      "groupId": "sa3_clothes",
+      "relation": "topic"
+    },
+    {
+      "id": "e_18",
+      "source": "trousers",
+      "target": "pants",
+      "groupId": "sa3_clothes",
+      "relation": "topic"
+    },
+    {
+      "id": "e_19",
+      "source": "trousers",
+      "target": "jeans",
+      "groupId": "sa3_clothes",
+      "relation": "topic"
+    },
+    {
+      "id": "e_20",
+      "source": "coat",
+      "target": "jacket",
+      "groupId": "sa3_clothes",
+      "relation": "topic"
+    },
+    {
+      "id": "e_21",
+      "source": "coat",
+      "target": "hat",
+      "groupId": "sa3_clothes",
+      "relation": "topic"
+    },
+    {
+      "id": "e_22",
+      "source": "shoe",
+      "target": "boot",
+      "groupId": "sa3_clothes",
+      "relation": "topic"
+    },
+    {
+      "id": "e_23",
+      "source": "shoe",
+      "target": "trainer",
+      "groupId": "sa3_clothes",
+      "relation": "topic"
+    },
+    {
+      "id": "e_24",
+      "source": "shoe",
+      "target": "sock",
+      "groupId": "sa3_clothes",
+      "relation": "topic"
+    },
+    {
+      "id": "e_25",
+      "source": "pair",
+      "target": "jewellery",
+      "groupId": "sa3_clothes",
+      "relation": "topic"
+    },
+    {
+      "id": "e_26",
+      "source": "pair",
+      "target": "ring",
+      "groupId": "sa3_clothes",
+      "relation": "topic"
+    },
+    {
+      "id": "e_27",
+      "source": "jeans",
+      "target": "belt",
+      "groupId": "sa3_clothes",
+      "relation": "topic"
+    },
+    {
+      "id": "e_28",
+      "source": "fashion",
+      "target": "style",
+      "groupId": "sa3_style",
+      "relation": "topic"
+    },
+    {
+      "id": "e_29",
+      "source": "fashion",
+      "target": "appearance",
+      "groupId": "sa3_style",
+      "relation": "topic"
+    },
+    {
+      "id": "e_30",
+      "source": "fashion",
+      "target": "formal",
+      "groupId": "sa3_style",
+      "relation": "topic"
+    },
+    {
+      "id": "e_31",
+      "source": "fashion",
+      "target": "shape",
+      "groupId": "sa3_style",
+      "relation": "topic"
+    },
+    {
+      "id": "e_32",
+      "source": "fashion",
+      "target": "gold",
+      "groupId": "sa3_style",
+      "relation": "topic"
+    },
+    {
+      "id": "e_33",
+      "source": "fashion",
+      "target": "amazing",
+      "groupId": "sa3_style",
+      "relation": "topic"
+    },
+    {
+      "id": "e_34",
+      "source": "fashion",
+      "target": "polite",
+      "groupId": "sa3_style",
+      "relation": "topic"
+    },
+    {
+      "id": "e_35",
+      "source": "style",
+      "target": "model",
+      "groupId": "sa3_style",
+      "relation": "topic"
+    },
+    {
+      "id": "e_36",
+      "source": "style",
+      "target": "pattern",
+      "groupId": "sa3_style",
+      "relation": "topic"
+    },
+    {
+      "id": "e_37",
+      "source": "style",
+      "target": "material",
+      "groupId": "sa3_style",
+      "relation": "topic"
+    },
+    {
+      "id": "e_38",
+      "source": "style",
+      "target": "size",
+      "groupId": "sa3_style",
+      "relation": "topic"
+    },
+    {
+      "id": "e_39",
+      "source": "style",
+      "target": "expression",
+      "groupId": "sa3_style",
+      "relation": "topic"
+    },
+    {
+      "id": "e_40",
+      "source": "appearance",
+      "target": "tall",
+      "groupId": "sa3_style",
+      "relation": "topic"
+    },
+    {
+      "id": "e_41",
+      "source": "appearance",
+      "target": "blonde",
+      "groupId": "sa3_style",
+      "relation": "topic"
+    },
+    {
+      "id": "e_42",
+      "source": "appearance",
+      "target": "curly",
+      "groupId": "sa3_style",
+      "relation": "topic"
+    },
+    {
+      "id": "e_43",
+      "source": "appearance",
+      "target": "attractive",
+      "groupId": "sa3_style",
+      "relation": "topic"
+    },
+    {
+      "id": "e_44",
+      "source": "formal",
+      "target": "informal",
+      "groupId": "sa3_style",
+      "relation": "topic"
+    },
+    {
+      "id": "e_45",
+      "source": "shape",
+      "target": "circle",
+      "groupId": "sa3_style",
+      "relation": "topic"
+    },
+    {
+      "id": "e_46",
+      "source": "shape",
+      "target": "round",
+      "groupId": "sa3_style",
+      "relation": "topic"
+    },
+    {
+      "id": "e_47",
+      "source": "shape",
+      "target": "square",
+      "groupId": "sa3_style",
+      "relation": "topic"
+    },
+    {
+      "id": "e_48",
+      "source": "gold",
+      "target": "silver",
+      "groupId": "sa3_style",
+      "relation": "topic"
+    },
+    {
+      "id": "e_49",
+      "source": "amazing",
+      "target": "brilliant",
+      "groupId": "sa3_style",
+      "relation": "topic"
+    },
+    {
+      "id": "e_50",
+      "source": "amazing",
+      "target": "excellent",
+      "groupId": "sa3_style",
+      "relation": "topic"
+    },
+    {
+      "id": "e_51",
+      "source": "amazing",
+      "target": "creative",
+      "groupId": "sa3_style",
+      "relation": "topic"
+    },
+    {
+      "id": "e_52",
+      "source": "amazing",
+      "target": "clever",
+      "groupId": "sa3_style",
+      "relation": "topic"
+    },
+    {
+      "id": "e_53",
+      "source": "amazing",
+      "target": "fair",
+      "groupId": "sa3_style",
+      "relation": "topic"
+    },
+    {
+      "id": "e_54",
+      "source": "amazing",
+      "target": "luck",
+      "groupId": "sa3_style",
+      "relation": "topic"
+    },
+    {
+      "id": "e_55",
+      "source": "polite",
+      "target": "rude",
+      "groupId": "sa3_style",
+      "relation": "topic"
+    },
+    {
+      "id": "e_56",
+      "source": "polite",
+      "target": "careful",
+      "groupId": "sa3_style",
+      "relation": "topic"
+    },
+    {
+      "id": "e_57",
+      "source": "polite",
+      "target": "lazy",
+      "groupId": "sa3_style",
+      "relation": "topic"
+    },
+    {
+      "id": "e_58",
+      "source": "polite",
+      "target": "crazy",
+      "groupId": "sa3_style",
+      "relation": "topic"
+    },
+    {
+      "id": "e_59",
+      "source": "polite",
+      "target": "stupid",
+      "groupId": "sa3_style",
+      "relation": "topic"
+    },
+    {
+      "id": "e_60",
+      "source": "attractive",
+      "target": "beautiful",
+      "groupId": "sa3_style",
+      "relation": "topic"
+    },
+    {
+      "id": "e_61",
+      "source": "attractive",
+      "target": "pretty",
+      "groupId": "sa3_style",
+      "relation": "topic"
+    },
+    {
+      "id": "e_62",
+      "source": "attractive",
+      "target": "lovely",
+      "groupId": "sa3_style",
+      "relation": "topic"
+    },
+    {
+      "id": "e_63",
+      "source": "luck",
+      "target": "lucky",
+      "groupId": "sa3_style",
+      "relation": "topic"
+    },
+    {
+      "id": "e_64",
+      "source": "careful",
+      "target": "carefully",
+      "groupId": "sa3_style",
+      "relation": "topic"
+    },
+    {
+      "id": "e_65",
+      "source": "city",
+      "target": "town",
+      "groupId": "sa3_city",
+      "relation": "topic"
+    },
+    {
+      "id": "e_66",
+      "source": "city",
+      "target": "village",
+      "groupId": "sa3_city",
+      "relation": "topic"
+    },
+    {
+      "id": "e_67",
+      "source": "city",
+      "target": "capital",
+      "groupId": "sa3_city",
+      "relation": "topic"
+    },
+    {
+      "id": "e_68",
+      "source": "city",
+      "target": "building",
+      "groupId": "sa3_city",
+      "relation": "topic"
+    },
+    {
+      "id": "e_69",
+      "source": "city",
+      "target": "museum",
+      "groupId": "sa3_city",
+      "relation": "topic"
+    },
+    {
+      "id": "e_70",
+      "source": "city",
+      "target": "beach",
+      "groupId": "sa3_city",
+      "relation": "topic"
+    },
+    {
+      "id": "e_71",
+      "source": "city",
+      "target": "area",
+      "groupId": "sa3_city",
+      "relation": "topic"
+    },
+    {
+      "id": "e_72",
+      "source": "building",
+      "target": "architecture",
+      "groupId": "sa3_city",
+      "relation": "topic"
+    },
+    {
+      "id": "e_73",
+      "source": "building",
+      "target": "tower",
+      "groupId": "sa3_city",
+      "relation": "topic"
+    },
+    {
+      "id": "e_74",
+      "source": "building",
+      "target": "bridge",
+      "groupId": "sa3_city",
+      "relation": "topic"
+    },
+    {
+      "id": "e_75",
+      "source": "building",
+      "target": "station",
+      "groupId": "sa3_city",
+      "relation": "topic"
+    },
+    {
+      "id": "e_76",
+      "source": "building",
+      "target": "factory",
+      "groupId": "sa3_city",
+      "relation": "topic"
+    },
+    {
+      "id": "e_77",
+      "source": "building",
+      "target": "prison",
+      "groupId": "sa3_city",
+      "relation": "topic"
+    },
+    {
+      "id": "e_78",
+      "source": "building",
+      "target": "ancient",
+      "groupId": "sa3_city",
+      "relation": "topic"
+    },
+    {
+      "id": "e_79",
+      "source": "museum",
+      "target": "gallery",
+      "groupId": "sa3_city",
+      "relation": "topic"
+    },
+    {
+      "id": "e_80",
+      "source": "museum",
+      "target": "theatre",
+      "groupId": "sa3_city",
+      "relation": "topic"
+    },
+    {
+      "id": "e_81",
+      "source": "museum",
+      "target": "cinema",
+      "groupId": "sa3_city",
+      "relation": "topic"
+    },
+    {
+      "id": "e_82",
+      "source": "museum",
+      "target": "club",
+      "groupId": "sa3_city",
+      "relation": "topic"
+    },
+    {
+      "id": "e_83",
+      "source": "museum",
+      "target": "gym",
+      "groupId": "sa3_city",
+      "relation": "topic"
+    },
+    {
+      "id": "e_84",
+      "source": "museum",
+      "target": "pool",
+      "groupId": "sa3_city",
+      "relation": "topic"
+    },
+    {
+      "id": "e_85",
+      "source": "beach",
+      "target": "island",
+      "groupId": "sa3_city",
+      "relation": "topic"
+    },
+    {
+      "id": "e_86",
+      "source": "beach",
+      "target": "lake",
+      "groupId": "sa3_city",
+      "relation": "topic"
+    },
+    {
+      "id": "e_87",
+      "source": "beach",
+      "target": "river",
+      "groupId": "sa3_city",
+      "relation": "topic"
+    },
+    {
+      "id": "e_88",
+      "source": "beach",
+      "target": "hill",
+      "groupId": "sa3_city",
+      "relation": "topic"
+    },
+    {
+      "id": "e_89",
+      "source": "beach",
+      "target": "valley",
+      "groupId": "sa3_city",
+      "relation": "topic"
+    },
+    {
+      "id": "e_90",
+      "source": "beach",
+      "target": "forest",
+      "groupId": "sa3_city",
+      "relation": "topic"
+    },
+    {
+      "id": "e_91",
+      "source": "area",
+      "target": "place",
+      "groupId": "sa3_city",
+      "relation": "topic"
+    },
+    {
+      "id": "e_92",
+      "source": "area",
+      "target": "centre",
+      "groupId": "sa3_city",
+      "relation": "topic"
+    },
+    {
+      "id": "e_93",
+      "source": "area",
+      "target": "space",
+      "groupId": "sa3_city",
+      "relation": "topic"
+    },
+    {
+      "id": "e_94",
+      "source": "area",
+      "target": "ground",
+      "groupId": "sa3_city",
+      "relation": "topic"
+    },
+    {
+      "id": "e_95",
+      "source": "ancient",
+      "target": "castle",
+      "groupId": "sa3_city",
+      "relation": "topic"
+    },
+    {
+      "id": "e_96",
+      "source": "ancient",
+      "target": "palace",
+      "groupId": "sa3_city",
+      "relation": "topic"
+    },
+    {
+      "id": "e_97",
+      "source": "ancient",
+      "target": "church",
+      "groupId": "sa3_city",
+      "relation": "topic"
+    },
+    {
+      "id": "e_98",
+      "source": "ancient",
+      "target": "traditional",
+      "groupId": "sa3_city",
+      "relation": "topic"
+    },
+    {
+      "id": "e_99",
+      "source": "traditional",
+      "target": "modern",
+      "groupId": "sa3_city",
+      "relation": "topic"
+    },
+    {
+      "id": "e_100",
+      "source": "travel",
+      "target": "transport",
+      "groupId": "sa3_transport",
+      "relation": "topic"
+    },
+    {
+      "id": "e_101",
+      "source": "travel",
+      "target": "drive",
+      "groupId": "sa3_transport",
+      "relation": "topic"
+    },
+    {
+      "id": "e_102",
+      "source": "travel",
+      "target": "bicycle",
+      "groupId": "sa3_transport",
+      "relation": "topic"
+    },
+    {
+      "id": "e_103",
+      "source": "travel",
+      "target": "railway",
+      "groupId": "sa3_transport",
+      "relation": "topic"
+    },
+    {
+      "id": "e_104",
+      "source": "travel",
+      "target": "airline",
+      "groupId": "sa3_transport",
+      "relation": "topic"
+    },
+    {
+      "id": "e_105",
+      "source": "travel",
+      "target": "boat",
+      "groupId": "sa3_transport",
+      "relation": "topic"
+    },
+    {
+      "id": "e_106",
+      "source": "transport",
+      "target": "vehicle",
+      "groupId": "sa3_transport",
+      "relation": "topic"
+    },
+    {
+      "id": "e_107",
+      "source": "transport",
+      "target": "wheel",
+      "groupId": "sa3_transport",
+      "relation": "topic"
+    },
+    {
+      "id": "e_108",
+      "source": "transport",
+      "target": "traffic",
+      "groupId": "sa3_transport",
+      "relation": "topic"
+    },
+    {
+      "id": "e_109",
+      "source": "drive",
+      "target": "driver",
+      "groupId": "sa3_transport",
+      "relation": "topic"
+    },
+    {
+      "id": "e_110",
+      "source": "drive",
+      "target": "driving",
+      "groupId": "sa3_transport",
+      "relation": "topic"
+    },
+    {
+      "id": "e_111",
+      "source": "drive",
+      "target": "taxi",
+      "groupId": "sa3_transport",
+      "relation": "topic"
+    },
+    {
+      "id": "e_112",
+      "source": "drive",
+      "target": "van",
+      "groupId": "sa3_transport",
+      "relation": "topic"
+    },
+    {
+      "id": "e_113",
+      "source": "drive",
+      "target": "truck",
+      "groupId": "sa3_transport",
+      "relation": "topic"
+    },
+    {
+      "id": "e_114",
+      "source": "drive",
+      "target": "lorry",
+      "groupId": "sa3_transport",
+      "relation": "topic"
+    },
+    {
+      "id": "e_115",
+      "source": "bicycle",
+      "target": "bike",
+      "groupId": "sa3_transport",
+      "relation": "topic"
+    },
+    {
+      "id": "e_116",
+      "source": "bicycle",
+      "target": "cycle",
+      "groupId": "sa3_transport",
+      "relation": "topic"
+    },
+    {
+      "id": "e_117",
+      "source": "bicycle",
+      "target": "motorcycle",
+      "groupId": "sa3_transport",
+      "relation": "topic"
+    },
+    {
+      "id": "e_118",
+      "source": "bicycle",
+      "target": "ride",
+      "groupId": "sa3_transport",
+      "relation": "topic"
+    },
+    {
+      "id": "e_119",
+      "source": "railway",
+      "target": "underground",
+      "groupId": "sa3_transport",
+      "relation": "topic"
+    },
+    {
+      "id": "e_120",
+      "source": "railway",
+      "target": "seat",
+      "groupId": "sa3_transport",
+      "relation": "topic"
+    },
+    {
+      "id": "e_121",
+      "source": "railway",
+      "target": "passenger",
+      "groupId": "sa3_transport",
+      "relation": "topic"
+    },
+    {
+      "id": "e_122",
+      "source": "airline",
+      "target": "plane",
+      "groupId": "sa3_transport",
+      "relation": "topic"
+    },
+    {
+      "id": "e_123",
+      "source": "airline",
+      "target": "pilot",
+      "groupId": "sa3_transport",
+      "relation": "topic"
+    },
+    {
+      "id": "e_124",
+      "source": "airline",
+      "target": "flight",
+      "groupId": "sa3_transport",
+      "relation": "topic"
+    },
+    {
+      "id": "e_125",
+      "source": "airline",
+      "target": "flying",
+      "groupId": "sa3_transport",
+      "relation": "topic"
+    },
+    {
+      "id": "e_126",
+      "source": "boat",
+      "target": "ship",
+      "groupId": "sa3_transport",
+      "relation": "topic"
+    },
+    {
+      "id": "e_127",
+      "source": "vehicle",
+      "target": "petrol",
+      "groupId": "sa3_transport",
+      "relation": "topic"
+    },
+    {
+      "id": "e_128",
+      "source": "road",
+      "target": "way",
+      "groupId": "sa3_direction",
+      "relation": "topic"
+    },
+    {
+      "id": "e_129",
+      "source": "road",
+      "target": "direction",
+      "groupId": "sa3_direction",
+      "relation": "topic"
+    },
+    {
+      "id": "e_130",
+      "source": "road",
+      "target": "map",
+      "groupId": "sa3_direction",
+      "relation": "topic"
+    },
+    {
+      "id": "e_131",
+      "source": "road",
+      "target": "front",
+      "groupId": "sa3_direction",
+      "relation": "topic"
+    },
+    {
+      "id": "e_132",
+      "source": "road",
+      "target": "near",
+      "groupId": "sa3_direction",
+      "relation": "topic"
+    },
+    {
+      "id": "e_133",
+      "source": "road",
+      "target": "anywhere",
+      "groupId": "sa3_direction",
+      "relation": "topic"
+    },
+    {
+      "id": "e_134",
+      "source": "direction",
+      "target": "north",
+      "groupId": "sa3_direction",
+      "relation": "topic"
+    },
+    {
+      "id": "e_135",
+      "source": "direction",
+      "target": "south",
+      "groupId": "sa3_direction",
+      "relation": "topic"
+    },
+    {
+      "id": "e_136",
+      "source": "direction",
+      "target": "east",
+      "groupId": "sa3_direction",
+      "relation": "topic"
+    },
+    {
+      "id": "e_137",
+      "source": "direction",
+      "target": "west",
+      "groupId": "sa3_direction",
+      "relation": "topic"
+    },
+    {
+      "id": "e_138",
+      "source": "front",
+      "target": "behind",
+      "groupId": "sa3_direction",
+      "relation": "topic"
+    },
+    {
+      "id": "e_139",
+      "source": "front",
+      "target": "opposite",
+      "groupId": "sa3_direction",
+      "relation": "topic"
+    },
+    {
+      "id": "e_140",
+      "source": "front",
+      "target": "between",
+      "groupId": "sa3_direction",
+      "relation": "topic"
+    },
+    {
+      "id": "e_141",
+      "source": "front",
+      "target": "side",
+      "groupId": "sa3_direction",
+      "relation": "topic"
+    },
+    {
+      "id": "e_142",
+      "source": "near",
+      "target": "far",
+      "groupId": "sa3_direction",
+      "relation": "topic"
+    },
+    {
+      "id": "e_143",
+      "source": "near",
+      "target": "across",
+      "groupId": "sa3_direction",
+      "relation": "topic"
+    },
+    {
+      "id": "e_144",
+      "source": "near",
+      "target": "around",
+      "groupId": "sa3_direction",
+      "relation": "topic"
+    },
+    {
+      "id": "e_145",
+      "source": "near",
+      "target": "through",
+      "groupId": "sa3_direction",
+      "relation": "topic"
+    },
+    {
+      "id": "e_146",
+      "source": "anywhere",
+      "target": "everywhere",
+      "groupId": "sa3_direction",
+      "relation": "topic"
+    },
+    {
+      "id": "e_147",
+      "source": "anywhere",
+      "target": "nowhere",
+      "groupId": "sa3_direction",
+      "relation": "topic"
+    },
+    {
+      "id": "e_148",
+      "source": "anywhere",
+      "target": "somewhere",
+      "groupId": "sa3_direction",
+      "relation": "topic"
+    },
+    {
+      "id": "e_149",
+      "source": "side",
+      "target": "above",
+      "groupId": "sa3_direction",
+      "relation": "topic"
+    },
+    {
+      "id": "e_150",
+      "source": "side",
+      "target": "below",
+      "groupId": "sa3_direction",
+      "relation": "topic"
+    },
+    {
+      "id": "e_151",
+      "source": "trip",
+      "target": "journey",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_152",
+      "source": "trip",
+      "target": "holiday",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_153",
+      "source": "trip",
+      "target": "tourist",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_154",
+      "source": "trip",
+      "target": "airport",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_155",
+      "source": "trip",
+      "target": "hotel",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_156",
+      "source": "trip",
+      "target": "weather",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_157",
+      "source": "trip",
+      "target": "month",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_158",
+      "source": "trip",
+      "target": "photo",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_159",
+      "source": "holiday",
+      "target": "vacation",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_160",
+      "source": "holiday",
+      "target": "abroad",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_161",
+      "source": "holiday",
+      "target": "country",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_162",
+      "source": "holiday",
+      "target": "region",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_163",
+      "source": "holiday",
+      "target": "foreign",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_164",
+      "source": "tourist",
+      "target": "tourism",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_165",
+      "source": "tourist",
+      "target": "traveller",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_166",
+      "source": "tourist",
+      "target": "visitor",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_167",
+      "source": "tourist",
+      "target": "visit",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_168",
+      "source": "tourist",
+      "target": "guide",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_169",
+      "source": "tourist",
+      "target": "festival",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_170",
+      "source": "airport",
+      "target": "passport",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_171",
+      "source": "airport",
+      "target": "ticket",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_172",
+      "source": "airport",
+      "target": "platform",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_173",
+      "source": "airport",
+      "target": "parking",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_174",
+      "source": "airport",
+      "target": "route",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_175",
+      "source": "airport",
+      "target": "crowded",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_176",
+      "source": "hotel",
+      "target": "reception",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_177",
+      "source": "hotel",
+      "target": "single",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_178",
+      "source": "hotel",
+      "target": "pack",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_179",
+      "source": "hotel",
+      "target": "leave",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_180",
+      "source": "hotel",
+      "target": "lost",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_181",
+      "source": "hotel",
+      "target": "last",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_182",
+      "source": "weather",
+      "target": "season",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_183",
+      "source": "weather",
+      "target": "sun",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_184",
+      "source": "weather",
+      "target": "rain",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_185",
+      "source": "weather",
+      "target": "wind",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_186",
+      "source": "weather",
+      "target": "sky",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_187",
+      "source": "weather",
+      "target": "camp",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_188",
+      "source": "month",
+      "target": "date",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_189",
+      "source": "month",
+      "target": "march",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_190",
+      "source": "month",
+      "target": "april",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_191",
+      "source": "month",
+      "target": "june",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_192",
+      "source": "month",
+      "target": "july",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_193",
+      "source": "month",
+      "target": "august",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_194",
+      "source": "photo",
+      "target": "photograph",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_195",
+      "source": "photo",
+      "target": "picture",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_196",
+      "source": "photo",
+      "target": "view",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_197",
+      "source": "photo",
+      "target": "scene",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_198",
+      "source": "foreign",
+      "target": "international",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_199",
+      "source": "season",
+      "target": "spring",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_200",
+      "source": "season",
+      "target": "summer",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_201",
+      "source": "season",
+      "target": "autumn",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_202",
+      "source": "season",
+      "target": "winter",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_203",
+      "source": "sun",
+      "target": "sunny",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_204",
+      "source": "sun",
+      "target": "clear",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_205",
+      "source": "sun",
+      "target": "cloud",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_206",
+      "source": "rain",
+      "target": "storm",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_207",
+      "source": "rain",
+      "target": "snow",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_208",
+      "source": "sky",
+      "target": "moon",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_209",
+      "source": "sky",
+      "target": "star",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_210",
+      "source": "camp",
+      "target": "camping",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_211",
+      "source": "camp",
+      "target": "kilometre",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_212",
+      "source": "camp",
+      "target": "metre",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_213",
+      "source": "camp",
+      "target": "mile",
+      "groupId": "sa3_trip",
+      "relation": "topic"
+    },
+    {
+      "id": "e_214",
+      "source": "level",
+      "target": "high",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_215",
+      "source": "level",
+      "target": "large",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_216",
+      "source": "level",
+      "target": "many",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_217",
+      "source": "level",
+      "target": "better",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_218",
+      "source": "level",
+      "target": "speed",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_219",
+      "source": "level",
+      "target": "thirteen",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_220",
+      "source": "level",
+      "target": "almost",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_221",
+      "source": "level",
+      "target": "part",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_222",
+      "source": "high",
+      "target": "low",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_223",
+      "source": "high",
+      "target": "deep",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_224",
+      "source": "high",
+      "target": "middle",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_225",
+      "source": "high",
+      "target": "bottom",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_226",
+      "source": "large",
+      "target": "huge",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_227",
+      "source": "large",
+      "target": "enormous",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_228",
+      "source": "large",
+      "target": "little",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_229",
+      "source": "large",
+      "target": "bit",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_230",
+      "source": "large",
+      "target": "extra",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_231",
+      "source": "large",
+      "target": "whole",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_232",
+      "source": "many",
+      "target": "much",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_233",
+      "source": "many",
+      "target": "few",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_234",
+      "source": "many",
+      "target": "lot",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_235",
+      "source": "many",
+      "target": "quantity",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_236",
+      "source": "many",
+      "target": "variety",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_237",
+      "source": "many",
+      "target": "average",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_238",
+      "source": "better",
+      "target": "best",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_239",
+      "source": "better",
+      "target": "less",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_240",
+      "source": "better",
+      "target": "least",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_241",
+      "source": "better",
+      "target": "worse",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_242",
+      "source": "better",
+      "target": "worst",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_243",
+      "source": "speed",
+      "target": "distance",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_244",
+      "source": "speed",
+      "target": "rate",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_245",
+      "source": "speed",
+      "target": "quick",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_246",
+      "source": "speed",
+      "target": "quickly",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_247",
+      "source": "speed",
+      "target": "step",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_248",
+      "source": "speed",
+      "target": "unit",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_249",
+      "source": "thirteen",
+      "target": "fourteen",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_250",
+      "source": "thirteen",
+      "target": "sixteen",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_251",
+      "source": "thirteen",
+      "target": "seventeen",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_252",
+      "source": "thirteen",
+      "target": "eighteen",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_253",
+      "source": "thirteen",
+      "target": "nineteen",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_254",
+      "source": "thirteen",
+      "target": "sixty",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_255",
+      "source": "thirteen",
+      "target": "seventy",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_256",
+      "source": "thirteen",
+      "target": "hundred",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_257",
+      "source": "thirteen",
+      "target": "thousand",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_258",
+      "source": "almost",
+      "target": "nearly",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_259",
+      "source": "almost",
+      "target": "mostly",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_260",
+      "source": "almost",
+      "target": "already",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_261",
+      "source": "almost",
+      "target": "yet",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_262",
+      "source": "almost",
+      "target": "any more",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_263",
+      "source": "almost",
+      "target": "anyway",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_264",
+      "source": "almost",
+      "target": "further",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_265",
+      "source": "part",
+      "target": "piece",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_266",
+      "source": "part",
+      "target": "gap",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_267",
+      "source": "part",
+      "target": "term",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_268",
+      "source": "part",
+      "target": "major",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_269",
+      "source": "part",
+      "target": "missing",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_270",
+      "source": "part",
+      "target": "next",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_271",
+      "source": "part",
+      "target": "past",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_272",
+      "source": "part",
+      "target": "future",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_273",
+      "source": "part",
+      "target": "ending",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_274",
+      "source": "part",
+      "target": "recent",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_275",
+      "source": "part",
+      "target": "per",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_276",
+      "source": "part",
+      "target": "onto",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_277",
+      "source": "recent",
+      "target": "recently",
+      "groupId": "sa3_scale",
+      "relation": "topic"
+    },
+    {
+      "id": "e_278",
+      "source": "move",
+      "target": "arrive",
+      "groupId": "sa3_move",
+      "relation": "topic"
+    },
+    {
+      "id": "e_279",
+      "source": "move",
+      "target": "follow",
+      "groupId": "sa3_move",
+      "relation": "topic"
+    },
+    {
+      "id": "e_280",
+      "source": "move",
+      "target": "jump",
+      "groupId": "sa3_move",
+      "relation": "topic"
+    },
+    {
+      "id": "e_281",
+      "source": "move",
+      "target": "pass",
+      "groupId": "sa3_move",
+      "relation": "topic"
+    },
+    {
+      "id": "e_282",
+      "source": "move",
+      "target": "fly",
+      "groupId": "sa3_move",
+      "relation": "topic"
+    },
+    {
+      "id": "e_283",
+      "source": "move",
+      "target": "swim",
+      "groupId": "sa3_move",
+      "relation": "topic"
+    },
+    {
+      "id": "e_284",
+      "source": "move",
+      "target": "along",
+      "groupId": "sa3_move",
+      "relation": "topic"
+    },
+    {
+      "id": "e_285",
+      "source": "move",
+      "target": "back",
+      "groupId": "sa3_move",
+      "relation": "topic"
+    },
+    {
+      "id": "e_286",
+      "source": "arrive",
+      "target": "enter",
+      "groupId": "sa3_move",
+      "relation": "topic"
+    },
+    {
+      "id": "e_287",
+      "source": "arrive",
+      "target": "reach",
+      "groupId": "sa3_move",
+      "relation": "topic"
+    },
+    {
+      "id": "e_288",
+      "source": "arrive",
+      "target": "return",
+      "groupId": "sa3_move",
+      "relation": "topic"
+    },
+    {
+      "id": "e_289",
+      "source": "arrive",
+      "target": "appear",
+      "groupId": "sa3_move",
+      "relation": "topic"
+    },
+    {
+      "id": "e_290",
+      "source": "follow",
+      "target": "lead",
+      "groupId": "sa3_move",
+      "relation": "topic"
+    },
+    {
+      "id": "e_291",
+      "source": "follow",
+      "target": "tour",
+      "groupId": "sa3_move",
+      "relation": "topic"
+    },
+    {
+      "id": "e_292",
+      "source": "follow",
+      "target": "track",
+      "groupId": "sa3_move",
+      "relation": "topic"
+    },
+    {
+      "id": "e_293",
+      "source": "follow",
+      "target": "watch",
+      "groupId": "sa3_move",
+      "relation": "topic"
+    },
+    {
+      "id": "e_294",
+      "source": "follow",
+      "target": "hike",
+      "groupId": "sa3_move",
+      "relation": "topic"
+    },
+    {
+      "id": "e_295",
+      "source": "jump",
+      "target": "climb",
+      "groupId": "sa3_move",
+      "relation": "topic"
+    },
+    {
+      "id": "e_296",
+      "source": "jump",
+      "target": "fall",
+      "groupId": "sa3_move",
+      "relation": "topic"
+    },
+    {
+      "id": "e_297",
+      "source": "jump",
+      "target": "hit",
+      "groupId": "sa3_move",
+      "relation": "topic"
+    },
+    {
+      "id": "e_298",
+      "source": "jump",
+      "target": "catch",
+      "groupId": "sa3_move",
+      "relation": "topic"
+    },
+    {
+      "id": "e_299",
+      "source": "jump",
+      "target": "hide",
+      "groupId": "sa3_move",
+      "relation": "topic"
+    },
+    {
+      "id": "e_300",
+      "source": "jump",
+      "target": "lose",
+      "groupId": "sa3_move",
+      "relation": "topic"
+    },
+    {
+      "id": "e_301",
+      "source": "pass",
+      "target": "cross",
+      "groupId": "sa3_move",
+      "relation": "topic"
+    },
+    {
+      "id": "e_302",
+      "source": "pass",
+      "target": "race",
+      "groupId": "sa3_move",
+      "relation": "topic"
+    },
+    {
+      "id": "e_303",
+      "source": "pass",
+      "target": "running",
+      "groupId": "sa3_move",
+      "relation": "topic"
+    },
+    {
+      "id": "e_304",
+      "source": "pass",
+      "target": "forward",
+      "groupId": "sa3_move",
+      "relation": "topic"
+    },
+    {
+      "id": "e_305",
+      "source": "pass",
+      "target": "straight",
+      "groupId": "sa3_move",
+      "relation": "topic"
+    },
+    {
+      "id": "e_306",
+      "source": "swim",
+      "target": "sail",
+      "groupId": "sa3_move",
+      "relation": "topic"
+    },
+    {
+      "id": "e_307",
+      "source": "swim",
+      "target": "sailing",
+      "groupId": "sa3_move",
+      "relation": "topic"
+    },
+    {
+      "id": "e_308",
+      "source": "along",
+      "target": "against",
+      "groupId": "sa3_move",
+      "relation": "topic"
+    },
+    {
+      "id": "e_309",
+      "source": "along",
+      "target": "among",
+      "groupId": "sa3_move",
+      "relation": "topic"
+    },
+    {
+      "id": "e_310",
+      "source": "along",
+      "target": "towards",
+      "groupId": "sa3_move",
+      "relation": "topic"
+    },
+    {
+      "id": "e_311",
+      "source": "along",
+      "target": "away",
+      "groupId": "sa3_move",
+      "relation": "topic"
+    },
+    {
+      "id": "e_312",
+      "source": "appear",
+      "target": "disappear",
+      "groupId": "sa3_move",
+      "relation": "topic"
+    }
+  ]
+}

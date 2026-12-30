@@ -1,0 +1,9226 @@
+{
+  "meta": {
+    "title": "A-02 烟火人间 · 三餐起居（生活剧图谱）",
+    "version": "2.0",
+    "totalWords": 329,
+    "totalGroups": 8,
+    "totalEdges": 321
+  },
+  "groups": [
+    {
+      "id": "sa2_room",
+      "name": "租房居室与家具",
+      "nameEn": "Home & Rooms",
+      "shortName": "居室",
+      "centerWordId": "flat",
+      "color": "#366DBE",
+      "wordCount": 31
+    },
+    {
+      "id": "sa2_item",
+      "name": "日用器物",
+      "nameEn": "Daily Objects",
+      "shortName": "日用",
+      "centerWordId": "desk",
+      "color": "#B54566",
+      "wordCount": 51
+    },
+    {
+      "id": "sa2_kitchen",
+      "name": "厨房食材",
+      "nameEn": "Ingredients",
+      "shortName": "食材",
+      "centerWordId": "fruit",
+      "color": "#2A824A",
+      "wordCount": 23
+    },
+    {
+      "id": "sa2_dining",
+      "name": "三餐点菜",
+      "nameEn": "Meals & Dining",
+      "shortName": "三餐",
+      "centerWordId": "meal",
+      "color": "#AD5010",
+      "wordCount": 39
+    },
+    {
+      "id": "sa2_body",
+      "name": "身体部位",
+      "nameEn": "Body Parts",
+      "shortName": "身体",
+      "centerWordId": "body",
+      "color": "#7E57B1",
+      "wordCount": 27
+    },
+    {
+      "id": "sa2_health",
+      "name": "感冒看诊",
+      "nameEn": "Health & Clinic",
+      "shortName": "健康",
+      "centerWordId": "health",
+      "color": "#19799B",
+      "wordCount": 51
+    },
+    {
+      "id": "sa2_state",
+      "name": "冷热色味状态",
+      "nameEn": "Taste & Colour",
+      "shortName": "状态",
+      "centerWordId": "colour",
+      "color": "#8F4796",
+      "wordCount": 44
+    },
+    {
+      "id": "sa2_routine",
+      "name": "起居与采购数字",
+      "nameEn": "Actions & Count",
+      "shortName": "起居",
+      "centerWordId": "prepare",
+      "color": "#647920",
+      "wordCount": 63
+    }
+  ],
+  "nodes": [
+    {
+      "id": "apartment",
+      "word": "apartment",
+      "phonetic": "/əˈpɑːrtmənt/",
+      "phoneticUs": "/əˈpɑːrtmənt/",
+      "phoneticUk": "/əˈpɑːtmənt/",
+      "pos": "n.",
+      "meaning": "公寓；套房",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "公寓；套房"
+        }
+      ],
+      "groupId": "sa2_room",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1773.9,
+      "y": -571.9
+    },
+    {
+      "id": "bathroom",
+      "word": "bathroom",
+      "phonetic": "/ˈbæθruːm/",
+      "phoneticUs": "/ˈbæθruːm/",
+      "phoneticUk": "/ˈbɑːθruːm/",
+      "pos": "n.",
+      "meaning": "浴室；洗手间",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "浴室；洗手间"
+        }
+      ],
+      "groupId": "sa2_room",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2172.5,
+      "y": -403.3
+    },
+    {
+      "id": "bedroom",
+      "word": "bedroom",
+      "phonetic": "/ˈbedruːm/",
+      "phoneticUs": "/ˈbedruːm/",
+      "phoneticUk": "/ˈbedruːm/",
+      "pos": "n.",
+      "meaning": "卧室；寝室",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "卧室；寝室"
+        }
+      ],
+      "groupId": "sa2_room",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2233.5,
+      "y": -502.6
+    },
+    {
+      "id": "carpet",
+      "word": "carpet",
+      "phonetic": "/ˈkɑːrpɪt/",
+      "phoneticUs": "/ˈkɑːrpɪt/",
+      "phoneticUk": "/ˈkɑːpɪt/",
+      "pos": "n.",
+      "meaning": "地毯",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "地毯"
+        }
+      ],
+      "groupId": "sa2_room",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -2283.8,
+      "y": -334
+    },
+    {
+      "id": "corner",
+      "word": "corner",
+      "phonetic": "/ˈkɔːrnər/",
+      "phoneticUs": "/ˈkɔːrnər/",
+      "phoneticUk": "/ˈkɔːnə(r)/",
+      "pos": "n.",
+      "meaning": "角落；拐角；街角",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "角落；拐角；街角"
+        }
+      ],
+      "groupId": "sa2_room",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -2456.1,
+      "y": -534
+    },
+    {
+      "id": "downstairs",
+      "word": "downstairs",
+      "phonetic": "/ˌdaʊnˈsterz/",
+      "phoneticUs": "/ˌdaʊnˈsterz/",
+      "phoneticUk": "/ˌdaʊnˈsteəz/",
+      "pos": "adv. / adj.",
+      "meaning": "在楼下；往楼下；楼下的",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "在楼下；往楼下"
+        },
+        {
+          "pos": "adj.",
+          "def": "楼下的"
+        }
+      ],
+      "groupId": "sa2_room",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1335.8,
+      "y": -496.1
+    },
+    {
+      "id": "electric",
+      "word": "electric",
+      "phonetic": "/ɪˈlektrɪk/",
+      "phoneticUs": "/ɪˈlektrɪk/",
+      "phoneticUk": "/ɪˈlektrɪk/",
+      "pos": "adj.",
+      "meaning": "电动的；用电的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "电动的；用电的"
+        }
+      ],
+      "groupId": "sa2_room",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -2205.4,
+      "y": -673.2
+    },
+    {
+      "id": "electricity",
+      "word": "electricity",
+      "phonetic": "/ɪˌlekˈtrɪsəti/",
+      "phoneticUs": "/ɪˌlekˈtrɪsəti/",
+      "phoneticUk": "/ɪˌlekˈtrɪsəti/",
+      "pos": "n.",
+      "meaning": "电；电能；电力",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "电；电能；电力"
+        }
+      ],
+      "groupId": "sa2_room",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1967.2,
+      "y": -748.7
+    },
+    {
+      "id": "empty",
+      "word": "empty",
+      "phonetic": "/ˈempti/",
+      "phoneticUs": "/ˈempti/",
+      "phoneticUk": "/ˈempti/",
+      "pos": "adj. / v.",
+      "meaning": "空的；空虚的；倒空",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "空的；空虚的"
+        },
+        {
+          "pos": "v.",
+          "def": "倒空"
+        }
+      ],
+      "groupId": "sa2_room",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -2422.5,
+      "y": -449.3
+    },
+    {
+      "id": "flat",
+      "word": "flat",
+      "phonetic": "/flæt/",
+      "phoneticUs": "/flæt/",
+      "phoneticUk": "/flæt/",
+      "pos": "n. / adj.",
+      "meaning": "公寓套房；平坦的；扁平的",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "公寓套房"
+        },
+        {
+          "pos": "adj.",
+          "def": "平坦的；扁平的"
+        }
+      ],
+      "groupId": "sa2_room",
+      "isCenter": true,
+      "cefr": "A1",
+      "x": -2023.8,
+      "y": -541.9
+    },
+    {
+      "id": "floor",
+      "word": "floor",
+      "phonetic": "/flɔːr/",
+      "phoneticUs": "/flɔːr/",
+      "phoneticUk": "/flɔː/",
+      "pos": "n.",
+      "meaning": "地板；楼层；地面",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "地板；楼层；地面"
+        }
+      ],
+      "groupId": "sa2_room",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1584.8,
+      "y": -524.4
+    },
+    {
+      "id": "garden",
+      "word": "garden",
+      "phonetic": "/ˈɡɑːrdn/",
+      "phoneticUs": "/ˈɡɑːrdn/",
+      "phoneticUk": "/ˈɡɑːdn/",
+      "pos": "n.",
+      "meaning": "花园；菜园；果园",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "花园；菜园；果园"
+        }
+      ],
+      "groupId": "sa2_room",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1962.9,
+      "y": -371.7
+    },
+    {
+      "id": "gas",
+      "word": "gas",
+      "phonetic": "/ɡæs/",
+      "phoneticUs": "/ɡæs/",
+      "phoneticUk": "/ɡæs/",
+      "pos": "n.",
+      "meaning": "气体；煤气；（美）汽油",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "气体；煤气；（美）汽油"
+        }
+      ],
+      "groupId": "sa2_room",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -2096.3,
+      "y": -809.6
+    },
+    {
+      "id": "gate",
+      "word": "gate",
+      "phonetic": "/ɡeɪt/",
+      "phoneticUs": "/ɡeɪt/",
+      "phoneticUk": "/ɡeɪt/",
+      "pos": "n.",
+      "meaning": "大门；栅栏门",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "大门；栅栏门"
+        }
+      ],
+      "groupId": "sa2_room",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1565.7,
+      "y": -613.2
+    },
+    {
+      "id": "hall",
+      "word": "hall",
+      "phonetic": "/hɔːl/",
+      "phoneticUs": "/hɔːl/",
+      "phoneticUk": "/hɔːl/",
+      "pos": "n.",
+      "meaning": "大厅；门厅；走廊",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "大厅；门厅；走廊"
+        }
+      ],
+      "groupId": "sa2_room",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -2093.6,
+      "y": -722.5
+    },
+    {
+      "id": "heat",
+      "word": "heat",
+      "phonetic": "/hiːt/",
+      "phoneticUs": "/hiːt/",
+      "phoneticUk": "/hiːt/",
+      "pos": "n. / v.",
+      "meaning": "热量；高温；热度；加热；变暖",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "热量；高温；热度"
+        },
+        {
+          "pos": "v.",
+          "def": "加热；变暖"
+        }
+      ],
+      "groupId": "sa2_room",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -2202.4,
+      "y": -868.5
+    },
+    {
+      "id": "inside",
+      "word": "inside",
+      "phonetic": "/ˌɪnˈsaɪd/",
+      "phoneticUs": "/ˌɪnˈsaɪd/",
+      "phoneticUk": "/ˌɪnˈsaɪd/",
+      "pos": "adv. / prep.",
+      "meaning": "在室内；在里面；在……里面；在……之内",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "在室内；在里面"
+        },
+        {
+          "pos": "prep.",
+          "def": "在……里面；在……之内"
+        }
+      ],
+      "groupId": "sa2_room",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1916.6,
+      "y": -846
+    },
+    {
+      "id": "kitchen",
+      "word": "kitchen",
+      "phonetic": "/ˈkɪtʃɪn/",
+      "phoneticUs": "/ˈkɪtʃɪn/",
+      "phoneticUk": "/ˈkɪtʃɪn/",
+      "pos": "n.",
+      "meaning": "厨房",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "厨房"
+        }
+      ],
+      "groupId": "sa2_room",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1870.6,
+      "y": -652.4
+    },
+    {
+      "id": "lamp",
+      "word": "lamp",
+      "phonetic": "/læmp/",
+      "phoneticUs": "/læmp/",
+      "phoneticUk": "/læmp/",
+      "pos": "n.",
+      "meaning": "灯；台灯",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "灯；台灯"
+        }
+      ],
+      "groupId": "sa2_room",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -2343.6,
+      "y": -595.1
+    },
+    {
+      "id": "lift",
+      "word": "lift",
+      "phonetic": "/lɪft/",
+      "phoneticUs": "/lɪft/",
+      "phoneticUk": "/lɪft/",
+      "pos": "v. / n.",
+      "meaning": "举起；抬起；电梯；搭便车",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "举起；抬起"
+        },
+        {
+          "pos": "n.",
+          "def": "电梯；搭便车"
+        }
+      ],
+      "groupId": "sa2_room",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1606.9,
+      "y": -698.1
+    },
+    {
+      "id": "lock",
+      "word": "lock",
+      "phonetic": "/lɑːk/",
+      "phoneticUs": "/lɑːk/",
+      "phoneticUk": "/lɒk/",
+      "pos": "v. / n.",
+      "meaning": "锁上；锁住；锁",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "锁上；锁住"
+        },
+        {
+          "pos": "n.",
+          "def": "锁"
+        }
+      ],
+      "groupId": "sa2_room",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -2290.9,
+      "y": -741.5
+    },
+    {
+      "id": "mirror",
+      "word": "mirror",
+      "phonetic": "/ˈmɪrər/",
+      "phoneticUs": "/ˈmɪrər/",
+      "phoneticUk": "/ˈmɪrə(r)/",
+      "pos": "n.",
+      "meaning": "镜子",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "镜子"
+        }
+      ],
+      "groupId": "sa2_room",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -2395.4,
+      "y": -364.1
+    },
+    {
+      "id": "noise",
+      "word": "noise",
+      "phonetic": "/nɔɪz/",
+      "phoneticUs": "/nɔɪz/",
+      "phoneticUk": "/nɔɪz/",
+      "pos": "n.",
+      "meaning": "噪音；喧闹；干扰信息",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "噪音；喧闹；干扰信息"
+        }
+      ],
+      "groupId": "sa2_room",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -2427.2,
+      "y": -748.6
+    },
+    {
+      "id": "outside",
+      "word": "outside",
+      "phonetic": "/ˌaʊtˈsaɪd/",
+      "phoneticUs": "/ˌaʊtˈsaɪd/",
+      "phoneticUk": "/ˌaʊtˈsaɪd/",
+      "pos": "adv. / prep.",
+      "meaning": "在户外；在外面；在……外面；超出……范围",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "在户外；在外面"
+        },
+        {
+          "pos": "prep.",
+          "def": "在……外面；超出……范围"
+        }
+      ],
+      "groupId": "sa2_room",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2311.7,
+      "y": -821.2
+    },
+    {
+      "id": "roof",
+      "word": "roof",
+      "phonetic": "/ruːf/",
+      "phoneticUs": "/ruːf/",
+      "phoneticUk": "/ruːf/",
+      "pos": "n.",
+      "meaning": "屋顶；房顶",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "屋顶；房顶"
+        }
+      ],
+      "groupId": "sa2_room",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1718.9,
+      "y": -751.6
+    },
+    {
+      "id": "shut",
+      "word": "shut",
+      "phonetic": "/ʃʌt/",
+      "phoneticUs": "/ʃʌt/",
+      "phoneticUk": "/ʃʌt/",
+      "pos": "v. / adj.",
+      "meaning": "关闭；合上；关着的",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "关闭；合上"
+        },
+        {
+          "pos": "adj.",
+          "def": "关着的"
+        }
+      ],
+      "groupId": "sa2_room",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -2047.9,
+      "y": -896.4
+    },
+    {
+      "id": "stair",
+      "word": "stair",
+      "phonetic": "/ster/",
+      "phoneticUs": "/ster/",
+      "phoneticUk": "/steə(r)/",
+      "pos": "n.",
+      "meaning": "楼梯的一级；（复数）楼梯",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "楼梯的一级；（复数）楼梯"
+        }
+      ],
+      "groupId": "sa2_room",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1560.7,
+      "y": -446.5
+    },
+    {
+      "id": "tidy",
+      "word": "tidy",
+      "phonetic": "/ˈtaɪdi/",
+      "phoneticUs": "/ˈtaɪdi/",
+      "phoneticUk": "/ˈtaɪdi/",
+      "pos": "adj.",
+      "meaning": "整洁的；有条理的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "整洁的；有条理的"
+        }
+      ],
+      "groupId": "sa2_room",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -2406.1,
+      "y": -660.2
+    },
+    {
+      "id": "toilet",
+      "word": "toilet",
+      "phonetic": "/ˈtɔɪlət/",
+      "phoneticUs": "/ˈtɔɪlət/",
+      "phoneticUk": "/ˈtɔɪlət/",
+      "pos": "n.",
+      "meaning": "厕所；洗手间；坐便器",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "厕所；洗手间；坐便器"
+        }
+      ],
+      "groupId": "sa2_room",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2227.8,
+      "y": -238.3
+    },
+    {
+      "id": "upstairs",
+      "word": "upstairs",
+      "phonetic": "/ˌʌpˈsterz/",
+      "phoneticUs": "/ˌʌpˈsterz/",
+      "phoneticUk": "/ˌʌpˈsteəz/",
+      "pos": "adv. / adj.",
+      "meaning": "在楼上；往楼上；楼上的",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "在楼上；往楼上"
+        },
+        {
+          "pos": "adj.",
+          "def": "楼上的"
+        }
+      ],
+      "groupId": "sa2_room",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1431.4,
+      "y": -590.7
+    },
+    {
+      "id": "wall",
+      "word": "wall",
+      "phonetic": "/wɔːl/",
+      "phoneticUs": "/wɔːl/",
+      "phoneticUk": "/wɔːl/",
+      "pos": "n.",
+      "meaning": "墙；高墙；障碍",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "墙；高墙；障碍"
+        }
+      ],
+      "groupId": "sa2_room",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1827.5,
+      "y": -732.8
+    },
+    {
+      "id": "anything",
+      "word": "anything",
+      "phonetic": "/ˈeniθɪŋ/",
+      "phoneticUs": "/ˈeniθɪŋ/",
+      "phoneticUk": "/ˈeniθɪŋ/",
+      "pos": "pron.",
+      "meaning": "任何事物；什么东西",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "任何事物；什么东西"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -778.1,
+      "y": -531.9
+    },
+    {
+      "id": "bin",
+      "word": "bin",
+      "phonetic": "/bɪn/",
+      "phoneticUs": "/bɪn/",
+      "phoneticUk": "/bɪn/",
+      "pos": "n.",
+      "meaning": "垃圾箱；储物箱",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "垃圾箱；储物箱"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -685.6,
+      "y": -174.4
+    },
+    {
+      "id": "board",
+      "word": "board",
+      "phonetic": "/bɔːrd/",
+      "phoneticUs": "/bɔːrd/",
+      "phoneticUk": "/bɔːd/",
+      "pos": "v. / n.",
+      "meaning": "登上（列车/轮船/飞机）；木板；布告牌；董事会",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "登上（列车/轮船/飞机）"
+        },
+        {
+          "pos": "n.",
+          "def": "木板；布告牌；董事会"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -969.7,
+      "y": -240.4
+    },
+    {
+      "id": "bottle",
+      "word": "bottle",
+      "phonetic": "/ˈbɑːtl/",
+      "phoneticUs": "/ˈbɑːtl/",
+      "phoneticUk": "/ˈbɒtl/",
+      "pos": "n. / v.",
+      "meaning": "瓶子；一瓶的量；把……装瓶",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "瓶子；一瓶的量"
+        },
+        {
+          "pos": "v.",
+          "def": "把……装瓶"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -126.6,
+      "y": -376
+    },
+    {
+      "id": "bowl",
+      "word": "bowl",
+      "phonetic": "/boʊl/",
+      "phoneticUs": "/boʊl/",
+      "phoneticUk": "/bəʊl/",
+      "pos": "n. / v.",
+      "meaning": "碗；钵；投（球）",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "碗；钵"
+        },
+        {
+          "pos": "v.",
+          "def": "投（球）"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -148.1,
+      "y": -457.4
+    },
+    {
+      "id": "camera",
+      "word": "camera",
+      "phonetic": "/ˈkæmrə/",
+      "phoneticUs": "/ˈkæmrə/",
+      "phoneticUk": "/ˈkæmrə/",
+      "pos": "n.",
+      "meaning": "照相机；摄像机",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "照相机；摄像机"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -993.6,
+      "y": -706.9
+    },
+    {
+      "id": "card",
+      "word": "card",
+      "phonetic": "/kɑːrd/",
+      "phoneticUs": "/kɑːrd/",
+      "phoneticUk": "/kɑːd/",
+      "pos": "n.",
+      "meaning": "卡片；银行卡；名片",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "卡片；银行卡；名片"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -461,
+      "y": -560.4
+    },
+    {
+      "id": "column",
+      "word": "column",
+      "phonetic": "/ˈkɑːləm/",
+      "phoneticUs": "/ˈkɑːləm/",
+      "phoneticUk": "/ˈkɒləm/",
+      "pos": "n.",
+      "meaning": "柱子；专栏；纵列",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "柱子；专栏；纵列"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -876,
+      "y": -307
+    },
+    {
+      "id": "cooker",
+      "word": "cooker",
+      "phonetic": "/ˈkʊkər/",
+      "phoneticUs": "/ˈkʊkər/",
+      "phoneticUk": "/ˈkʊkə(r)/",
+      "pos": "n.",
+      "meaning": "炉灶；炊具",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "炉灶；炊具"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -233.8,
+      "y": -336
+    },
+    {
+      "id": "cup",
+      "word": "cup",
+      "phonetic": "/kʌp/",
+      "phoneticUs": "/kʌp/",
+      "phoneticUk": "/kʌp/",
+      "pos": "n.",
+      "meaning": "杯子；茶杯；奖杯",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "杯子；茶杯；奖杯"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -86.4,
+      "y": -530.1
+    },
+    {
+      "id": "cupboard",
+      "word": "cupboard",
+      "phonetic": "/ˈkʌbərd/",
+      "phoneticUs": "/ˈkʌbərd/",
+      "phoneticUk": "/ˈkʌbəd/",
+      "pos": "n.",
+      "meaning": "橱柜；碗柜",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "橱柜；碗柜"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -332.1,
+      "y": -494
+    },
+    {
+      "id": "desk",
+      "word": "desk",
+      "phonetic": "/desk/",
+      "phoneticUs": "/desk/",
+      "phoneticUk": "/desk/",
+      "pos": "n.",
+      "meaning": "书桌；办公桌",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "书桌；办公桌"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": true,
+      "cefr": "A1",
+      "x": -614.6,
+      "y": -540.8
+    },
+    {
+      "id": "equipment",
+      "word": "equipment",
+      "phonetic": "/ɪˈkwɪpmənt/",
+      "phoneticUs": "/ɪˈkwɪpmənt/",
+      "phoneticUk": "/ɪˈkwɪpmənt/",
+      "pos": "n.",
+      "meaning": "设备；装备；器材",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "设备；装备；器材"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1102.6,
+      "y": -457.8
+    },
+    {
+      "id": "everything",
+      "word": "everything",
+      "phonetic": "/ˈevriθɪŋ/",
+      "phoneticUs": "/ˈevriθɪŋ/",
+      "phoneticUk": "/ˈevriθɪŋ/",
+      "pos": "pron.",
+      "meaning": "一切；所有事物",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "一切；所有事物"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -853.7,
+      "y": -607.8
+    },
+    {
+      "id": "fan",
+      "word": "fan",
+      "phonetic": "/fæn/",
+      "phoneticUs": "/fæn/",
+      "phoneticUk": "/fæn/",
+      "pos": "n.",
+      "meaning": "扇子；风扇；狂热爱好者",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "扇子；风扇；狂热爱好者"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -592.2,
+      "y": -745.4
+    },
+    {
+      "id": "fire",
+      "word": "fire",
+      "phonetic": "/ˈfaɪər/",
+      "phoneticUs": "/ˈfaɪər/",
+      "phoneticUk": "/ˈfaɪə/",
+      "pos": "n. / v.",
+      "meaning": "火；火灾；解雇；开火",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "火；火灾"
+        },
+        {
+          "pos": "v.",
+          "def": "解雇；开火"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -515.6,
+      "y": -820.9
+    },
+    {
+      "id": "fork",
+      "word": "fork",
+      "phonetic": "/fɔːrk/",
+      "phoneticUs": "/fɔːrk/",
+      "phoneticUk": "/fɔːk/",
+      "pos": "n.",
+      "meaning": "餐叉；岔口",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "餐叉；岔口"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -811.8,
+      "y": -216.7
+    },
+    {
+      "id": "fridge",
+      "word": "fridge",
+      "phonetic": "/frɪdʒ/",
+      "phoneticUs": "/frɪdʒ/",
+      "phoneticUk": "/frɪdʒ/",
+      "pos": "n.",
+      "meaning": "冰箱",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "冰箱"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -145.6,
+      "y": -602.3
+    },
+    {
+      "id": "furniture",
+      "word": "furniture",
+      "phonetic": "/ˈfɜːrnɪtʃər/",
+      "phoneticUs": "/ˈfɜːrnɪtʃər/",
+      "phoneticUk": "/ˈfɜːnɪtʃə(r)/",
+      "pos": "n.",
+      "meaning": "家具",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "家具"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -766.1,
+      "y": -373.9
+    },
+    {
+      "id": "gift",
+      "word": "gift",
+      "phonetic": "/ɡɪft/",
+      "phoneticUs": "/ɡɪft/",
+      "phoneticUk": "/ɡɪft/",
+      "pos": "n.",
+      "meaning": "礼物；天赋",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "礼物；天赋"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -314.5,
+      "y": -575.4
+    },
+    {
+      "id": "glass",
+      "word": "glass",
+      "phonetic": "/ɡlæs/",
+      "phoneticUs": "/ɡlæs/",
+      "phoneticUk": "/ɡlɑːs/",
+      "pos": "n.",
+      "meaning": "玻璃；玻璃杯；眼镜（复数）",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "玻璃；玻璃杯；眼镜（复数）"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -227.7,
+      "y": -668.2
+    },
+    {
+      "id": "hole",
+      "word": "hole",
+      "phonetic": "/hoʊl/",
+      "phoneticUs": "/hoʊl/",
+      "phoneticUk": "/həʊl/",
+      "pos": "n.",
+      "meaning": "洞；孔；球洞",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "洞；孔；球洞"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1026.7,
+      "y": -535.7
+    },
+    {
+      "id": "item",
+      "word": "item",
+      "phonetic": "/ˈaɪtəm/",
+      "phoneticUs": "/ˈaɪtəm/",
+      "phoneticUk": "/ˈaɪtəm/",
+      "pos": "n.",
+      "meaning": "商品；物品；项目；条款",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "商品；物品；项目；条款"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -514.5,
+      "y": -470.7
+    },
+    {
+      "id": "knife",
+      "word": "knife",
+      "phonetic": "/naɪf/",
+      "phoneticUs": "/naɪf/",
+      "phoneticUk": "/naɪf/",
+      "pos": "n.",
+      "meaning": "刀；餐刀",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "刀；餐刀"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -878.1,
+      "y": -401.2
+    },
+    {
+      "id": "machine",
+      "word": "machine",
+      "phonetic": "/məˈʃiːn/",
+      "phoneticUs": "/məˈʃiːn/",
+      "phoneticUk": "/məˈʃiːn/",
+      "pos": "n.",
+      "meaning": "机器；机械",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "机器；机械"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -874,
+      "y": -474.6
+    },
+    {
+      "id": "metal",
+      "word": "metal",
+      "phonetic": "/ˈmetl/",
+      "phoneticUs": "/ˈmetl/",
+      "phoneticUk": "/ˈmetl/",
+      "pos": "n.",
+      "meaning": "金属",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "金属"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -933.4,
+      "y": -866.1
+    },
+    {
+      "id": "nothing",
+      "word": "nothing",
+      "phonetic": "/ˈnʌθɪŋ/",
+      "phoneticUs": "/ˈnʌθɪŋ/",
+      "phoneticUk": "/ˈnʌθɪŋ/",
+      "pos": "pron.",
+      "meaning": "没有什么；零；毫无",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "没有什么；零；毫无"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -663.5,
+      "y": -463.3
+    },
+    {
+      "id": "object",
+      "word": "object",
+      "phonetic": "/ˈɑːbdʒɪkt/",
+      "phoneticUs": "/ˈɑːbdʒɪkt/",
+      "phoneticUk": "/ˈɒbdʒɪkt/",
+      "pos": "n. / v.",
+      "meaning": "物体；目标；宾语；反对",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "物体；目标；宾语"
+        },
+        {
+          "pos": "v.",
+          "def": "反对"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -734.1,
+      "y": -585.3
+    },
+    {
+      "id": "oven",
+      "word": "oven",
+      "phonetic": "/ˈʌvn/",
+      "phoneticUs": "/ˈʌvn/",
+      "phoneticUk": "/ˈʌvn/",
+      "pos": "n.",
+      "meaning": "烤箱；烤炉",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "烤箱；烤炉"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -13.8,
+      "y": -403.6
+    },
+    {
+      "id": "plastic",
+      "word": "plastic",
+      "phonetic": "/ˈplæstɪk/",
+      "phoneticUs": "/ˈplæstɪk/",
+      "phoneticUk": "/ˈplæstɪk/",
+      "pos": "n. / adj.",
+      "meaning": "塑料；塑胶；塑料的；可塑的",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "塑料；塑胶"
+        },
+        {
+          "pos": "adj.",
+          "def": "塑料的；可塑的"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -612.4,
+      "y": -900.9
+    },
+    {
+      "id": "plate",
+      "word": "plate",
+      "phonetic": "/pleɪt/",
+      "phoneticUs": "/pleɪt/",
+      "phoneticUk": "/pleɪt/",
+      "pos": "n.",
+      "meaning": "盘子；碟子；金属板",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "盘子；碟子；金属板"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -651,
+      "y": -344.2
+    },
+    {
+      "id": "printer",
+      "word": "printer",
+      "phonetic": "/ˈprɪntər/",
+      "phoneticUs": "/ˈprɪntər/",
+      "phoneticUk": "/ˈprɪntə(r)/",
+      "pos": "n.",
+      "meaning": "打印机；印刷工",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "打印机；印刷工"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -656.3,
+      "y": -826.8
+    },
+    {
+      "id": "radio",
+      "word": "radio",
+      "phonetic": "/ˈreɪdioʊ/",
+      "phoneticUs": "/ˈreɪdioʊ/",
+      "phoneticUk": "/ˈreɪdiəʊ/",
+      "pos": "n.",
+      "meaning": "收音机；无线电广播",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "收音机；无线电广播"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -972.6,
+      "y": -786.5
+    },
+    {
+      "id": "sheet",
+      "word": "sheet",
+      "phonetic": "/ʃiːt/",
+      "phoneticUs": "/ʃiːt/",
+      "phoneticUk": "/ʃiːt/",
+      "pos": "n.",
+      "meaning": "床单；一张（纸）；薄片",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "床单；一张（纸）；薄片"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -994.1,
+      "y": -378.3
+    },
+    {
+      "id": "sign",
+      "word": "sign",
+      "phonetic": "/saɪn/",
+      "phoneticUs": "/saɪn/",
+      "phoneticUk": "/saɪn/",
+      "pos": "n. / v.",
+      "meaning": "标志；迹象；符号；招牌；签名；签署",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "标志；迹象；符号；招牌"
+        },
+        {
+          "pos": "v.",
+          "def": "签名；签署"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -355,
+      "y": -817.4
+    },
+    {
+      "id": "soap",
+      "word": "soap",
+      "phonetic": "/soʊp/",
+      "phoneticUs": "/soʊp/",
+      "phoneticUk": "/səʊp/",
+      "pos": "n.",
+      "meaning": "肥皂",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "肥皂"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -255.8,
+      "y": -845.5
+    },
+    {
+      "id": "something",
+      "word": "something",
+      "phonetic": "/ˈsʌmθɪŋ/",
+      "phoneticUs": "/ˈsʌmθɪŋ/",
+      "phoneticUk": "/ˈsʌmθɪŋ/",
+      "pos": "pron.",
+      "meaning": "某事；某物；某种东西",
+      "meanings": [
+        {
+          "pos": "pron.",
+          "def": "某事；某物；某种东西"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -844.5,
+      "y": -742.5
+    },
+    {
+      "id": "spoon",
+      "word": "spoon",
+      "phonetic": "/spuːn/",
+      "phoneticUs": "/spuːn/",
+      "phoneticUk": "/spuːn/",
+      "pos": "n.",
+      "meaning": "勺子；调羹",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "勺子；调羹"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -551.6,
+      "y": -193.5
+    },
+    {
+      "id": "stamp",
+      "word": "stamp",
+      "phonetic": "/stæmp/",
+      "phoneticUs": "/stæmp/",
+      "phoneticUk": "/stæmp/",
+      "pos": "n.",
+      "meaning": "邮票；印章",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "邮票；印章"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -335.2,
+      "y": -645.8
+    },
+    {
+      "id": "stone",
+      "word": "stone",
+      "phonetic": "/stoʊn/",
+      "phoneticUs": "/stoʊn/",
+      "phoneticUk": "/stəʊn/",
+      "pos": "n.",
+      "meaning": "石头；石块",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "石头；石块"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -721.7,
+      "y": -960.3
+    },
+    {
+      "id": "structure",
+      "word": "structure",
+      "phonetic": "/ˈstrʌktʃər/",
+      "phoneticUs": "/ˈstrʌktʃər/",
+      "phoneticUk": "/ˈstrʌktʃə(r)/",
+      "pos": "n.",
+      "meaning": "结构；建筑物",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "结构；建筑物"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1113.3,
+      "y": -600.7
+    },
+    {
+      "id": "television",
+      "word": "television",
+      "phonetic": "/ˈtelɪvɪʒn/",
+      "phoneticUs": "/ˈtelɪvɪʒn/",
+      "phoneticUk": "/ˈtelɪvɪʒn/",
+      "pos": "n.",
+      "meaning": "电视；电视机",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "电视；电视机"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -799.5,
+      "y": -838.4
+    },
+    {
+      "id": "thing",
+      "word": "thing",
+      "phonetic": "/θɪŋ/",
+      "phoneticUs": "/θɪŋ/",
+      "phoneticUk": "/θɪŋ/",
+      "pos": "n.",
+      "meaning": "事情；事物；东西",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "事情；事物；东西"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -612,
+      "y": -660.9
+    },
+    {
+      "id": "tool",
+      "word": "tool",
+      "phonetic": "/tuːl/",
+      "phoneticUs": "/tuːl/",
+      "phoneticUk": "/tuːl/",
+      "pos": "n.",
+      "meaning": "工具；器具；手段",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "工具；器具；手段"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -976.1,
+      "y": -626.6
+    },
+    {
+      "id": "towel",
+      "word": "towel",
+      "phonetic": "/ˈtaʊəl/",
+      "phoneticUs": "/ˈtaʊəl/",
+      "phoneticUk": "/ˈtaʊəl/",
+      "pos": "n.",
+      "meaning": "毛巾；手巾",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "毛巾；手巾"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -482.4,
+      "y": -725.6
+    },
+    {
+      "id": "toy",
+      "word": "toy",
+      "phonetic": "/tɔɪ/",
+      "phoneticUs": "/tɔɪ/",
+      "phoneticUk": "/tɔɪ/",
+      "pos": "n. / adj.",
+      "meaning": "玩具；玩具的；袖珍的",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "玩具"
+        },
+        {
+          "pos": "adj.",
+          "def": "玩具的；袖珍的"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -285.9,
+      "y": -744.7
+    },
+    {
+      "id": "tv",
+      "word": "TV",
+      "phonetic": "/ˌtiː ˈviː/",
+      "phoneticUs": "/ˌtiː ˈviː/",
+      "phoneticUk": "/ˌtiː ˈviː/",
+      "pos": "n.",
+      "meaning": "电视；电视机",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "电视；电视机"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -773.5,
+      "y": -676
+    },
+    {
+      "id": "umbrella",
+      "word": "umbrella",
+      "phonetic": "/ʌmˈbrelə/",
+      "phoneticUs": "/ʌmˈbrelə/",
+      "phoneticUk": "/ʌmˈbrelə/",
+      "pos": "n.",
+      "meaning": "雨伞；伞",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "雨伞；伞"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -385.3,
+      "y": -892.8
+    },
+    {
+      "id": "washing",
+      "word": "washing",
+      "phonetic": "/ˈwɑːʃɪŋ/",
+      "phoneticUs": "/ˈwɑːʃɪŋ/",
+      "phoneticUk": "/ˈwɒʃɪŋ/",
+      "pos": "n.",
+      "meaning": "洗涤；待洗的衣物",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "洗涤；待洗的衣物"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -500.6,
+      "y": -933.5
+    },
+    {
+      "id": "wood",
+      "word": "wood",
+      "phonetic": "/wʊd/",
+      "phoneticUs": "/wʊd/",
+      "phoneticUk": "/wʊd/",
+      "pos": "n.",
+      "meaning": "木材；木头；小树林",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "木材；木头；小树林"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -720.3,
+      "y": -758.2
+    },
+    {
+      "id": "wooden",
+      "word": "wooden",
+      "phonetic": "/ˈwʊdn/",
+      "phoneticUs": "/ˈwʊdn/",
+      "phoneticUk": "/ˈwʊdn/",
+      "pos": "adj.",
+      "meaning": "木制的；木质的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "木制的；木质的"
+        }
+      ],
+      "groupId": "sa2_item",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -827,
+      "y": -921.7
+    },
+    {
+      "id": "banana",
+      "word": "banana",
+      "phonetic": "/bəˈnænə/",
+      "phoneticUs": "/bəˈnænə/",
+      "phoneticUk": "/bəˈnɑːnə/",
+      "pos": "n.",
+      "meaning": "香蕉",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "香蕉"
+        }
+      ],
+      "groupId": "sa2_kitchen",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 459.3,
+      "y": -337.9
+    },
+    {
+      "id": "bean",
+      "word": "bean",
+      "phonetic": "/biːn/",
+      "phoneticUs": "/biːn/",
+      "phoneticUk": "/biːn/",
+      "pos": "n.",
+      "meaning": "豆；豆荚",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "豆；豆荚"
+        }
+      ],
+      "groupId": "sa2_kitchen",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 850,
+      "y": -661.7
+    },
+    {
+      "id": "beef",
+      "word": "beef",
+      "phonetic": "/biːf/",
+      "phoneticUs": "/biːf/",
+      "phoneticUk": "/biːf/",
+      "pos": "n.",
+      "meaning": "牛肉",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "牛肉"
+        }
+      ],
+      "groupId": "sa2_kitchen",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 318.9,
+      "y": -702
+    },
+    {
+      "id": "carrot",
+      "word": "carrot",
+      "phonetic": "/ˈkærət/",
+      "phoneticUs": "/ˈkærət/",
+      "phoneticUk": "/ˈkærət/",
+      "pos": "n.",
+      "meaning": "胡萝卜",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "胡萝卜"
+        }
+      ],
+      "groupId": "sa2_kitchen",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 843.2,
+      "y": -322.5
+    },
+    {
+      "id": "cheese",
+      "word": "cheese",
+      "phonetic": "/tʃiːz/",
+      "phoneticUs": "/tʃiːz/",
+      "phoneticUk": "/tʃiːz/",
+      "pos": "n.",
+      "meaning": "奶酪；干酪",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "奶酪；干酪"
+        }
+      ],
+      "groupId": "sa2_kitchen",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 281.4,
+      "y": -263.7
+    },
+    {
+      "id": "chicken",
+      "word": "chicken",
+      "phonetic": "/ˈtʃɪkɪn/",
+      "phoneticUs": "/ˈtʃɪkɪn/",
+      "phoneticUk": "/ˈtʃɪkɪn/",
+      "pos": "n.",
+      "meaning": "鸡；鸡肉",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "鸡；鸡肉"
+        }
+      ],
+      "groupId": "sa2_kitchen",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 334.5,
+      "y": -807.3
+    },
+    {
+      "id": "chocolate",
+      "word": "chocolate",
+      "phonetic": "/ˈtʃɔːklət/",
+      "phoneticUs": "/ˈtʃɔːklət/",
+      "phoneticUk": "/ˈtʃɒklət/",
+      "pos": "n.",
+      "meaning": "巧克力",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "巧克力"
+        }
+      ],
+      "groupId": "sa2_kitchen",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 697.5,
+      "y": -644.2
+    },
+    {
+      "id": "fish",
+      "word": "fish",
+      "phonetic": "/fɪʃ/",
+      "phoneticUs": "/fɪʃ/",
+      "phoneticUk": "/fɪʃ/",
+      "pos": "n. / v.",
+      "meaning": "鱼；鱼肉；钓鱼；捕鱼",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "鱼；鱼肉"
+        },
+        {
+          "pos": "v.",
+          "def": "钓鱼；捕鱼"
+        }
+      ],
+      "groupId": "sa2_kitchen",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 456.6,
+      "y": -853.8
+    },
+    {
+      "id": "fruit",
+      "word": "fruit",
+      "phonetic": "/fruːt/",
+      "phoneticUs": "/fruːt/",
+      "phoneticUk": "/fruːt/",
+      "pos": "n.",
+      "meaning": "水果；果实；成果",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "水果；果实；成果"
+        }
+      ],
+      "groupId": "sa2_kitchen",
+      "isCenter": true,
+      "cefr": "A1",
+      "x": 573.1,
+      "y": -496.7
+    },
+    {
+      "id": "ice",
+      "word": "ice",
+      "phonetic": "/aɪs/",
+      "phoneticUs": "/aɪs/",
+      "phoneticUk": "/aɪs/",
+      "pos": "n.",
+      "meaning": "冰；冰块",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "冰；冰块"
+        }
+      ],
+      "groupId": "sa2_kitchen",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 589.2,
+      "y": -779.9
+    },
+    {
+      "id": "ice cream",
+      "word": "ice cream",
+      "phonetic": "/ˈaɪs kriːm/",
+      "phoneticUs": "/ˈaɪs kriːm/",
+      "phoneticUk": "/ˈaɪs kriːm/",
+      "pos": "n.",
+      "meaning": "冰淇淋",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "冰淇淋"
+        }
+      ],
+      "groupId": "sa2_kitchen",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 737.3,
+      "y": -815.5
+    },
+    {
+      "id": "jam",
+      "word": "jam",
+      "phonetic": "/dʒæm/",
+      "phoneticUs": "/dʒæm/",
+      "phoneticUk": "/dʒæm/",
+      "pos": "n. / v.",
+      "meaning": "果酱；交通堵塞；塞满；卡住",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "果酱；交通堵塞"
+        },
+        {
+          "pos": "v.",
+          "def": "塞满；卡住"
+        }
+      ],
+      "groupId": "sa2_kitchen",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 180.2,
+      "y": -381.3
+    },
+    {
+      "id": "lemon",
+      "word": "lemon",
+      "phonetic": "/ˈlemən/",
+      "phoneticUs": "/ˈlemən/",
+      "phoneticUk": "/ˈlemən/",
+      "pos": "n.",
+      "meaning": "柠檬；柠檬色",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "柠檬；柠檬色"
+        }
+      ],
+      "groupId": "sa2_kitchen",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 585.2,
+      "y": -312.3
+    },
+    {
+      "id": "meat",
+      "word": "meat",
+      "phonetic": "/miːt/",
+      "phoneticUs": "/miːt/",
+      "phoneticUk": "/miːt/",
+      "pos": "n.",
+      "meaning": "肉；肉类",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "肉；肉类"
+        }
+      ],
+      "groupId": "sa2_kitchen",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 518.3,
+      "y": -689.3
+    },
+    {
+      "id": "nut",
+      "word": "nut",
+      "phonetic": "/nʌt/",
+      "phoneticUs": "/nʌt/",
+      "phoneticUk": "/nʌt/",
+      "pos": "n.",
+      "meaning": "坚果；螺母",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "坚果；螺母"
+        }
+      ],
+      "groupId": "sa2_kitchen",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1055.2,
+      "y": -681.8
+    },
+    {
+      "id": "oil",
+      "word": "oil",
+      "phonetic": "/ɔɪl/",
+      "phoneticUs": "/ɔɪl/",
+      "phoneticUk": "/ɔɪl/",
+      "pos": "n.",
+      "meaning": "油；食用油；石油",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "油；食用油；石油"
+        }
+      ],
+      "groupId": "sa2_kitchen",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 207,
+      "y": -536.5
+    },
+    {
+      "id": "onion",
+      "word": "onion",
+      "phonetic": "/ˈʌnjən/",
+      "phoneticUs": "/ˈʌnjən/",
+      "phoneticUk": "/ˈʌnjən/",
+      "pos": "n.",
+      "meaning": "洋葱",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "洋葱"
+        }
+      ],
+      "groupId": "sa2_kitchen",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 982.9,
+      "y": -377
+    },
+    {
+      "id": "orange",
+      "word": "orange",
+      "phonetic": "/ˈɔːrɪndʒ/",
+      "phoneticUs": "/ˈɔːrɪndʒ/",
+      "phoneticUk": "/ˈɒrɪndʒ/",
+      "pos": "n. / adj.",
+      "meaning": "橙子；柑橘；橙色；橙色的",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "橙子；柑橘；橙色"
+        },
+        {
+          "pos": "adj.",
+          "def": "橙色的"
+        }
+      ],
+      "groupId": "sa2_kitchen",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 378.5,
+      "y": -584.9
+    },
+    {
+      "id": "potato",
+      "word": "potato",
+      "phonetic": "/pəˈteɪtoʊ/",
+      "phoneticUs": "/pəˈteɪtoʊ/",
+      "phoneticUk": "/pəˈteɪtəʊ/",
+      "pos": "n.",
+      "meaning": "土豆；马铃薯",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "土豆；马铃薯"
+        }
+      ],
+      "groupId": "sa2_kitchen",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1007.3,
+      "y": -492.2
+    },
+    {
+      "id": "rice",
+      "word": "rice",
+      "phonetic": "/raɪs/",
+      "phoneticUs": "/raɪs/",
+      "phoneticUk": "/raɪs/",
+      "pos": "n.",
+      "meaning": "米饭；大米；稻谷",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "米饭；大米；稻谷"
+        }
+      ],
+      "groupId": "sa2_kitchen",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 574.7,
+      "y": -871
+    },
+    {
+      "id": "sauce",
+      "word": "sauce",
+      "phonetic": "/sɔːs/",
+      "phoneticUs": "/sɔːs/",
+      "phoneticUk": "/sɔːs/",
+      "pos": "n.",
+      "meaning": "调味汁；酱汁",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "调味汁；酱汁"
+        }
+      ],
+      "groupId": "sa2_kitchen",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 371.3,
+      "y": -418.5
+    },
+    {
+      "id": "tomato",
+      "word": "tomato",
+      "phonetic": "/təˈmeɪtoʊ/",
+      "phoneticUs": "/təˈmeɪtoʊ/",
+      "phoneticUk": "/təˈmɑːtəʊ/",
+      "pos": "n.",
+      "meaning": "西红柿；番茄",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "西红柿；番茄"
+        }
+      ],
+      "groupId": "sa2_kitchen",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 970,
+      "y": -597.2
+    },
+    {
+      "id": "vegetable",
+      "word": "vegetable",
+      "phonetic": "/ˈvedʒtəbl/",
+      "phoneticUs": "/ˈvedʒtəbl/",
+      "phoneticUk": "/ˈvedʒtəbl/",
+      "pos": "n.",
+      "meaning": "蔬菜；植物",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "蔬菜；植物"
+        }
+      ],
+      "groupId": "sa2_kitchen",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 796.1,
+      "y": -488.7
+    },
+    {
+      "id": "bar",
+      "word": "bar",
+      "phonetic": "/bɑːr/",
+      "phoneticUs": "/bɑːr/",
+      "phoneticUk": "/bɑː/",
+      "pos": "n. / v.",
+      "meaning": "酒吧；吧台；条，块；阻拦；禁止",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "酒吧；吧台；条，块"
+        },
+        {
+          "pos": "v.",
+          "def": "阻拦；禁止"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1812,
+      "y": -491.2
+    },
+    {
+      "id": "beer",
+      "word": "beer",
+      "phonetic": "/bɪr/",
+      "phoneticUs": "/bɪr/",
+      "phoneticUk": "/bɪə/",
+      "pos": "n.",
+      "meaning": "啤酒",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "啤酒"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2190.5,
+      "y": -813.2
+    },
+    {
+      "id": "biscuit",
+      "word": "biscuit",
+      "phonetic": "/ˈbɪskɪt/",
+      "phoneticUs": "/ˈbɪskɪt/",
+      "phoneticUk": "/ˈbɪskɪt/",
+      "pos": "n.",
+      "meaning": "饼干",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "饼干"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2400.6,
+      "y": -483
+    },
+    {
+      "id": "boil",
+      "word": "boil",
+      "phonetic": "/bɔɪl/",
+      "phoneticUs": "/bɔɪl/",
+      "phoneticUk": "/bɔɪl/",
+      "pos": "v.",
+      "meaning": "煮沸；烧开",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "煮沸；烧开"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1307.6,
+      "y": -418
+    },
+    {
+      "id": "breakfast",
+      "word": "breakfast",
+      "phonetic": "/ˈbrekfəst/",
+      "phoneticUs": "/ˈbrekfəst/",
+      "phoneticUk": "/ˈbrekfəst/",
+      "pos": "n.",
+      "meaning": "早餐；早饭",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "早餐；早饭"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2014,
+      "y": -674.3
+    },
+    {
+      "id": "butter",
+      "word": "butter",
+      "phonetic": "/ˈbʌtər/",
+      "phoneticUs": "/ˈbʌtər/",
+      "phoneticUk": "/ˈbʌtə/",
+      "pos": "n.",
+      "meaning": "黄油；奶油",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "黄油；奶油"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2258.7,
+      "y": -226.6
+    },
+    {
+      "id": "cafe",
+      "word": "cafe",
+      "phonetic": "/kæˈfeɪ/",
+      "phoneticUs": "/kæˈfeɪ/",
+      "phoneticUk": "/ˈkæfeɪ/",
+      "pos": "n.",
+      "meaning": "咖啡馆；小餐馆",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "咖啡馆；小餐馆"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1865.4,
+      "y": -617.6
+    },
+    {
+      "id": "cake",
+      "word": "cake",
+      "phonetic": "/keɪk/",
+      "phoneticUs": "/keɪk/",
+      "phoneticUk": "/keɪk/",
+      "pos": "n.",
+      "meaning": "蛋糕；糕饼",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "蛋糕；糕饼"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2328.3,
+      "y": -402
+    },
+    {
+      "id": "chef",
+      "word": "chef",
+      "phonetic": "/ʃef/",
+      "phoneticUs": "/ʃef/",
+      "phoneticUk": "/ʃef/",
+      "pos": "n.",
+      "meaning": "主厨；厨师",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "主厨；厨师"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1845.9,
+      "y": -707.7
+    },
+    {
+      "id": "chip",
+      "word": "chip",
+      "phonetic": "/tʃɪp/",
+      "phoneticUs": "/tʃɪp/",
+      "phoneticUk": "/tʃɪp/",
+      "pos": "n.",
+      "meaning": "炸薯条；薄片；芯片",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "炸薯条；薄片；芯片"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2128.5,
+      "y": -236.7
+    },
+    {
+      "id": "cream",
+      "word": "cream",
+      "phonetic": "/kriːm/",
+      "phoneticUs": "/kriːm/",
+      "phoneticUk": "/kriːm/",
+      "pos": "n. / adj.",
+      "meaning": "奶油；面霜；奶油色的",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "奶油；面霜"
+        },
+        {
+          "pos": "adj.",
+          "def": "奶油色的"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2315.4,
+      "y": -551.1
+    },
+    {
+      "id": "delicious",
+      "word": "delicious",
+      "phonetic": "/dɪˈlɪʃəs/",
+      "phoneticUs": "/dɪˈlɪʃəs/",
+      "phoneticUk": "/dɪˈlɪʃəs/",
+      "pos": "adj.",
+      "meaning": "美味的；可口的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "美味的；可口的"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2326.2,
+      "y": -855
+    },
+    {
+      "id": "dessert",
+      "word": "dessert",
+      "phonetic": "/dɪˈzɜːrt/",
+      "phoneticUs": "/dɪˈzɜːrt/",
+      "phoneticUk": "/dɪˈzɜːt/",
+      "pos": "n.",
+      "meaning": "餐后甜点",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "餐后甜点"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2418.9,
+      "y": -587.9
+    },
+    {
+      "id": "dinner",
+      "word": "dinner",
+      "phonetic": "/ˈdɪnər/",
+      "phoneticUs": "/ˈdɪnər/",
+      "phoneticUk": "/ˈdɪnə/",
+      "pos": "n.",
+      "meaning": "晚餐；正餐",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "晚餐；正餐"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2203,
+      "y": -392.9
+    },
+    {
+      "id": "dish",
+      "word": "dish",
+      "phonetic": "/dɪʃ/",
+      "phoneticUs": "/dɪʃ/",
+      "phoneticUk": "/dɪʃ/",
+      "pos": "n.",
+      "meaning": "盘子；碟；一道菜",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "盘子；碟；一道菜"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2172.8,
+      "y": -505.5
+    },
+    {
+      "id": "hungry",
+      "word": "hungry",
+      "phonetic": "/ˈhʌŋɡri/",
+      "phoneticUs": "/ˈhʌŋɡri/",
+      "phoneticUk": "/ˈhʌŋɡri/",
+      "pos": "adj.",
+      "meaning": "饥饿的；渴望的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "饥饿的；渴望的"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2375.2,
+      "y": -675.3
+    },
+    {
+      "id": "juice",
+      "word": "juice",
+      "phonetic": "/dʒuːs/",
+      "phoneticUs": "/dʒuːs/",
+      "phoneticUk": "/dʒuːs/",
+      "pos": "n.",
+      "meaning": "果汁；菜汁；汁液",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "果汁；菜汁；汁液"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2152.1,
+      "y": -631.5
+    },
+    {
+      "id": "lunch",
+      "word": "lunch",
+      "phonetic": "/lʌntʃ/",
+      "phoneticUs": "/lʌntʃ/",
+      "phoneticUk": "/lʌntʃ/",
+      "pos": "n.",
+      "meaning": "午餐；午饭",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "午餐；午饭"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1947.9,
+      "y": -744.1
+    },
+    {
+      "id": "meal",
+      "word": "meal",
+      "phonetic": "/miːl/",
+      "phoneticUs": "/miːl/",
+      "phoneticUk": "/miːl/",
+      "pos": "n.",
+      "meaning": "一餐；一顿饭；膳食",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "一餐；一顿饭；膳食"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": true,
+      "cefr": "A1",
+      "x": 1967.6,
+      "y": -543.6
+    },
+    {
+      "id": "menu",
+      "word": "menu",
+      "phonetic": "/ˈmenjuː/",
+      "phoneticUs": "/ˈmenjuː/",
+      "phoneticUk": "/ˈmenjuː/",
+      "pos": "n.",
+      "meaning": "菜单；功能选单",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "菜单；功能选单"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1753.5,
+      "y": -780.7
+    },
+    {
+      "id": "pepper",
+      "word": "pepper",
+      "phonetic": "/ˈpepər/",
+      "phoneticUs": "/ˈpepər/",
+      "phoneticUk": "/ˈpepə/",
+      "pos": "n.",
+      "meaning": "胡椒粉；甜椒；辣椒",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "胡椒粉；甜椒；辣椒"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2184,
+      "y": -905.4
+    },
+    {
+      "id": "pizza",
+      "word": "pizza",
+      "phonetic": "/ˈpiːtsə/",
+      "phoneticUs": "/ˈpiːtsə/",
+      "phoneticUk": "/ˈpiːtsə/",
+      "pos": "n.",
+      "meaning": "比萨饼",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "比萨饼"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2385.6,
+      "y": -244.9
+    },
+    {
+      "id": "pub",
+      "word": "pub",
+      "phonetic": "/pʌb/",
+      "phoneticUs": "/pʌb/",
+      "phoneticUk": "/pʌb/",
+      "pos": "n.",
+      "meaning": "酒吧；小酒馆",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "酒吧；小酒馆"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1646.1,
+      "y": -805.7
+    },
+    {
+      "id": "recipe",
+      "word": "recipe",
+      "phonetic": "/ˈresəpi/",
+      "phoneticUs": "/ˈresəpi/",
+      "phoneticUk": "/ˈresəpi/",
+      "pos": "n.",
+      "meaning": "食谱；烹饪法；秘诀",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "食谱；烹饪法；秘诀"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1438.6,
+      "y": -702.9
+    },
+    {
+      "id": "restaurant",
+      "word": "restaurant",
+      "phonetic": "/ˈrestrɑːnt/",
+      "phoneticUs": "/ˈrestrɑːnt/",
+      "phoneticUk": "/ˈrestrɒnt/",
+      "pos": "n.",
+      "meaning": "餐厅；饭店；餐馆",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "餐厅；饭店；餐馆"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1674.5,
+      "y": -621.9
+    },
+    {
+      "id": "salad",
+      "word": "salad",
+      "phonetic": "/ˈsæləd/",
+      "phoneticUs": "/ˈsæləd/",
+      "phoneticUk": "/ˈsælɒd/",
+      "pos": "n.",
+      "meaning": "沙拉；凉拌菜",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "沙拉；凉拌菜"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2008.7,
+      "y": -332.6
+    },
+    {
+      "id": "salt",
+      "word": "salt",
+      "phonetic": "/sɔːlt/",
+      "phoneticUs": "/sɔːlt/",
+      "phoneticUk": "/sɔːlt/",
+      "pos": "n. / v.",
+      "meaning": "盐；食盐；加盐",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "盐；食盐"
+        },
+        {
+          "pos": "v.",
+          "def": "加盐"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2060.9,
+      "y": -908.1
+    },
+    {
+      "id": "sandwich",
+      "word": "sandwich",
+      "phonetic": "/ˈsænwɪtʃ/",
+      "phoneticUs": "/ˈsænwɪtʃ/",
+      "phoneticUk": "/ˈsænwɪtʃ/",
+      "pos": "n.",
+      "meaning": "三明治",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "三明治"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2448.6,
+      "y": -394.5
+    },
+    {
+      "id": "serve",
+      "word": "serve",
+      "phonetic": "/sɜːrv/",
+      "phoneticUs": "/sɜːrv/",
+      "phoneticUk": "/sɜːv/",
+      "pos": "v.",
+      "meaning": "发挥（作用/功能）；服务；端上（食物）",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "发挥（作用/功能）；服务；端上（食物）"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1459.5,
+      "y": -544.1
+    },
+    {
+      "id": "service",
+      "word": "service",
+      "phonetic": "/ˈsɜːrvɪs/",
+      "phoneticUs": "/ˈsɜːrvɪs/",
+      "phoneticUk": "/ˈsɜːvɪs/",
+      "pos": "n.",
+      "meaning": "服务；业务；公共服务",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "服务；业务；公共服务"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1254.2,
+      "y": -549.2
+    },
+    {
+      "id": "smell",
+      "word": "smell",
+      "phonetic": "/smel/",
+      "phoneticUs": "/smel/",
+      "phoneticUk": "/smel/",
+      "pos": "v. / n.",
+      "meaning": "闻到；散发气味；气味；嗅觉",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "闻到；散发气味"
+        },
+        {
+          "pos": "n.",
+          "def": "气味；嗅觉"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1936.6,
+      "y": -856.2
+    },
+    {
+      "id": "soup",
+      "word": "soup",
+      "phonetic": "/suːp/",
+      "phoneticUs": "/suːp/",
+      "phoneticUk": "/suːp/",
+      "pos": "n.",
+      "meaning": "汤；羹",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "汤；羹"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2379.8,
+      "y": -318.9
+    },
+    {
+      "id": "sugar",
+      "word": "sugar",
+      "phonetic": "/ˈʃʊɡər/",
+      "phoneticUs": "/ˈʃʊɡər/",
+      "phoneticUk": "/ˈʃʊɡə/",
+      "pos": "n.",
+      "meaning": "糖；食糖",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "糖；食糖"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2265.6,
+      "y": -643.7
+    },
+    {
+      "id": "sweet",
+      "word": "sweet",
+      "phonetic": "/swiːt/",
+      "phoneticUs": "/swiːt/",
+      "phoneticUk": "/swiːt/",
+      "pos": "adj.",
+      "meaning": "甜的；悦耳的；亲切的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "甜的；悦耳的；亲切的"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2353.7,
+      "y": -771.8
+    },
+    {
+      "id": "taste",
+      "word": "taste",
+      "phonetic": "/teɪst/",
+      "phoneticUs": "/teɪst/",
+      "phoneticUk": "/teɪst/",
+      "pos": "n. / v.",
+      "meaning": "味道；品味；味觉；品尝；尝起来",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "味道；品味；味觉"
+        },
+        {
+          "pos": "v.",
+          "def": "品尝；尝起来"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2130.2,
+      "y": -731.6
+    },
+    {
+      "id": "thirsty",
+      "word": "thirsty",
+      "phonetic": "/ˈθɜːrsti/",
+      "phoneticUs": "/ˈθɜːrsti/",
+      "phoneticUk": "/ˈθɜːsti/",
+      "pos": "adj.",
+      "meaning": "口渴的；渴望的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "口渴的；渴望的"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2066.8,
+      "y": -803
+    },
+    {
+      "id": "tip",
+      "word": "tip",
+      "phonetic": "/tɪp/",
+      "phoneticUs": "/tɪp/",
+      "phoneticUk": "/tɪp/",
+      "pos": "n.",
+      "meaning": "小费；实用指点；尖端",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "小费；实用指点；尖端"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1299.4,
+      "y": -671.7
+    },
+    {
+      "id": "waiter",
+      "word": "waiter",
+      "phonetic": "/ˈweɪtər/",
+      "phoneticUs": "/ˈweɪtər/",
+      "phoneticUk": "/ˈweɪtə/",
+      "pos": "n.",
+      "meaning": "服务员；侍者",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "服务员；侍者"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1540,
+      "y": -769.8
+    },
+    {
+      "id": "wine",
+      "word": "wine",
+      "phonetic": "/waɪn/",
+      "phoneticUs": "/waɪn/",
+      "phoneticUk": "/waɪn/",
+      "pos": "n.",
+      "meaning": "葡萄酒；果酒",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "葡萄酒；果酒"
+        }
+      ],
+      "groupId": "sa2_dining",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2252.4,
+      "y": -740
+    },
+    {
+      "id": "ankle",
+      "word": "ankle",
+      "phonetic": "/ˈæŋkl/",
+      "phoneticUs": "/ˈæŋkl/",
+      "phoneticUk": "/ˈæŋkl/",
+      "pos": "n.",
+      "meaning": "踝；脚踝",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "踝；脚踝"
+        }
+      ],
+      "groupId": "sa2_body",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1600.6,
+      "y": 321.5
+    },
+    {
+      "id": "arm",
+      "word": "arm",
+      "phonetic": "/ɑːrm/",
+      "phoneticUs": "/ɑːrm/",
+      "phoneticUk": "/ɑːm/",
+      "pos": "n. / v.",
+      "meaning": "手臂；胳膊；武装；配备",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "手臂；胳膊"
+        },
+        {
+          "pos": "v.",
+          "def": "武装；配备"
+        }
+      ],
+      "groupId": "sa2_body",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1578.7,
+      "y": 567
+    },
+    {
+      "id": "blood",
+      "word": "blood",
+      "phonetic": "/blʌd/",
+      "phoneticUs": "/blʌd/",
+      "phoneticUk": "/blʌd/",
+      "pos": "n.",
+      "meaning": "血；血液；血统",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "血；血液；血统"
+        }
+      ],
+      "groupId": "sa2_body",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1426,
+      "y": 483.1
+    },
+    {
+      "id": "body",
+      "word": "body",
+      "phonetic": "/ˈbɑːdi/",
+      "phoneticUs": "/ˈbɑːdi/",
+      "phoneticUk": "/ˈbɒdi/",
+      "pos": "n.",
+      "meaning": "身体；主体",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "身体；主体"
+        }
+      ],
+      "groupId": "sa2_body",
+      "isCenter": true,
+      "cefr": "A1",
+      "x": -1783.7,
+      "y": 561.1
+    },
+    {
+      "id": "bone",
+      "word": "bone",
+      "phonetic": "/boʊn/",
+      "phoneticUs": "/boʊn/",
+      "phoneticUk": "/bəʊn/",
+      "pos": "n.",
+      "meaning": "骨；骨头",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "骨；骨头"
+        }
+      ],
+      "groupId": "sa2_body",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1420.1,
+      "y": 373.5
+    },
+    {
+      "id": "brain",
+      "word": "brain",
+      "phonetic": "/breɪn/",
+      "phoneticUs": "/breɪn/",
+      "phoneticUk": "/breɪn/",
+      "pos": "n.",
+      "meaning": "大脑；智力",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "大脑；智力"
+        }
+      ],
+      "groupId": "sa2_body",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -2117.2,
+      "y": 591.3
+    },
+    {
+      "id": "ear",
+      "word": "ear",
+      "phonetic": "/ɪr/",
+      "phoneticUs": "/ɪr/",
+      "phoneticUk": "/ɪə/",
+      "pos": "n.",
+      "meaning": "耳朵；听觉",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "耳朵；听觉"
+        }
+      ],
+      "groupId": "sa2_body",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2134.9,
+      "y": 499.1
+    },
+    {
+      "id": "eye",
+      "word": "eye",
+      "phonetic": "/aɪ/",
+      "phoneticUs": "/aɪ/",
+      "phoneticUk": "/aɪ/",
+      "pos": "n.",
+      "meaning": "眼睛；眼光",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "眼睛；眼光"
+        }
+      ],
+      "groupId": "sa2_body",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2273,
+      "y": 485.6
+    },
+    {
+      "id": "face",
+      "word": "face",
+      "phonetic": "/feɪs/",
+      "phoneticUs": "/feɪs/",
+      "phoneticUk": "/feɪs/",
+      "pos": "v. / n.",
+      "meaning": "面对；直面；朝向；脸；面容；表面",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "面对；直面；朝向"
+        },
+        {
+          "pos": "n.",
+          "def": "脸；面容；表面"
+        }
+      ],
+      "groupId": "sa2_body",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2159.6,
+      "y": 338.7
+    },
+    {
+      "id": "finger",
+      "word": "finger",
+      "phonetic": "/ˈfɪŋɡər/",
+      "phoneticUs": "/ˈfɪŋɡər/",
+      "phoneticUk": "/ˈfɪŋɡə(r)/",
+      "pos": "n.",
+      "meaning": "手指",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "手指"
+        }
+      ],
+      "groupId": "sa2_body",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1382.4,
+      "y": 606.1
+    },
+    {
+      "id": "foot",
+      "word": "foot",
+      "phonetic": "/fʊt/",
+      "phoneticUs": "/fʊt/",
+      "phoneticUk": "/fʊt/",
+      "pos": "n.",
+      "meaning": "脚；足；英尺",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "脚；足；英尺"
+        }
+      ],
+      "groupId": "sa2_body",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1665.5,
+      "y": 232.8
+    },
+    {
+      "id": "hair",
+      "word": "hair",
+      "phonetic": "/her/",
+      "phoneticUs": "/her/",
+      "phoneticUk": "/heə/",
+      "pos": "n.",
+      "meaning": "头发；毛发",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "头发；毛发"
+        }
+      ],
+      "groupId": "sa2_body",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1907,
+      "y": 289.9
+    },
+    {
+      "id": "hand",
+      "word": "hand",
+      "phonetic": "/hænd/",
+      "phoneticUs": "/hænd/",
+      "phoneticUk": "/hænd/",
+      "pos": "n. / v.",
+      "meaning": "手；帮助；人手；递给；交出",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "手；帮助；人手"
+        },
+        {
+          "pos": "v.",
+          "def": "递给；交出"
+        }
+      ],
+      "groupId": "sa2_body",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1491.8,
+      "y": 717.1
+    },
+    {
+      "id": "head",
+      "word": "head",
+      "phonetic": "/hed/",
+      "phoneticUs": "/hed/",
+      "phoneticUk": "/hed/",
+      "pos": "n. / v.",
+      "meaning": "头；头脑；负责人；朝向；领导",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "头；头脑；负责人"
+        },
+        {
+          "pos": "v.",
+          "def": "朝向；领导"
+        }
+      ],
+      "groupId": "sa2_body",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1978.7,
+      "y": 452.4
+    },
+    {
+      "id": "heart",
+      "word": "heart",
+      "phonetic": "/hɑːrt/",
+      "phoneticUs": "/hɑːrt/",
+      "phoneticUk": "/hɑːt/",
+      "pos": "n.",
+      "meaning": "心；心脏；核心；热忱",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "心；心脏；核心；热忱"
+        }
+      ],
+      "groupId": "sa2_body",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1616,
+      "y": 425.9
+    },
+    {
+      "id": "height",
+      "word": "height",
+      "phonetic": "/haɪt/",
+      "phoneticUs": "/haɪt/",
+      "phoneticUk": "/haɪt/",
+      "pos": "n.",
+      "meaning": "高度；身高",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "高度；身高"
+        }
+      ],
+      "groupId": "sa2_body",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -2084.4,
+      "y": 805.4
+    },
+    {
+      "id": "knee",
+      "word": "knee",
+      "phonetic": "/niː/",
+      "phoneticUs": "/niː/",
+      "phoneticUk": "/niː/",
+      "pos": "n.",
+      "meaning": "膝；膝盖",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "膝；膝盖"
+        }
+      ],
+      "groupId": "sa2_body",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1788.5,
+      "y": 206
+    },
+    {
+      "id": "leg",
+      "word": "leg",
+      "phonetic": "/leɡ/",
+      "phoneticUs": "/leɡ/",
+      "phoneticUk": "/leɡ/",
+      "pos": "n.",
+      "meaning": "腿；腿部",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "腿；腿部"
+        }
+      ],
+      "groupId": "sa2_body",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1784.6,
+      "y": 380.4
+    },
+    {
+      "id": "mouth",
+      "word": "mouth",
+      "phonetic": "/maʊθ/",
+      "phoneticUs": "/maʊθ/",
+      "phoneticUk": "/maʊθ/",
+      "pos": "n.",
+      "meaning": "嘴；口腔；入口",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "嘴；口腔；入口"
+        }
+      ],
+      "groupId": "sa2_body",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2116.6,
+      "y": 170.5
+    },
+    {
+      "id": "neck",
+      "word": "neck",
+      "phonetic": "/nek/",
+      "phoneticUs": "/nek/",
+      "phoneticUk": "/nek/",
+      "pos": "n.",
+      "meaning": "脖子；颈部；衣领",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "脖子；颈部；衣领"
+        }
+      ],
+      "groupId": "sa2_body",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -2029.5,
+      "y": 292.3
+    },
+    {
+      "id": "nose",
+      "word": "nose",
+      "phonetic": "/noʊz/",
+      "phoneticUs": "/noʊz/",
+      "phoneticUk": "/nəʊz/",
+      "pos": "n.",
+      "meaning": "鼻子；嗅觉",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "鼻子；嗅觉"
+        }
+      ],
+      "groupId": "sa2_body",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2285.6,
+      "y": 205.7
+    },
+    {
+      "id": "physical",
+      "word": "physical",
+      "phonetic": "/ˈfɪzɪkl/",
+      "phoneticUs": "/ˈfɪzɪkl/",
+      "phoneticUk": "/ˈfɪzɪkl/",
+      "pos": "adj.",
+      "meaning": "身体的；体力的；物理的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "身体的；体力的；物理的"
+        }
+      ],
+      "groupId": "sa2_body",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1991.1,
+      "y": 657.6
+    },
+    {
+      "id": "shoulder",
+      "word": "shoulder",
+      "phonetic": "/ˈʃoʊldər/",
+      "phoneticUs": "/ˈʃoʊldər/",
+      "phoneticUk": "/ˈʃəʊldə(r)/",
+      "pos": "n.",
+      "meaning": "肩膀；肩部",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "肩膀；肩部"
+        }
+      ],
+      "groupId": "sa2_body",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1648.2,
+      "y": 724.5
+    },
+    {
+      "id": "skin",
+      "word": "skin",
+      "phonetic": "/skɪn/",
+      "phoneticUs": "/skɪn/",
+      "phoneticUk": "/skɪn/",
+      "pos": "n.",
+      "meaning": "皮肤；果皮",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "皮肤；果皮"
+        }
+      ],
+      "groupId": "sa2_body",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1799.6,
+      "y": 742.1
+    },
+    {
+      "id": "stomach",
+      "word": "stomach",
+      "phonetic": "/ˈstʌmək/",
+      "phoneticUs": "/ˈstʌmək/",
+      "phoneticUk": "/ˈstʌmək/",
+      "pos": "n.",
+      "meaning": "胃；肚子",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "胃；肚子"
+        }
+      ],
+      "groupId": "sa2_body",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1479.6,
+      "y": 279.4
+    },
+    {
+      "id": "tooth",
+      "word": "tooth",
+      "phonetic": "/tuːθ/",
+      "phoneticUs": "/tuːθ/",
+      "phoneticUk": "/tuːθ/",
+      "pos": "n.",
+      "meaning": "牙齿",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "牙齿"
+        }
+      ],
+      "groupId": "sa2_body",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -2352.4,
+      "y": 389.5
+    },
+    {
+      "id": "weight",
+      "word": "weight",
+      "phonetic": "/weɪt/",
+      "phoneticUs": "/weɪt/",
+      "phoneticUk": "/weɪt/",
+      "pos": "n.",
+      "meaning": "体重；重量；分量",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "体重；重量；分量"
+        }
+      ],
+      "groupId": "sa2_body",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -2200.9,
+      "y": 713.8
+    },
+    {
+      "id": "accident",
+      "word": "accident",
+      "phonetic": "/ˈæksɪdənt/",
+      "phoneticUs": "/ˈæksɪdənt/",
+      "phoneticUk": "/ˈæksɪdənt/",
+      "pos": "n.",
+      "meaning": "事故；意外事件",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "事故；意外事件"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -425.2,
+      "y": 830.4
+    },
+    {
+      "id": "alive",
+      "word": "alive",
+      "phonetic": "/əˈlaɪv/",
+      "phoneticUs": "/əˈlaɪv/",
+      "phoneticUk": "/əˈlaɪv/",
+      "pos": "adj.",
+      "meaning": "活着的；有生气的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "活着的；有生气的"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -522.9,
+      "y": 430.3
+    },
+    {
+      "id": "asleep",
+      "word": "asleep",
+      "phonetic": "/əˈsliːp/",
+      "phoneticUs": "/əˈsliːp/",
+      "phoneticUk": "/əˈsliːp/",
+      "pos": "adj.",
+      "meaning": "睡着的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "睡着的"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -279.8,
+      "y": 703.5
+    },
+    {
+      "id": "awful",
+      "word": "awful",
+      "phonetic": "/ˈɔːfl/",
+      "phoneticUs": "/ˈɔːfl/",
+      "phoneticUk": "/ˈɔːfl/",
+      "pos": "adj.",
+      "meaning": "极坏的；糟糕透顶的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "极坏的；糟糕透顶的"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -506.6,
+      "y": 909.3
+    },
+    {
+      "id": "bath",
+      "word": "bath",
+      "phonetic": "/bæθ/",
+      "phoneticUs": "/bæθ/",
+      "phoneticUk": "/bɑːθ/",
+      "pos": "n.",
+      "meaning": "洗澡；浴缸",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "洗澡；浴缸"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -640,
+      "y": 393.8
+    },
+    {
+      "id": "birth",
+      "word": "birth",
+      "phonetic": "/bɜːrθ/",
+      "phoneticUs": "/bɜːrθ/",
+      "phoneticUk": "/bɜːθ/",
+      "pos": "n.",
+      "meaning": "出生；诞生",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "出生；诞生"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -347.1,
+      "y": 548.5
+    },
+    {
+      "id": "broken",
+      "word": "broken",
+      "phonetic": "/ˈbroʊkən/",
+      "phoneticUs": "/ˈbroʊkən/",
+      "phoneticUk": "/ˈbrəʊkən/",
+      "pos": "adj.",
+      "meaning": "破损的；坏掉的；骨折的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "破损的；坏掉的；骨折的"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -621.1,
+      "y": 935.2
+    },
+    {
+      "id": "brush",
+      "word": "brush",
+      "phonetic": "/brʌʃ/",
+      "phoneticUs": "/brʌʃ/",
+      "phoneticUk": "/brʌʃ/",
+      "pos": "n. / v.",
+      "meaning": "刷子；画笔；刷；轻掠",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "刷子；画笔"
+        },
+        {
+          "pos": "v.",
+          "def": "刷；轻掠"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -460.3,
+      "y": 504
+    },
+    {
+      "id": "burn",
+      "word": "burn",
+      "phonetic": "/bɜːrn/",
+      "phoneticUs": "/bɜːrn/",
+      "phoneticUk": "/bɜːn/",
+      "pos": "v.",
+      "meaning": "燃烧；烧伤；晒伤",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "燃烧；烧伤；晒伤"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -732.9,
+      "y": 938.2
+    },
+    {
+      "id": "care",
+      "word": "care",
+      "phonetic": "/ker/",
+      "phoneticUs": "/ker/",
+      "phoneticUk": "/keə/",
+      "pos": "n. / v.",
+      "meaning": "照顾；照料；小心；关心；在乎",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "照顾；照料；小心"
+        },
+        {
+          "pos": "v.",
+          "def": "关心；在乎；照料"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -640,
+      "y": 767.6
+    },
+    {
+      "id": "dead",
+      "word": "dead",
+      "phonetic": "/ded/",
+      "phoneticUs": "/ded/",
+      "phoneticUk": "/ded/",
+      "pos": "adj.",
+      "meaning": "死的；失去生命的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "死的；失去生命的"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -324.6,
+      "y": 458.5
+    },
+    {
+      "id": "death",
+      "word": "death",
+      "phonetic": "/deθ/",
+      "phoneticUs": "/deθ/",
+      "phoneticUk": "/deθ/",
+      "pos": "n.",
+      "meaning": "死亡",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "死亡"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -303.2,
+      "y": 370.4
+    },
+    {
+      "id": "dentist",
+      "word": "dentist",
+      "phonetic": "/ˈdentɪst/",
+      "phoneticUs": "/ˈdentɪst/",
+      "phoneticUk": "/ˈdentɪst/",
+      "pos": "n.",
+      "meaning": "牙医",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "牙医"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -620.9,
+      "y": 264.4
+    },
+    {
+      "id": "diet",
+      "word": "diet",
+      "phonetic": "/ˈdaɪət/",
+      "phoneticUs": "/ˈdaɪət/",
+      "phoneticUk": "/ˈdaɪət/",
+      "pos": "n. / v.",
+      "meaning": "日常饮食；节食；控制饮食",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "日常饮食；节食"
+        },
+        {
+          "pos": "v.",
+          "def": "节食；控制饮食"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -237.4,
+      "y": 615.3
+    },
+    {
+      "id": "dirty",
+      "word": "dirty",
+      "phonetic": "/ˈdɜːrti/",
+      "phoneticUs": "/ˈdɜːrti/",
+      "phoneticUk": "/ˈdɜːti/",
+      "pos": "adj.",
+      "meaning": "脏的；肮脏的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "脏的；肮脏的"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -418.9,
+      "y": 390.8
+    },
+    {
+      "id": "disease",
+      "word": "disease",
+      "phonetic": "/dɪˈziːz/",
+      "phoneticUs": "/dɪˈziːz/",
+      "phoneticUk": "/dɪˈziːz/",
+      "pos": "n.",
+      "meaning": "疾病；病症",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "疾病；病症"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -825.4,
+      "y": 302.1
+    },
+    {
+      "id": "doctor",
+      "word": "doctor",
+      "phonetic": "/ˈdɑːktər/",
+      "phoneticUs": "/ˈdɑːktər/",
+      "phoneticUk": "/ˈdɒktə/",
+      "pos": "n.",
+      "meaning": "医生；博士",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "医生；博士"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -708.1,
+      "y": 147.6
+    },
+    {
+      "id": "drug",
+      "word": "drug",
+      "phonetic": "/drʌɡ/",
+      "phoneticUs": "/drʌɡ/",
+      "phoneticUk": "/drʌɡ/",
+      "pos": "n.",
+      "meaning": "药物；毒品",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "药物；毒品"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -622.7,
+      "y": 64.2
+    },
+    {
+      "id": "dry",
+      "word": "dry",
+      "phonetic": "/draɪ/",
+      "phoneticUs": "/draɪ/",
+      "phoneticUk": "/draɪ/",
+      "pos": "v. / adj.",
+      "meaning": "擦干；弄干；干的；干燥的",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "擦干；弄干"
+        },
+        {
+          "pos": "adj.",
+          "def": "干的；干燥的"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -518.4,
+      "y": 331.4
+    },
+    {
+      "id": "exercise",
+      "word": "exercise",
+      "phonetic": "/ˈeksərsaɪz/",
+      "phoneticUs": "/ˈeksərsaɪz/",
+      "phoneticUk": "/ˈeksəsaɪz/",
+      "pos": "n. / v.",
+      "meaning": "锻炼；练习；运动；运用；行使",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "锻炼；练习；运动"
+        },
+        {
+          "pos": "v.",
+          "def": "锻炼；运用；行使"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -433.7,
+      "y": 740.1
+    },
+    {
+      "id": "fear",
+      "word": "fear",
+      "phonetic": "/fɪr/",
+      "phoneticUs": "/fɪr/",
+      "phoneticUk": "/fɪə/",
+      "pos": "n. / v.",
+      "meaning": "恐惧；害怕；担忧；畏惧；担心",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "恐惧；害怕；担忧"
+        },
+        {
+          "pos": "v.",
+          "def": "害怕；畏惧；担心"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -769,
+      "y": 664.3
+    },
+    {
+      "id": "fit",
+      "word": "fit",
+      "phonetic": "/fɪt/",
+      "phoneticUs": "/fɪt/",
+      "phoneticUk": "/fɪt/",
+      "pos": "adj. / v.",
+      "meaning": "健康的；适合的；合身；安装",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "健康的；适合的"
+        },
+        {
+          "pos": "v.",
+          "def": "合身；安装"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -638.7,
+      "y": 678.6
+    },
+    {
+      "id": "flu",
+      "word": "flu",
+      "phonetic": "/fluː/",
+      "phoneticUs": "/fluː/",
+      "phoneticUk": "/fluː/",
+      "pos": "n.",
+      "meaning": "流行性感冒",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "流行性感冒"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -920.4,
+      "y": 256.9
+    },
+    {
+      "id": "headache",
+      "word": "headache",
+      "phonetic": "/ˈhedeɪk/",
+      "phoneticUs": "/ˈhedeɪk/",
+      "phoneticUk": "/ˈhedeɪk/",
+      "pos": "n.",
+      "meaning": "头痛；令人头疼的事",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "头痛；令人头疼的事"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1054.2,
+      "y": 564.3
+    },
+    {
+      "id": "health",
+      "word": "health",
+      "phonetic": "/helθ/",
+      "phoneticUs": "/helθ/",
+      "phoneticUk": "/helθ/",
+      "pos": "n.",
+      "meaning": "健康；卫生；健康状况",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "健康；卫生；健康状况"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": true,
+      "cefr": "A1",
+      "x": -719.1,
+      "y": 557.5
+    },
+    {
+      "id": "healthy",
+      "word": "healthy",
+      "phonetic": "/ˈhelθi/",
+      "phoneticUs": "/ˈhelθi/",
+      "phoneticUk": "/ˈhelθi/",
+      "pos": "adj.",
+      "meaning": "健康的；有益健康的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "健康的；有益健康的"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -461.2,
+      "y": 585.5
+    },
+    {
+      "id": "hospital",
+      "word": "hospital",
+      "phonetic": "/ˈhɑːspɪtl/",
+      "phoneticUs": "/ˈhɑːspɪtl/",
+      "phoneticUk": "/ˈhɒspɪtl/",
+      "pos": "n.",
+      "meaning": "医院",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "医院"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -767.2,
+      "y": 354.2
+    },
+    {
+      "id": "human",
+      "word": "human",
+      "phonetic": "/ˈhjuːmən/",
+      "phoneticUs": "/ˈhjuːmən/",
+      "phoneticUk": "/ˈhjuːmən/",
+      "pos": "adj. / n.",
+      "meaning": "人类的；人的；有人情味的；人；人类",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "人类的；人的；有人情味的"
+        },
+        {
+          "pos": "n.",
+          "def": "人；人类"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -363.1,
+      "y": 291.2
+    },
+    {
+      "id": "hurt",
+      "word": "hurt",
+      "phonetic": "/hɜːrt/",
+      "phoneticUs": "/hɜːrt/",
+      "phoneticUk": "/hɜːt/",
+      "pos": "v. / adj.",
+      "meaning": "伤害；使疼痛；使伤心；受伤的",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "伤害；使疼痛；使伤心"
+        },
+        {
+          "pos": "adj.",
+          "def": "受伤的"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1022,
+      "y": 324.9
+    },
+    {
+      "id": "ill",
+      "word": "ill",
+      "phonetic": "/ɪl/",
+      "phoneticUs": "/ɪl/",
+      "phoneticUk": "/ɪl/",
+      "pos": "adj.",
+      "meaning": "生病的；不舒服的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "生病的；不舒服的"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -943.1,
+      "y": 434.2
+    },
+    {
+      "id": "illness",
+      "word": "illness",
+      "phonetic": "/ˈɪlnəs/",
+      "phoneticUs": "/ˈɪlnəs/",
+      "phoneticUk": "/ˈɪlnəs/",
+      "pos": "n.",
+      "meaning": "疾病；病症",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "疾病；病症"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1168.8,
+      "y": 492.7
+    },
+    {
+      "id": "injury",
+      "word": "injury",
+      "phonetic": "/ˈɪndʒəri/",
+      "phoneticUs": "/ˈɪndʒəri/",
+      "phoneticUk": "/ˈɪndʒəri/",
+      "pos": "n.",
+      "meaning": "伤害；损伤",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "伤害；损伤"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -825.9,
+      "y": 863.2
+    },
+    {
+      "id": "lifestyle",
+      "word": "lifestyle",
+      "phonetic": "/ˈlaɪfstaɪl/",
+      "phoneticUs": "/ˈlaɪfstaɪl/",
+      "phoneticUk": "/ˈlaɪfstaɪl/",
+      "pos": "n.",
+      "meaning": "生活方式",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "生活方式"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -214.7,
+      "y": 523.3
+    },
+    {
+      "id": "medical",
+      "word": "medical",
+      "phonetic": "/ˈmedɪkl/",
+      "phoneticUs": "/ˈmedɪkl/",
+      "phoneticUk": "/ˈmedɪkl/",
+      "pos": "adj.",
+      "meaning": "医学的；医疗的；内科的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "医学的；医疗的；内科的"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -594.5,
+      "y": 194.1
+    },
+    {
+      "id": "medicine",
+      "word": "medicine",
+      "phonetic": "/ˈmedɪsn/",
+      "phoneticUs": "/ˈmedɪsn/",
+      "phoneticUk": "/ˈmedsn/",
+      "pos": "n.",
+      "meaning": "药；药物；医学",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "药；药物；医学"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -754,
+      "y": 214
+    },
+    {
+      "id": "nervous",
+      "word": "nervous",
+      "phonetic": "/ˈnɜːrvəs/",
+      "phoneticUs": "/ˈnɜːrvəs/",
+      "phoneticUk": "/ˈnɜːvəs/",
+      "pos": "adj.",
+      "meaning": "焦虑的；紧张不安的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "焦虑的；紧张不安的"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1124.5,
+      "y": 798.1
+    },
+    {
+      "id": "nurse",
+      "word": "nurse",
+      "phonetic": "/nɜːrs/",
+      "phoneticUs": "/nɜːrs/",
+      "phoneticUk": "/nɜːs/",
+      "pos": "n. / v.",
+      "meaning": "护士；看护；照料；护理",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "护士；看护"
+        },
+        {
+          "pos": "v.",
+          "def": "照料；护理"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -861.5,
+      "y": 171.8
+    },
+    {
+      "id": "pain",
+      "word": "pain",
+      "phonetic": "/peɪn/",
+      "phoneticUs": "/peɪn/",
+      "phoneticUk": "/peɪn/",
+      "pos": "n.",
+      "meaning": "疼痛；痛苦；困扰",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "疼痛；痛苦；困扰"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1098.5,
+      "y": 422.2
+    },
+    {
+      "id": "patient",
+      "word": "patient",
+      "phonetic": "/ˈpeɪʃnt/",
+      "phoneticUs": "/ˈpeɪʃnt/",
+      "phoneticUk": "/ˈpeɪʃnt/",
+      "pos": "n. / adj.",
+      "meaning": "病人；患者；有耐心的",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "病人；患者"
+        },
+        {
+          "pos": "adj.",
+          "def": "有耐心的"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -983.2,
+      "y": 192.4
+    },
+    {
+      "id": "sadly",
+      "word": "sadly",
+      "phonetic": "/ˈsædli/",
+      "phoneticUs": "/ˈsædli/",
+      "phoneticUk": "/ˈsædli/",
+      "pos": "adv.",
+      "meaning": "悲伤地；令人遗憾地",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "悲伤地；令人遗憾地"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -953.6,
+      "y": 825.7
+    },
+    {
+      "id": "shower",
+      "word": "shower",
+      "phonetic": "/ˈʃaʊər/",
+      "phoneticUs": "/ˈʃaʊər/",
+      "phoneticUk": "/ˈʃaʊə/",
+      "pos": "n. / v.",
+      "meaning": "淋浴；阵雨；洒下",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "淋浴；阵雨"
+        },
+        {
+          "pos": "v.",
+          "def": "淋浴；洒下"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -461.6,
+      "y": 208.7
+    },
+    {
+      "id": "sick",
+      "word": "sick",
+      "phonetic": "/sɪk/",
+      "phoneticUs": "/sɪk/",
+      "phoneticUk": "/sɪk/",
+      "pos": "adj.",
+      "meaning": "生病的；不适的；厌倦的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "生病的；不适的；厌倦的"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -1171.5,
+      "y": 353.6
+    },
+    {
+      "id": "stress",
+      "word": "stress",
+      "phonetic": "/stres/",
+      "phoneticUs": "/stres/",
+      "phoneticUk": "/stres/",
+      "pos": "n. / v.",
+      "meaning": "压力；紧张；重音；强调；重读",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "压力；紧张；重音"
+        },
+        {
+          "pos": "v.",
+          "def": "强调；重读"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1018,
+      "y": 753.8
+    },
+    {
+      "id": "tablet",
+      "word": "tablet",
+      "phonetic": "/ˈtæblət/",
+      "phoneticUs": "/ˈtæblət/",
+      "phoneticUk": "/ˈtæblət/",
+      "pos": "n.",
+      "meaning": "平板电脑；药片",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "平板电脑；药片"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -762,
+      "y": 37.7
+    },
+    {
+      "id": "temperature",
+      "word": "temperature",
+      "phonetic": "/ˈtemprətʃər/",
+      "phoneticUs": "/ˈtemprətʃər/",
+      "phoneticUk": "/ˈtemprətʃə(r)/",
+      "pos": "n.",
+      "meaning": "温度；体温",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "温度；体温"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -917.4,
+      "y": 80.6
+    },
+    {
+      "id": "terrible",
+      "word": "terrible",
+      "phonetic": "/ˈterəbl/",
+      "phoneticUs": "/ˈterəbl/",
+      "phoneticUk": "/ˈterəbl/",
+      "pos": "adj.",
+      "meaning": "极糟的；可怕的；严重的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "极糟的；可怕的；严重的"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": -836.7,
+      "y": 753.3
+    },
+    {
+      "id": "unhappy",
+      "word": "unhappy",
+      "phonetic": "/ʌnˈhæpi/",
+      "phoneticUs": "/ʌnˈhæpi/",
+      "phoneticUk": "/ʌnˈhæpi/",
+      "pos": "adj.",
+      "meaning": "不开心的；难过的；不幸的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "不开心的；难过的；不幸的"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1161.2,
+      "y": 705.5
+    },
+    {
+      "id": "virus",
+      "word": "virus",
+      "phonetic": "/ˈvaɪrəs/",
+      "phoneticUs": "/ˈvaɪrəs/",
+      "phoneticUk": "/ˈvaɪrəs/",
+      "pos": "n.",
+      "meaning": "病毒；电脑病毒",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "病毒；电脑病毒"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1119.8,
+      "y": 267.3
+    },
+    {
+      "id": "wet",
+      "word": "wet",
+      "phonetic": "/wet/",
+      "phoneticUs": "/wet/",
+      "phoneticUk": "/wet/",
+      "pos": "adj.",
+      "meaning": "湿的；潮湿的；下雨的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "湿的；潮湿的；下雨的"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -481.2,
+      "y": 272.7
+    },
+    {
+      "id": "worried",
+      "word": "worried",
+      "phonetic": "/ˈwɜːrid/",
+      "phoneticUs": "/ˈwɜːrid/",
+      "phoneticUk": "/ˈwʌrid/",
+      "pos": "adj.",
+      "meaning": "担心的；发愁的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "担心的；发愁的"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -1182.4,
+      "y": 615.7
+    },
+    {
+      "id": "worry",
+      "word": "worry",
+      "phonetic": "/ˈwɜːri/",
+      "phoneticUs": "/ˈwɜːri/",
+      "phoneticUk": "/ˈwʌri/",
+      "pos": "v. / n.",
+      "meaning": "担心；担忧；发愁；烦恼",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "担心；担忧；发愁"
+        },
+        {
+          "pos": "n.",
+          "def": "担忧；烦恼"
+        }
+      ],
+      "groupId": "sa2_health",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -958.2,
+      "y": 638
+    },
+    {
+      "id": "bright",
+      "word": "bright",
+      "phonetic": "/braɪt/",
+      "phoneticUs": "/braɪt/",
+      "phoneticUk": "/braɪt/",
+      "pos": "adj.",
+      "meaning": "明亮的；明媚的；充满希望的；聪慧的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "明亮的；明媚的；充满希望的；聪慧的"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 431.7,
+      "y": 382.7
+    },
+    {
+      "id": "brown",
+      "word": "brown",
+      "phonetic": "/braʊn/",
+      "phoneticUs": "/braʊn/",
+      "phoneticUk": "/braʊn/",
+      "pos": "adj. / n.",
+      "meaning": "棕色的；褐色的；棕色；褐色",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "棕色的；褐色的"
+        },
+        {
+          "pos": "n.",
+          "def": "棕色；褐色"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 801.3,
+      "y": 677.3
+    },
+    {
+      "id": "closed",
+      "word": "closed",
+      "phonetic": "/kloʊzd/",
+      "phoneticUs": "/kloʊzd/",
+      "phoneticUk": "/kləʊzd/",
+      "pos": "adj.",
+      "meaning": "关闭的；停业的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "关闭的；停业的"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": -7.2,
+      "y": 500
+    },
+    {
+      "id": "colour",
+      "word": "colour",
+      "phonetic": "/ˈkʌlər/",
+      "phoneticUs": "/ˈkʌlər/",
+      "phoneticUk": "/ˈkʌlə/",
+      "pos": "n. / v.",
+      "meaning": "颜色；色彩；给……着色",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "颜色；色彩"
+        },
+        {
+          "pos": "v.",
+          "def": "给……着色"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": true,
+      "cefr": "A1",
+      "x": 640.3,
+      "y": 526.5
+    },
+    {
+      "id": "comfortable",
+      "word": "comfortable",
+      "phonetic": "/ˈkʌmftəbl/",
+      "phoneticUs": "/ˈkʌmftəbl/",
+      "phoneticUk": "/ˈkʌmftəbl/",
+      "pos": "adj.",
+      "meaning": "舒适的；舒服的；自在的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "舒适的；舒服的；自在的"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1052.2,
+      "y": 249.9
+    },
+    {
+      "id": "common",
+      "word": "common",
+      "phonetic": "/ˈkɑːmən/",
+      "phoneticUs": "/ˈkɑːmən/",
+      "phoneticUk": "/ˈkɒmən/",
+      "pos": "adj.",
+      "meaning": "常见的；共同的；普通的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "常见的；共同的；普通的"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 595.4,
+      "y": 441.2
+    },
+    {
+      "id": "cool",
+      "word": "cool",
+      "phonetic": "/kuːl/",
+      "phoneticUs": "/kuːl/",
+      "phoneticUk": "/kuːl/",
+      "pos": "adj. / v.",
+      "meaning": "凉爽的；酷的；冷静的；冷却；使冷静",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "凉爽的；酷的；冷静的"
+        },
+        {
+          "pos": "v.",
+          "def": "冷却；使冷静"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 406.7,
+      "y": 717.2
+    },
+    {
+      "id": "dark",
+      "word": "dark",
+      "phonetic": "/dɑːrk/",
+      "phoneticUs": "/dɑːrk/",
+      "phoneticUk": "/dɑːk/",
+      "pos": "adj. / n.",
+      "meaning": "黑暗的；深色的；黑暗；夜幕",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "黑暗的；深色的"
+        },
+        {
+          "pos": "n.",
+          "def": "黑暗；夜幕"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 394.2,
+      "y": 538.2
+    },
+    {
+      "id": "easily",
+      "word": "easily",
+      "phonetic": "/ˈiːzəli/",
+      "phoneticUs": "/ˈiːzəli/",
+      "phoneticUk": "/ˈiːzəli/",
+      "pos": "adv.",
+      "meaning": "容易地；轻易地",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "容易地；轻易地"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1084.4,
+      "y": 759.7
+    },
+    {
+      "id": "easy",
+      "word": "easy",
+      "phonetic": "/ˈiːzi/",
+      "phoneticUs": "/ˈiːzi/",
+      "phoneticUk": "/ˈiːzi/",
+      "pos": "adj.",
+      "meaning": "容易的；轻松的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "容易的；轻松的"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 887.6,
+      "y": 610.8
+    },
+    {
+      "id": "fat",
+      "word": "fat",
+      "phonetic": "/fæt/",
+      "phoneticUs": "/fæt/",
+      "phoneticUk": "/fæt/",
+      "pos": "adj. / n.",
+      "meaning": "胖的；肥的；油腻的；脂肪；肥肉",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "胖的；肥的；油腻的"
+        },
+        {
+          "pos": "n.",
+          "def": "脂肪；肥肉"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 994,
+      "y": 636.3
+    },
+    {
+      "id": "fresh",
+      "word": "fresh",
+      "phonetic": "/freʃ/",
+      "phoneticUs": "/freʃ/",
+      "phoneticUk": "/freʃ/",
+      "pos": "adj.",
+      "meaning": "清新的；新鲜的；精神饱满的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "清新的；新鲜的；精神饱满的"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 283.1,
+      "y": 689.2
+    },
+    {
+      "id": "full",
+      "word": "full",
+      "phonetic": "/fʊl/",
+      "phoneticUs": "/fʊl/",
+      "phoneticUk": "/fʊl/",
+      "pos": "adj.",
+      "meaning": "充满的；满的；完整的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "充满的；满的；完整的"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 192.9,
+      "y": 489
+    },
+    {
+      "id": "general",
+      "word": "general",
+      "phonetic": "/ˈdʒenrəl/",
+      "phoneticUs": "/ˈdʒenrəl/",
+      "phoneticUk": "/ˈdʒenrəl/",
+      "pos": "adj.",
+      "meaning": "一般的；普遍的；大体的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "一般的；普遍的；大体的"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 933.6,
+      "y": 800.8
+    },
+    {
+      "id": "grey",
+      "word": "grey",
+      "phonetic": "/ɡreɪ/",
+      "phoneticUs": "/ɡreɪ/",
+      "phoneticUk": "/ɡreɪ/",
+      "pos": "adj. / n.",
+      "meaning": "灰色的；灰色",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "灰色的"
+        },
+        {
+          "pos": "n.",
+          "def": "灰色"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 803.9,
+      "y": 861.6
+    },
+    {
+      "id": "hard",
+      "word": "hard",
+      "phonetic": "/hɑːrd/",
+      "phoneticUs": "/hɑːrd/",
+      "phoneticUk": "/hɑːd/",
+      "pos": "adj. / adv.",
+      "meaning": "困难的；坚硬的；艰难的；努力地；猛烈地",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "困难的；坚硬的；艰难的"
+        },
+        {
+          "pos": "adv.",
+          "def": "努力地；猛烈地"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 883.9,
+      "y": 486.4
+    },
+    {
+      "id": "heavy",
+      "word": "heavy",
+      "phonetic": "/ˈhevi/",
+      "phoneticUs": "/ˈhevi/",
+      "phoneticUk": "/ˈhevi/",
+      "pos": "adj.",
+      "meaning": "沉重的；油腻厚重的；繁忙拥堵的；猛烈的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "沉重的；油腻厚重的；繁忙拥堵的；猛烈的"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1019.4,
+      "y": 531.7
+    },
+    {
+      "id": "light",
+      "word": "light",
+      "phonetic": "/laɪt/",
+      "phoneticUs": "/laɪt/",
+      "phoneticUk": "/laɪt/",
+      "pos": "n. / adj. / v.",
+      "meaning": "光；光线；灯；轻的；浅色的；清淡的；点亮；照明",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "光；光线；灯"
+        },
+        {
+          "pos": "adj.",
+          "def": "轻的；浅色的；清淡的"
+        },
+        {
+          "pos": "v.",
+          "def": "点亮；照明"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 196.6,
+      "y": 602.5
+    },
+    {
+      "id": "loud",
+      "word": "loud",
+      "phonetic": "/laʊd/",
+      "phoneticUs": "/laʊd/",
+      "phoneticUk": "/laʊd/",
+      "pos": "adj. / adv.",
+      "meaning": "大声的；响亮的；响亮地",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "大声的；响亮的"
+        },
+        {
+          "pos": "adv.",
+          "def": "响亮地"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 921.1,
+      "y": 234.4
+    },
+    {
+      "id": "main",
+      "word": "main",
+      "phonetic": "/meɪn/",
+      "phoneticUs": "/meɪn/",
+      "phoneticUk": "/meɪn/",
+      "pos": "adj.",
+      "meaning": "主要的；最重要的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "主要的；最重要的"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 982.3,
+      "y": 726.7
+    },
+    {
+      "id": "narrow",
+      "word": "narrow",
+      "phonetic": "/ˈnæroʊ/",
+      "phoneticUs": "/ˈnæroʊ/",
+      "phoneticUk": "/ˈnærəʊ/",
+      "pos": "adj. / v.",
+      "meaning": "狭窄的；窄小的；狭隘的；缩小；变窄",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "狭窄的；窄小的；狭隘的"
+        },
+        {
+          "pos": "v.",
+          "def": "缩小；变窄"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1118.3,
+      "y": 579.9
+    },
+    {
+      "id": "natural",
+      "word": "natural",
+      "phonetic": "/ˈnætʃrəl/",
+      "phoneticUs": "/ˈnætʃrəl/",
+      "phoneticUk": "/ˈnætʃrəl/",
+      "pos": "adj.",
+      "meaning": "自然的；天然的；天生的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "自然的；天然的；天生的"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 810.4,
+      "y": 770.3
+    },
+    {
+      "id": "noisy",
+      "word": "noisy",
+      "phonetic": "/ˈnɔɪzi/",
+      "phoneticUs": "/ˈnɔɪzi/",
+      "phoneticUk": "/ˈnɔɪzi/",
+      "pos": "adj.",
+      "meaning": "吵闹的；嘈杂的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "吵闹的；嘈杂的"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 813.8,
+      "y": 213.9
+    },
+    {
+      "id": "ordinary",
+      "word": "ordinary",
+      "phonetic": "/ˈɔːrdəneri/",
+      "phoneticUs": "/ˈɔːrdəneri/",
+      "phoneticUk": "/ˈɔːdnri/",
+      "pos": "adj.",
+      "meaning": "普通的；平凡的；寻常的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "普通的；平凡的；寻常的"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 689.3,
+      "y": 369.3
+    },
+    {
+      "id": "original",
+      "word": "original",
+      "phonetic": "/əˈrɪdʒənl/",
+      "phoneticUs": "/əˈrɪdʒənl/",
+      "phoneticUk": "/əˈrɪdʒənl/",
+      "pos": "adj.",
+      "meaning": "最初的；原创的；新颖的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "最初的；原创的；新颖的"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 681.6,
+      "y": 257.9
+    },
+    {
+      "id": "particular",
+      "word": "particular",
+      "phonetic": "/pərˈtɪkjələr/",
+      "phoneticUs": "/pərˈtɪkjələr/",
+      "phoneticUk": "/pəˈtɪkjələ(r)/",
+      "pos": "adj.",
+      "meaning": "特定的；特别的；讲究的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "特定的；特别的；讲究的"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 684.6,
+      "y": 704.1
+    },
+    {
+      "id": "perfect",
+      "word": "perfect",
+      "phonetic": "/ˈpɜːrfɪkt/",
+      "phoneticUs": "/ˈpɜːrfɪkt/",
+      "phoneticUk": "/ˈpɜːfɪkt/",
+      "pos": "adj.",
+      "meaning": "完美的；极好的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "完美的；极好的"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1114.2,
+      "y": 664.9
+    },
+    {
+      "id": "pink",
+      "word": "pink",
+      "phonetic": "/pɪŋk/",
+      "phoneticUs": "/pɪŋk/",
+      "phoneticUk": "/pɪŋk/",
+      "pos": "adj. / n.",
+      "meaning": "粉红色的；粉红色",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "粉红色的"
+        },
+        {
+          "pos": "n.",
+          "def": "粉红色"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 566.4,
+      "y": 746
+    },
+    {
+      "id": "purple",
+      "word": "purple",
+      "phonetic": "/ˈpɜːrpl/",
+      "phoneticUs": "/ˈpɜːrpl/",
+      "phoneticUk": "/ˈpɜːpl/",
+      "pos": "adj. / n.",
+      "meaning": "紫色的；紫色",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "紫色的"
+        },
+        {
+          "pos": "n.",
+          "def": "紫色"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 538.8,
+      "y": 670
+    },
+    {
+      "id": "quiet",
+      "word": "quiet",
+      "phonetic": "/ˈkwaɪət/",
+      "phoneticUs": "/ˈkwaɪət/",
+      "phoneticUk": "/ˈkwaɪət/",
+      "pos": "adj.",
+      "meaning": "安静的；宁静的；轻声的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "安静的；宁静的；轻声的"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 829.6,
+      "y": 398.7
+    },
+    {
+      "id": "real",
+      "word": "real",
+      "phonetic": "/riːəl/",
+      "phoneticUs": "/riːəl/",
+      "phoneticUk": "/rɪəl/",
+      "pos": "adj.",
+      "meaning": "真正的；真实的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "真正的；真实的"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 694.9,
+      "y": 174.2
+    },
+    {
+      "id": "similar",
+      "word": "similar",
+      "phonetic": "/ˈsɪmələr/",
+      "phoneticUs": "/ˈsɪmələr/",
+      "phoneticUk": "/ˈsɪmələ/",
+      "pos": "adj.",
+      "meaning": "相似的；类似的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "相似的；类似的"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 684.5,
+      "y": 610.3
+    },
+    {
+      "id": "soft",
+      "word": "soft",
+      "phonetic": "/sɔːft/",
+      "phoneticUs": "/sɔːft/",
+      "phoneticUk": "/sɒft/",
+      "pos": "adj.",
+      "meaning": "柔软的；柔和的；轻柔的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "柔软的；柔和的；轻柔的"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1019.2,
+      "y": 419.7
+    },
+    {
+      "id": "special",
+      "word": "special",
+      "phonetic": "/ˈspeʃl/",
+      "phoneticUs": "/ˈspeʃl/",
+      "phoneticUk": "/ˈspeʃl/",
+      "pos": "adj.",
+      "meaning": "特别的；专门的；特殊的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "特别的；专门的；特殊的"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 582.9,
+      "y": 142.9
+    },
+    {
+      "id": "strong",
+      "word": "strong",
+      "phonetic": "/strɔːŋ/",
+      "phoneticUs": "/strɔːŋ/",
+      "phoneticUk": "/strɒŋ/",
+      "pos": "adj.",
+      "meaning": "强健的；强壮的；强烈的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "强健的；强壮的；强烈的"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1126.4,
+      "y": 478.4
+    },
+    {
+      "id": "thick",
+      "word": "thick",
+      "phonetic": "/θɪk/",
+      "phoneticUs": "/θɪk/",
+      "phoneticUk": "/θɪk/",
+      "pos": "adj.",
+      "meaning": "厚的；浓密的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "厚的；浓密的"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1117.7,
+      "y": 375.7
+    },
+    {
+      "id": "thin",
+      "word": "thin",
+      "phonetic": "/θɪn/",
+      "phoneticUs": "/θɪn/",
+      "phoneticUk": "/θɪn/",
+      "pos": "adj.",
+      "meaning": "瘦的；薄的；稀的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "瘦的；薄的；稀的"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1003.4,
+      "y": 318.7
+    },
+    {
+      "id": "typical",
+      "word": "typical",
+      "phonetic": "/ˈtɪpɪkl/",
+      "phoneticUs": "/ˈtɪpɪkl/",
+      "phoneticUk": "/ˈtɪpɪkl/",
+      "pos": "adj.",
+      "meaning": "典型的；有代表性的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "典型的；有代表性的"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 466.2,
+      "y": 114.3
+    },
+    {
+      "id": "unusual",
+      "word": "unusual",
+      "phonetic": "/ʌnˈjuːʒuəl/",
+      "phoneticUs": "/ʌnˈjuːʒuəl/",
+      "phoneticUk": "/ʌnˈjuːʒuəl/",
+      "pos": "adj.",
+      "meaning": "不寻常的；罕见的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "不寻常的；罕见的"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 342.7,
+      "y": 175.1
+    },
+    {
+      "id": "usual",
+      "word": "usual",
+      "phonetic": "/ˈjuːʒuəl/",
+      "phoneticUs": "/ˈjuːʒuəl/",
+      "phoneticUk": "/ˈjuːʒuəl/",
+      "pos": "adj.",
+      "meaning": "通常的；惯常的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "通常的；惯常的"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 506.9,
+      "y": 303
+    },
+    {
+      "id": "warm",
+      "word": "warm",
+      "phonetic": "/wɔːrm/",
+      "phoneticUs": "/wɔːrm/",
+      "phoneticUk": "/wɔːm/",
+      "pos": "adj.",
+      "meaning": "温暖的；热情的；暖心的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "温暖的；热情的；暖心的"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 297.1,
+      "y": 384.5
+    },
+    {
+      "id": "weak",
+      "word": "weak",
+      "phonetic": "/wiːk/",
+      "phoneticUs": "/wiːk/",
+      "phoneticUk": "/wiːk/",
+      "pos": "adj.",
+      "meaning": "虚弱的；微弱的；薄弱的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "虚弱的；微弱的；薄弱的"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 920.3,
+      "y": 338.7
+    },
+    {
+      "id": "wide",
+      "word": "wide",
+      "phonetic": "/waɪd/",
+      "phoneticUs": "/waɪd/",
+      "phoneticUk": "/waɪd/",
+      "pos": "adj.",
+      "meaning": "宽阔的；广泛的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "宽阔的；广泛的"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 807.4,
+      "y": 316.6
+    },
+    {
+      "id": "yellow",
+      "word": "yellow",
+      "phonetic": "/ˈjeloʊ/",
+      "phoneticUs": "/ˈjeloʊ/",
+      "phoneticUk": "/ˈjeləʊ/",
+      "pos": "adj. / n.",
+      "meaning": "黄色的；黄色",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "黄色的"
+        },
+        {
+          "pos": "n.",
+          "def": "黄色"
+        }
+      ],
+      "groupId": "sa2_state",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 430,
+      "y": 615.6
+    },
+    {
+      "id": "add",
+      "word": "add",
+      "phonetic": "/æd/",
+      "phoneticUs": "/æd/",
+      "phoneticUk": "/æd/",
+      "pos": "v.",
+      "meaning": "增加；添加；补充说",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "增加；添加；补充说"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2336.6,
+      "y": 536.4
+    },
+    {
+      "id": "bill",
+      "word": "bill",
+      "phonetic": "/bɪl/",
+      "phoneticUs": "/bɪl/",
+      "phoneticUk": "/bɪl/",
+      "pos": "n. / v.",
+      "meaning": "账单；钞票；法案；给……开账单",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "账单；钞票；法案"
+        },
+        {
+          "pos": "v.",
+          "def": "给……开账单"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2121.8,
+      "y": 883.4
+    },
+    {
+      "id": "break",
+      "word": "break",
+      "phonetic": "/breɪk/",
+      "phoneticUs": "/breɪk/",
+      "phoneticUk": "/breɪk/",
+      "pos": "v. / n.",
+      "meaning": "打破；中断；违背；休息；间歇；突破",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "打破；中断；违背"
+        },
+        {
+          "pos": "n.",
+          "def": "休息；间歇；突破"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2139,
+      "y": 230.5
+    },
+    {
+      "id": "carry",
+      "word": "carry",
+      "phonetic": "/ˈkæri/",
+      "phoneticUs": "/ˈkæri/",
+      "phoneticUk": "/ˈkæri/",
+      "pos": "v.",
+      "meaning": "承载；带（某人）前行；携带",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "承载；带（某人）前行；携带"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2102.5,
+      "y": 599.9
+    },
+    {
+      "id": "cash",
+      "word": "cash",
+      "phonetic": "/kæʃ/",
+      "phoneticUs": "/kæʃ/",
+      "phoneticUk": "/kæʃ/",
+      "pos": "n.",
+      "meaning": "现金；现款",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "现金；现款"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2115.6,
+      "y": 811.7
+    },
+    {
+      "id": "change",
+      "word": "change",
+      "phonetic": "/tʃeɪndʒ/",
+      "phoneticUs": "/tʃeɪndʒ/",
+      "phoneticUk": "/tʃeɪndʒ/",
+      "pos": "n. / v.",
+      "meaning": "改变；变化；零钱；更换",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "改变；变化；零钱"
+        },
+        {
+          "pos": "v.",
+          "def": "改变；变化；更换"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2010.7,
+      "y": 888.7
+    },
+    {
+      "id": "cheap",
+      "word": "cheap",
+      "phonetic": "/tʃiːp/",
+      "phoneticUs": "/tʃiːp/",
+      "phoneticUk": "/tʃiːp/",
+      "pos": "adj.",
+      "meaning": "便宜的；廉价的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "便宜的；廉价的"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1584.4,
+      "y": 928.8
+    },
+    {
+      "id": "cooking",
+      "word": "cooking",
+      "phonetic": "/ˈkʊkɪŋ/",
+      "phoneticUs": "/ˈkʊkɪŋ/",
+      "phoneticUk": "/ˈkʊkɪŋ/",
+      "pos": "n.",
+      "meaning": "烹饪；做饭",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "烹饪；做饭"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2121.6,
+      "y": 457.5
+    },
+    {
+      "id": "cost",
+      "word": "cost",
+      "phonetic": "/kɔːst/",
+      "phoneticUs": "/kɔːst/",
+      "phoneticUk": "/kɒst/",
+      "pos": "n. / v.",
+      "meaning": "成本；费用；代价；花费；使付出代价",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "成本；费用；代价"
+        },
+        {
+          "pos": "v.",
+          "def": "花费；使付出代价"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1952.7,
+      "y": 960.3
+    },
+    {
+      "id": "cover",
+      "word": "cover",
+      "phonetic": "/ˈkʌvər/",
+      "phoneticUs": "/ˈkʌvər/",
+      "phoneticUk": "/ˈkʌvə/",
+      "pos": "v. / n.",
+      "meaning": "覆盖；涵盖；报道；支付；封面；盖子；遮蔽物",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "覆盖；涵盖；报道；支付"
+        },
+        {
+          "pos": "n.",
+          "def": "封面；盖子；遮蔽物"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2286.3,
+      "y": 289.2
+    },
+    {
+      "id": "cut",
+      "word": "cut",
+      "phonetic": "/kʌt/",
+      "phoneticUs": "/kʌt/",
+      "phoneticUk": "/kʌt/",
+      "pos": "v. / n.",
+      "meaning": "切；削减；剪断；伤口；剪裁",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "切；削减；剪断"
+        },
+        {
+          "pos": "n.",
+          "def": "削减；伤口；剪裁"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2352.4,
+      "y": 449.5
+    },
+    {
+      "id": "daily",
+      "word": "daily",
+      "phonetic": "/ˈdeɪli/",
+      "phoneticUs": "/ˈdeɪli/",
+      "phoneticUk": "/ˈdeɪli/",
+      "pos": "adj. / adv.",
+      "meaning": "日常的；每天的；每日；天天",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "日常的；每天的"
+        },
+        {
+          "pos": "adv.",
+          "def": "每日；天天"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1390.9,
+      "y": 646.1
+    },
+    {
+      "id": "drop",
+      "word": "drop",
+      "phonetic": "/drɑːp/",
+      "phoneticUs": "/drɑːp/",
+      "phoneticUk": "/drɒp/",
+      "pos": "v. / n.",
+      "meaning": "落下；下降；放弃；滴；少量",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "落下；下降；放弃"
+        },
+        {
+          "pos": "n.",
+          "def": "滴；下降；少量"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1762.7,
+      "y": 693.1
+    },
+    {
+      "id": "eleven",
+      "word": "eleven",
+      "phonetic": "/ɪˈlevn/",
+      "phoneticUs": "/ɪˈlevn/",
+      "phoneticUk": "/ɪˈlevn/",
+      "pos": "num.",
+      "meaning": "十一",
+      "meanings": [
+        {
+          "pos": "num.",
+          "def": "十一"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1992.1,
+      "y": 578.4
+    },
+    {
+      "id": "energy",
+      "word": "energy",
+      "phonetic": "/ˈenərdʒi/",
+      "phoneticUs": "/ˈenərdʒi/",
+      "phoneticUk": "/ˈenədʒi/",
+      "pos": "n.",
+      "meaning": "精力；能量；能源",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "精力；能量；能源"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1947.3,
+      "y": 28
+    },
+    {
+      "id": "expensive",
+      "word": "expensive",
+      "phonetic": "/ɪkˈspensɪv/",
+      "phoneticUs": "/ɪkˈspensɪv/",
+      "phoneticUk": "/ɪkˈspensɪv/",
+      "pos": "adj.",
+      "meaning": "昂贵的；高价的",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "def": "昂贵的；高价的"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1463.7,
+      "y": 828.8
+    },
+    {
+      "id": "fifteen",
+      "word": "fifteen",
+      "phonetic": "/ˌfɪfˈtiːn/",
+      "phoneticUs": "/ˌfɪfˈtiːn/",
+      "phoneticUk": "/ˌfɪfˈtiːn/",
+      "pos": "num.",
+      "meaning": "十五",
+      "meanings": [
+        {
+          "pos": "num.",
+          "def": "十五"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2186.7,
+      "y": 679.6
+    },
+    {
+      "id": "fifth",
+      "word": "fifth",
+      "phonetic": "/fɪfθ/",
+      "phoneticUs": "/fɪfθ/",
+      "phoneticUk": "/fɪfθ/",
+      "pos": "num.",
+      "meaning": "第五",
+      "meanings": [
+        {
+          "pos": "num.",
+          "def": "第五"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1676.2,
+      "y": 474.1
+    },
+    {
+      "id": "fifty",
+      "word": "fifty",
+      "phonetic": "/ˈfɪfti/",
+      "phoneticUs": "/ˈfɪfti/",
+      "phoneticUk": "/ˈfɪfti/",
+      "pos": "num.",
+      "meaning": "五十",
+      "meanings": [
+        {
+          "pos": "num.",
+          "def": "五十"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2206.1,
+      "y": 551.5
+    },
+    {
+      "id": "fill",
+      "word": "fill",
+      "phonetic": "/fɪl/",
+      "phoneticUs": "/fɪl/",
+      "phoneticUk": "/fɪl/",
+      "pos": "v.",
+      "meaning": "装满；填满；填写",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "装满；填满；填写"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2315.3,
+      "y": 369.7
+    },
+    {
+      "id": "fix",
+      "word": "fix",
+      "phonetic": "/fɪks/",
+      "phoneticUs": "/fɪks/",
+      "phoneticUk": "/fɪks/",
+      "pos": "v.",
+      "meaning": "修理；解决；固定",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "修理；解决；固定"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1927.9,
+      "y": 330.2
+    },
+    {
+      "id": "form",
+      "word": "form",
+      "phonetic": "/fɔːrm/",
+      "phoneticUs": "/fɔːrm/",
+      "phoneticUk": "/fɔːm/",
+      "pos": "n. / v.",
+      "meaning": "形式；表格；类型；形成；组成；养成",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "形式；表格；类型"
+        },
+        {
+          "pos": "v.",
+          "def": "形成；组成；养成"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2185.2,
+      "y": 314.1
+    },
+    {
+      "id": "forty",
+      "word": "forty",
+      "phonetic": "/ˈfɔːrti/",
+      "phoneticUs": "/ˈfɔːrti/",
+      "phoneticUk": "/ˈfɔːti/",
+      "pos": "num.",
+      "meaning": "四十",
+      "meanings": [
+        {
+          "pos": "num.",
+          "def": "四十"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2052.9,
+      "y": 678.7
+    },
+    {
+      "id": "fourth",
+      "word": "fourth",
+      "phonetic": "/fɔːrθ/",
+      "phoneticUs": "/fɔːrθ/",
+      "phoneticUk": "/fɔːθ/",
+      "pos": "num.",
+      "meaning": "第四",
+      "meanings": [
+        {
+          "pos": "num.",
+          "def": "第四"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1738.1,
+      "y": 239
+    },
+    {
+      "id": "habit",
+      "word": "habit",
+      "phonetic": "/ˈhæbɪt/",
+      "phoneticUs": "/ˈhæbɪt/",
+      "phoneticUk": "/ˈhæbɪt/",
+      "pos": "n.",
+      "meaning": "习惯；习性",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "习惯；习性"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1692,
+      "y": 348.1
+    },
+    {
+      "id": "half",
+      "word": "half",
+      "phonetic": "/hæf/",
+      "phoneticUs": "/hæf/",
+      "phoneticUk": "/hɑːf/",
+      "pos": "n. / det. / adv.",
+      "meaning": "一半；半场；一半的；一半地；部分地",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "一半；半场"
+        },
+        {
+          "pos": "det.",
+          "def": "一半的"
+        },
+        {
+          "pos": "adv.",
+          "def": "一半地；部分地"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2070.6,
+      "y": 744.1
+    },
+    {
+      "id": "hold",
+      "word": "hold",
+      "phonetic": "/hoʊld/",
+      "phoneticUs": "/hoʊld/",
+      "phoneticUk": "/həʊld/",
+      "pos": "v. / n.",
+      "meaning": "握住；举行；容纳；认为；握持；控制",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "握住；举行；容纳；认为"
+        },
+        {
+          "pos": "n.",
+          "def": "握持；控制"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2301.1,
+      "y": 728.4
+    },
+    {
+      "id": "knock",
+      "word": "knock",
+      "phonetic": "/nɑːk/",
+      "phoneticUs": "/nɑːk/",
+      "phoneticUk": "/nɒk/",
+      "pos": "v.",
+      "meaning": "敲；叩击；撞",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "敲；叩击；撞"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1539.7,
+      "y": 720.7
+    },
+    {
+      "id": "later",
+      "word": "later",
+      "phonetic": "/ˈleɪtər/",
+      "phoneticUs": "/ˈleɪtər/",
+      "phoneticUk": "/ˈleɪtə/",
+      "pos": "adv. / adj.",
+      "meaning": "后来；稍后；以后；后来的；较晚的",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "后来；稍后；以后"
+        },
+        {
+          "pos": "adj.",
+          "def": "后来的；较晚的"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1629.8,
+      "y": 276.3
+    },
+    {
+      "id": "lie",
+      "word": "lie",
+      "phonetic": "/laɪ/",
+      "phoneticUs": "/laɪ/",
+      "phoneticUk": "/laɪ/",
+      "pos": "v. / n.",
+      "meaning": "躺；位于；说谎；谎言",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "躺；位于；说谎"
+        },
+        {
+          "pos": "n.",
+          "def": "谎言"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1790.1,
+      "y": 15.6
+    },
+    {
+      "id": "midnight",
+      "word": "midnight",
+      "phonetic": "/ˈmɪdnaɪt/",
+      "phoneticUs": "/ˈmɪdnaɪt/",
+      "phoneticUk": "/ˈmɪdnaɪt/",
+      "pos": "n.",
+      "meaning": "午夜；半夜",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "午夜；半夜"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1564.6,
+      "y": 334.8
+    },
+    {
+      "id": "often",
+      "word": "often",
+      "phonetic": "/ˈɔːfn/",
+      "phoneticUs": "/ˈɔːfn/",
+      "phoneticUk": "/ˈɒfn/",
+      "pos": "adv.",
+      "meaning": "经常；常常",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "经常；常常"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1454.1,
+      "y": 292.4
+    },
+    {
+      "id": "pick",
+      "word": "pick",
+      "phonetic": "/pɪk/",
+      "phoneticUs": "/pɪk/",
+      "phoneticUk": "/pɪk/",
+      "pos": "v.",
+      "meaning": "挑选；采摘；接（某人）",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "挑选；采摘；接（某人）"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2319.2,
+      "y": 630.9
+    },
+    {
+      "id": "prepare",
+      "word": "prepare",
+      "phonetic": "/prɪˈper/",
+      "phoneticUs": "/prɪˈper/",
+      "phoneticUk": "/prɪˈpeə/",
+      "pos": "v.",
+      "meaning": "准备；筹备；预备",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "准备；筹备；预备"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": true,
+      "cefr": "A1",
+      "x": 1849.4,
+      "y": 527.4
+    },
+    {
+      "id": "price",
+      "word": "price",
+      "phonetic": "/praɪs/",
+      "phoneticUs": "/praɪs/",
+      "phoneticUk": "/praɪs/",
+      "pos": "n.",
+      "meaning": "价格；价钱；代价",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "价格；价钱；代价"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1681.9,
+      "y": 768.5
+    },
+    {
+      "id": "pull",
+      "word": "pull",
+      "phonetic": "/pʊl/",
+      "phoneticUs": "/pʊl/",
+      "phoneticUk": "/pʊl/",
+      "pos": "v.",
+      "meaning": "拉；拖；拔",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "拉；拖；拔"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1643.3,
+      "y": 549.1
+    },
+    {
+      "id": "push",
+      "word": "push",
+      "phonetic": "/pʊʃ/",
+      "phoneticUs": "/pʊʃ/",
+      "phoneticUk": "/pʊʃ/",
+      "pos": "v.",
+      "meaning": "推；推动",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "推；推动"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1493.1,
+      "y": 642.1
+    },
+    {
+      "id": "quarter",
+      "word": "quarter",
+      "phonetic": "/ˈkwɔːrtər/",
+      "phoneticUs": "/ˈkwɔːrtər/",
+      "phoneticUk": "/ˈkwɔːtə/",
+      "pos": "n.",
+      "meaning": "四分之一；一刻钟；季度",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "四分之一；一刻钟；季度"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1944,
+      "y": 699.5
+    },
+    {
+      "id": "raise",
+      "word": "raise",
+      "phonetic": "/reɪz/",
+      "phoneticUs": "/reɪz/",
+      "phoneticUk": "/reɪz/",
+      "pos": "v. / n.",
+      "meaning": "提高；举起；抚养；筹集；提出；加薪",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "提高；举起；抚养；筹集；提出"
+        },
+        {
+          "pos": "n.",
+          "def": "加薪"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2232.7,
+      "y": 463.4
+    },
+    {
+      "id": "relax",
+      "word": "relax",
+      "phonetic": "/rɪˈlæks/",
+      "phoneticUs": "/rɪˈlæks/",
+      "phoneticUk": "/rɪˈlæks/",
+      "pos": "v.",
+      "meaning": "放松；休息；缓和",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "放松；休息；缓和"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1646.8,
+      "y": 77.5
+    },
+    {
+      "id": "remove",
+      "word": "remove",
+      "phonetic": "/rɪˈmuːv/",
+      "phoneticUs": "/rɪˈmuːv/",
+      "phoneticUk": "/rɪˈmuːv/",
+      "pos": "v.",
+      "meaning": "移开；去除；脱掉",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "移开；去除；脱掉"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2054.5,
+      "y": 161.3
+    },
+    {
+      "id": "repair",
+      "word": "repair",
+      "phonetic": "/rɪˈper/",
+      "phoneticUs": "/rɪˈper/",
+      "phoneticUk": "/rɪˈpeə(r)/",
+      "pos": "v.",
+      "meaning": "修理；修补",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "修理；修补"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1945.3,
+      "y": 197.3
+    },
+    {
+      "id": "replace",
+      "word": "replace",
+      "phonetic": "/rɪˈpleɪs/",
+      "phoneticUs": "/rɪˈpleɪs/",
+      "phoneticUk": "/rɪˈpleɪs/",
+      "pos": "v.",
+      "meaning": "取代；替换；放回原处",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "取代；替换；放回原处"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1936.3,
+      "y": 122.9
+    },
+    {
+      "id": "rest",
+      "word": "rest",
+      "phonetic": "/rest/",
+      "phoneticUs": "/rest/",
+      "phoneticUk": "/rest/",
+      "pos": "n. / v.",
+      "meaning": "休息；其余部分；歇息；依靠",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "休息；其余部分"
+        },
+        {
+          "pos": "v.",
+          "def": "休息；歇息；依靠"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1830.2,
+      "y": 175.2
+    },
+    {
+      "id": "routine",
+      "word": "routine",
+      "phonetic": "/ruːˈtiːn/",
+      "phoneticUs": "/ruːˈtiːn/",
+      "phoneticUk": "/ruːˈtiːn/",
+      "pos": "n. / adj.",
+      "meaning": "常规；日常作息；常规的；日常的",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "常规；日常作息"
+        },
+        {
+          "pos": "adj.",
+          "def": "常规的；日常的"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1545.8,
+      "y": 479.2
+    },
+    {
+      "id": "sell",
+      "word": "sell",
+      "phonetic": "/sel/",
+      "phoneticUs": "/sel/",
+      "phoneticUk": "/sel/",
+      "pos": "v.",
+      "meaning": "出售；卖；推销",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "出售；卖；推销"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1851.2,
+      "y": 925.6
+    },
+    {
+      "id": "shake",
+      "word": "shake",
+      "phonetic": "/ʃeɪk/",
+      "phoneticUs": "/ʃeɪk/",
+      "phoneticUk": "/ʃeɪk/",
+      "pos": "v.",
+      "meaning": "摇晃；握手；发抖",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "摇晃；握手；发抖"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1450.6,
+      "y": 558.2
+    },
+    {
+      "id": "shopping",
+      "word": "shopping",
+      "phonetic": "/ˈʃɑːpɪŋ/",
+      "phoneticUs": "/ˈʃɑːpɪŋ/",
+      "phoneticUk": "/ˈʃɒpɪŋ/",
+      "pos": "n.",
+      "meaning": "购物；买东西",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "购物；买东西"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1899.3,
+      "y": 757
+    },
+    {
+      "id": "show",
+      "word": "show",
+      "phonetic": "/ʃoʊ/",
+      "phoneticUs": "/ʃoʊ/",
+      "phoneticUk": "/ʃəʊ/",
+      "pos": "v. / n.",
+      "meaning": "展示；显现；表明；带看；节目；演出；展览",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "展示；显现；表明；带看"
+        },
+        {
+          "pos": "n.",
+          "def": "节目；演出；展览"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 2073.2,
+      "y": 343.2
+    },
+    {
+      "id": "sort",
+      "word": "sort",
+      "phonetic": "/sɔːrt/",
+      "phoneticUs": "/sɔːrt/",
+      "phoneticUk": "/sɔːt/",
+      "pos": "n.",
+      "meaning": "种类；类型",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "种类；类型"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 2030.6,
+      "y": 274.2
+    },
+    {
+      "id": "still",
+      "word": "still",
+      "phonetic": "/stɪl/",
+      "phoneticUs": "/stɪl/",
+      "phoneticUk": "/stɪl/",
+      "pos": "adv. / adj.",
+      "meaning": "即便如此；仍然；还是；静止的；平静的",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "即便如此；仍然；还是"
+        },
+        {
+          "pos": "adj.",
+          "def": "静止的；平静的"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1328.4,
+      "y": 546.5
+    },
+    {
+      "id": "store",
+      "word": "store",
+      "phonetic": "/stɔːr/",
+      "phoneticUs": "/stɔːr/",
+      "phoneticUk": "/stɔː/",
+      "pos": "n. / v.",
+      "meaning": "商店；店铺；储备；储存；存放",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "商店；店铺；储备"
+        },
+        {
+          "pos": "v.",
+          "def": "储存；存放"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1750.3,
+      "y": 892.5
+    },
+    {
+      "id": "supermarket",
+      "word": "supermarket",
+      "phonetic": "/ˈsuːpərmɑːrkɪt/",
+      "phoneticUs": "/ˈsuːpərmɑːrkɪt/",
+      "phoneticUk": "/ˈsuːpəmɑːkɪt/",
+      "pos": "n.",
+      "meaning": "超市；超级市场",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "超市；超级市场"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1633.1,
+      "y": 837.8
+    },
+    {
+      "id": "thirty",
+      "word": "thirty",
+      "phonetic": "/ˈθɜːrti/",
+      "phoneticUs": "/ˈθɜːrti/",
+      "phoneticUk": "/ˈθɜːti/",
+      "pos": "num.",
+      "meaning": "三十",
+      "meanings": [
+        {
+          "pos": "num.",
+          "def": "三十"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1807.6,
+      "y": 797.2
+    },
+    {
+      "id": "throw",
+      "word": "throw",
+      "phonetic": "/θroʊ/",
+      "phoneticUs": "/θroʊ/",
+      "phoneticUk": "/θrəʊ/",
+      "pos": "v.",
+      "meaning": "扔；抛；丢弃",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "扔；抛；丢弃"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1648.3,
+      "y": 684.7
+    },
+    {
+      "id": "thursday",
+      "word": "Thursday",
+      "phonetic": "/ˈθɜːrzdeɪ/",
+      "phoneticUs": "/ˈθɜːrzdeɪ/",
+      "phoneticUk": "/ˈθɜːzdeɪ/",
+      "pos": "n.",
+      "meaning": "星期四",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "星期四"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1562.8,
+      "y": 403.4
+    },
+    {
+      "id": "touch",
+      "word": "touch",
+      "phonetic": "/tʌtʃ/",
+      "phoneticUs": "/tʌtʃ/",
+      "phoneticUk": "/tʌtʃ/",
+      "pos": "v.",
+      "meaning": "触摸；碰；感动",
+      "meanings": [
+        {
+          "pos": "v.",
+          "def": "触摸；碰；感动"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A2",
+      "x": 1436.3,
+      "y": 460
+    },
+    {
+      "id": "tuesday",
+      "word": "Tuesday",
+      "phonetic": "/ˈtuːzdeɪ/",
+      "phoneticUs": "/ˈtuːzdeɪ/",
+      "phoneticUk": "/ˈtjuːzdeɪ/",
+      "pos": "n.",
+      "meaning": "星期二",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "星期二"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1796.5,
+      "y": 362
+    },
+    {
+      "id": "twelve",
+      "word": "twelve",
+      "phonetic": "/twelv/",
+      "phoneticUs": "/twelv/",
+      "phoneticUk": "/twelv/",
+      "pos": "num.",
+      "meaning": "十二",
+      "meanings": [
+        {
+          "pos": "num.",
+          "def": "十二"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1806,
+      "y": 614.9
+    },
+    {
+      "id": "twenty",
+      "word": "twenty",
+      "phonetic": "/ˈtwenti/",
+      "phoneticUs": "/ˈtwenti/",
+      "phoneticUk": "/ˈtwenti/",
+      "pos": "num.",
+      "meaning": "二十",
+      "meanings": [
+        {
+          "pos": "num.",
+          "def": "二十"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1826.4,
+      "y": 447.4
+    },
+    {
+      "id": "twice",
+      "word": "twice",
+      "phonetic": "/twaɪs/",
+      "phoneticUs": "/twaɪs/",
+      "phoneticUk": "/twaɪs/",
+      "pos": "adv.",
+      "meaning": "两次；两倍",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "两次；两倍"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1321.4,
+      "y": 447.9
+    },
+    {
+      "id": "usually",
+      "word": "usually",
+      "phonetic": "/ˈjuːʒuəli/",
+      "phoneticUs": "/ˈjuːʒuəli/",
+      "phoneticUk": "/ˈjuːʒuəli/",
+      "pos": "adv.",
+      "meaning": "通常；平常；一般地",
+      "meanings": [
+        {
+          "pos": "adv.",
+          "def": "通常；平常；一般地"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1344.3,
+      "y": 359.9
+    },
+    {
+      "id": "wednesday",
+      "word": "Wednesday",
+      "phonetic": "/ˈwenzdeɪ/",
+      "phoneticUs": "/ˈwenzdeɪ/",
+      "phoneticUk": "/ˈwenzdeɪ/",
+      "pos": "n.",
+      "meaning": "星期三",
+      "meanings": [
+        {
+          "pos": "n.",
+          "def": "星期三"
+        }
+      ],
+      "groupId": "sa2_routine",
+      "isCenter": false,
+      "cefr": "A1",
+      "x": 1622.1,
+      "y": 196.3
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_1",
+      "source": "flat",
+      "target": "apartment",
+      "groupId": "sa2_room",
+      "relation": "topic"
+    },
+    {
+      "id": "e_2",
+      "source": "flat",
+      "target": "bedroom",
+      "groupId": "sa2_room",
+      "relation": "topic"
+    },
+    {
+      "id": "e_3",
+      "source": "flat",
+      "target": "bathroom",
+      "groupId": "sa2_room",
+      "relation": "topic"
+    },
+    {
+      "id": "e_4",
+      "source": "flat",
+      "target": "kitchen",
+      "groupId": "sa2_room",
+      "relation": "topic"
+    },
+    {
+      "id": "e_5",
+      "source": "flat",
+      "target": "hall",
+      "groupId": "sa2_room",
+      "relation": "topic"
+    },
+    {
+      "id": "e_6",
+      "source": "flat",
+      "target": "garden",
+      "groupId": "sa2_room",
+      "relation": "topic"
+    },
+    {
+      "id": "e_7",
+      "source": "flat",
+      "target": "electric",
+      "groupId": "sa2_room",
+      "relation": "topic"
+    },
+    {
+      "id": "e_8",
+      "source": "apartment",
+      "target": "floor",
+      "groupId": "sa2_room",
+      "relation": "topic"
+    },
+    {
+      "id": "e_9",
+      "source": "apartment",
+      "target": "wall",
+      "groupId": "sa2_room",
+      "relation": "topic"
+    },
+    {
+      "id": "e_10",
+      "source": "apartment",
+      "target": "roof",
+      "groupId": "sa2_room",
+      "relation": "topic"
+    },
+    {
+      "id": "e_11",
+      "source": "apartment",
+      "target": "stair",
+      "groupId": "sa2_room",
+      "relation": "topic"
+    },
+    {
+      "id": "e_12",
+      "source": "apartment",
+      "target": "lift",
+      "groupId": "sa2_room",
+      "relation": "topic"
+    },
+    {
+      "id": "e_13",
+      "source": "apartment",
+      "target": "gate",
+      "groupId": "sa2_room",
+      "relation": "topic"
+    },
+    {
+      "id": "e_14",
+      "source": "bedroom",
+      "target": "carpet",
+      "groupId": "sa2_room",
+      "relation": "topic"
+    },
+    {
+      "id": "e_15",
+      "source": "bedroom",
+      "target": "lamp",
+      "groupId": "sa2_room",
+      "relation": "topic"
+    },
+    {
+      "id": "e_16",
+      "source": "bedroom",
+      "target": "corner",
+      "groupId": "sa2_room",
+      "relation": "topic"
+    },
+    {
+      "id": "e_17",
+      "source": "bedroom",
+      "target": "tidy",
+      "groupId": "sa2_room",
+      "relation": "topic"
+    },
+    {
+      "id": "e_18",
+      "source": "bedroom",
+      "target": "empty",
+      "groupId": "sa2_room",
+      "relation": "topic"
+    },
+    {
+      "id": "e_19",
+      "source": "bathroom",
+      "target": "toilet",
+      "groupId": "sa2_room",
+      "relation": "topic"
+    },
+    {
+      "id": "e_20",
+      "source": "bathroom",
+      "target": "mirror",
+      "groupId": "sa2_room",
+      "relation": "topic"
+    },
+    {
+      "id": "e_21",
+      "source": "hall",
+      "target": "inside",
+      "groupId": "sa2_room",
+      "relation": "topic"
+    },
+    {
+      "id": "e_22",
+      "source": "hall",
+      "target": "outside",
+      "groupId": "sa2_room",
+      "relation": "topic"
+    },
+    {
+      "id": "e_23",
+      "source": "hall",
+      "target": "lock",
+      "groupId": "sa2_room",
+      "relation": "topic"
+    },
+    {
+      "id": "e_24",
+      "source": "hall",
+      "target": "shut",
+      "groupId": "sa2_room",
+      "relation": "topic"
+    },
+    {
+      "id": "e_25",
+      "source": "electric",
+      "target": "electricity",
+      "groupId": "sa2_room",
+      "relation": "topic"
+    },
+    {
+      "id": "e_26",
+      "source": "electric",
+      "target": "gas",
+      "groupId": "sa2_room",
+      "relation": "topic"
+    },
+    {
+      "id": "e_27",
+      "source": "electric",
+      "target": "heat",
+      "groupId": "sa2_room",
+      "relation": "topic"
+    },
+    {
+      "id": "e_28",
+      "source": "electric",
+      "target": "noise",
+      "groupId": "sa2_room",
+      "relation": "topic"
+    },
+    {
+      "id": "e_29",
+      "source": "stair",
+      "target": "upstairs",
+      "groupId": "sa2_room",
+      "relation": "topic"
+    },
+    {
+      "id": "e_30",
+      "source": "stair",
+      "target": "downstairs",
+      "groupId": "sa2_room",
+      "relation": "topic"
+    },
+    {
+      "id": "e_31",
+      "source": "desk",
+      "target": "furniture",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_32",
+      "source": "desk",
+      "target": "cupboard",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_33",
+      "source": "desk",
+      "target": "plate",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_34",
+      "source": "desk",
+      "target": "tv",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_35",
+      "source": "desk",
+      "target": "machine",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_36",
+      "source": "desk",
+      "target": "wood",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_37",
+      "source": "desk",
+      "target": "thing",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_38",
+      "source": "desk",
+      "target": "towel",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_39",
+      "source": "furniture",
+      "target": "board",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_40",
+      "source": "furniture",
+      "target": "sheet",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_41",
+      "source": "cupboard",
+      "target": "bottle",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_42",
+      "source": "cupboard",
+      "target": "bowl",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_43",
+      "source": "cupboard",
+      "target": "cup",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_44",
+      "source": "cupboard",
+      "target": "glass",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_45",
+      "source": "cupboard",
+      "target": "fridge",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_46",
+      "source": "cupboard",
+      "target": "cooker",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_47",
+      "source": "plate",
+      "target": "fork",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_48",
+      "source": "plate",
+      "target": "knife",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_49",
+      "source": "plate",
+      "target": "spoon",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_50",
+      "source": "plate",
+      "target": "bin",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_51",
+      "source": "tv",
+      "target": "television",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_52",
+      "source": "tv",
+      "target": "radio",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_53",
+      "source": "tv",
+      "target": "camera",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_54",
+      "source": "tv",
+      "target": "printer",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_55",
+      "source": "tv",
+      "target": "fan",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_56",
+      "source": "machine",
+      "target": "equipment",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_57",
+      "source": "machine",
+      "target": "tool",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_58",
+      "source": "machine",
+      "target": "structure",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_59",
+      "source": "machine",
+      "target": "hole",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_60",
+      "source": "machine",
+      "target": "column",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_61",
+      "source": "wood",
+      "target": "wooden",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_62",
+      "source": "wood",
+      "target": "metal",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_63",
+      "source": "wood",
+      "target": "plastic",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_64",
+      "source": "wood",
+      "target": "stone",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_65",
+      "source": "wood",
+      "target": "fire",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_66",
+      "source": "thing",
+      "target": "item",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_67",
+      "source": "thing",
+      "target": "object",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_68",
+      "source": "thing",
+      "target": "anything",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_69",
+      "source": "thing",
+      "target": "everything",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_70",
+      "source": "thing",
+      "target": "nothing",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_71",
+      "source": "thing",
+      "target": "something",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_72",
+      "source": "towel",
+      "target": "soap",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_73",
+      "source": "towel",
+      "target": "washing",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_74",
+      "source": "towel",
+      "target": "umbrella",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_75",
+      "source": "towel",
+      "target": "gift",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_76",
+      "source": "towel",
+      "target": "card",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_77",
+      "source": "towel",
+      "target": "stamp",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_78",
+      "source": "towel",
+      "target": "sign",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_79",
+      "source": "towel",
+      "target": "toy",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_80",
+      "source": "cooker",
+      "target": "oven",
+      "groupId": "sa2_item",
+      "relation": "topic"
+    },
+    {
+      "id": "e_81",
+      "source": "fruit",
+      "target": "banana",
+      "groupId": "sa2_kitchen",
+      "relation": "topic"
+    },
+    {
+      "id": "e_82",
+      "source": "fruit",
+      "target": "orange",
+      "groupId": "sa2_kitchen",
+      "relation": "topic"
+    },
+    {
+      "id": "e_83",
+      "source": "fruit",
+      "target": "lemon",
+      "groupId": "sa2_kitchen",
+      "relation": "topic"
+    },
+    {
+      "id": "e_84",
+      "source": "fruit",
+      "target": "vegetable",
+      "groupId": "sa2_kitchen",
+      "relation": "topic"
+    },
+    {
+      "id": "e_85",
+      "source": "fruit",
+      "target": "meat",
+      "groupId": "sa2_kitchen",
+      "relation": "topic"
+    },
+    {
+      "id": "e_86",
+      "source": "fruit",
+      "target": "sauce",
+      "groupId": "sa2_kitchen",
+      "relation": "topic"
+    },
+    {
+      "id": "e_87",
+      "source": "fruit",
+      "target": "chocolate",
+      "groupId": "sa2_kitchen",
+      "relation": "topic"
+    },
+    {
+      "id": "e_88",
+      "source": "vegetable",
+      "target": "carrot",
+      "groupId": "sa2_kitchen",
+      "relation": "topic"
+    },
+    {
+      "id": "e_89",
+      "source": "vegetable",
+      "target": "onion",
+      "groupId": "sa2_kitchen",
+      "relation": "topic"
+    },
+    {
+      "id": "e_90",
+      "source": "vegetable",
+      "target": "potato",
+      "groupId": "sa2_kitchen",
+      "relation": "topic"
+    },
+    {
+      "id": "e_91",
+      "source": "vegetable",
+      "target": "tomato",
+      "groupId": "sa2_kitchen",
+      "relation": "topic"
+    },
+    {
+      "id": "e_92",
+      "source": "vegetable",
+      "target": "bean",
+      "groupId": "sa2_kitchen",
+      "relation": "topic"
+    },
+    {
+      "id": "e_93",
+      "source": "meat",
+      "target": "beef",
+      "groupId": "sa2_kitchen",
+      "relation": "topic"
+    },
+    {
+      "id": "e_94",
+      "source": "meat",
+      "target": "chicken",
+      "groupId": "sa2_kitchen",
+      "relation": "topic"
+    },
+    {
+      "id": "e_95",
+      "source": "meat",
+      "target": "fish",
+      "groupId": "sa2_kitchen",
+      "relation": "topic"
+    },
+    {
+      "id": "e_96",
+      "source": "meat",
+      "target": "rice",
+      "groupId": "sa2_kitchen",
+      "relation": "topic"
+    },
+    {
+      "id": "e_97",
+      "source": "sauce",
+      "target": "oil",
+      "groupId": "sa2_kitchen",
+      "relation": "topic"
+    },
+    {
+      "id": "e_98",
+      "source": "sauce",
+      "target": "cheese",
+      "groupId": "sa2_kitchen",
+      "relation": "topic"
+    },
+    {
+      "id": "e_99",
+      "source": "sauce",
+      "target": "jam",
+      "groupId": "sa2_kitchen",
+      "relation": "topic"
+    },
+    {
+      "id": "e_100",
+      "source": "chocolate",
+      "target": "ice",
+      "groupId": "sa2_kitchen",
+      "relation": "topic"
+    },
+    {
+      "id": "e_101",
+      "source": "chocolate",
+      "target": "ice cream",
+      "groupId": "sa2_kitchen",
+      "relation": "topic"
+    },
+    {
+      "id": "e_102",
+      "source": "bean",
+      "target": "nut",
+      "groupId": "sa2_kitchen",
+      "relation": "topic"
+    },
+    {
+      "id": "e_103",
+      "source": "meal",
+      "target": "breakfast",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_104",
+      "source": "meal",
+      "target": "lunch",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_105",
+      "source": "meal",
+      "target": "dinner",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_106",
+      "source": "meal",
+      "target": "restaurant",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_107",
+      "source": "meal",
+      "target": "dish",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_108",
+      "source": "meal",
+      "target": "taste",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_109",
+      "source": "meal",
+      "target": "juice",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_110",
+      "source": "dinner",
+      "target": "soup",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_111",
+      "source": "dinner",
+      "target": "salad",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_112",
+      "source": "dinner",
+      "target": "sandwich",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_113",
+      "source": "dinner",
+      "target": "pizza",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_114",
+      "source": "dinner",
+      "target": "chip",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_115",
+      "source": "dinner",
+      "target": "butter",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_116",
+      "source": "restaurant",
+      "target": "cafe",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_117",
+      "source": "restaurant",
+      "target": "pub",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_118",
+      "source": "restaurant",
+      "target": "bar",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_119",
+      "source": "restaurant",
+      "target": "chef",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_120",
+      "source": "restaurant",
+      "target": "waiter",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_121",
+      "source": "restaurant",
+      "target": "menu",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_122",
+      "source": "restaurant",
+      "target": "serve",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_123",
+      "source": "dish",
+      "target": "dessert",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_124",
+      "source": "dish",
+      "target": "cake",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_125",
+      "source": "dish",
+      "target": "biscuit",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_126",
+      "source": "dish",
+      "target": "cream",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_127",
+      "source": "dish",
+      "target": "sugar",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_128",
+      "source": "taste",
+      "target": "delicious",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_129",
+      "source": "taste",
+      "target": "sweet",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_130",
+      "source": "taste",
+      "target": "smell",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_131",
+      "source": "taste",
+      "target": "salt",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_132",
+      "source": "taste",
+      "target": "pepper",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_133",
+      "source": "juice",
+      "target": "beer",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_134",
+      "source": "juice",
+      "target": "wine",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_135",
+      "source": "juice",
+      "target": "hungry",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_136",
+      "source": "juice",
+      "target": "thirsty",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_137",
+      "source": "serve",
+      "target": "service",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_138",
+      "source": "serve",
+      "target": "tip",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_139",
+      "source": "serve",
+      "target": "recipe",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_140",
+      "source": "serve",
+      "target": "boil",
+      "groupId": "sa2_dining",
+      "relation": "topic"
+    },
+    {
+      "id": "e_141",
+      "source": "body",
+      "target": "head",
+      "groupId": "sa2_body",
+      "relation": "topic"
+    },
+    {
+      "id": "e_142",
+      "source": "body",
+      "target": "arm",
+      "groupId": "sa2_body",
+      "relation": "topic"
+    },
+    {
+      "id": "e_143",
+      "source": "body",
+      "target": "leg",
+      "groupId": "sa2_body",
+      "relation": "topic"
+    },
+    {
+      "id": "e_144",
+      "source": "body",
+      "target": "heart",
+      "groupId": "sa2_body",
+      "relation": "topic"
+    },
+    {
+      "id": "e_145",
+      "source": "body",
+      "target": "skin",
+      "groupId": "sa2_body",
+      "relation": "topic"
+    },
+    {
+      "id": "e_146",
+      "source": "body",
+      "target": "physical",
+      "groupId": "sa2_body",
+      "relation": "topic"
+    },
+    {
+      "id": "e_147",
+      "source": "head",
+      "target": "face",
+      "groupId": "sa2_body",
+      "relation": "topic"
+    },
+    {
+      "id": "e_148",
+      "source": "head",
+      "target": "hair",
+      "groupId": "sa2_body",
+      "relation": "topic"
+    },
+    {
+      "id": "e_149",
+      "source": "head",
+      "target": "brain",
+      "groupId": "sa2_body",
+      "relation": "topic"
+    },
+    {
+      "id": "e_150",
+      "source": "head",
+      "target": "neck",
+      "groupId": "sa2_body",
+      "relation": "topic"
+    },
+    {
+      "id": "e_151",
+      "source": "arm",
+      "target": "shoulder",
+      "groupId": "sa2_body",
+      "relation": "topic"
+    },
+    {
+      "id": "e_152",
+      "source": "arm",
+      "target": "hand",
+      "groupId": "sa2_body",
+      "relation": "topic"
+    },
+    {
+      "id": "e_153",
+      "source": "arm",
+      "target": "finger",
+      "groupId": "sa2_body",
+      "relation": "topic"
+    },
+    {
+      "id": "e_154",
+      "source": "leg",
+      "target": "knee",
+      "groupId": "sa2_body",
+      "relation": "topic"
+    },
+    {
+      "id": "e_155",
+      "source": "leg",
+      "target": "ankle",
+      "groupId": "sa2_body",
+      "relation": "topic"
+    },
+    {
+      "id": "e_156",
+      "source": "leg",
+      "target": "foot",
+      "groupId": "sa2_body",
+      "relation": "topic"
+    },
+    {
+      "id": "e_157",
+      "source": "heart",
+      "target": "blood",
+      "groupId": "sa2_body",
+      "relation": "topic"
+    },
+    {
+      "id": "e_158",
+      "source": "heart",
+      "target": "bone",
+      "groupId": "sa2_body",
+      "relation": "topic"
+    },
+    {
+      "id": "e_159",
+      "source": "heart",
+      "target": "stomach",
+      "groupId": "sa2_body",
+      "relation": "topic"
+    },
+    {
+      "id": "e_160",
+      "source": "physical",
+      "target": "height",
+      "groupId": "sa2_body",
+      "relation": "topic"
+    },
+    {
+      "id": "e_161",
+      "source": "physical",
+      "target": "weight",
+      "groupId": "sa2_body",
+      "relation": "topic"
+    },
+    {
+      "id": "e_162",
+      "source": "face",
+      "target": "eye",
+      "groupId": "sa2_body",
+      "relation": "topic"
+    },
+    {
+      "id": "e_163",
+      "source": "face",
+      "target": "ear",
+      "groupId": "sa2_body",
+      "relation": "topic"
+    },
+    {
+      "id": "e_164",
+      "source": "face",
+      "target": "nose",
+      "groupId": "sa2_body",
+      "relation": "topic"
+    },
+    {
+      "id": "e_165",
+      "source": "face",
+      "target": "mouth",
+      "groupId": "sa2_body",
+      "relation": "topic"
+    },
+    {
+      "id": "e_166",
+      "source": "face",
+      "target": "tooth",
+      "groupId": "sa2_body",
+      "relation": "topic"
+    },
+    {
+      "id": "e_167",
+      "source": "health",
+      "target": "healthy",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_168",
+      "source": "health",
+      "target": "ill",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_169",
+      "source": "health",
+      "target": "hospital",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_170",
+      "source": "health",
+      "target": "care",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_171",
+      "source": "health",
+      "target": "bath",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_172",
+      "source": "health",
+      "target": "alive",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_173",
+      "source": "health",
+      "target": "worry",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_174",
+      "source": "healthy",
+      "target": "diet",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_175",
+      "source": "healthy",
+      "target": "exercise",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_176",
+      "source": "healthy",
+      "target": "fit",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_177",
+      "source": "healthy",
+      "target": "lifestyle",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_178",
+      "source": "healthy",
+      "target": "asleep",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_179",
+      "source": "ill",
+      "target": "illness",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_180",
+      "source": "ill",
+      "target": "disease",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_181",
+      "source": "ill",
+      "target": "virus",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_182",
+      "source": "ill",
+      "target": "flu",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_183",
+      "source": "ill",
+      "target": "headache",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_184",
+      "source": "ill",
+      "target": "sick",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_185",
+      "source": "ill",
+      "target": "pain",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_186",
+      "source": "ill",
+      "target": "hurt",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_187",
+      "source": "hospital",
+      "target": "doctor",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_188",
+      "source": "hospital",
+      "target": "nurse",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_189",
+      "source": "hospital",
+      "target": "dentist",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_190",
+      "source": "hospital",
+      "target": "patient",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_191",
+      "source": "hospital",
+      "target": "medical",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_192",
+      "source": "hospital",
+      "target": "medicine",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_193",
+      "source": "care",
+      "target": "accident",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_194",
+      "source": "care",
+      "target": "injury",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_195",
+      "source": "care",
+      "target": "broken",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_196",
+      "source": "care",
+      "target": "burn",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_197",
+      "source": "care",
+      "target": "awful",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_198",
+      "source": "care",
+      "target": "terrible",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_199",
+      "source": "bath",
+      "target": "shower",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_200",
+      "source": "bath",
+      "target": "brush",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_201",
+      "source": "bath",
+      "target": "dirty",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_202",
+      "source": "bath",
+      "target": "dry",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_203",
+      "source": "bath",
+      "target": "wet",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_204",
+      "source": "alive",
+      "target": "human",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_205",
+      "source": "alive",
+      "target": "birth",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_206",
+      "source": "alive",
+      "target": "dead",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_207",
+      "source": "alive",
+      "target": "death",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_208",
+      "source": "worry",
+      "target": "worried",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_209",
+      "source": "worry",
+      "target": "nervous",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_210",
+      "source": "worry",
+      "target": "stress",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_211",
+      "source": "worry",
+      "target": "fear",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_212",
+      "source": "worry",
+      "target": "unhappy",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_213",
+      "source": "worry",
+      "target": "sadly",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_214",
+      "source": "medicine",
+      "target": "drug",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_215",
+      "source": "medicine",
+      "target": "tablet",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_216",
+      "source": "medicine",
+      "target": "temperature",
+      "groupId": "sa2_health",
+      "relation": "topic"
+    },
+    {
+      "id": "e_217",
+      "source": "colour",
+      "target": "brown",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_218",
+      "source": "colour",
+      "target": "pink",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_219",
+      "source": "colour",
+      "target": "purple",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_220",
+      "source": "colour",
+      "target": "yellow",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_221",
+      "source": "colour",
+      "target": "dark",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_222",
+      "source": "colour",
+      "target": "hard",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_223",
+      "source": "colour",
+      "target": "quiet",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_224",
+      "source": "colour",
+      "target": "usual",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_225",
+      "source": "colour",
+      "target": "easy",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_226",
+      "source": "brown",
+      "target": "grey",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_227",
+      "source": "dark",
+      "target": "bright",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_228",
+      "source": "dark",
+      "target": "light",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_229",
+      "source": "dark",
+      "target": "cool",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_230",
+      "source": "dark",
+      "target": "warm",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_231",
+      "source": "dark",
+      "target": "fresh",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_232",
+      "source": "dark",
+      "target": "full",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_233",
+      "source": "hard",
+      "target": "soft",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_234",
+      "source": "hard",
+      "target": "heavy",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_235",
+      "source": "hard",
+      "target": "thick",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_236",
+      "source": "hard",
+      "target": "thin",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_237",
+      "source": "hard",
+      "target": "wide",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_238",
+      "source": "hard",
+      "target": "narrow",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_239",
+      "source": "hard",
+      "target": "strong",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_240",
+      "source": "hard",
+      "target": "weak",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_241",
+      "source": "hard",
+      "target": "fat",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_242",
+      "source": "quiet",
+      "target": "noisy",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_243",
+      "source": "quiet",
+      "target": "loud",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_244",
+      "source": "quiet",
+      "target": "comfortable",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_245",
+      "source": "usual",
+      "target": "unusual",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_246",
+      "source": "usual",
+      "target": "ordinary",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_247",
+      "source": "usual",
+      "target": "common",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_248",
+      "source": "usual",
+      "target": "typical",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_249",
+      "source": "usual",
+      "target": "special",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_250",
+      "source": "usual",
+      "target": "original",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_251",
+      "source": "usual",
+      "target": "real",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_252",
+      "source": "easy",
+      "target": "easily",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_253",
+      "source": "easy",
+      "target": "general",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_254",
+      "source": "easy",
+      "target": "main",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_255",
+      "source": "easy",
+      "target": "particular",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_256",
+      "source": "easy",
+      "target": "perfect",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_257",
+      "source": "easy",
+      "target": "similar",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_258",
+      "source": "easy",
+      "target": "natural",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_259",
+      "source": "full",
+      "target": "closed",
+      "groupId": "sa2_state",
+      "relation": "topic"
+    },
+    {
+      "id": "e_260",
+      "source": "prepare",
+      "target": "cooking",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_261",
+      "source": "prepare",
+      "target": "shopping",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_262",
+      "source": "prepare",
+      "target": "routine",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_263",
+      "source": "prepare",
+      "target": "fix",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_264",
+      "source": "prepare",
+      "target": "pull",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_265",
+      "source": "prepare",
+      "target": "carry",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_266",
+      "source": "prepare",
+      "target": "eleven",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_267",
+      "source": "prepare",
+      "target": "tuesday",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_268",
+      "source": "cooking",
+      "target": "add",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_269",
+      "source": "cooking",
+      "target": "cut",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_270",
+      "source": "cooking",
+      "target": "fill",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_271",
+      "source": "cooking",
+      "target": "cover",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_272",
+      "source": "cooking",
+      "target": "form",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_273",
+      "source": "cooking",
+      "target": "show",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_274",
+      "source": "cooking",
+      "target": "sort",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_275",
+      "source": "shopping",
+      "target": "supermarket",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_276",
+      "source": "shopping",
+      "target": "store",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_277",
+      "source": "shopping",
+      "target": "sell",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_278",
+      "source": "shopping",
+      "target": "price",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_279",
+      "source": "shopping",
+      "target": "cost",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_280",
+      "source": "shopping",
+      "target": "bill",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_281",
+      "source": "shopping",
+      "target": "cash",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_282",
+      "source": "shopping",
+      "target": "change",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_283",
+      "source": "routine",
+      "target": "daily",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_284",
+      "source": "routine",
+      "target": "habit",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_285",
+      "source": "routine",
+      "target": "often",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_286",
+      "source": "routine",
+      "target": "usually",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_287",
+      "source": "routine",
+      "target": "twice",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_288",
+      "source": "routine",
+      "target": "still",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_289",
+      "source": "routine",
+      "target": "later",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_290",
+      "source": "routine",
+      "target": "midnight",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_291",
+      "source": "fix",
+      "target": "repair",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_292",
+      "source": "fix",
+      "target": "replace",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_293",
+      "source": "fix",
+      "target": "remove",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_294",
+      "source": "fix",
+      "target": "break",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_295",
+      "source": "fix",
+      "target": "rest",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_296",
+      "source": "pull",
+      "target": "push",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_297",
+      "source": "pull",
+      "target": "knock",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_298",
+      "source": "pull",
+      "target": "shake",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_299",
+      "source": "pull",
+      "target": "throw",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_300",
+      "source": "pull",
+      "target": "touch",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_301",
+      "source": "pull",
+      "target": "drop",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_302",
+      "source": "carry",
+      "target": "hold",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_303",
+      "source": "carry",
+      "target": "pick",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_304",
+      "source": "carry",
+      "target": "raise",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_305",
+      "source": "eleven",
+      "target": "twelve",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_306",
+      "source": "eleven",
+      "target": "fifteen",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_307",
+      "source": "eleven",
+      "target": "twenty",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_308",
+      "source": "eleven",
+      "target": "thirty",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_309",
+      "source": "eleven",
+      "target": "forty",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_310",
+      "source": "eleven",
+      "target": "fifty",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_311",
+      "source": "eleven",
+      "target": "half",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_312",
+      "source": "eleven",
+      "target": "quarter",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_313",
+      "source": "tuesday",
+      "target": "wednesday",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_314",
+      "source": "tuesday",
+      "target": "thursday",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_315",
+      "source": "tuesday",
+      "target": "fourth",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_316",
+      "source": "tuesday",
+      "target": "fifth",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_317",
+      "source": "price",
+      "target": "cheap",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_318",
+      "source": "price",
+      "target": "expensive",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_319",
+      "source": "rest",
+      "target": "relax",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_320",
+      "source": "rest",
+      "target": "energy",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    },
+    {
+      "id": "e_321",
+      "source": "rest",
+      "target": "lie",
+      "groupId": "sa2_routine",
+      "relation": "topic"
+    }
+  ]
+}

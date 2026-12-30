@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#edf1f7" />
     <title>英语词汇图谱 · Word Graph</title>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <script>
@@ -13,9 +14,11 @@
           var warmKeys = ['parchment', 'paper', 'solarized-light']
           var bg = '#edf1f7', fg = '#1a2130'
           if (saved && darkKeys.indexOf(saved) !== -1) { bg = '#0b0e14'; fg = '#e8ecf3' }
-          else if (saved && warmKeys.indexOf(saved) !== -1) { bg = '#f4eee2'; fg = '#2a241c' }
+          else if (saved && warmKeys.indexOf(saved) !== -1) { bg = '#efe7d8'; fg = '#2a241c' }
           document.documentElement.style.backgroundColor = bg
           document.documentElement.style.color = fg
+          var meta = document.querySelector('meta[name="theme-color"]')
+          if (meta) meta.setAttribute('content', bg)
         } catch (e) {}
       })()
     </script>

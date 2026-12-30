@@ -30,7 +30,8 @@ export function ModuleSwitcher({ activeModule, theme, onChange }: ModuleSwitcher
         }`}
       >
         <Network className="w-3.5 h-3.5 shrink-0" />
-        <span>词汇图谱</span>
+        <span className="sm:hidden">图谱</span>
+        <span className="hidden sm:inline">词汇图谱</span>
       </button>
 
       <button
@@ -45,7 +46,8 @@ export function ModuleSwitcher({ activeModule, theme, onChange }: ModuleSwitcher
         }`}
       >
         <BookOpenText className="w-3.5 h-3.5 shrink-0" />
-        <span>语境短文</span>
+        <span className="sm:hidden">短文</span>
+        <span className="hidden sm:inline">语境短文</span>
       </button>
 
       <button
@@ -60,7 +62,8 @@ export function ModuleSwitcher({ activeModule, theme, onChange }: ModuleSwitcher
         }`}
       >
         <CalendarCheck2 className="w-3.5 h-3.5 shrink-0" />
-        <span>学习计划</span>
+        <span className="sm:hidden">计划</span>
+        <span className="hidden sm:inline">学习计划</span>
       </button>
     </div>
   )

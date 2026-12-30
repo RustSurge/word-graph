@@ -16,6 +16,7 @@ interface EssayAudioBarProps {
   rate: SpeechRate
   accent: SpeechAccent
   loopSentence: boolean
+  errorMessage?: string | null
   onTogglePlayPause: () => void
   onPrev: () => void
   onNext: () => void
@@ -38,6 +39,7 @@ export function EssayAudioBar({
   rate,
   accent,
   loopSentence,
+  errorMessage,
   onTogglePlayPause,
   onPrev,
   onNext,
@@ -182,6 +184,12 @@ export function EssayAudioBar({
           <X className="w-3.5 h-3.5" />
         </button>
       </div>
+
+      {errorMessage && (
+        <div role="status" className="w-full text-[11px] text-rose-500 leading-snug">
+          {errorMessage}
+        </div>
+      )}
     </div>
   )
 }

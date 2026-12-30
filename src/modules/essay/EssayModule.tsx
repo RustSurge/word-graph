@@ -210,6 +210,7 @@ export function EssayModule({
   const [speechRate, setSpeechRate] = useState<SpeechRate>(loadSavedSpeechRate)
   const [speechAccent, setSpeechAccent] = useState<SpeechAccent>(loadSavedSpeechAccent)
   const [loopSentence, setLoopSentence] = useState(false)
+  const [playerError, setPlayerError] = useState<string | null>(null)
   const nextSentenceTimerRef = useRef<number | null>(null)
 
   const handleToggleTranslation = () => {
@@ -787,6 +788,7 @@ export function EssayModule({
     speechRate,
     speechAccent,
     loopSentence,
+    playerStatus,
   })
   playerConfigRef.current = {
     visiblePlaylist,
@@ -794,6 +796,7 @@ export function EssayModule({
     speechRate,
     speechAccent,
     loopSentence,
+    playerStatus,
   }
 
   const clearNextTimer = useCallback(() => {
@@ -803,27 +806,43 @@ export function EssayModule({
     }
   }, [])
 
-  const scrollSentenceIntoView = useCallback((sentenceId: string, paraId: string) => {
-    programmaticTargetTopRef.current = null
-    programmaticLockUntilRef.current = Date.now() + 900
-    setActiveParaId(paraId)
-    if (scrollRafRef.current !== null) {
-      cancelAnimationFrame(scrollRafRef.current)
-      scrollRafRef.current = null
-    }
-    scrollRafRef.current = requestAnimationFrame(() => {
-      scrollRafRef.current = null
-      document
-        .getElementById(`essay-sentence-${sentenceId}`)
-        ?.scrollIntoView({ behavior: 'smooth', block: 'center' })
-    })
-  }, [])
+  const scrollSentenceIntoView = useCallback(
+    (sentenceId: string, paraId: string, waitLayout = false) => {
+      programmaticTargetTopRef.current = null
+      programmaticLockUntilRef.current = Date.now() + 900
+      setActiveParaId(paraId)
+      if (scrollRafRef.current !== null) {
+        cancelAnimationFrame(scrollRafRef.current)
+        scrollRafRef.current = null
+      }
+      const performScroll = () => {
+        document
+          .getElementById(`essay-sentence-${sentenceId}`)
+          ?.scrollIntoView({ behavior: 'smooth', block: 'center' })
+      }
+      if (waitLayout) {
+        scrollRafRef.current = requestAnimationFrame(() => {
+          scrollRafRef.current = requestAnimationFrame(() => {
+            scrollRafRef.current = null
+            performScroll()
+          })
+        })
+      } else {
+        scrollRafRef.current = requestAnimationFrame(() => {
+          scrollRafRef.current = null
+          performScroll()
+        })
+      }
+    },
+    []
+  )
 
   const stopPlayback = useCallback(() => {
     clearNextTimer()
     stopSpeaking()
     setPlayerStatus('idle')
     setPlayerSentenceId(null)
+    setPlayerError(null)
   }, [clearNextTimer])
 
   const playSentenceById = useCallback(
@@ -834,10 +853,12 @@ export function EssayModule({
         stopPlayback()
         return
       }
+      const wasIdle = cfg.playerStatus === 'idle'
       clearNextTimer()
+      setPlayerError(null)
       setPlayerSentenceId(item.id)
       setPlayerStatus('playing')
-      scrollSentenceIntoView(item.id, item.paraId)
+      scrollSentenceIntoView(item.id, item.paraId, wasIdle)
 
       speakWord(item.en, `essay-player:${item.id}`, overrides?.accent ?? cfg.speechAccent, {
         rate: overrides?.rate ?? cfg.speechRate,
@@ -861,7 +882,9 @@ export function EssayModule({
           }, latest.loopSentence ? 450 : 350)
         },
         onError: () => {
+          clearNextTimer()
           setPlayerStatus('paused')
+          setPlayerError('当前浏览器语音朗读暂不可用，请检查系统语音或稍后重试')
         },
       })
     },
@@ -879,9 +902,11 @@ export function EssayModule({
       playSentenceById(playerSentenceId)
       return
     }
-    const preferredFromSelection = selection && visiblePlaylistMap.has(selection.sentenceId)
-      ? selection.sentenceId
-      : null
+    const selectionItem = selection ? visiblePlaylistMap.get(selection.sentenceId) : undefined
+    const preferredFromSelection =
+      selectionItem && (!activeParaId || selectionItem.paraId === activeParaId)
+        ? selectionItem.id
+        : null
     const preferredFromChapter = activeParaId
       ? visiblePlaylist.find((item) => item.paraId === activeParaId)?.id ?? null
       : null
@@ -975,13 +1000,16 @@ export function EssayModule({
       clearNextTimer()
       setPlayerStatus('idle')
       setPlayerSentenceId(null)
+      setPlayerError(null)
     }
   }, [isVisible, essay, clearNextTimer])
 
-  // If user plays a single-word pronunciation pill while continuous playback runs, pause cleanly
+  // If user plays a single-word pill or an external modal calls stopSpeaking(), pause cleanly
   useEffect(() => {
     if (playerStatus !== 'playing') return
-    if (activeSpeechKey && !activeSpeechKey.startsWith('essay-player:')) {
+    const isExternalSpeech = Boolean(activeSpeechKey && !activeSpeechKey.startsWith('essay-player:'))
+    const wasExternallyStopped = activeSpeechKey === null && nextSentenceTimerRef.current === null
+    if (isExternalSpeech || wasExternallyStopped) {
       clearNextTimer()
       setPlayerStatus('paused')
     }
@@ -1833,6 +1861,7 @@ export function EssayModule({
                   rate={speechRate}
                   accent={speechAccent}
                   loopSentence={loopSentence}
+                  errorMessage={playerError}
                   onTogglePlayPause={togglePlayPause}
                   onPrev={handlePrevSentence}
                   onNext={handleNextSentence}

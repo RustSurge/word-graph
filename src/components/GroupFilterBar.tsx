@@ -88,7 +88,7 @@ export function GroupFilterBar({
                         }
                       : undefined
                   }
-                  title={`${g.nameEn} · ${g.name}（中心词：${g.centerWordId} · 共 ${g.wordCount} 词）`}
+                  title={`${g.nameEn ? `${g.nameEn} · ${g.name}` : g.name}（中心词：${g.centerWordId} · 共 ${g.wordCount} 词）`}
                 >
                   <span
                     className="w-2 h-2 rounded-full shrink-0"

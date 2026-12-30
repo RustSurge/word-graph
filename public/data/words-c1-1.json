@@ -8,6 +8,7 @@
     {
       "id": "gc1a_politics",
       "name": "政治外交",
+      "nameEn": "Politics & Diplomacy",
       "centerWordId": "constitution",
       "color": "#4D55A6",
       "wordCount": 60,
@@ -16,6 +17,7 @@
     {
       "id": "gc1a_law",
       "name": "法治司法",
+      "nameEn": "Law & Judiciary",
       "centerWordId": "legislation",
       "color": "#3B70B8",
       "wordCount": 55,
@@ -24,6 +26,7 @@
     {
       "id": "gc1a_security",
       "name": "安全防务",
+      "nameEn": "Security & Defense",
       "centerWordId": "surveillance",
       "color": "#B84942",
       "wordCount": 64,
@@ -32,6 +35,7 @@
     {
       "id": "gc1a_society",
       "name": "社群伦理",
+      "nameEn": "Community & Ethics",
       "centerWordId": "solidarity",
       "color": "#6658B3",
       "wordCount": 66,
@@ -40,6 +44,7 @@
     {
       "id": "gc1a_people",
       "name": "人物品格",
+      "nameEn": "People & Character",
       "centerWordId": "companion",
       "color": "#3B78A8",
       "wordCount": 58,
@@ -48,6 +53,7 @@
     {
       "id": "gc1a_feeling",
       "name": "心境情感",
+      "nameEn": "Mind & Emotion",
       "centerWordId": "optimism",
       "color": "#AD4C88",
       "wordCount": 54,
@@ -56,6 +62,7 @@
     {
       "id": "gc1a_culture",
       "name": "文艺传媒",
+      "nameEn": "Arts & Media",
       "centerWordId": "portray",
       "color": "#8E4B94",
       "wordCount": 56,
@@ -64,6 +71,7 @@
     {
       "id": "gc1a_health",
       "name": "医药康健",
+      "nameEn": "Medicine & Health",
       "centerWordId": "diagnosis",
       "color": "#2D8567",
       "wordCount": 49,
@@ -72,6 +80,7 @@
     {
       "id": "gc1a_nature",
       "name": "自然生态",
+      "nameEn": "Nature & Ecology",
       "centerWordId": "ecological",
       "color": "#5D7A2E",
       "wordCount": 42,
@@ -80,6 +89,7 @@
     {
       "id": "gc1a_home",
       "name": "居室基建",
+      "nameEn": "Housing & Infrastructure",
       "centerWordId": "architectural",
       "color": "#A65B29",
       "wordCount": 52,
@@ -88,6 +98,7 @@
     {
       "id": "gc1a_travel",
       "name": "出行运载",
+      "nameEn": "Transit & Mobility",
       "centerWordId": "transit",
       "color": "#2A7D9B",
       "wordCount": 42,
@@ -96,6 +107,7 @@
     {
       "id": "gc1a_life",
       "name": "生活器物",
+      "nameEn": "Life & Craft",
       "centerWordId": "appetite",
       "color": "#B6556F",
       "wordCount": 45,

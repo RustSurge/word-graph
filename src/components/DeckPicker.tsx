@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { Check, ChevronDown, Layers } from 'lucide-react'
 import {
   formatDeckFraction,
@@ -26,8 +26,8 @@ export function DeckPicker({ activeDeckId, theme, progressMap, onChangeDeck }: D
   const tCfg = getThemeConfig(theme)
   const activeDeck = getDeckById(activeDeckId)
   const activeFraction = formatDeckFraction(activeDeck)
-  const seriesGroups = groupDecksBySeries()
-  const totalStats = summarizeProgress(progressMap)
+  const seriesGroups = useMemo(() => groupDecksBySeries(), [])
+  const totalStats = useMemo(() => summarizeProgress(progressMap), [progressMap])
 
   useEffect(() => {
     if (!open || totalStats.totalCount === 0) return

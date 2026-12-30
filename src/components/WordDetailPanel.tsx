@@ -1,3 +1,4 @@
+import { useEffect, useRef } from 'react'
 import { BookOpenText, Compass, Sparkles } from 'lucide-react'
 import { getThemeConfig, resolveGroupColor } from '../constants/themes'
 import type { WordLearningStatus, WordProgressMap } from '../types/progress'
@@ -31,6 +32,14 @@ export function WordDetailPanel({
   onJumpToEssay,
   onToggleWordStatus,
 }: WordDetailPanelProps) {
+  const bodyScrollRef = useRef<HTMLDivElement | null>(null)
+
+  useEffect(() => {
+    if (bodyScrollRef.current) {
+      bodyScrollRef.current.scrollTop = 0
+    }
+  }, [node?.id])
+
   if (!node) return null
 
   const tCfg = getThemeConfig(theme)
@@ -101,7 +110,7 @@ export function WordDetailPanel({
                 title="聚焦查看整个分组"
               >
                 <span className="w-2 h-2 rounded-full" style={{ backgroundColor: groupAccent }} />
-                {group.nameEn} · {group.name}
+                {group.nameEn ? `${group.nameEn} · ${group.name}` : group.name}
                 <Compass className="w-3 h-3 ml-0.5" />
               </button>
             </div>
@@ -110,7 +119,10 @@ export function WordDetailPanel({
       />
 
       {/* Connected / Group words */}
-      <div className="px-4 py-3 overflow-y-auto thin-scrollbar flex-1 min-h-0 space-y-3">
+      <div
+        ref={bodyScrollRef}
+        className="px-4 py-3 overflow-y-auto thin-scrollbar flex-1 min-h-0 space-y-3"
+      >
         {!node.isCenter && centerNode && (
           <div>
             <div className={`text-[11px] font-semibold uppercase tracking-wider mb-1.5 ${tCfg.mutedTextClass}`}>

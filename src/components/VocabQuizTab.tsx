@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState, type FormEvent } from 'react'
 import {
   ArrowRight,
   CheckCircle2,
@@ -129,22 +129,28 @@ export function VocabQuizTab({
     }
   }, [currentItem, idx, roundId, isFinished, quizKind])
 
-  const recordOutcome = (item: ResolvedProgressWord, correct: boolean, userAnswer: string) => {
-    if (!correct) {
-      onSetWordStatus(item.wordKey, 'new')
-    } else if (autoMarkKnown) {
-      onSetWordStatus(item.wordKey, 'known')
-    }
-    setRecords((prev) => [...prev, { item, correct, userAnswer }])
-  }
+  const recordOutcome = useCallback(
+    (item: ResolvedProgressWord, correct: boolean, userAnswer: string) => {
+      if (!correct) {
+        onSetWordStatus(item.wordKey, 'new')
+      } else if (autoMarkKnown) {
+        onSetWordStatus(item.wordKey, 'known')
+      }
+      setRecords((prev) => [...prev, { item, correct, userAnswer }])
+    },
+    [autoMarkKnown, onSetWordStatus]
+  )
 
-  const handlePickChoice = (cIdx: number) => {
-    if (!currentItem || pickedChoiceIdx !== null) return
-    const choice = choiceOptions[cIdx]
-    if (!choice) return
-    setPickedChoiceIdx(cIdx)
-    recordOutcome(currentItem, choice.isCorrect, choice.meaning)
-  }
+  const handlePickChoice = useCallback(
+    (cIdx: number) => {
+      if (!currentItem || pickedChoiceIdx !== null) return
+      const choice = choiceOptions[cIdx]
+      if (!choice) return
+      setPickedChoiceIdx(cIdx)
+      recordOutcome(currentItem, choice.isCorrect, choice.meaning)
+    },
+    [currentItem, pickedChoiceIdx, choiceOptions, recordOutcome]
+  )
 
   const handleDictationSubmit = (e: FormEvent) => {
     e.preventDefault()
@@ -168,18 +174,19 @@ export function VocabQuizTab({
 
   useEffect(() => {
     if (quizKind === 'dictation' && dictationSubmitted) {
-      window.setTimeout(() => dictationNextBtnRef.current?.focus(), 20)
+      const timer = window.setTimeout(() => dictationNextBtnRef.current?.focus(), 20)
+      return () => window.clearTimeout(timer)
     }
   }, [quizKind, dictationSubmitted])
 
-  const handleNext = () => {
+  const handleNext = useCallback(() => {
     stopSpeaking()
     setPickedChoiceIdx(null)
     setTypedWord('')
     setDictationSubmitted(false)
     setShowHint(false)
     setIdx((v) => v + 1)
-  }
+  }, [])
 
   // Keyboard shortcuts for 4-choice (1-4 pick option, Enter/Space next after answer)
   useEffect(() => {
@@ -200,7 +207,7 @@ export function VocabQuizTab({
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  })
+  }, [currentItem, isFinished, quizKind, pickedChoiceIdx, choiceOptions.length, handlePickChoice, handleNext])
 
   if (eligibleSource.length === 0) {
     return (

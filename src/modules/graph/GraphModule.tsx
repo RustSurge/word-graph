@@ -116,6 +116,7 @@ export function GraphModule({
       onClearPendingFocus()
       return
     }
+    setFilterNewOnly(false)
     setSelectedNode(target)
     setActiveGroupId(target.groupId)
     let raf2 = 0
@@ -155,6 +156,7 @@ export function GraphModule({
   }, [])
 
   const handleJumpToWord = useCallback((node: VocabNode) => {
+    setFilterNewOnly(false)
     setSelectedNode(node)
     setActiveGroupId(node.groupId)
     graphRef.current?.focusNode(node.id)

@@ -316,7 +316,7 @@ function buildElements(dataset: VocabDataset, theme: ThemeMode): ElementDefiniti
         id: g.id,
         nodeType: 'group',
         groupId: g.id,
-        groupTitle: `${g.nameEn} · ${g.name}`,
+        groupTitle: g.nameEn ? `${g.nameEn} · ${g.name}` : g.name,
         baseColor: g.color,
         accent: p.accent,
         groupBg: p.groupBg,
@@ -526,6 +526,12 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
   selectedNodeIdRef.current = selectedNodeId
   const needsInitialFitRef = useRef(true)
   const fitInitialRef = useRef<(() => void) | null>(null)
+  const lastAppliedStyleRef = useRef<{
+    cy: Core
+    theme: ThemeMode
+    showMeaning: boolean
+    showGroupBoxes: boolean
+  } | null>(null)
 
   useEffect(() => {
     const map = new Map<string, VocabNode>()
@@ -586,6 +592,7 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
     })
 
     cyRef.current = cy
+    lastAppliedStyleRef.current = { cy, theme, showMeaning, showGroupBoxes }
 
     needsInitialFitRef.current = true
 
@@ -669,14 +676,26 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
       resizeObserver?.disconnect()
       cy.destroy()
       cyRef.current = null
+      lastAppliedStyleRef.current = null
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [dataset])
 
-  // Seamless live theme & toggle update without re-running layout
+  // Seamless live theme & toggle update without re-running layout (skip redundant initial mount pass)
   useEffect(() => {
     const cy = cyRef.current
     if (!cy) return
+    const prev = lastAppliedStyleRef.current
+    if (
+      prev &&
+      prev.cy === cy &&
+      prev.theme === theme &&
+      prev.showMeaning === showMeaning &&
+      prev.showGroupBoxes === showGroupBoxes
+    ) {
+      return
+    }
+    lastAppliedStyleRef.current = { cy, theme, showMeaning, showGroupBoxes }
     cy.batch(() => {
       cy.nodes('node[nodeType = "group"]').forEach((gNode) => {
         const gId = gNode.data('groupId') as string
@@ -713,6 +732,7 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
     })
   }, [theme, showMeaning, showGroupBoxes])
 
+  // 1) Update learning progress classes only when progressMap or dataset changes
   useEffect(() => {
     const cy = cyRef.current
     if (!cy) return
@@ -724,7 +744,17 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
         if (st === 'new') n.addClass('progress-new')
         else if (st === 'known') n.addClass('progress-known')
       })
+    })
+  }, [progressMap, dataset])
 
+  const activeProgressForFilter = filterNewOnly ? progressMap : null
+
+  // 2) Update highlight/dim classes without re-scanning progress classes on node selection
+  useEffect(() => {
+    const cy = cyRef.current
+    if (!cy) return
+
+    cy.batch(() => {
       cy.elements().removeClass('highlighted dimmed selected-focus')
 
       if (selectedNodeId) {
@@ -779,7 +809,7 @@ export const WordGraph = forwardRef<WordGraphHandle, WordGraphProps>(function Wo
         active.removeClass('dimmed')
       }
     })
-  }, [selectedNodeId, activeGroupId, progressMap, filterNewOnly, dataset])
+  }, [selectedNodeId, activeGroupId, filterNewOnly, activeProgressForFilter, dataset])
 
   useImperativeHandle(
     ref,

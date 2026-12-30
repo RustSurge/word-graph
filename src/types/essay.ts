@@ -1,6 +1,6 @@
 import type { PosMeaningItem } from './vocab'
 
-export type AppModule = 'graph' | 'essay'
+export type AppModule = 'graph' | 'essay' | 'plan'
 
 export interface EssaySentence {
   id: string

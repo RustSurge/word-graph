@@ -34,6 +34,7 @@ import {
   type SpeechAccent,
 } from '../services/vocabService'
 import type { AppModule } from '../types/essay'
+import type { PlanVocabSession } from '../types/plan'
 import type { WordLearningStatus, WordProgressMap } from '../types/progress'
 import type { ThemeMode } from '../types/vocab'
 import { VocabQuizTab } from './VocabQuizTab'
@@ -50,6 +51,8 @@ interface VocabBookModalProps {
   theme: ThemeMode
   progressMap: WordProgressMap
   stats: { newCount: number; knownCount: number; totalCount: number }
+  scopedSession?: PlanVocabSession | null
+  onClearScopedSession?: () => void
   onClose: () => void
   onToggleWordStatus: (wordKey: string, targetStatus: WordLearningStatus) => void
   onSetWordStatus: (wordKey: string, nextStatus: WordLearningStatus | null) => void
@@ -65,6 +68,8 @@ export function VocabBookModal({
   theme,
   progressMap,
   stats,
+  scopedSession = null,
+  onClearScopedSession,
   onClose,
   onToggleWordStatus,
   onSetWordStatus,
@@ -91,20 +96,24 @@ export function VocabBookModal({
   const [againInRound, setAgainInRound] = useState(0)
 
   const fileInputRef = useRef<HTMLInputElement | null>(null)
+  const initializedSessionRef = useRef<PlanVocabSession | null>(null)
   const activeSpeechKey = useActiveSpeechKey()
   const tCfg = getThemeConfig(theme)
 
   useEffect(() => {
     if (!open) {
+      initializedSessionRef.current = null
       stopSpeaking()
       return
     }
     setStatusFilter(initialFilter)
     setDeckFilter('all')
-    setTab('list')
+    if (!scopedSession) {
+      setTab('list')
+    }
     setIoNotice(null)
     setRevealedListKeys(new Set())
-  }, [open, initialFilter])
+  }, [open, initialFilter, scopedSession])
 
   useEffect(() => {
     if (!open || allEntries) return
@@ -145,6 +154,46 @@ export function VocabBookModal({
     return resolveProgressWords(allEntries, progressMap, activeDeckId)
   }, [allEntries, progressMap, activeDeckId])
 
+  const scopedResolved = useMemo(() => {
+    if (!allEntries || !scopedSession) return []
+    const occIndex = new Map<string, ResolvedProgressWord['occurrences']>()
+    for (const entry of allEntries) {
+      for (const node of entry.nodes) {
+        const key = node.id.toLowerCase()
+        const occ = { deck: entry.deck, node, group: entry.groupMap.get(node.groupId) }
+        const list = occIndex.get(key)
+        if (list) list.push(occ)
+        else occIndex.set(key, [occ])
+      }
+    }
+    const seen = new Set<string>()
+    const out: ResolvedProgressWord[] = []
+    for (const rawKey of scopedSession.wordKeys) {
+      const wordKey = rawKey.trim().toLowerCase()
+      if (!wordKey || seen.has(wordKey)) continue
+      seen.add(wordKey)
+      const occurrences = occIndex.get(wordKey) ?? []
+      const primary =
+        occurrences.find((o) => o.deck.id === activeDeckId) ?? occurrences[0] ?? null
+      const prog = progressMap[wordKey]
+      out.push({
+        wordKey,
+        word: primary?.node.word ?? wordKey,
+        phonetic: primary?.node.phonetic,
+        phoneticUs: primary?.node.phoneticUs,
+        phoneticUk: primary?.node.phoneticUk,
+        pos: primary?.node.pos ?? '',
+        meaning: primary?.node.meaning ?? '',
+        meanings: primary?.node.meanings,
+        status: prog?.status ?? 'new',
+        updatedAt: prog?.updatedAt ?? 0,
+        primaryOccurrence: primary,
+        occurrences,
+      })
+    }
+    return out
+  }, [allEntries, scopedSession, activeDeckId, progressMap])
+
   const deckOptions = useMemo(() => {
     if (!allEntries) return []
     const deckCountMap = new Map<string, number>()
@@ -181,7 +230,7 @@ export function VocabBookModal({
     })
   }, [resolvedAll, statusFilter, deckFilter, searchQuery])
 
-  const startFlashcards = (items: ResolvedProgressWord[], shuffled = false) => {
+  const startFlashcards = useCallback((items: ResolvedProgressWord[], shuffled = false) => {
     if (items.length === 0) return
     const nextQueue = shuffled ? shuffleItems(items) : [...items]
     setReviewQueue(nextQueue)
@@ -190,7 +239,20 @@ export function VocabBookModal({
     setMasteredInRound(0)
     setAgainInRound(0)
     setTab('flashcard')
-  }
+  }, [])
+
+  useEffect(() => {
+    if (!open || !scopedSession || !allEntries) return
+    if (initializedSessionRef.current === scopedSession) return
+    initializedSessionRef.current = scopedSession
+    if (scopedSession.initialTab === 'flashcard') {
+      startFlashcards(scopedResolved, false)
+    } else {
+      setTab('quiz')
+    }
+  }, [open, scopedSession, allEntries, scopedResolved, startFlashcards])
+
+  const effectiveItems = scopedSession ? scopedResolved : filteredItems
 
   const currentCard = reviewQueue[cardIdx] ?? null
   const isRoundFinished = tab === 'flashcard' && reviewQueue.length > 0 && cardIdx >= reviewQueue.length
@@ -203,7 +265,7 @@ export function VocabBookModal({
         onSetWordStatus(currentCard.wordKey, 'known')
         setMasteredInRound((c) => c + 1)
       } else {
-        if (currentCard.status !== 'new') {
+        if (progressMap[currentCard.wordKey]?.status !== 'new') {
           onSetWordStatus(currentCard.wordKey, 'new')
         }
         setAgainInRound((c) => c + 1)
@@ -211,7 +273,7 @@ export function VocabBookModal({
       setCardRevealed(false)
       setCardIdx((idx) => idx + 1)
     },
-    [currentCard, onSetWordStatus]
+    [currentCard, onSetWordStatus, progressMap]
   )
 
   // Flashcard keyboard shortcuts (Space reveal, 1/ArrowLeft again, 2/ArrowRight mastered)
@@ -331,6 +393,10 @@ export function VocabBookModal({
                 type="button"
                 onClick={() => {
                   stopSpeaking()
+                  if (scopedSession) {
+                    initializedSessionRef.current = null
+                    onClearScopedSession?.()
+                  }
                   setTab('list')
                 }}
                 className={`px-2.5 py-1 rounded-lg text-xs font-medium whitespace-nowrap transition cursor-pointer ${
@@ -341,10 +407,10 @@ export function VocabBookModal({
               </button>
               <button
                 type="button"
-                disabled={tab !== 'flashcard' && filteredItems.length === 0}
+                disabled={tab !== 'flashcard' && effectiveItems.length === 0}
                 onClick={() => {
                   stopSpeaking()
-                  startFlashcards(filteredItems, false)
+                  startFlashcards(effectiveItems, false)
                 }}
                 className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium whitespace-nowrap transition cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed ${
                   tab === 'flashcard' ? tCfg.accentBtnClass : tCfg.mutedTextClass
@@ -355,7 +421,7 @@ export function VocabBookModal({
               </button>
               <button
                 type="button"
-                disabled={tab !== 'quiz' && filteredItems.length === 0}
+                disabled={tab !== 'quiz' && effectiveItems.length === 0}
                 onClick={() => {
                   stopSpeaking()
                   setTab('quiz')
@@ -371,6 +437,10 @@ export function VocabBookModal({
                 type="button"
                 onClick={() => {
                   stopSpeaking()
+                  if (scopedSession) {
+                    initializedSessionRef.current = null
+                    onClearScopedSession?.()
+                  }
                   setTab('stats')
                 }}
                 className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium whitespace-nowrap transition cursor-pointer ${
@@ -392,6 +462,28 @@ export function VocabBookModal({
             </button>
           </div>
         </div>
+
+        {/* Scoped study-plan session banner */}
+        {scopedSession && (
+          <div
+            className={`shrink-0 px-4 sm:px-6 py-2 border-b flex items-center justify-between gap-2 text-xs ${tCfg.accentSoftClass} ${tCfg.borderClass}`}
+          >
+            <span className="font-medium truncate">
+              当前队列：{scopedSession.title}（{scopedResolved.length} 词）
+            </span>
+            <button
+              type="button"
+              onClick={() => {
+                initializedSessionRef.current = null
+                onClearScopedSession?.()
+                setTab('list')
+              }}
+              className={`px-2 py-0.5 rounded-lg border text-[11px] font-medium shrink-0 transition cursor-pointer ${tCfg.borderClass} ${tCfg.hoverBgClass}`}
+            >
+              查看全部生词本
+            </button>
+          </div>
+        )}
 
         {/* Sub-Toolbar for list filtering */}
         {tab === 'list' && (
@@ -502,11 +594,15 @@ export function VocabBookModal({
             />
           ) : tab === 'quiz' && allEntries ? (
             <VocabQuizTab
-              sourceItems={filteredItems}
+              sourceItems={effectiveItems}
               entries={allEntries}
               theme={theme}
+              initialQuizKind={scopedSession?.initialQuizKind ?? 'choice'}
               onSetWordStatus={onSetWordStatus}
-              onBackToList={() => setTab('list')}
+              onBackToList={() => {
+                if (scopedSession) onClearScopedSession?.()
+                setTab('list')
+              }}
             />
           ) : tab === 'flashcard' ? (
             isRoundFinished ? (
@@ -530,19 +626,22 @@ export function VocabBookModal({
                     <span className="font-mono font-bold text-amber-500">{againInRound}</span> 词
                   </p>
                   <div className="mt-5 flex items-center justify-center gap-2.5 flex-wrap">
-                    {filteredItems.length > 0 && (
+                    {effectiveItems.length > 0 && (
                       <button
                         type="button"
-                        onClick={() => startFlashcards(filteredItems, true)}
+                        onClick={() => startFlashcards(effectiveItems, true)}
                         className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-semibold transition cursor-pointer ${tCfg.accentBtnClass}`}
                       >
                         <RotateCcw className="w-3.5 h-3.5" />
-                        <span>再来一轮（打乱当前列表 {filteredItems.length} 词）</span>
+                        <span>再来一轮（打乱当前列表 {effectiveItems.length} 词）</span>
                       </button>
                     )}
                     <button
                       type="button"
-                      onClick={() => setTab('list')}
+                      onClick={() => {
+                        if (scopedSession) onClearScopedSession?.()
+                        setTab('list')
+                      }}
                       className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-semibold border transition cursor-pointer ${tCfg.borderClass} ${tCfg.hoverBgClass}`}
                     >
                       返回词汇列表
@@ -567,7 +666,7 @@ export function VocabBookModal({
                       <div className="flex items-center gap-1.5">
                         <button
                           type="button"
-                          onClick={() => startFlashcards(filteredItems, true)}
+                          onClick={() => startFlashcards(effectiveItems, true)}
                           className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg border text-xs transition cursor-pointer ${tCfg.borderClass} ${tCfg.hoverBgClass}`}
                           title="随机打乱剩余与本轮顺序"
                         >

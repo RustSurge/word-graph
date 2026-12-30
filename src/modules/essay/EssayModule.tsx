@@ -54,6 +54,7 @@ import {
   type SpeechRate,
 } from '../../services/vocabService'
 import type { AppModule, EssaySentence } from '../../types/essay'
+import type { PlanEssayFocus } from '../../types/plan'
 import type { WordLearningStatus, WordProgressMap } from '../../types/progress'
 import type { PosMeaningItem, ThemeMode, VocabGroup, VocabNode } from '../../types/vocab'
 import { EssayWordPanel } from './EssayWordPanel'
@@ -75,6 +76,10 @@ interface EssayModuleProps {
   onChangeTheme: (theme: ThemeMode) => void
   onJumpToGraph: (nodeId: string) => void
   onJumpToDeckWord: (deckId: string, wordId: string) => void
+  planFocus?: PlanEssayFocus | null
+  onClearPlanFocus?: () => void
+  onConsumePlanAutoPlay?: () => void
+  onBackToPlan?: () => void
 }
 
 interface ActiveSelection {
@@ -182,6 +187,10 @@ export function EssayModule({
   onChangeTheme,
   onJumpToGraph,
   onJumpToDeckWord,
+  planFocus = null,
+  onClearPlanFocus,
+  onConsumePlanAutoPlay,
+  onBackToPlan,
 }: EssayModuleProps) {
   const activeDeck = getDeckById(activeDeckId)
   const { essay, loading, error } = useEssayData(activeDeck.essayUrl)
@@ -213,12 +222,14 @@ export function EssayModule({
   const [playerSentenceId, setPlayerSentenceId] = useState<string | null>(null)
   const [playerScope, setPlayerScope] = useState<PlaybackScope>('all')
   const [playerScopeParaId, setPlayerScopeParaId] = useState<string | null>(null)
+  const [playerScopeSentenceIds, setPlayerScopeSentenceIds] = useState<string[] | null>(null)
   const [speechRate, setSpeechRate] = useState<SpeechRate>(loadSavedSpeechRate)
   const [speechAccent, setSpeechAccent] = useState<SpeechAccent>(loadSavedSpeechAccent)
   const [loopSentence, setLoopSentence] = useState(false)
   const [playerError, setPlayerError] = useState<string | null>(null)
   const nextSentenceTimerRef = useRef<number | null>(null)
   const playerSessionIdRef = useRef<number | null>(null)
+  const handledPlanFocusIdRef = useRef<number | null>(null)
 
   const handleToggleTranslation = () => {
     setShowTranslation((prev) => {
@@ -792,15 +803,31 @@ export function EssayModule({
     if (playerScope === 'para' && playerScopeParaId) {
       return visiblePlaylist.filter((item) => item.paraId === playerScopeParaId)
     }
+    if (playerScope === 'plan' && playerScopeSentenceIds && playerScopeSentenceIds.length > 0) {
+      const allowed = new Set(playerScopeSentenceIds)
+      return visiblePlaylist.filter((item) => allowed.has(item.id))
+    }
     return visiblePlaylist
-  }, [visiblePlaylist, playerScope, playerScopeParaId])
+  }, [visiblePlaylist, playerScope, playerScopeParaId, playerScopeSentenceIds])
   const activePlaylistIds = useMemo(
-    () => buildScopedPlaylistIds(visiblePlaylist, playerScope, playerScopeParaId),
-    [visiblePlaylist, playerScope, playerScopeParaId]
+    () =>
+      buildScopedPlaylistIds(
+        visiblePlaylist,
+        playerScope,
+        playerScopeParaId,
+        playerScopeSentenceIds
+      ),
+    [visiblePlaylist, playerScope, playerScopeParaId, playerScopeSentenceIds]
   )
   const activePlaylistMap = useMemo(
     () => new Map(activePlaylist.map((item) => [item.id, item])),
     [activePlaylist]
+  )
+
+  const matchingPlanFocus = planFocus && planFocus.deckId === activeDeckId ? planFocus : null
+  const planFocusSentenceIdSet = useMemo(
+    () => (matchingPlanFocus ? new Set(matchingPlanFocus.sentenceIds) : null),
+    [matchingPlanFocus]
   )
 
   const playerConfigRef = useRef({
@@ -813,6 +840,7 @@ export function EssayModule({
     playerStatus,
     playerScope,
     playerScopeParaId,
+    playerScopeSentenceIds,
   })
   playerConfigRef.current = {
     visiblePlaylist,
@@ -824,6 +852,7 @@ export function EssayModule({
     playerStatus,
     playerScope,
     playerScopeParaId,
+    playerScopeSentenceIds,
   }
 
   const clearNextTimer = useCallback(() => {
@@ -872,6 +901,7 @@ export function EssayModule({
     setPlayerSentenceId(null)
     setPlayerScope('all')
     setPlayerScopeParaId(null)
+    setPlayerScopeSentenceIds(null)
     setPlayerError(null)
   }, [clearNextTimer])
 
@@ -895,6 +925,7 @@ export function EssayModule({
         accent?: SpeechAccent
         scope?: PlaybackScope
         scopeParaId?: string | null
+        scopeSentenceIds?: string[] | null
         resetLoop?: boolean
       }
     ) => {
@@ -908,13 +939,23 @@ export function EssayModule({
       const nextScope: PlaybackScope = options?.scope ?? cfg.playerScope
       const nextScopeParaId =
         nextScope === 'para' ? (options?.scopeParaId ?? item.paraId) : null
+      const nextScopeSentenceIds =
+        nextScope === 'plan'
+          ? (options?.scopeSentenceIds ?? cfg.playerScopeSentenceIds)
+          : null
       const nextLoop = options?.resetLoop ? false : cfg.loopSentence
-      const nextIds = buildScopedPlaylistIds(cfg.visiblePlaylist, nextScope, nextScopeParaId)
+      const nextIds = buildScopedPlaylistIds(
+        cfg.visiblePlaylist,
+        nextScope,
+        nextScopeParaId,
+        nextScopeSentenceIds
+      )
 
       playerConfigRef.current = {
         ...cfg,
         playerScope: nextScope,
         playerScopeParaId: nextScopeParaId,
+        playerScopeSentenceIds: nextScopeSentenceIds,
         loopSentence: nextLoop,
         activePlaylistIds: nextIds,
       }
@@ -922,6 +963,7 @@ export function EssayModule({
       clearNextTimer()
       setPlayerScope(nextScope)
       setPlayerScopeParaId(nextScopeParaId)
+      setPlayerScopeSentenceIds(nextScopeSentenceIds)
       if (options?.resetLoop) setLoopSentence(false)
       setPlayerError(null)
       setPlayerSentenceId(item.id)
@@ -944,6 +986,7 @@ export function EssayModule({
             setPlayerSentenceId(null)
             setPlayerScope('all')
             setPlayerScopeParaId(null)
+            setPlayerScopeSentenceIds(null)
             return
           }
           clearNextTimer()
@@ -1011,7 +1054,9 @@ export function EssayModule({
       return
     }
     const startId =
-      playerScope === 'para' && playerSentenceId && visiblePlaylistMap.has(playerSentenceId)
+      (playerScope === 'para' || playerScope === 'plan') &&
+      playerSentenceId &&
+      visiblePlaylistMap.has(playerSentenceId)
         ? playerSentenceId
         : getChapterAwareStartId()
     if (startId) {
@@ -1105,9 +1150,65 @@ export function EssayModule({
       setPlayerSentenceId(null)
       setPlayerScope('all')
       setPlayerScopeParaId(null)
+      setPlayerScopeSentenceIds(null)
       setPlayerError(null)
     }
   }, [isVisible, essay, clearNextTimer])
+
+  // Handle jump from Study Plan -> Essay once per focusId so later progress edits don't re-scroll
+  useEffect(() => {
+    if (!matchingPlanFocus) {
+      handledPlanFocusIdRef.current = null
+      return
+    }
+    if (!isVisible || !essay || matchingPlanFocus.sentenceIds.length === 0) {
+      return
+    }
+    const focusKey = matchingPlanFocus.focusId ?? 0
+    if (handledPlanFocusIdRef.current === focusKey) {
+      return
+    }
+    const targetIds = matchingPlanFocus.sentenceIds
+    const hasHiddenPlanSentence =
+      onlyNewSentences && targetIds.some((id) => !essayNewState.sentencesWithNew.has(id))
+    if (hasHiddenPlanSentence) {
+      setOnlyNewSentences(false)
+      return
+    }
+    const firstId = targetIds.find((id) => visiblePlaylistMap.has(id))
+    if (!firstId) return
+    const firstItem = visiblePlaylistMap.get(firstId)
+    if (!firstItem) return
+
+    handledPlanFocusIdRef.current = focusKey
+
+    if (matchingPlanFocus.autoPlay) {
+      if (matchingPlanFocus.rate) {
+        saveSpeechRate(matchingPlanFocus.rate)
+        setSpeechRate(matchingPlanFocus.rate)
+        playerConfigRef.current.speechRate = matchingPlanFocus.rate
+      }
+      playSentenceById(firstId, {
+        scope: 'plan',
+        scopeSentenceIds: targetIds,
+        rate: matchingPlanFocus.rate,
+        resetLoop: true,
+      })
+      onConsumePlanAutoPlay?.()
+    } else {
+      scrollSentenceIntoView(firstId, firstItem.paraId, true)
+    }
+  }, [
+    isVisible,
+    essay,
+    matchingPlanFocus,
+    onlyNewSentences,
+    essayNewState.sentencesWithNew,
+    visiblePlaylistMap,
+    playSentenceById,
+    scrollSentenceIntoView,
+    onConsumePlanAutoPlay,
+  ])
 
   // If user plays a single-word pill or an external modal calls stopSpeaking(), pause cleanly
   useEffect(() => {
@@ -1713,6 +1814,76 @@ export function EssayModule({
                 )
               })()}
 
+              {matchingPlanFocus && matchingPlanFocus.sentenceIds.length > 0 && (() => {
+                const isPlanPlaying = playerScope === 'plan' && playerStatus === 'playing'
+                const isPlanPaused = playerScope === 'plan' && playerStatus === 'paused'
+                const playLabel = isPlanPlaying
+                  ? '暂停今日连播'
+                  : isPlanPaused
+                    ? '继续今日连播'
+                    : `仅播今日句 (${speechRate === 1 ? '1.0x' : `${speechRate}x`})`
+                return (
+                  <div
+                    className={`shrink-0 px-4 sm:px-6 md:px-7 py-2 border-b flex flex-wrap items-center justify-between gap-2 text-xs ${tCfg.accentSoftClass} ${tCfg.borderClass}`}
+                  >
+                    <span className="font-semibold">
+                      学习计划 Day {matchingPlanFocus.dayIndex} · 今日精读{' '}
+                      {matchingPlanFocus.sentenceIds.length} 句
+                    </span>
+                    <div className="flex items-center gap-1.5 flex-wrap">
+                      <button
+                        type="button"
+                        onClick={() => {
+                          if (isPlanPlaying || isPlanPaused) {
+                            togglePlayPause()
+                          } else {
+                            const firstId = matchingPlanFocus.sentenceIds.find((id) =>
+                              visiblePlaylistMap.has(id)
+                            )
+                            if (firstId) {
+                              playSentenceById(firstId, {
+                                scope: 'plan',
+                                scopeSentenceIds: matchingPlanFocus.sentenceIds,
+                                rate: speechRate,
+                                resetLoop: true,
+                              })
+                            }
+                          }
+                        }}
+                        className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg font-semibold transition cursor-pointer hover:opacity-90 ${tCfg.accentBtnClass}`}
+                      >
+                        {isPlanPlaying ? (
+                          <Pause className="w-3 h-3" />
+                        ) : (
+                          <Play className="w-3 h-3" />
+                        )}
+                        <span>{playLabel}</span>
+                      </button>
+                      {onBackToPlan && (
+                        <button
+                          type="button"
+                          onClick={onBackToPlan}
+                          className={`px-2.5 py-1 rounded-lg border font-medium transition cursor-pointer ${tCfg.borderClass} ${tCfg.hoverBgClass}`}
+                        >
+                          返回学习计划
+                        </button>
+                      )}
+                      {onClearPlanFocus && (
+                        <button
+                          type="button"
+                          onClick={onClearPlanFocus}
+                          className={`p-1 rounded-lg border transition cursor-pointer ${tCfg.borderClass} ${tCfg.hoverBgClass}`}
+                          title="退出今日精读高亮"
+                          aria-label="退出今日精读高亮"
+                        >
+                          <X className="w-3.5 h-3.5" />
+                        </button>
+                      )}
+                    </div>
+                  </div>
+                )
+              })()}
+
               <div
                 ref={readerScrollRef}
                 className="flex-1 min-h-0 overflow-y-auto thin-scrollbar p-4 sm:p-6 md:p-7"
@@ -1815,6 +1986,7 @@ export function EssayModule({
                         const tokens = renderedTokensBySentence.get(sentence.id) ?? []
                         const isPlayerCurrent = playerSentenceId === sentence.id
                         const isPlayerPlayingThis = isPlayerCurrent && playerStatus === 'playing'
+                        const isPlanSentence = Boolean(planFocusSentenceIdSet?.has(sentence.id))
 
                         return (
                           <div
@@ -1827,10 +1999,24 @@ export function EssayModule({
                                     backgroundColor: `${tCfg.swatch}${tCfg.isDark ? '18' : '0D'}`,
                                     boxShadow: `inset 3px 0 0 ${tCfg.swatch}`,
                                   }
-                                : undefined
+                                : isPlanSentence
+                                  ? {
+                                      borderColor: `${tCfg.swatch}55`,
+                                      boxShadow: `inset 2px 0 0 ${tCfg.swatch}99`,
+                                    }
+                                  : undefined
                             }
                             className={`group rounded-xl p-3.5 transition-colors border ${tCfg.subtleBgClass} ${tCfg.borderClass}`}
                           >
+                            {isPlanSentence && matchingPlanFocus && (
+                              <div className="mb-1.5 flex items-center gap-1.5">
+                                <span
+                                  className={`px-1.5 py-0.5 rounded text-[10px] font-mono font-bold ${tCfg.accentSoftClass}`}
+                                >
+                                  Day {matchingPlanFocus.dayIndex} 今日句
+                                </span>
+                              </div>
+                            )}
                             <div className="flex items-start gap-2">
                               <p className="flex-1 min-w-0 text-[17px] sm:text-[18px] leading-[1.9] tracking-[0.01em] font-normal">
                                 {tokens.map((seg, idx) => {

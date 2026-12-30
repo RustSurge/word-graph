@@ -1,16 +1,19 @@
-import { useCallback, useEffect, useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { AuthModal, type AuthModalMode } from './components/AuthModal'
 import type { UserToolbarBundle } from './components/ToolbarUserControls'
 import { VocabBookModal } from './components/VocabBookModal'
 import { DEFAULT_DECK_ID, getDeckById, VOCAB_DECKS } from './constants/decks'
 import { DEFAULT_THEME, getThemeConfig, THEME_MAP } from './constants/themes'
 import { useAuthAndProgress } from './hooks/useAuthAndProgress'
+import { useStudyPlan } from './hooks/useStudyPlan'
 import { useVocabData } from './hooks/useVocabData'
 import { EssayModule } from './modules/essay/EssayModule'
 import { GraphModule } from './modules/graph/GraphModule'
+import { PlanModule } from './modules/plan/PlanModule'
 import { downloadProgressBackup } from './services/progressService'
 import { stopSpeaking } from './services/vocabService'
 import type { AppModule } from './types/essay'
+import type { PlanEssayFocus, PlanVocabSession } from './types/plan'
 import type { WordLearningStatus } from './types/progress'
 import type { ThemeMode } from './types/vocab'
 
@@ -70,13 +73,18 @@ export function App() {
   const [theme, setTheme] = useState<ThemeMode>(getInitialTheme)
   const [pendingGraphWordId, setPendingGraphWordId] = useState<string | null>(null)
   const [pendingEssayWordId, setPendingEssayWordId] = useState<string | null>(null)
-  // Lazy-mount EssayModule on first visit, then keep it mounted to preserve scroll & selection state
+  // Lazy-mount EssayModule / PlanModule on first visit, then keep mounted to preserve state
   const [essayMounted, setEssayMounted] = useState(false)
+  const [planMounted, setPlanMounted] = useState(false)
+  const [planEssayFocus, setPlanEssayFocus] = useState<PlanEssayFocus | null>(null)
+  const [planVocabSession, setPlanVocabSession] = useState<PlanVocabSession | null>(null)
+  const planFocusSeqRef = useRef(0)
   const [authModalOpen, setAuthModalOpen] = useState(false)
   const [authModalMode, setAuthModalMode] = useState<AuthModalMode>('login')
   const [vocabBookOpen, setVocabBookOpen] = useState(false)
   const [vocabBookFilter, setVocabBookFilter] = useState<WordLearningStatus | 'all'>('new')
   const authProgress = useAuthAndProgress()
+  const studyPlan = useStudyPlan(authProgress.user)
 
   useEffect(() => {
     try {
@@ -99,6 +107,7 @@ export function App() {
   const handleChangeModule = useCallback((mod: AppModule) => {
     stopSpeaking()
     if (mod === 'essay') setEssayMounted(true)
+    if (mod === 'plan') setPlanMounted(true)
     setActiveModule(mod)
   }, [])
 
@@ -107,6 +116,7 @@ export function App() {
     setActiveDeckId(nextDeckId)
     setPendingGraphWordId(null)
     setPendingEssayWordId(null)
+    setPlanEssayFocus(null)
   }, [])
 
   const handleJumpToGraph = useCallback((nodeId: string) => {
@@ -164,8 +174,53 @@ export function App() {
 
   const handleOpenVocabBook = useCallback((filter: WordLearningStatus | 'all' = 'new') => {
     stopSpeaking()
+    setPlanVocabSession(null)
     setVocabBookFilter(filter)
     setVocabBookOpen(true)
+  }, [])
+
+  const handleCloseVocabBook = useCallback(() => {
+    setVocabBookOpen(false)
+    setPlanVocabSession(null)
+  }, [])
+
+  const handleOpenPlanEssay = useCallback((focus: PlanEssayFocus) => {
+    stopSpeaking()
+    planFocusSeqRef.current += 1
+    setActiveDeckId(focus.deckId)
+    setPendingGraphWordId(null)
+    setPendingEssayWordId(null)
+    setPlanEssayFocus({ ...focus, focusId: planFocusSeqRef.current })
+    setEssayMounted(true)
+    setActiveModule('essay')
+  }, [])
+
+  const handleClearPlanFocus = useCallback(() => {
+    setPlanEssayFocus(null)
+  }, [])
+
+  const handleConsumePlanAutoPlay = useCallback(() => {
+    setPlanEssayFocus((prev) =>
+      prev && (prev.autoPlay || prev.rate !== undefined)
+        ? { ...prev, autoPlay: false, rate: undefined }
+        : prev
+    )
+  }, [])
+
+  const handleBackToPlan = useCallback(() => {
+    stopSpeaking()
+    setPlanMounted(true)
+    setActiveModule('plan')
+  }, [])
+
+  const handleStartPlanReviewSession = useCallback((session: PlanVocabSession) => {
+    stopSpeaking()
+    setPlanVocabSession(session)
+    setVocabBookOpen(true)
+  }, [])
+
+  const handleClearPlanVocabSession = useCallback(() => {
+    setPlanVocabSession(null)
   }, [])
 
   const handleExportProgress = useCallback(() => {
@@ -276,6 +331,35 @@ export function App() {
             onChangeTheme={setTheme}
             onJumpToGraph={handleJumpToGraph}
             onJumpToDeckWord={(deckId, wordId) => handleJumpToDeckWord(deckId, wordId, 'essay')}
+            planFocus={planEssayFocus}
+            onClearPlanFocus={handleClearPlanFocus}
+            onConsumePlanAutoPlay={handleConsumePlanAutoPlay}
+            onBackToPlan={handleBackToPlan}
+          />
+        </div>
+      )}
+
+      {/* Keep PlanModule mounted after first visit so selected day & filters persist */}
+      {planMounted && (
+        <div className={activeModule === 'plan' ? 'w-full h-full' : 'hidden'}>
+          <PlanModule
+            activeModule={activeModule}
+            theme={theme}
+            progressMap={authProgress.progressMap}
+            userToolbar={userToolbar}
+            planStore={studyPlan.store}
+            planSyncing={studyPlan.syncing}
+            planSyncNotice={studyPlan.syncNotice}
+            onChangeModule={handleChangeModule}
+            onChangeTheme={setTheme}
+            onToggleWordStatus={authProgress.toggleWordStatus}
+            onUpsertPlan={studyPlan.upsertPlan}
+            onSelectPlanDeck={studyPlan.selectPlanDeck}
+            onToggleCheckin={studyPlan.toggleCheckin}
+            onResetPlan={studyPlan.resetPlan}
+            onOpenPlanEssay={handleOpenPlanEssay}
+            onStartPlanReviewSession={handleStartPlanReviewSession}
+            onJumpToDeckWord={handleJumpToDeckWord}
           />
         </div>
       )}
@@ -299,7 +383,9 @@ export function App() {
         theme={theme}
         progressMap={authProgress.progressMap}
         stats={authProgress.stats}
-        onClose={() => setVocabBookOpen(false)}
+        scopedSession={planVocabSession}
+        onClearScopedSession={handleClearPlanVocabSession}
+        onClose={handleCloseVocabBook}
         onToggleWordStatus={authProgress.toggleWordStatus}
         onSetWordStatus={authProgress.setWordStatus}
         onJumpToDeckWord={handleJumpToDeckWord}

@@ -37,6 +37,7 @@ interface VocabQuizTabProps {
   sourceItems: ResolvedProgressWord[]
   entries: DeckSearchEntry[]
   theme: ThemeMode
+  initialQuizKind?: QuizKind
   onSetWordStatus: (wordKey: string, nextStatus: WordLearningStatus | null) => void
   onBackToList: () => void
 }
@@ -49,10 +50,11 @@ export function VocabQuizTab({
   sourceItems,
   entries,
   theme,
+  initialQuizKind = 'choice',
   onSetWordStatus,
   onBackToList,
 }: VocabQuizTabProps) {
-  const [quizKind, setQuizKind] = useState<QuizKind>('choice')
+  const [quizKind, setQuizKind] = useState<QuizKind>(initialQuizKind)
   const [queue, setQueue] = useState<ResolvedProgressWord[]>([])
   const [idx, setIdx] = useState(0)
   const [autoMarkKnown, setAutoMarkKnown] = useState(true)
@@ -95,6 +97,10 @@ export function VocabQuizTab({
     setShowHint(false)
     setRoundId((r) => r + 1)
   }
+
+  useEffect(() => {
+    setQuizKind(initialQuizKind)
+  }, [initialQuizKind])
 
   useEffect(() => {
     startRound(quizKind)

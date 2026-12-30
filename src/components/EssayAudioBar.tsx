@@ -115,9 +115,13 @@ export function EssayAudioBar({
               ? loopSentence
                 ? '本段 · 循环'
                 : '本段'
-              : loopSentence
-                ? '全篇 · 循环'
-                : '全篇'}
+              : scope === 'plan'
+                ? loopSentence
+                  ? '今日 · 循环'
+                  : '今日'
+                : loopSentence
+                  ? '全篇 · 循环'
+                  : '全篇'}
           </span>
           {chapterLabel && (
             <span className={`hidden xl:inline text-[11px] truncate max-w-[160px] ${tCfg.mutedTextClass}`}>

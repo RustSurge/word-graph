@@ -176,6 +176,32 @@ export const VOCAB_DECKS: VocabDeck[] = [
     vocabUrl: `${BASE}data/words-story-a3.json${DATA_QUERY}`,
     essayUrl: `${BASE}data/essay-story-a3.json${DATA_QUERY}`,
   },
+  {
+    id: 'story-a4',
+    series: '情景剧 A 阶 · 生活通关',
+    shortSeries: '生活剧',
+    index: 4,
+    badgeText: 'A-04',
+    subtitle: '成长日常 · 校园打工',
+    wordCount: 365,
+    groupCount: 8,
+    sentenceCount: 108,
+    vocabUrl: `${BASE}data/words-story-a4.json${DATA_QUERY}`,
+    essayUrl: `${BASE}data/essay-story-a4.json${DATA_QUERY}`,
+  },
+  {
+    id: 'story-a5',
+    series: '情景剧 A 阶 · 生活通关',
+    shortSeries: '生活剧',
+    index: 5,
+    badgeText: 'A-05',
+    subtitle: '热爱生活 · 兴趣社交',
+    wordCount: 360,
+    groupCount: 8,
+    sentenceCount: 108,
+    vocabUrl: `${BASE}data/words-story-a5.json${DATA_QUERY}`,
+    essayUrl: `${BASE}data/essay-story-a5.json${DATA_QUERY}`,
+  },
 ]
 
 export const DEFAULT_DECK_ID = VOCAB_DECKS[0].id

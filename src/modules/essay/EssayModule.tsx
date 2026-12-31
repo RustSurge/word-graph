@@ -1626,17 +1626,15 @@ export function EssayModule({
   ])
 
   const handleToggleBlindListen = useCallback(() => {
-    setBlindListen((prev) => {
-      const next = !prev
-      setBlindRevealedIds(new Set())
-      if (next) {
-        setClozeActive(false)
-        setSelection(null)
-        setHoveredWord(null)
-      }
-      return next
-    })
-  }, [])
+    const next = !blindListen
+    setBlindListen(next)
+    setBlindRevealedIds(new Set())
+    if (next) {
+      setClozeActive(false)
+      setSelection(null)
+      setHoveredWord(null)
+    }
+  }, [blindListen])
 
   const handleToggleBlindReveal = useCallback(
     (sentenceId: string) => {

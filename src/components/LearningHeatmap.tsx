@@ -275,11 +275,11 @@ export function LearningHeatmap({
                       </span>
                     )}
                     <div
-                      className={`w-full max-w-[20px] rounded-t-md overflow-hidden flex flex-col-reverse ${
+                      className={`shrink-0 w-full max-w-[20px] rounded-t-md overflow-hidden flex flex-col-reverse ${
                         total === 0 ? 'h-[3px]' : ''
                       }`}
                       style={{
-                        height: total === 0 ? '3px' : `${Math.min(100, Math.max(8, Math.round((total / maxWeeklyTotal) * 100)))}%`,
+                        height: total === 0 ? '3px' : `${Math.min(82, Math.max(8, Math.round((total / maxWeeklyTotal) * 82)))}%`,
                         backgroundColor: total === 0 ? palette[0] : 'transparent',
                       }}
                     >

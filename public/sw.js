@@ -4,10 +4,20 @@ const DATA_CACHE = `wkg-data-${CACHE_VERSION}`
 
 const PRECACHE_URLS = [
   '/',
-  '/index.html',
   '/favicon.svg',
   '/manifest.webmanifest',
 ]
+
+function isCacheableResponse(response, kind) {
+  if (!response || !response.ok || response.type !== 'basic' || response.redirected) {
+    return false
+  }
+  const ct = (response.headers.get('content-type') || '').toLowerCase()
+  if (kind === 'html') return ct.includes('text/html')
+  if (kind === 'json') return ct.includes('application/json')
+  if (kind === 'asset') return !ct.includes('text/html')
+  return true
+}
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -36,28 +46,33 @@ self.addEventListener('activate', (event) => {
   )
 })
 
-async function cacheFirst(request, cacheName) {
+async function cacheFirst(request, cacheName, kind) {
   const cache = await caches.open(cacheName)
   const cached = await cache.match(request)
   if (cached) return cached
-  const response = await fetch(request)
-  if (response && response.ok && response.type === 'basic') {
-    cache.put(request, response.clone())
+  try {
+    const response = await fetch(request)
+    if (isCacheableResponse(response, kind)) {
+      cache.put(request, response.clone())
+    }
+    return response
+  } catch {
+    return Response.error()
   }
-  return response
 }
 
-async function staleWhileRevalidate(request, cacheName) {
+async function staleWhileRevalidate(event, request, cacheName, kind) {
   const cache = await caches.open(cacheName)
   const cached = await cache.match(request)
   const networkPromise = fetch(request)
     .then((response) => {
-      if (response && response.ok && response.type === 'basic') {
+      if (isCacheableResponse(response, kind)) {
         cache.put(request, response.clone())
       }
       return response
     })
     .catch(() => null)
+  event.waitUntil(networkPromise)
   if (cached) return cached
   const networkResponse = await networkPromise
   if (networkResponse) return networkResponse
@@ -68,18 +83,12 @@ async function networkFirstNavigate(request) {
   const cache = await caches.open(SHELL_CACHE)
   try {
     const response = await fetch(request)
-    if (response && response.ok && response.type === 'basic') {
-      cache.put('/index.html', response.clone())
+    if (isCacheableResponse(response, 'html')) {
       cache.put('/', response.clone())
     }
     return response
   } catch {
-    return (
-      (await cache.match(request)) ||
-      (await cache.match('/index.html')) ||
-      (await cache.match('/')) ||
-      Response.error()
-    )
+    return (await cache.match('/')) || Response.error()
   }
 }
 
@@ -99,12 +108,12 @@ self.addEventListener('fetch', (event) => {
   }
 
   if (url.pathname.startsWith('/assets/')) {
-    event.respondWith(cacheFirst(request, SHELL_CACHE))
+    event.respondWith(cacheFirst(request, SHELL_CACHE, 'asset'))
     return
   }
 
   if (url.pathname.startsWith('/data/')) {
-    event.respondWith(cacheFirst(request, DATA_CACHE))
+    event.respondWith(cacheFirst(request, DATA_CACHE, 'json'))
     return
   }
 
@@ -113,6 +122,6 @@ self.addEventListener('fetch', (event) => {
     url.pathname === '/favicon.svg' ||
     url.pathname === '/manifest.webmanifest'
   ) {
-    event.respondWith(staleWhileRevalidate(request, SHELL_CACHE))
+    event.respondWith(staleWhileRevalidate(event, request, SHELL_CACHE, 'asset'))
   }
 })

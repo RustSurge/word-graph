@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react'
 import {
   Blocks,
   BookMarked,
+  Ear,
   Lightbulb,
   MessageSquareQuote,
   Network,
@@ -28,6 +29,7 @@ interface EssayWordPanelProps {
   speechAccent?: SpeechAccent
   progressStatus: WordLearningStatus | null
   maskedClozeWords?: readonly string[]
+  blindMode?: boolean
   onClose: () => void
   onSelectDetailedWord: (word: string) => void
   onJumpToGraph: (nodeId: string) => void
@@ -73,6 +75,7 @@ export function EssayWordPanel({
   speechAccent = 'us',
   progressStatus,
   maskedClozeWords,
+  blindMode = false,
   onClose,
   onSelectDetailedWord,
   onJumpToGraph,
@@ -96,24 +99,28 @@ export function EssayWordPanel({
         className={`hidden lg:flex flex-col items-center justify-center text-center p-8 rounded-2xl border backdrop-blur-xl h-full ${tCfg.panelClass}`}
       >
         <div className={`w-12 h-12 rounded-2xl flex items-center justify-center mb-3 ${tCfg.accentSoftClass}`}>
-          <Sparkles className="w-6 h-6" />
+          {blindMode ? <Ear className="w-6 h-6" /> : <Sparkles className="w-6 h-6" />}
         </div>
-        <h3 className="text-base font-bold">点击左侧单词查看解析</h3>
+        <h3 className="text-base font-bold">{blindMode ? '盲听练习中' : '点击左侧单词查看解析'}</h3>
         <p className={`mt-1.5 text-xs leading-relaxed max-w-xs ${tCfg.mutedTextClass}`}>
-          点击短文中的任意单词即可查看释义、句中成分与常见用法。
+          {blindMode
+            ? '先听语音磨耳，听完点击左侧句子即可核对原文与词汇解析。'
+            : '点击短文中的任意单词即可查看释义、句中成分与常见用法。'}
         </p>
-        <div className="mt-4 flex flex-wrap justify-center gap-1.5 max-w-xs">
-          {detailedWords.slice(0, 8).map((w) => (
-            <button
-              key={w}
-              type="button"
-              onClick={() => onSelectDetailedWord(w)}
-              className={`px-2.5 py-1 rounded-lg text-xs border transition cursor-pointer ${tCfg.subtleBgClass} ${tCfg.borderClass} ${tCfg.hoverBgClass}`}
-            >
-              {w}
-            </button>
-          ))}
-        </div>
+        {!blindMode && detailedWords.length > 0 && (
+          <div className="mt-4 flex flex-wrap justify-center gap-1.5 max-w-xs">
+            {detailedWords.slice(0, 8).map((w) => (
+              <button
+                key={w}
+                type="button"
+                onClick={() => onSelectDetailedWord(w)}
+                className={`px-2.5 py-1 rounded-lg text-xs border transition cursor-pointer ${tCfg.subtleBgClass} ${tCfg.borderClass} ${tCfg.hoverBgClass}`}
+              >
+                {w}
+              </button>
+            ))}
+          </div>
+        )}
       </aside>
     )
   }

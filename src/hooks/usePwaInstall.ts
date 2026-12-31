@@ -14,7 +14,7 @@ function emitChange() {
   for (const listener of subscribers) listener()
 }
 
-function initListeners() {
+export function initPwaInstallListeners() {
   if (listenersInitialized || typeof window === 'undefined') return
   listenersInitialized = true
 
@@ -30,8 +30,12 @@ function initListeners() {
   })
 }
 
+if (typeof window !== 'undefined') {
+  initPwaInstallListeners()
+}
+
 function subscribe(listener: () => void): () => void {
-  initListeners()
+  initPwaInstallListeners()
   subscribers.add(listener)
   return () => {
     subscribers.delete(listener)
@@ -39,7 +43,7 @@ function subscribe(listener: () => void): () => void {
 }
 
 function getSnapshot(): boolean {
-  initListeners()
+  initPwaInstallListeners()
   return deferredPrompt !== null
 }
 

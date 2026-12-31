@@ -852,6 +852,14 @@ export function EssayModule({
       sentenceId: nextItem.sentenceId,
       wordIndex: nextItem.wordIndex,
     })
+    if (blindListen) {
+      setBlindRevealedIds((prev) => {
+        if (prev.has(nextItem.sentenceId)) return prev
+        const next = new Set(prev)
+        next.add(nextItem.sentenceId)
+        return next
+      })
+    }
     if (scrollRafRef.current !== null) {
       cancelAnimationFrame(scrollRafRef.current)
       scrollRafRef.current = null
@@ -1067,13 +1075,15 @@ export function EssayModule({
     return { blankKeys, lookupKeys, wordsBySentence }
   }, [clozeActive, clozeData.blanks, clozeAnswers])
 
-  const visibleDetailedWordList = useMemo(
-    () =>
-      clozeActive
-        ? detailedWordList.filter((w) => !unsolvedClozeState.lookupKeys.has(w.toLowerCase()))
-        : detailedWordList,
-    [clozeActive, detailedWordList, unsolvedClozeState.lookupKeys]
-  )
+  const visibleDetailedWordList = useMemo(() => {
+    const firstSentenceId = essay?.paragraphs[0]?.sentences[0]?.id ?? null
+    if (blindListen && firstSentenceId && !blindRevealedIds.has(firstSentenceId)) {
+      return []
+    }
+    return clozeActive
+      ? detailedWordList.filter((w) => !unsolvedClozeState.lookupKeys.has(w.toLowerCase()))
+      : detailedWordList
+  }, [essay, blindListen, blindRevealedIds, clozeActive, detailedWordList, unsolvedClozeState.lookupKeys])
 
   // Clear right-panel word detail whenever it would spoil an unsolved Cloze blank
   useEffect(() => {
@@ -1628,14 +1638,22 @@ export function EssayModule({
     })
   }, [])
 
-  const handleToggleBlindReveal = useCallback((sentenceId: string) => {
-    setBlindRevealedIds((prev) => {
-      const next = new Set(prev)
-      if (next.has(sentenceId)) next.delete(sentenceId)
-      else next.add(sentenceId)
-      return next
-    })
-  }, [])
+  const handleToggleBlindReveal = useCallback(
+    (sentenceId: string) => {
+      const willHide = blindRevealedIds.has(sentenceId)
+      setBlindRevealedIds((prev) => {
+        const next = new Set(prev)
+        if (next.has(sentenceId)) next.delete(sentenceId)
+        else next.add(sentenceId)
+        return next
+      })
+      if (willHide) {
+        setHoveredWord((prev) => (prev?.sentenceId === sentenceId ? null : prev))
+        setSelection((cur) => (cur?.sentenceId === sentenceId ? null : cur))
+      }
+    },
+    [blindRevealedIds]
+  )
 
   const handleBlindSlowPlay = useCallback(() => {
     if (playerStatus === 'playing') {
@@ -1645,6 +1663,10 @@ export function EssayModule({
     saveSpeechRate(0.75)
     setSpeechRate(0.75)
     playerConfigRef.current.speechRate = 0.75
+    if (playerStatus === 'paused' && playerSentenceId && activePlaylistMap.has(playerSentenceId)) {
+      playSentenceById(playerSentenceId, { rate: 0.75 })
+      return
+    }
     if (matchingPlanFocus && matchingPlanFocus.sentenceIds.length > 0) {
       const firstId = matchingPlanFocus.sentenceIds.find((id) => visiblePlaylistMap.has(id))
       if (firstId) {
@@ -1663,6 +1685,8 @@ export function EssayModule({
     }
   }, [
     playerStatus,
+    playerSentenceId,
+    activePlaylistMap,
     togglePlayPause,
     matchingPlanFocus,
     visiblePlaylistMap,
@@ -2064,12 +2088,12 @@ export function EssayModule({
           )}
 
           <div
-            className={`h-[38px] flex items-center gap-1 p-1 rounded-xl border backdrop-blur-md shrink-0 order-2 lg:order-3 whitespace-nowrap ${tCfg.panelClass}`}
+            className={`h-[38px] flex items-center gap-0.5 sm:gap-1 p-1 rounded-xl border backdrop-blur-md shrink-0 order-2 lg:order-3 whitespace-nowrap ${tCfg.panelClass}`}
           >
             <button
               type="button"
               onClick={handleToggleTranslation}
-              className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap shrink-0 transition cursor-pointer ${
+              className={`flex items-center gap-1.5 px-2 sm:px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap shrink-0 transition cursor-pointer ${
                 showTranslation ? tCfg.accentSoftClass : `${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`
               }`}
               title="点击显示或隐藏译文"
@@ -2081,7 +2105,7 @@ export function EssayModule({
             <button
               type="button"
               onClick={() => setHighlightVocab((v) => !v)}
-              className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap shrink-0 transition cursor-pointer ${
+              className={`flex items-center gap-1.5 px-2 sm:px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap shrink-0 transition cursor-pointer ${
                 highlightVocab ? tCfg.accentSoftClass : `${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`
               }`}
               title="切换词性下划线标注"
@@ -2098,7 +2122,7 @@ export function EssayModule({
                 else activateCloze()
               }}
               aria-pressed={clozeActive}
-              className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap shrink-0 transition cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed ${
+              className={`flex items-center gap-1.5 px-2 sm:px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap shrink-0 transition cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed ${
                 clozeActive ? tCfg.accentSoftClass : `${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`
               }`}
               title={clozeActive ? '退出挖空填空模式' : '开启行内挖空填空自测（Cloze）'}
@@ -2112,7 +2136,7 @@ export function EssayModule({
               disabled={!essay}
               onClick={handleToggleBlindListen}
               aria-pressed={blindListen}
-              className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap shrink-0 transition cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed ${
+              className={`flex items-center gap-1.5 px-2 sm:px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap shrink-0 transition cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed ${
                 blindListen ? tCfg.accentSoftClass : `${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`
               }`}
               title={blindListen ? '退出盲听练习模式' : '开启盲听磨耳模式（模糊英文与中文，点击单句核对）'}
@@ -2726,10 +2750,18 @@ export function EssayModule({
                     >
                       {playerStatus === 'playing' ? (
                         <Pause className="w-3 h-3" />
+                      ) : playerStatus === 'paused' && playerSentenceId && activePlaylistMap.has(playerSentenceId) ? (
+                        <Play className="w-3 h-3" />
                       ) : (
                         <Headphones className="w-3 h-3" />
                       )}
-                      <span>{playerStatus === 'playing' ? '暂停' : '0.75x 慢速磨耳'}</span>
+                      <span>
+                        {playerStatus === 'playing'
+                          ? '暂停'
+                          : playerStatus === 'paused' && playerSentenceId && activePlaylistMap.has(playerSentenceId)
+                            ? '继续 0.75x 磨耳'
+                            : '0.75x 慢速磨耳'}
+                      </span>
                     </button>
 
                     <button
@@ -2738,6 +2770,8 @@ export function EssayModule({
                       onClick={() => {
                         if (blindTotalCount > 0 && blindRevealedCount === blindTotalCount) {
                           setBlindRevealedIds(new Set())
+                          setSelection(null)
+                          setHoveredWord(null)
                         } else {
                           setBlindRevealedIds(new Set(visibleEssaySentences.map((s) => s.id)))
                         }
@@ -3394,6 +3428,7 @@ export function EssayModule({
                   ? unsolvedClozeState.wordsBySentence.get(selection.sentenceId)
                   : undefined
               }
+              blindMode={blindListen}
               onClose={() => setSelection(null)}
               onSelectDetailedWord={handleSelectSentence1Word}
               onJumpToGraph={onJumpToGraph}

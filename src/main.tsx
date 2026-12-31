@@ -1,7 +1,10 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import App from './App'
+import { initPwaInstallListeners } from './hooks/usePwaInstall'
 import './index.css'
+
+initPwaInstallListeners()
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

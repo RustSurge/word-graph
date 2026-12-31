@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
 import { Flame } from 'lucide-react'
 import { getThemeConfig } from '../constants/themes'
+import { formatLocalDate } from '../services/planService'
 import { buildLearningActivityHeatmap, type HeatmapDayCell } from '../services/statsService'
 import type { StudyPlanStore } from '../types/plan'
 import type { WordProgressMap } from '../types/progress'
@@ -33,14 +34,26 @@ export function LearningHeatmap({
 }: LearningHeatmapProps) {
   const tCfg = getThemeConfig(theme)
   const palette = useMemo(() => getLevelPalette(theme, tCfg.isDark), [theme, tCfg.isDark])
+  const todayDate = formatLocalDate()
   const summary = useMemo(
-    () => buildLearningActivityHeatmap(progressMap, planStore, 91),
-    [progressMap, planStore]
+    () => buildLearningActivityHeatmap(progressMap, planStore, 91, todayDate),
+    [progressMap, planStore, todayDate]
   )
 
-  const [hoveredCell, setHoveredCell] = useState<HeatmapDayCell | null>(null)
-  const [selectedCell, setSelectedCell] = useState<HeatmapDayCell | null>(null)
-  const activeCell = hoveredCell ?? selectedCell
+  const cellByDate = useMemo(() => {
+    const map = new Map<string, HeatmapDayCell>()
+    for (const week of summary.weeks) {
+      for (const cell of week) {
+        map.set(cell.date, cell)
+      }
+    }
+    return map
+  }, [summary.weeks])
+
+  const [hoveredDate, setHoveredDate] = useState<string | null>(null)
+  const [selectedDate, setSelectedDate] = useState<string | null>(null)
+  const activeDate = hoveredDate ?? selectedDate
+  const activeCell = activeDate ? (cellByDate.get(activeDate) ?? null) : null
 
   const monthByWeekIdx = useMemo(() => {
     const map = new Map<number, string>()
@@ -120,7 +133,7 @@ export function LearningHeatmap({
         {/* 7-row Monday-aligned Heatmap Grid */}
         <div className="min-w-0 space-y-2">
           <div className="overflow-x-auto thin-scrollbar pb-1">
-            <div className="inline-flex flex-col gap-1 min-w-max">
+            <div className="inline-flex flex-col gap-1 min-w-max pr-4">
               {/* Month labels row */}
               <div className="flex items-center gap-1 pl-5 text-[10px] font-mono opacity-75">
                 {summary.weeks.map((_, wIdx) => (
@@ -135,7 +148,7 @@ export function LearningHeatmap({
 
               {/* Grid with weekday labels */}
               <div className="flex items-start gap-1.5">
-                <div className="grid grid-rows-7 gap-1 pr-0.5 text-[10px] leading-none opacity-65 shrink-0">
+                <div className="w-3.5 grid grid-rows-7 gap-1 pr-0.5 text-[10px] leading-none opacity-65 shrink-0">
                   {WEEKDAY_LABELS.map((lbl, idx) => (
                     <div
                       key={idx}
@@ -148,11 +161,11 @@ export function LearningHeatmap({
 
                 <div
                   className="grid grid-flow-col grid-rows-7 gap-1"
-                  onMouseLeave={() => setHoveredCell(null)}
+                  onMouseLeave={() => setHoveredDate(null)}
                 >
                   {summary.weeks.flatMap((week) =>
                     week.map((cell) => {
-                      const isSelected = selectedCell?.date === cell.date
+                      const isSelected = selectedDate === cell.date
                       if (!cell.inWindow) {
                         return (
                           <div
@@ -167,10 +180,10 @@ export function LearningHeatmap({
                         <button
                           key={cell.date}
                           type="button"
-                          onMouseEnter={() => setHoveredCell(cell)}
-                          onFocus={() => setHoveredCell(cell)}
+                          onMouseEnter={() => setHoveredDate(cell.date)}
+                          onFocus={() => setHoveredDate(cell.date)}
                           onClick={() =>
-                            setSelectedCell((prev) => (prev?.date === cell.date ? null : cell))
+                            setSelectedDate((prev) => (prev === cell.date ? null : cell.date))
                           }
                           title={desc}
                           aria-label={desc}
@@ -245,11 +258,9 @@ export function LearningHeatmap({
             </div>
           </div>
 
-          <div className={`grid grid-cols-8 gap-1.5 items-end ${compact ? 'h-16' : 'h-20'} pt-2`}>
+          <div className={`grid grid-cols-8 gap-1.5 items-end ${compact ? 'h-20' : 'h-24'} pt-1`}>
             {summary.weeklyTrend.map((week) => {
               const total = week.knownCount + week.newCount
-              const knownPct = total > 0 ? Math.max(4, Math.round((week.knownCount / maxWeeklyTotal) * 100)) : 0
-              const newPct = total > 0 ? Math.max(4, Math.round((week.newCount / maxWeeklyTotal) * 100)) : 0
               const tooltip = `${week.weekStart} ~ ${week.weekEnd}：掌握 ${week.knownCount} 词 · 生词 ${week.newCount} 词 · 打卡 ${week.checkinCount} 次`
               return (
                 <div
@@ -257,7 +268,12 @@ export function LearningHeatmap({
                   className="h-full flex flex-col items-center justify-end gap-0.5 min-w-0"
                   title={tooltip}
                 >
-                  <div className="flex-1 w-full flex flex-col justify-end items-center">
+                  <div className="flex-1 w-full flex flex-col justify-end items-center gap-0.5">
+                    {total > 0 && (
+                      <span className={`text-[9px] font-mono leading-none tabular-nums ${tCfg.mutedTextClass}`}>
+                        {total}
+                      </span>
+                    )}
                     <div
                       className={`w-full max-w-[20px] rounded-t-md overflow-hidden flex flex-col-reverse ${
                         total === 0 ? 'h-[3px]' : ''
@@ -270,7 +286,8 @@ export function LearningHeatmap({
                       {week.knownCount > 0 && (
                         <div
                           style={{
-                            flexGrow: Math.max(1, knownPct),
+                            flexGrow: week.knownCount,
+                            minHeight: '2px',
                             backgroundColor: knownBarColor,
                           }}
                         />
@@ -278,7 +295,8 @@ export function LearningHeatmap({
                       {week.newCount > 0 && (
                         <div
                           style={{
-                            flexGrow: Math.max(1, newPct),
+                            flexGrow: week.newCount,
+                            minHeight: '2px',
                             backgroundColor: newBarColor,
                           }}
                         />

@@ -118,6 +118,7 @@ export function buildLearningActivityHeatmap(
       continue
     }
     const date = formatLocalDate(item.updatedAt)
+    if (date > endDate) continue
     const totals = getOrCreateTotals(totalsByDate, date)
     if (item.status === 'known') totals.knownCount += 1
     else totals.newCount += 1
@@ -137,7 +138,7 @@ export function buildLearningActivityHeatmap(
                 checkin.completedAt > 0
               ? formatLocalDate(checkin.completedAt)
               : null
-        if (!rawDate) continue
+        if (!rawDate || rawDate > endDate) continue
         getOrCreateTotals(totalsByDate, rawDate).checkinCount += 1
         totalCheckins += 1
       }
@@ -211,20 +212,34 @@ export function buildLearningActivityHeatmap(
     }
   }
 
-  // Active days and longest streak within [startDate, endDate]
+  // Active days within [startDate, endDate]
   let activeDays = 0
-  let longestStreak = 0
-  let run = 0
   const startMs = parseUtcDayMs(startDate) ?? 0
   for (let i = 0; i < safeDays; i++) {
     const d = formatUtcDate(startMs + i * DAY_MS)
     if (getScore(totalsByDate.get(d)) > 0) {
       activeDays += 1
-      run += 1
-      if (run > longestStreak) longestStreak = run
-    } else {
-      run = 0
     }
+  }
+
+  // Longest streak across ALL dates <= endDate so longestStreak >= currentStreak always holds
+  const sortedActiveDates = Array.from(totalsByDate.entries())
+    .filter(([d, t]) => d <= endDate && getScore(t) > 0)
+    .map(([d]) => d)
+    .sort()
+  let longestStreak = 0
+  let run = 0
+  let prevMs: number | null = null
+  for (const d of sortedActiveDates) {
+    const ms = parseUtcDayMs(d)
+    if (ms === null) continue
+    if (prevMs !== null && ms - prevMs === DAY_MS) {
+      run += 1
+    } else {
+      run = 1
+    }
+    if (run > longestStreak) longestStreak = run
+    prevMs = ms
   }
 
   // Current streak across ALL dates in progressMap + planStore (anchored at today or yesterday)

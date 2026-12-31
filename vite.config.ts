@@ -52,11 +52,15 @@ function stampDistSw(dataVersion: string): Plugin {
       const swPath = resolve(__dirname, 'dist/sw.js')
       if (!existsSync(swPath)) return
       const indexPath = resolve(__dirname, 'dist/index.html')
+      const manifestPath = resolve(__dirname, 'dist/manifest.webmanifest')
       const indexHtml = existsSync(indexPath) ? readFileSync(indexPath, 'utf-8') : ''
+      const manifestJson = existsSync(manifestPath) ? readFileSync(manifestPath, 'utf-8') : ''
       const version = createHash('sha256')
         .update(dataVersion)
         .update(':')
         .update(indexHtml)
+        .update(':')
+        .update(manifestJson)
         .digest('hex')
         .slice(0, 12)
       const raw = readFileSync(swPath, 'utf-8')

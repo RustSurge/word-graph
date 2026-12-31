@@ -6,7 +6,7 @@
     "totalTargetWords": 434,
     "detailedSentences": 120,
     "totalSentences": 120,
-    "detailedWords": 944
+    "detailedWords": 943
   },
   "paragraphs": [
     {
@@ -749,8 +749,8 @@
         },
         {
           "id": "s115",
-          "en": "While cleaning Maple House, Lin helped fold the banner, roll the cables, hang the lights, and lay out drinks.",
-          "zh": "收拾枫叶小屋时，林小川帮忙折叠横幅、卷起电线、挂好彩灯，还摆出了饮料。",
+          "en": "While cleaning Maple House, Lin helped fold the poster, roll the cables, hang the lights, and lay out drinks.",
+          "zh": "收拾枫叶小屋时，林小川帮忙折好海报、卷起电线、挂好彩灯，还摆出了饮料。",
           "detailed": true
         },
         {
@@ -941,7 +941,7 @@
       "phonetic": "/ˌækəˈdemɪk/",
       "phoneticUs": "/ˌækəˈdemɪk/",
       "phoneticUk": "/ˌækəˈdemɪk/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 学术的；院校的；学业的；n. 大学教师；学者",
       "meanings": [
         {
@@ -3427,47 +3427,6 @@
         }
       ]
     },
-    "banner": {
-      "word": "banner",
-      "phonetic": "/ˈbænər/",
-      "phoneticUs": "/ˈbænər/",
-      "phoneticUk": "/ˈbænə/",
-      "pos": "n.",
-      "meaning": "横幅；标语布幅；旗帜",
-      "meanings": [
-        {
-          "pos": "n.",
-          "def": "横幅；标语布幅；旗帜"
-        }
-      ],
-      "mnemonic": "源自古法语 ban（召集令），古时举着大旗召集队伍，如今街头活动或舞台上方拉起写着大字的布条就是 banner（横幅）。",
-      "scenarios": [
-        {
-          "phrase": "hang a banner",
-          "meaning": "挂起横幅",
-          "en": "We helped hang a wide banner above the front door.",
-          "zh": "我们帮忙在前门上方挂起了一条宽横幅。"
-        },
-        {
-          "phrase": "fold the banner",
-          "meaning": "叠起横幅",
-          "en": "After the show, please fold the banner neatly.",
-          "zh": "演出结束后，请把横幅整齐叠好。"
-        }
-      ],
-      "structures": [
-        {
-          "pattern": "a banner + reading/saying ...",
-          "example": "A bright banner saying \"Welcome\" hung across the street.",
-          "zh": "一条写着“欢迎”的鲜亮横幅挂在街道上方。"
-        },
-        {
-          "pattern": "under the banner of + n.",
-          "example": "Groups marched under the banner of clean energy.",
-          "zh": "各团体打着清洁能源的旗号游行。"
-        }
-      ]
-    },
     "banning": {
       "word": "banning",
       "phonetic": "/ˈbænɪŋ/",
@@ -4063,7 +4022,7 @@
       "phonetic": "/bɪd/",
       "phoneticUs": "/bɪd/",
       "phoneticUk": "/bɪd/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 出价；投标；争取；v. 出价",
       "meanings": [
         {
@@ -5370,7 +5329,7 @@
       "phonetic": "/kɑːm/",
       "phoneticUs": "/kɑːm/",
       "phoneticUk": "/kɑːm/",
-      "pos": "adj.",
+      "pos": "adj. / v.",
       "meaning": "adj. 平静的；冷静的；沉着的；v. 使平静；使镇定",
       "meanings": [
         {
@@ -5637,7 +5596,7 @@
       "phonetic": "/ˈkæptʃər/",
       "phoneticUs": "/ˈkæptʃər/",
       "phoneticUk": "/ˈkæptʃə/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 捕捉；记录；捕获；n. 捕获；战利品",
       "meanings": [
         {
@@ -5868,7 +5827,7 @@
       "phonetic": "/kæst/",
       "phoneticUs": "/kæst/",
       "phoneticUk": "/kɑːst/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 全体演员阵容；石膏模；v. 投射；选派角色",
       "meanings": [
         {
@@ -6036,7 +5995,7 @@
       "phonetic": "/ˈtʃælɪndʒ/",
       "phoneticUs": "/ˈtʃælɪndʒ/",
       "phoneticUk": "/ˈtʃælɪndʒ/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 挑战；难题；质疑；v. 向……挑战",
       "meanings": [
         {
@@ -6163,7 +6122,7 @@
       "phonetic": "/ˌkærəktəˈrɪstɪk/",
       "phoneticUs": "/ˌkærəktəˈrɪstɪk/",
       "phoneticUk": "/ˌkærəktəˈrɪstɪk/",
-      "pos": "n.",
+      "pos": "n. / adj.",
       "meaning": "n. 特征；特点；品质；adj. 典型的；特有的",
       "meanings": [
         {
@@ -7336,7 +7295,7 @@
       "phonetic": "/ˈkʌmfərt/",
       "phoneticUs": "/ˈkʌmfərt/",
       "phoneticUk": "/ˈkʌmfət/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 舒适；安慰；v. 安慰；抚慰",
       "meanings": [
         {
@@ -7381,7 +7340,7 @@
       "phonetic": "/ˈkɑːmɪk/",
       "phoneticUs": "/ˈkɑːmɪk/",
       "phoneticUk": "/ˈkɒmɪk/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 喜剧的；滑稽的；n. 连环漫画；喜剧演员",
       "meanings": [
         {
@@ -7672,7 +7631,7 @@
       "phonetic": "/kənˈsɜːrn/",
       "phoneticUs": "/kənˈsɜːrn/",
       "phoneticUk": "/kənˈsɜːn/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 担忧；关切；关心的事；v. 涉及；使担忧",
       "meanings": [
         {
@@ -8045,7 +8004,7 @@
       "phonetic": "/ˈkɑːntent/",
       "phoneticUs": "/ˈkɑːntent/",
       "phoneticUk": "/ˈkɒntent/",
-      "pos": "n.",
+      "pos": "n. / adj.",
       "meaning": "n. 内容；目录；含量；adj. 满足的；满意的",
       "meanings": [
         {
@@ -8266,7 +8225,7 @@
       "phonetic": "/ˈkɑːtn/",
       "phoneticUs": "/ˈkɑːtn/",
       "phoneticUk": "/ˈkɒtn/",
-      "pos": "n.",
+      "pos": "n. / adj.",
       "meaning": "n. 棉花；棉布；adj. 棉制的",
       "meanings": [
         {
@@ -9251,7 +9210,7 @@
       "phonetic": "/dɪˈlaɪt/",
       "phoneticUs": "/dɪˈlaɪt/",
       "phoneticUk": "/dɪˈlaɪt/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 欢欣；乐事；v. 使高兴；使欣喜",
       "meanings": [
         {
@@ -9460,7 +9419,7 @@
       "phonetic": "/dɪˈzaɪər/",
       "phoneticUs": "/dɪˈzaɪər/",
       "phoneticUk": "/dɪˈzaɪə/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 渴望；欲望；愿望；v. 渴望；期望",
       "meanings": [
         {
@@ -9792,7 +9751,7 @@
       "phonetic": "/dɪsˈlaɪk/",
       "phoneticUs": "/dɪsˈlaɪk/",
       "phoneticUk": "/dɪsˈlaɪk/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 不喜欢；厌恶；n. 反感；嫌恶",
       "meanings": [
         {
@@ -9837,7 +9796,7 @@
       "phonetic": "/dɪˈvaɪd/",
       "phoneticUs": "/dɪˈvaɪd/",
       "phoneticUk": "/dɪˈvaɪd/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 分开；划分；除以；n. 分歧；分界线",
       "meanings": [
         {
@@ -10507,7 +10466,7 @@
       "phonetic": "/daɪˈnæmɪk/",
       "phoneticUs": "/daɪˈnæmɪk/",
       "phoneticUk": "/daɪˈnæmɪk/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 充满活力的；动态的；n. 动力；动态关系",
       "meanings": [
         {
@@ -12118,7 +12077,7 @@
       "phonetic": "/ˈiːvl/",
       "phoneticUs": "/ˈiːvl/",
       "phoneticUk": "/ˈiːvl/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 邪恶的；有害的；n. 邪恶；祸害",
       "meanings": [
         {
@@ -12286,7 +12245,7 @@
       "phonetic": "/ɪɡˈzɪbɪt/",
       "phoneticUs": "/ɪɡˈzɪbɪt/",
       "phoneticUk": "/ɪɡˈzɪbɪt/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 展览；展示；显露；n. 展品；证据",
       "meanings": [
         {
@@ -12767,7 +12726,7 @@
       "phonetic": "/ˈfænsi/",
       "phoneticUs": "/ˈfænsi/",
       "phoneticUk": "/ˈfænsi/",
-      "pos": "adj.",
+      "pos": "adj. / v.",
       "meaning": "adj. 精致的；昂贵的；花哨的；v. 想要；喜欢；设想",
       "meanings": [
         {
@@ -13073,7 +13032,7 @@
       "phonetic": "/ˈfeɪvər/",
       "phoneticUs": "/ˈfeɪvər/",
       "phoneticUk": "/ˈfeɪvə/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 恩惠；帮助；赞成；偏爱；v. 赞成；偏袒；有利于",
       "meanings": [
         {
@@ -13862,7 +13821,7 @@
       "phonetic": "/flæʃ/",
       "phoneticUs": "/flæʃ/",
       "phoneticUk": "/flæʃ/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 闪光；闪现；一瞬间；v. 闪耀",
       "meanings": [
         {
@@ -13948,7 +13907,7 @@
       "phonetic": "/foʊld/",
       "phoneticUs": "/foʊld/",
       "phoneticUk": "/fəʊld/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 折叠；合拢；n. 褶痕；折叠部分",
       "meanings": [
         {
@@ -14034,7 +13993,7 @@
       "phonetic": "/foʊk/",
       "phoneticUs": "/foʊk/",
       "phoneticUk": "/fəʊk/",
-      "pos": "n.",
+      "pos": "n. / adj.",
       "meaning": "n. 人们；民谣；家人；adj. 民间的；民俗的",
       "meanings": [
         {
@@ -14429,7 +14388,7 @@
       "phonetic": "/freɪm/",
       "phoneticUs": "/freɪm/",
       "phoneticUk": "/freɪm/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 框架；镜框；画面；v. 给……装框；构思",
       "meanings": [
         {
@@ -15974,7 +15933,7 @@
       "phonetic": "/ɡreɪd/",
       "phoneticUs": "/ɡreɪd/",
       "phoneticUk": "/ɡreɪd/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 成绩；等级；年级；v. 评分；分级",
       "meanings": [
         {
@@ -16019,7 +15978,7 @@
       "phonetic": "/ˈɡrædʒuət/",
       "phoneticUs": "/ˈɡrædʒuət/",
       "phoneticUk": "/ˈɡrædʒuət/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 大学毕业生；v. 毕业；获得学位",
       "meanings": [
         {
@@ -17749,7 +17708,7 @@
       "phonetic": "/ˈɑːnər/",
       "phoneticUs": "/ˈɑːnər/",
       "phoneticUk": "/ˈɒnə/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 致敬；崇敬；n. 荣誉；敬意",
       "meanings": [
         {
@@ -17835,7 +17794,7 @@
       "phonetic": "/hoʊst/",
       "phoneticUs": "/hoʊst/",
       "phoneticUk": "/həʊst/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 主人；东道主；节目主持人；v. 主办；主持；招待",
       "meanings": [
         {
@@ -18908,7 +18867,7 @@
       "phonetic": "/ˈɪnfluəns/",
       "phoneticUs": "/ˈɪnfluəns/",
       "phoneticUk": "/ˈɪnfluəns/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 影响；影响力；v. 影响；左右",
       "meanings": [
         {
@@ -19297,7 +19256,7 @@
       "phonetic": "/ˌɪntəˈlektʃuəl/",
       "phoneticUs": "/ˌɪntəˈlektʃuəl/",
       "phoneticUk": "/ˌɪntəˈlektʃuəl/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 智力的；理智的；学术的；n. 知识分子；脑力工作者",
       "meanings": [
         {
@@ -20441,7 +20400,7 @@
       "phonetic": "/kɪs/",
       "phoneticUs": "/kɪs/",
       "phoneticUk": "/kɪs/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 吻；亲吻；n. 吻；轻触",
       "meanings": [
         {
@@ -20533,7 +20492,7 @@
       "phonetic": "/ˈleɪbl/",
       "phoneticUs": "/ˈleɪbl/",
       "phoneticUk": "/ˈleɪbl/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 标签；商标；称号；v. 贴标签；把……归类",
       "meanings": [
         {
@@ -20966,7 +20925,7 @@
       "phonetic": "/ˈleðər/",
       "phoneticUs": "/ˈleðər/",
       "phoneticUk": "/ˈleðə/",
-      "pos": "n.",
+      "pos": "n. / adj.",
       "meaning": "n. 皮革；adj. 皮质的",
       "meanings": [
         {
@@ -22684,7 +22643,7 @@
       "word": "magic",
       "phonetic": "/ˈmædʒɪk/",
       "phoneticUs": "/ˈmædʒɪk/",
-      "pos": "n.",
+      "pos": "n. / adj.",
       "phoneticUk": "/ˈmædʒɪk/",
       "meaning": "n. 魔术；魔法；魅力；adj. 神奇的；有魔力的",
       "meanings": [
@@ -22990,7 +22949,7 @@
       "phonetic": "/ˈmæstər/",
       "phoneticUs": "/ˈmæstər/",
       "phoneticUk": "/ˈmɑːstə/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 大师；硕士；主人；v. 精通；掌握",
       "meanings": [
         {
@@ -23076,7 +23035,7 @@
       "phonetic": "/meɪt/",
       "phoneticUs": "/meɪt/",
       "phoneticUk": "/meɪt/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 伙伴；同事；配偶；v. 交配；配对",
       "meanings": [
         {
@@ -24126,7 +24085,7 @@
       "phonetic": "/ˈmɔːrəl/",
       "phoneticUs": "/ˈmɔːrəl/",
       "phoneticUk": "/ˈmɒrəl/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 道德的；有品德的；n. 道德规范；寓意",
       "meanings": [
         {
@@ -24324,7 +24283,7 @@
       "phonetic": "/ˈmuːvɪŋ/",
       "phoneticUs": "/ˈmuːvɪŋ/",
       "phoneticUk": "/ˈmuːvɪŋ/",
-      "pos": "v-ing",
+      "pos": "v-ing / adj.",
       "meaning": "v-ing 移动；前进（move 的动名词/分词）；adj. 动人的；令人感动的；移动中的",
       "meanings": [
         {
@@ -24643,7 +24602,7 @@
       "phonetic": "/ˈnærətɪv/",
       "phoneticUs": "/ˈnærətɪv/",
       "phoneticUk": "/ˈnærətɪv/",
-      "pos": "n.",
+      "pos": "n. / adj.",
       "meaning": "n. 叙事；故事；记叙文；adj. 叙事的；叙述性的",
       "meanings": [
         {
@@ -27967,7 +27926,7 @@
       "phonetic": "/plɑːt/",
       "phoneticUs": "/plɑːt/",
       "phoneticUk": "/plɒt/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 故事情节；阴谋；小块地；v. 密谋；绘制图表",
       "meanings": [
         {
@@ -28615,7 +28574,7 @@
       "phonetic": "/ˈpreʃər/",
       "phoneticUs": "/ˈpreʃər/",
       "phoneticUk": "/ˈpreʃə/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 压力；压强；紧迫感；v. 向……施压",
       "meanings": [
         {
@@ -28660,7 +28619,7 @@
       "phonetic": "/ˈpriːvjuː/",
       "phoneticUs": "/ˈpriːvjuː/",
       "phoneticUk": "/ˈpriːvjuː/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 预览；预告片；预展；v. 预览；预演",
       "meanings": [
         {
@@ -30215,7 +30174,7 @@
       "phonetic": "/ˈredʒɪstər/",
       "phoneticUs": "/ˈredʒɪstər/",
       "phoneticUk": "/ˈredʒɪstə/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 登记簿；花名册；语域；v. 登记；注册；表达",
       "meanings": [
         {
@@ -30301,7 +30260,7 @@
       "phonetic": "/rɪˈɡret/",
       "phoneticUs": "/rɪˈɡret/",
       "phoneticUk": "/rɪˈɡret/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 遗憾；后悔；v. 遗憾；懊悔",
       "meanings": [
         {
@@ -30469,7 +30428,7 @@
       "phonetic": "/ˈrelətɪv/",
       "phoneticUs": "/ˈrelətɪv/",
       "phoneticUk": "/ˈrelətɪv/",
-      "pos": "n.",
+      "pos": "n. / adj.",
       "meaning": "n. 亲戚；亲属；adj. 相对的；比较的；相关的",
       "meanings": [
         {
@@ -30648,7 +30607,7 @@
       "phonetic": "/rɪˈliːs/",
       "phoneticUs": "/rɪˈliːs/",
       "phoneticUk": "/rɪˈliːs/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 释放；发布；发行；松开；n. 释放；公开发行；版本",
       "meanings": [
         {
@@ -31032,7 +30991,7 @@
       "phonetic": "/rɪˈspekt/",
       "phoneticUs": "/rɪˈspekt/",
       "phoneticUk": "/rɪˈspekt/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 尊重；敬意；方面；v. 尊重；遵守",
       "meanings": [
         {
@@ -31454,7 +31413,7 @@
       "phonetic": "/roʊl/",
       "phoneticUs": "/roʊl/",
       "phoneticUk": "/rəʊl/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 滚动；卷起；摇晃；n. 卷；名单；小圆面包",
       "meanings": [
         {
@@ -31719,7 +31678,7 @@
       "phonetic": "/ˈrʌbər/",
       "phoneticUs": "/ˈrʌbər/",
       "phoneticUk": "/ˈrʌbə/",
-      "pos": "n.",
+      "pos": "n. / adj.",
       "meaning": "n. 橡胶；橡皮擦；adj. 橡胶制的",
       "meanings": [
         {
@@ -32201,7 +32160,7 @@
       "phonetic": "/ˈsæmpl/",
       "phoneticUs": "/ˈsæmpl/",
       "phoneticUk": "/ˈsɑːmpl/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 样品；样本；范例；v. 抽样检验；品尝",
       "meanings": [
         {
@@ -32980,7 +32939,7 @@
       "phonetic": "/ˈsiːniər/",
       "phoneticUs": "/ˈsiːniər/",
       "phoneticUk": "/ˈsiːniə/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 资深的；高级的；年长的；n. 年长者；高年级学生",
       "meanings": [
         {
@@ -33189,7 +33148,7 @@
       "phonetic": "/set/",
       "phoneticUs": "/set/",
       "phoneticUk": "/set/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 设定；设置；放置；n. 一套；一组；集合",
       "meanings": [
         {
@@ -33707,7 +33666,7 @@
       "phonetic": "/ʃɑːk/",
       "phoneticUs": "/ʃɑːk/",
       "phoneticUk": "/ʃɒk/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 震惊；休克；冲击；v. 使震惊",
       "meanings": [
         {
@@ -33793,7 +33752,7 @@
       "phonetic": "/ʃuːt/",
       "phoneticUs": "/ʃuːt/",
       "phoneticUk": "/ʃuːt/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 射击；拍摄；投篮；n. 嫩芽；拍摄活动",
       "meanings": [
         {
@@ -34546,7 +34505,7 @@
       "phonetic": "/slaɪd/",
       "phoneticUs": "/slaɪd/",
       "phoneticUk": "/slaɪd/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 幻灯片；滑梯；v. 滑动；悄悄移动",
       "meanings": [
         {
@@ -35277,7 +35236,7 @@
       "phonetic": "/ˈspeʃəlɪst/",
       "phoneticUs": "/ˈspeʃəlɪst/",
       "phoneticUk": "/ˈspeʃəlɪst/",
-      "pos": "n.",
+      "pos": "n. / adj.",
       "meaning": "n. 专家；专科医生；adj. 专业的",
       "meanings": [
         {
@@ -35583,7 +35542,7 @@
       "phonetic": "/ˈspɑːnsər/",
       "phoneticUs": "/ˈspɑːnsər/",
       "phoneticUk": "/ˈspɒnsə/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 赞助商；发起人；v. 赞助；发起",
       "meanings": [
         {
@@ -36233,7 +36192,7 @@
       "phonetic": "/stɪk/",
       "phoneticUs": "/stɪk/",
       "phoneticUk": "/stɪk/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 坚持（stick to）；粘贴；卡住；n. 棍；枝条；条状物",
       "meanings": [
         {
@@ -37558,7 +37517,7 @@
       "phonetic": "/tæˈtuː/",
       "phoneticUs": "/tæˈtuː/",
       "phoneticUk": "/təˈtuː/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 文身；v. 给……文身",
       "meanings": [
         {
@@ -39303,7 +39262,7 @@
       "phonetic": "/trɪk/",
       "phoneticUs": "/trɪk/",
       "phoneticUk": "/trɪk/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 诡计；把戏；诀窍；v. 欺骗；哄骗",
       "meanings": [
         {
@@ -40186,7 +40145,7 @@
       "phonetic": "/ʌpˈset/",
       "phoneticUs": "/ʌpˈset/",
       "phoneticUk": "/ʌpˈset/",
-      "pos": "adj.",
+      "pos": "adj. / v.",
       "meaning": "adj. 心烦的；难过的；不适的；v. 使心烦；打翻；扰乱",
       "meanings": [
         {
@@ -40324,7 +40283,7 @@
       "phonetic": "/ˈvæljuː/",
       "phoneticUs": "/ˈvæljuː/",
       "phoneticUk": "/ˈvæljuː/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 价值；价值观；数值；v. 重视；珍惜；估价",
       "meanings": [
         {
@@ -42383,7 +42342,7 @@
       "phonetic": "/ˈwʌndər/",
       "phoneticUs": "/ˈwʌndər/",
       "phoneticUk": "/ˈwʌndə/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 想知道；感到惊讶；n. 奇迹；惊奇",
       "meanings": [
         {
@@ -54987,22 +54946,15 @@
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "折叠",
         "formStatus": "动词原形（省 to 不定式）",
-        "collocation": "fold the banner（折叠横幅）",
+        "collocation": "fold the poster（折好海报）",
         "grammarNote": "helped 的第一个并列宾语动作。"
       },
       "the": {
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "这，这些（特指）",
         "formStatus": "定冠词",
-        "collocation": "the banner / the cables / the lights（横幅 / 电线 / 彩灯）",
-        "grammarNote": "分别特指演出现场用过的横幅、电线和灯光设备。"
-      },
-      "banner": {
-        "posInSentence": "名词 (n.)",
-        "meaningInSentence": "横幅",
-        "formStatus": "可数名词单数",
-        "collocation": "fold the banner（折叠横幅）",
-        "grammarNote": "作动词 fold 的宾语。"
+        "collocation": "the poster / the cables / the lights（海报 / 电线 / 彩灯）",
+        "grammarNote": "分别特指演出现场用过的海报、电线和灯光设备。"
       },
       "roll": {
         "posInSentence": "动词 (v.)",
@@ -55059,6 +55011,13 @@
         "formStatus": "可数名词复数",
         "collocation": "lay out drinks（摆出饮料）",
         "grammarNote": "作短语动词 lay out 的宾语。"
+      },
+      "poster": {
+        "posInSentence": "名词 (n.)",
+        "meaningInSentence": "海报",
+        "formStatus": "可数名词单数",
+        "collocation": "fold the poster（折好海报）",
+        "grammarNote": "作动词 fold 的宾语。"
       }
     },
     "s116": {

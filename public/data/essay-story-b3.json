@@ -1959,7 +1959,7 @@
       "phonetic": "/əˈlɑːrm/",
       "phoneticUs": "/əˈlɑːrm/",
       "phoneticUk": "/əˈlɑːm/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 警报；闹钟；惊恐；v. 使惊恐；向……报警",
       "meanings": [
         {
@@ -4676,7 +4676,7 @@
       "phonetic": "/baɪt/",
       "phoneticUs": "/baɪt/",
       "phoneticUk": "/baɪt/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 咬；叮；刺痛；n. 咬；一口",
       "meanings": [
         {
@@ -4762,7 +4762,7 @@
       "phonetic": "/blɑːk/",
       "phoneticUs": "/blɑːk/",
       "phoneticUk": "/blɒk/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 街区；木块；石块；v. 阻塞；阻挡；封锁",
       "meanings": [
         {
@@ -6758,7 +6758,7 @@
       "phonetic": "/tʃeɪn/",
       "phoneticUs": "/tʃeɪn/",
       "phoneticUk": "/tʃeɪn/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 链条；连锁店；一系列；v. 用链条拴住",
       "meanings": [
         {
@@ -7297,7 +7297,7 @@
       "phonetic": "/ˈkemɪkl/",
       "phoneticUs": "/ˈkemɪkl/",
       "phoneticUk": "/ˈkemɪkl/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 化学的；n. 化学品；化学制品",
       "meanings": [
         {
@@ -8190,7 +8190,7 @@
       "phonetic": "/kəˈlæps/",
       "phoneticUs": "/kəˈlæps/",
       "phoneticUk": "/kəˈlæps/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 倒塌；崩溃；晕倒；n. 崩溃；倒塌",
       "meanings": [
         {
@@ -8487,7 +8487,7 @@
       "phonetic": "/kəmˈpleks/",
       "phoneticUs": "/kəmˈpleks/",
       "phoneticUk": "/ˈkɒmpleks/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 复杂的；多维度的；n. 综合建筑群",
       "meanings": [
         {
@@ -9485,7 +9485,7 @@
       "phonetic": "/ˈkɑːntræst/",
       "phoneticUs": "/ˈkɑːntræst/",
       "phoneticUk": "/ˈkɒntrɑːst/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 对比；反差；对照物；v. 对比；形成对照",
       "meanings": [
         {
@@ -9984,7 +9984,7 @@
       "phonetic": "/kræk/",
       "phoneticUs": "/kræk/",
       "phoneticUk": "/kræk/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 裂缝；裂纹；爆裂声；v. 破裂；砸开；破解",
       "meanings": [
         {
@@ -10162,7 +10162,7 @@
       "phonetic": "/kjʊr/",
       "phoneticUs": "/kjʊr/",
       "phoneticUk": "/kjʊə/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 治愈；矫正；n. 疗法；良药",
       "meanings": [
         {
@@ -10330,7 +10330,7 @@
       "phonetic": "/kɜːrv/",
       "phoneticUs": "/kɜːrv/",
       "phoneticUk": "/kɜːv/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 曲线；弧线；v. 弯曲；呈弧形",
       "meanings": [
         {
@@ -10520,7 +10520,7 @@
       "phonetic": "/ˈderi/",
       "phoneticUs": "/ˈderi/",
       "phoneticUk": "/ˈdeəri/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 奶制的；乳品的；n. 乳品店；奶牛场",
       "meanings": [
         {
@@ -11785,7 +11785,7 @@
       "phonetic": "/dɪˈspleɪ/",
       "phoneticUs": "/dɪˈspleɪ/",
       "phoneticUk": "/dɪˈspleɪ/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 展示；陈列；显示器；v. 展示；显露",
       "meanings": [
         {
@@ -13525,7 +13525,7 @@
       "phonetic": "/ˈiːkwəl/",
       "phoneticUs": "/ˈiːkwəl/",
       "phoneticUk": "/ˈiːkwəl/",
-      "pos": "adj.",
+      "pos": "adj. / n. / v.",
       "meaning": "adj. 相等的；平等的；胜任的；n. 同等的人或物；v. 等于；比得上",
       "meanings": [
         {
@@ -13697,7 +13697,7 @@
       "phonetic": "/ˈestɪmeɪt/",
       "phoneticUs": "/ˈestɪmeɪt/",
       "phoneticUk": "/ˈestɪmeɪt/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 估计；估算；n. 估计；预算报价",
       "meanings": [
         {
@@ -14074,7 +14074,7 @@
       "phonetic": "/ˈeɡzɪt/",
       "phoneticUs": "/ˈeɡzɪt/",
       "phoneticUk": "/ˈeksɪt/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 出口；退场；v. 退出；离开",
       "meanings": [
         {
@@ -16653,7 +16653,7 @@
       "phonetic": "/ˈfʌŋkʃn/",
       "phoneticUs": "/ˈfʌŋkʃn/",
       "phoneticUk": "/ˈfʌŋkʃn/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 功能；作用；职能；v. 运行；起作用",
       "meanings": [
         {
@@ -19473,7 +19473,7 @@
       "phonetic": "/hʊk/",
       "phoneticUs": "/hʊk/",
       "phoneticUk": "/hʊk/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 挂钩；鱼钩；v. 勾住；钩住吸引",
       "meanings": [
         {
@@ -19518,7 +19518,7 @@
       "phonetic": "/hoʊst/",
       "phoneticUs": "/hoʊst/",
       "phoneticUk": "/həʊst/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 主人；东道主；节目主持人；v. 主办；主持；招待",
       "meanings": [
         {
@@ -20954,7 +20954,7 @@
       "phonetic": "/ˈɪnstənt/",
       "phoneticUs": "/ˈɪnstənt/",
       "phoneticUk": "/ˈɪnstənt/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 即时的；立刻的；速食的；n. 瞬间；片刻",
       "meanings": [
         {
@@ -21303,7 +21303,7 @@
       "phonetic": "/ˈaɪərn/",
       "phoneticUs": "/ˈaɪərn/",
       "phoneticUk": "/ˈaɪən/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 铁；熨斗；v. 熨烫；烫平",
       "meanings": [
         {
@@ -22233,7 +22233,7 @@
       "phonetic": "/ˈleɪbl/",
       "phoneticUs": "/ˈleɪbl/",
       "phoneticUk": "/ˈleɪbl/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 标签；商标；称号；v. 贴标签；把……归类",
       "meanings": [
         {
@@ -22598,7 +22598,7 @@
       "phonetic": "/ˈleɪtɪst/",
       "phoneticUs": "/ˈleɪtɪst/",
       "phoneticUk": "/ˈleɪtɪst/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 最新的；最近的；n. 最新事物；最新消息",
       "meanings": [
         {
@@ -23519,7 +23519,7 @@
       "phonetic": "/ˈlɪmɪt/",
       "phoneticUs": "/ˈlɪmɪt/",
       "phoneticUk": "/ˈlɪmɪt/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 限度；限制；界限；v. 限制；限定",
       "meanings": [
         {
@@ -23701,7 +23701,7 @@
       "phonetic": "/ˈlɪkwɪd/",
       "phoneticUs": "/ˈlɪkwɪd/",
       "phoneticUk": "/ˈlɪkwɪd/",
-      "pos": "n.",
+      "pos": "n. / adj.",
       "meaning": "n. 液体；adj. 液态的；流动的",
       "meanings": [
         {
@@ -23898,7 +23898,7 @@
       "phonetic": "/loʊd/",
       "phoneticUs": "/loʊd/",
       "phoneticUk": "/ləʊd/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 负担；负荷；装载量；v. 装载；加载",
       "meanings": [
         {
@@ -25025,7 +25025,7 @@
       "phonetic": "/ˈmeʒər/",
       "phoneticUs": "/ˈmeʒər/",
       "phoneticUk": "/ˈmeʒə/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 测量；衡量；评估；n. 措施；办法；尺度",
       "meanings": [
         {
@@ -25240,7 +25240,7 @@
       "phonetic": "/ˈmiːdiəm/",
       "phoneticUs": "/ˈmiːdiəm/",
       "phoneticUk": "/ˈmiːdiəm/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 中等的；适中的；n. 媒介；手段；媒体",
       "meanings": [
         {
@@ -25692,7 +25692,7 @@
       "phonetic": "/mɪks/",
       "phoneticUs": "/mɪks/",
       "phoneticUk": "/mɪks/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 混合；调配；融合；n. 混合物；组合",
       "meanings": [
         {
@@ -26023,7 +26023,7 @@
       "phonetic": "/ˈmoʊtər/",
       "phoneticUs": "/ˈmoʊtər/",
       "phoneticUk": "/ˈməʊtə/",
-      "pos": "n.",
+      "pos": "n. / adj.",
       "meaning": "n. 发动机；马达；adj. 机动车的；驱动的",
       "meanings": [
         {
@@ -27182,7 +27182,7 @@
       "phonetic": "/net/",
       "phoneticUs": "/net/",
       "phoneticUk": "/net/",
-      "pos": "n.",
+      "pos": "n. / adj.",
       "meaning": "n. 网；球网；互联网；adj. 净的；纯的",
       "meanings": [
         {
@@ -29638,7 +29638,7 @@
       "phonetic": "/pænˈdemɪk/",
       "phoneticUs": "/pænˈdemɪk/",
       "phoneticUk": "/pænˈdemɪk/",
-      "pos": "n.",
+      "pos": "n. / adj.",
       "meaning": "n. 大流行病；adj. 全球大流行的",
       "meanings": [
         {
@@ -29728,7 +29728,7 @@
       "phonetic": "/ˈpærəlel/",
       "phoneticUs": "/ˈpærəlel/",
       "phoneticUk": "/ˈpærəlel/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 平行的；并行的；n. 相似之处；平行线",
       "meanings": [
         {
@@ -30382,7 +30382,7 @@
       "phonetic": "/paɪl/",
       "phoneticUs": "/paɪl/",
       "phoneticUk": "/paɪl/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 一堆；一摞；v. 堆放；堆积",
       "meanings": [
         {
@@ -30468,7 +30468,7 @@
       "phonetic": "/pɪn/",
       "phoneticUs": "/pɪn/",
       "phoneticUk": "/pɪn/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 大头针；别针；胸针；v. 用针别住；固定",
       "meanings": [
         {
@@ -30902,7 +30902,7 @@
       "phonetic": "/plʌs/",
       "phoneticUs": "/plʌs/",
       "phoneticUk": "/plʌs/",
-      "pos": "prep.",
+      "pos": "prep. / conj. / adj. / n.",
       "meaning": "prep. 加；外加；conj. 而且；此外；adj. 正的；附加的；n. 加号；优势",
       "meanings": [
         {
@@ -31057,7 +31057,7 @@
       "phonetic": "/ˈpɔɪzn/",
       "phoneticUs": "/ˈpɔɪzn/",
       "phoneticUk": "/ˈpɔɪzn/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 毒药；毒物；v. 毒害；使中毒",
       "meanings": [
         {
@@ -31651,7 +31651,7 @@
       "phonetic": "/preɪz/",
       "phoneticUs": "/preɪz/",
       "phoneticUk": "/preɪz/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 赞美；称赞；v. 赞美；表扬",
       "meanings": [
         {
@@ -33376,7 +33376,7 @@
       "phonetic": "/rɪˈɡɑːrd/",
       "phoneticUs": "/rɪˈɡɑːrd/",
       "phoneticUk": "/rɪˈɡɑːd/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 将……视为；看待；n. 关注；问候；尊重",
       "meanings": [
         {
@@ -33602,7 +33602,7 @@
       "phonetic": "/rent/",
       "phoneticUs": "/rent/",
       "phoneticUk": "/rent/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 租金；房租；v. 租用；出租",
       "meanings": [
         {
@@ -34653,7 +34653,7 @@
       "phonetic": "/ˈruːɪn/",
       "phoneticUs": "/ˈruːɪn/",
       "phoneticUk": "/ˈruːɪn/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 毁坏；破坏；n. 废墟；毁灭",
       "meanings": [
         {
@@ -36111,7 +36111,7 @@
       "phonetic": "/ˈʃeltər/",
       "phoneticUs": "/ˈʃeltər/",
       "phoneticUk": "/ˈʃeltə/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 庇护；护佑；n. 避难所",
       "meanings": [
         {
@@ -37114,7 +37114,7 @@
       "phonetic": "/slaɪs/",
       "phoneticUs": "/slaɪs/",
       "phoneticUk": "/slaɪs/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 切片；n. 薄片",
       "meanings": [
         {
@@ -39299,7 +39299,7 @@
       "phonetic": "/stʌf/",
       "phoneticUs": "/stʌf/",
       "phoneticUk": "/stʌf/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 东西；物品；材料；v. 填满；塞进",
       "meanings": [
         {
@@ -39943,7 +39943,7 @@
       "phonetic": "/swɪtʃ/",
       "phoneticUs": "/swɪtʃ/",
       "phoneticUk": "/swɪtʃ/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 开关；转变；v. 转换；切换；开关",
       "meanings": [
         {
@@ -40681,7 +40681,7 @@
       "phonetic": "/ter/",
       "phoneticUs": "/ter/",
       "phoneticUk": "/teə/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 撕破；撕裂；n. 眼泪（读 /tɪr/）",
       "meanings": [
         {
@@ -43079,7 +43079,7 @@
       "phonetic": "/triːt/",
       "phoneticUs": "/triːt/",
       "phoneticUk": "/triːt/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 对待；款待；治疗；n. 款待；乐事；请客",
       "meanings": [
         {
@@ -43341,7 +43341,7 @@
       "phonetic": "/trʌst/",
       "phoneticUs": "/trʌst/",
       "phoneticUk": "/trʌst/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 信任；信赖；v. 信任；托付",
       "meanings": [
         {
@@ -46888,7 +46888,7 @@
       "phonetic": "/wuːnd/",
       "phoneticUs": "/wuːnd/",
       "phoneticUk": "/wuːnd/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 伤口；创伤；v. 使受伤",
       "meanings": [
         {

@@ -98,8 +98,8 @@
       "groupId": "sb3_sci",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1526.6,
-      "y": -457.3
+      "x": -1875.8,
+      "y": -904
     },
     {
       "id": "angle",
@@ -117,9 +117,9 @@
       ],
       "groupId": "sb3_sci",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2074.1,
-      "y": -787
+      "cefr": "B2",
+      "x": -2443.4,
+      "y": -797.8
     },
     {
       "id": "bacteria",
@@ -137,9 +137,9 @@
       ],
       "groupId": "sb3_sci",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2051.4,
-      "y": -878
+      "cefr": "B2",
+      "x": -2081.4,
+      "y": -267.1
     },
     {
       "id": "basic",
@@ -158,8 +158,8 @@
       "groupId": "sb3_sci",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1742,
-      "y": -523.5
+      "x": -1871.8,
+      "y": -749.2
     },
     {
       "id": "basis",
@@ -178,8 +178,8 @@
       "groupId": "sb3_sci",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1642.7,
-      "y": -376.1
+      "x": -1992.1,
+      "y": -880.1
     },
     {
       "id": "calculate",
@@ -197,9 +197,9 @@
       ],
       "groupId": "sb3_sci",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1962.6,
-      "y": -329.9
+      "cefr": "B2",
+      "x": -1901.5,
+      "y": -481.8
     },
     {
       "id": "category",
@@ -218,8 +218,8 @@
       "groupId": "sb3_sci",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1515.4,
-      "y": -549.6
+      "x": -1654.8,
+      "y": -695.8
     },
     {
       "id": "cell",
@@ -237,9 +237,9 @@
       ],
       "groupId": "sb3_sci",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2082.2,
-      "y": -692.8
+      "cefr": "B2",
+      "x": -2105.9,
+      "y": -437.6
     },
     {
       "id": "chemical",
@@ -247,7 +247,7 @@
       "phonetic": "/ˈkemɪkl/",
       "phoneticUs": "/ˈkemɪkl/",
       "phoneticUk": "/ˈkemɪkl/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 化学的；n. 化学品；化学制品",
       "meanings": [
         {
@@ -262,8 +262,8 @@
       "groupId": "sb3_sci",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1720.2,
-      "y": -606.3
+      "x": -2249.2,
+      "y": -829.3
     },
     {
       "id": "compound",
@@ -281,9 +281,9 @@
       ],
       "groupId": "sb3_sci",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1875.1,
-      "y": -561
+      "cefr": "B2",
+      "x": -1944.4,
+      "y": -978
     },
     {
       "id": "curve",
@@ -291,7 +291,7 @@
       "phonetic": "/kɜːrv/",
       "phoneticUs": "/kɜːrv/",
       "phoneticUk": "/kɜːv/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 曲线；弧线；v. 弯曲；呈弧形",
       "meanings": [
         {
@@ -305,9 +305,9 @@
       ],
       "groupId": "sb3_sci",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2195,
-      "y": -835.1
+      "cefr": "B2",
+      "x": -2552,
+      "y": -719.6
     },
     {
       "id": "diagram",
@@ -326,8 +326,8 @@
       "groupId": "sb3_sci",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1541.8,
-      "y": -634.8
+      "x": -1645.6,
+      "y": -798.1
     },
     {
       "id": "element",
@@ -346,8 +346,8 @@
       "groupId": "sb3_sci",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1936.1,
-      "y": -707.5
+      "x": -2003,
+      "y": -784.1
     },
     {
       "id": "engineering",
@@ -366,8 +366,8 @@
       "groupId": "sb3_sci",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2241.8,
-      "y": -526.4
+      "x": -2215.2,
+      "y": -760.6
     },
     {
       "id": "equal",
@@ -375,7 +375,7 @@
       "phonetic": "/ˈiːkwəl/",
       "phoneticUs": "/ˈiːkwəl/",
       "phoneticUk": "/ˈiːkwəl/",
-      "pos": "adj.",
+      "pos": "adj. / n. / v.",
       "meaning": "adj. 相等的；平等的；胜任的；n. 同等的人或物；v. 等于；比得上",
       "meanings": [
         {
@@ -394,8 +394,8 @@
       "groupId": "sb3_sci",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2189.4,
-      "y": -329.7
+      "x": -1923.1,
+      "y": -311
     },
     {
       "id": "equally",
@@ -414,8 +414,8 @@
       "groupId": "sb3_sci",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2243.2,
-      "y": -156.5
+      "x": -1790,
+      "y": -174
     },
     {
       "id": "gene",
@@ -433,9 +433,9 @@
       ],
       "groupId": "sb3_sci",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1943.6,
-      "y": -813.5
+      "cefr": "B2",
+      "x": -2259.4,
+      "y": -311.1
     },
     {
       "id": "genetic",
@@ -453,9 +453,9 @@
       ],
       "groupId": "sb3_sci",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2057.2,
-      "y": -970.8
+      "cefr": "B2",
+      "x": -2444,
+      "y": -201.3
     },
     {
       "id": "length",
@@ -474,8 +474,8 @@
       "groupId": "sb3_sci",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1749.4,
-      "y": -291.7
+      "x": -1683.9,
+      "y": -419.4
     },
     {
       "id": "limit",
@@ -483,7 +483,7 @@
       "phonetic": "/ˈlɪmɪt/",
       "phoneticUs": "/ˈlɪmɪt/",
       "phoneticUk": "/ˈlɪmɪt/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 限度；限制；界限；v. 限制；限定",
       "meanings": [
         {
@@ -498,8 +498,8 @@
       "groupId": "sb3_sci",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1804.2,
-      "y": -201.4
+      "x": -1785.4,
+      "y": -341.2
     },
     {
       "id": "liquid",
@@ -507,7 +507,7 @@
       "phonetic": "/ˈlɪkwɪd/",
       "phoneticUs": "/ˈlɪkwɪd/",
       "phoneticUk": "/ˈlɪkwɪd/",
-      "pos": "n.",
+      "pos": "n. / adj.",
       "meaning": "n. 液体；adj. 液态的；流动的",
       "meanings": [
         {
@@ -522,8 +522,8 @@
       "groupId": "sb3_sci",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1792.1,
-      "y": -766.7
+      "x": -2188.5,
+      "y": -902.4
     },
     {
       "id": "measure",
@@ -531,7 +531,7 @@
       "phonetic": "/ˈmeʒər/",
       "phoneticUs": "/ˈmeʒər/",
       "phoneticUk": "/ˈmeʒə/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 测量；衡量；评估；n. 措施；办法；尺度",
       "meanings": [
         {
@@ -546,8 +546,8 @@
       "groupId": "sb3_sci",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1924.2,
-      "y": -148.1
+      "x": -1688.9,
+      "y": -509.6
     },
     {
       "id": "mechanic",
@@ -565,9 +565,9 @@
       ],
       "groupId": "sb3_sci",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2359.4,
-      "y": -386.9
+      "cefr": "B2",
+      "x": -2433.8,
+      "y": -707.9
     },
     {
       "id": "mechanical",
@@ -585,9 +585,9 @@
       ],
       "groupId": "sb3_sci",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2476.7,
-      "y": -483.5
+      "cefr": "B2",
+      "x": -2298.1,
+      "y": -958.1
     },
     {
       "id": "mechanism",
@@ -605,9 +605,9 @@
       ],
       "groupId": "sb3_sci",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2465,
-      "y": -616.2
+      "cefr": "B2",
+      "x": -2393.1,
+      "y": -885.7
     },
     {
       "id": "multiple",
@@ -625,9 +625,9 @@
       ],
       "groupId": "sb3_sci",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2052.1,
-      "y": -178.8
+      "cefr": "B2",
+      "x": -1719.7,
+      "y": -599
     },
     {
       "id": "multiply",
@@ -645,9 +645,9 @@
       ],
       "groupId": "sb3_sci",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2180.5,
-      "y": -246.2
+      "cefr": "B2",
+      "x": -1873.4,
+      "y": -642.5
     },
     {
       "id": "nuclear",
@@ -666,8 +666,8 @@
       "groupId": "sb3_sci",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1690.5,
-      "y": -826.8
+      "x": -1782.4,
+      "y": -823.2
     },
     {
       "id": "parallel",
@@ -675,7 +675,7 @@
       "phonetic": "/ˈpærəlel/",
       "phoneticUs": "/ˈpærəlel/",
       "phoneticUk": "/ˈpærəlel/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 平行的；并行的；n. 相似之处；平行线",
       "meanings": [
         {
@@ -689,9 +689,9 @@
       ],
       "groupId": "sb3_sci",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2323,
-      "y": -806.4
+      "cefr": "B2",
+      "x": -2442.3,
+      "y": -498.6
     },
     {
       "id": "plus",
@@ -699,7 +699,7 @@
       "phonetic": "/plʌs/",
       "phoneticUs": "/plʌs/",
       "phoneticUk": "/plʌs/",
-      "pos": "prep.",
+      "pos": "prep. / conj. / adj. / n.",
       "meaning": "prep. 加；外加；conj. 而且；此外；adj. 正的；附加的；n. 加号；优势",
       "meanings": [
         {
@@ -722,8 +722,8 @@
       "groupId": "sb3_sci",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1789.9,
-      "y": -680.7
+      "x": -2103.6,
+      "y": -838.2
     },
     {
       "id": "probability",
@@ -741,9 +741,9 @@
       ],
       "groupId": "sb3_sci",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1648.8,
-      "y": -700.3
+      "cefr": "B2",
+      "x": -1743.1,
+      "y": -922.3
     },
     {
       "id": "solid",
@@ -762,8 +762,8 @@
       "groupId": "sb3_sci",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1837.5,
-      "y": -879.2
+      "x": -2071.4,
+      "y": -959.4
     },
     {
       "id": "surface",
@@ -782,8 +782,8 @@
       "groupId": "sb3_sci",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2209,
-      "y": -658.7
+      "x": -2327,
+      "y": -642.4
     },
     {
       "id": "theory",
@@ -802,8 +802,8 @@
       "groupId": "sb3_sci",
       "isCenter": true,
       "cefr": "B1",
-      "x": -2004.8,
-      "y": -524.9
+      "x": -2083.1,
+      "y": -617.6
     },
     {
       "id": "vertical",
@@ -821,9 +821,9 @@
       ],
       "groupId": "sb3_sci",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2423.1,
-      "y": -728.3
+      "cefr": "B2",
+      "x": -2547.4,
+      "y": -599.6
     },
     {
       "id": "absorb",
@@ -841,9 +841,9 @@
       ],
       "groupId": "sb3_eng",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -288.2,
-      "y": -159.3
+      "cefr": "B2",
+      "x": -588.6,
+      "y": -526.6
     },
     {
       "id": "activate",
@@ -861,9 +861,9 @@
       ],
       "groupId": "sb3_eng",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -401.8,
-      "y": -161.1
+      "cefr": "B2",
+      "x": -282,
+      "y": -528
     },
     {
       "id": "advanced",
@@ -882,8 +882,8 @@
       "groupId": "sb3_eng",
       "isCenter": false,
       "cefr": "B1",
-      "x": -257.8,
-      "y": -667.6
+      "x": -538.5,
+      "y": -98.9
     },
     {
       "id": "ai",
@@ -902,8 +902,8 @@
       "groupId": "sb3_eng",
       "isCenter": false,
       "cefr": "B1",
-      "x": -397.5,
-      "y": -359.3
+      "x": -499.2,
+      "y": -652.4
     },
     {
       "id": "artificial",
@@ -921,9 +921,9 @@
       ],
       "groupId": "sb3_eng",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -508.2,
-      "y": -222.7
+      "cefr": "B2",
+      "x": -269.7,
+      "y": -628
     },
     {
       "id": "automatic",
@@ -941,9 +941,9 @@
       ],
       "groupId": "sb3_eng",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -671.3,
-      "y": -361
+      "cefr": "B2",
+      "x": -660.4,
+      "y": -689.3
     },
     {
       "id": "automatically",
@@ -961,9 +961,9 @@
       ],
       "groupId": "sb3_eng",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -628,
-      "y": -156.3
+      "cefr": "B2",
+      "x": -414.2,
+      "y": -713.4
     },
     {
       "id": "clause",
@@ -982,8 +982,8 @@
       "groupId": "sb3_eng",
       "isCenter": false,
       "cefr": "B1",
-      "x": -589.2,
-      "y": -800.7
+      "x": -1115.2,
+      "y": -327
     },
     {
       "id": "communication",
@@ -1002,8 +1002,8 @@
       "groupId": "sb3_eng",
       "isCenter": false,
       "cefr": "B1",
-      "x": -820.4,
-      "y": -665.5
+      "x": -826,
+      "y": -696.1
     },
     {
       "id": "complex",
@@ -1011,7 +1011,7 @@
       "phonetic": "/kəmˈpleks/",
       "phoneticUs": "/kəmˈpleks/",
       "phoneticUk": "/ˈkɒmpleks/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 复杂的；多维度的；n. 综合建筑群",
       "meanings": [
         {
@@ -1026,8 +1026,8 @@
       "groupId": "sb3_eng",
       "isCenter": false,
       "cefr": "B1",
-      "x": -773.9,
-      "y": -188.2
+      "x": -585.4,
+      "y": -778.3
     },
     {
       "id": "connection",
@@ -1046,8 +1046,8 @@
       "groupId": "sb3_eng",
       "isCenter": false,
       "cefr": "B1",
-      "x": -847.1,
-      "y": -484.7
+      "x": -546.4,
+      "y": -325
     },
     {
       "id": "consist",
@@ -1066,8 +1066,8 @@
       "groupId": "sb3_eng",
       "isCenter": false,
       "cefr": "B1",
-      "x": -907.8,
-      "y": -212.8
+      "x": -834.2,
+      "y": -801
     },
     {
       "id": "continuous",
@@ -1086,8 +1086,8 @@
       "groupId": "sb3_eng",
       "isCenter": false,
       "cefr": "B1",
-      "x": -795.4,
-      "y": -272.6
+      "x": -501.3,
+      "y": -889
     },
     {
       "id": "contrast",
@@ -1095,7 +1095,7 @@
       "phonetic": "/ˈkɑːntræst/",
       "phoneticUs": "/ˈkɑːntræst/",
       "phoneticUk": "/ˈkɒntrɑːst/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 对比；反差；对照物；v. 对比；形成对照",
       "meanings": [
         {
@@ -1110,8 +1110,8 @@
       "groupId": "sb3_eng",
       "isCenter": false,
       "cefr": "B1",
-      "x": -840.5,
-      "y": -354.7
+      "x": -547.5,
+      "y": -832.8
     },
     {
       "id": "definition",
@@ -1130,8 +1130,8 @@
       "groupId": "sb3_eng",
       "isCenter": false,
       "cefr": "B1",
-      "x": -706,
-      "y": -875.9
+      "x": -1251.5,
+      "y": -345.1
     },
     {
       "id": "delete",
@@ -1149,9 +1149,9 @@
       ],
       "groupId": "sb3_eng",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -998.1,
-      "y": -845.5
+      "cefr": "B2",
+      "x": -1200.6,
+      "y": -413.7
     },
     {
       "id": "detect",
@@ -1169,9 +1169,9 @@
       ],
       "groupId": "sb3_eng",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -194.4,
-      "y": -233.8
+      "cefr": "B2",
+      "x": -395.7,
+      "y": -539.1
     },
     {
       "id": "dot",
@@ -1189,9 +1189,9 @@
       ],
       "groupId": "sb3_eng",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -689.6,
-      "y": -948.7
+      "cefr": "B2",
+      "x": -1294.8,
+      "y": -482.5
     },
     {
       "id": "drag",
@@ -1209,9 +1209,9 @@
       ],
       "groupId": "sb3_eng",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -839.9,
-      "y": -883.9
+      "cefr": "B2",
+      "x": -1149.5,
+      "y": -620.7
     },
     {
       "id": "edge",
@@ -1230,8 +1230,8 @@
       "groupId": "sb3_eng",
       "isCenter": false,
       "cefr": "B1",
-      "x": -807.8,
-      "y": -962.6
+      "x": -1265.9,
+      "y": -583.7
     },
     {
       "id": "function",
@@ -1239,7 +1239,7 @@
       "phonetic": "/ˈfʌŋkʃn/",
       "phoneticUs": "/ˈfʌŋkʃn/",
       "phoneticUk": "/ˈfʌŋkʃn/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 功能；作用；职能；v. 运行；起作用",
       "meanings": [
         {
@@ -1254,8 +1254,8 @@
       "groupId": "sb3_eng",
       "isCenter": false,
       "cefr": "B1",
-      "x": -905.5,
-      "y": -423.1
+      "x": -685.6,
+      "y": -868.4
     },
     {
       "id": "generate",
@@ -1273,9 +1273,9 @@
       ],
       "groupId": "sb3_eng",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -641.9,
-      "y": -243.2
+      "cefr": "B2",
+      "x": -412.4,
+      "y": -783
     },
     {
       "id": "id",
@@ -1293,9 +1293,9 @@
       ],
       "groupId": "sb3_eng",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1078.8,
-      "y": -325.8
+      "cefr": "B2",
+      "x": -328.1,
+      "y": -185.7
     },
     {
       "id": "indicate",
@@ -1314,8 +1314,8 @@
       "groupId": "sb3_eng",
       "isCenter": false,
       "cefr": "B1",
-      "x": -164.1,
-      "y": -477.6
+      "x": -882.2,
+      "y": -464.7
     },
     {
       "id": "info",
@@ -1333,9 +1333,9 @@
       ],
       "groupId": "sb3_eng",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -952,
-      "y": -307.8
+      "cefr": "B2",
+      "x": -463.5,
+      "y": -174.3
     },
     {
       "id": "innovation",
@@ -1353,9 +1353,9 @@
       ],
       "groupId": "sb3_eng",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -466,
-      "y": -750.7
+      "cefr": "B2",
+      "x": -696.9,
+      "y": -285.2
     },
     {
       "id": "innovative",
@@ -1373,9 +1373,9 @@
       ],
       "groupId": "sb3_eng",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -239.6,
-      "y": -776
+      "cefr": "B2",
+      "x": -637.2,
+      "y": -160.9
     },
     {
       "id": "install",
@@ -1393,9 +1393,9 @@
       ],
       "groupId": "sb3_eng",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1017.9,
-      "y": -390.3
+      "cefr": "B2",
+      "x": -368.3,
+      "y": -257.9
     },
     {
       "id": "intelligence",
@@ -1414,8 +1414,8 @@
       "groupId": "sb3_eng",
       "isCenter": false,
       "cefr": "B1",
-      "x": -330,
-      "y": -236.5
+      "x": -248.9,
+      "y": -727.2
     },
     {
       "id": "interact",
@@ -1433,9 +1433,9 @@
       ],
       "groupId": "sb3_eng",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1069.4,
-      "y": -701.1
+      "cefr": "B2",
+      "x": -852.1,
+      "y": -887.9
     },
     {
       "id": "interaction",
@@ -1453,9 +1453,9 @@
       ],
       "groupId": "sb3_eng",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1293.4,
-      "y": -608.1
+      "cefr": "B2",
+      "x": -783.8,
+      "y": -1053.1
     },
     {
       "id": "laboratory",
@@ -1474,8 +1474,8 @@
       "groupId": "sb3_eng",
       "isCenter": false,
       "cefr": "B1",
-      "x": -346.6,
-      "y": -594.9
+      "x": -974.7,
+      "y": -597.5
     },
     {
       "id": "load",
@@ -1483,7 +1483,7 @@
       "phonetic": "/loʊd/",
       "phoneticUs": "/loʊd/",
       "phoneticUk": "/ləʊd/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 负担；负荷；装载量；v. 装载；加载",
       "meanings": [
         {
@@ -1497,9 +1497,9 @@
       ],
       "groupId": "sb3_eng",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -940.5,
-      "y": -933
+      "cefr": "B2",
+      "x": -1033,
+      "y": -680.1
     },
     {
       "id": "medium",
@@ -1507,7 +1507,7 @@
       "phonetic": "/ˈmiːdiəm/",
       "phoneticUs": "/ˈmiːdiəm/",
       "phoneticUk": "/ˈmiːdiəm/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 中等的；适中的；n. 媒介；手段；媒体",
       "meanings": [
         {
@@ -1522,8 +1522,8 @@
       "groupId": "sb3_eng",
       "isCenter": false,
       "cefr": "B1",
-      "x": -114.3,
-      "y": -581.5
+      "x": -1046.6,
+      "y": -420.2
     },
     {
       "id": "password",
@@ -1541,9 +1541,9 @@
       ],
       "groupId": "sb3_eng",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1107.8,
-      "y": -460.3
+      "cefr": "B2",
+      "x": -321,
+      "y": -334.4
     },
     {
       "id": "port",
@@ -1562,8 +1562,8 @@
       "groupId": "sb3_eng",
       "isCenter": false,
       "cefr": "B1",
-      "x": -960.8,
-      "y": -622.3
+      "x": -610.2,
+      "y": -446
     },
     {
       "id": "precise",
@@ -1581,9 +1581,9 @@
       ],
       "groupId": "sb3_eng",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -332.9,
-      "y": -440
+      "cefr": "B2",
+      "x": -1212.4,
+      "y": -698.5
     },
     {
       "id": "precisely",
@@ -1601,9 +1601,9 @@
       ],
       "groupId": "sb3_eng",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -165.3,
-      "y": -326.7
+      "cefr": "B2",
+      "x": -1434.1,
+      "y": -608.1
     },
     {
       "id": "programming",
@@ -1621,9 +1621,9 @@
       ],
       "groupId": "sb3_eng",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -781.9,
-      "y": -758.1
+      "cefr": "B2",
+      "x": -1032.7,
+      "y": -495.5
     },
     {
       "id": "scientific",
@@ -1642,8 +1642,8 @@
       "groupId": "sb3_eng",
       "isCenter": false,
       "cefr": "B1",
-      "x": -406.3,
-      "y": -871.8
+      "x": -771.9,
+      "y": -113.4
     },
     {
       "id": "software",
@@ -1662,8 +1662,8 @@
       "groupId": "sb3_eng",
       "isCenter": true,
       "cefr": "B1",
-      "x": -592.9,
-      "y": -559.3
+      "x": -735.3,
+      "y": -507.5
     },
     {
       "id": "technical",
@@ -1682,8 +1682,8 @@
       "groupId": "sb3_eng",
       "isCenter": false,
       "cefr": "B1",
-      "x": -560.9,
-      "y": -887.2
+      "x": -906.2,
+      "y": -171.7
     },
     {
       "id": "technique",
@@ -1702,8 +1702,8 @@
       "groupId": "sb3_eng",
       "isCenter": false,
       "cefr": "B1",
-      "x": -254.6,
-      "y": -864.7
+      "x": -908.3,
+      "y": -249.1
     },
     {
       "id": "technological",
@@ -1721,9 +1721,9 @@
       ],
       "groupId": "sb3_eng",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -354.8,
-      "y": -940.4
+      "cefr": "B2",
+      "x": -962.3,
+      "y": -322.6
     },
     {
       "id": "timeline",
@@ -1741,9 +1741,9 @@
       ],
       "groupId": "sb3_eng",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -120,
-      "y": -695.1
+      "cefr": "B2",
+      "x": -1171.6,
+      "y": -512.6
     },
     {
       "id": "transform",
@@ -1761,9 +1761,9 @@
       ],
       "groupId": "sb3_eng",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -505.9,
-      "y": -958.3
+      "cefr": "B2",
+      "x": -834,
+      "y": -390
     },
     {
       "id": "transmit",
@@ -1781,9 +1781,9 @@
       ],
       "groupId": "sb3_eng",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1013.8,
-      "y": -528.4
+      "cefr": "B2",
+      "x": -452,
+      "y": -458.2
     },
     {
       "id": "virtual",
@@ -1801,9 +1801,9 @@
       ],
       "groupId": "sb3_eng",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -546,
-      "y": -304.1
+      "cefr": "B2",
+      "x": -320.9,
+      "y": -841.2
     },
     {
       "id": "wi-fi",
@@ -1822,8 +1822,8 @@
       "groupId": "sb3_eng",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1107.9,
-      "y": -592.1
+      "x": -304.8,
+      "y": -416
     },
     {
       "id": "addiction",
@@ -1841,9 +1841,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1296.4,
-      "y": -618.4
+      "cefr": "B2",
+      "x": 641.8,
+      "y": -426.3
     },
     {
       "id": "ambulance",
@@ -1861,9 +1861,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1240.7,
-      "y": -458.6
+      "cefr": "B2",
+      "x": 1033.1,
+      "y": -855.7
     },
     {
       "id": "blind",
@@ -1881,9 +1881,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1203.7,
-      "y": -687.8
+      "cefr": "B2",
+      "x": 504.6,
+      "y": -375
     },
     {
       "id": "breast",
@@ -1901,9 +1901,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1251.4,
-      "y": -242.9
+      "cefr": "B2",
+      "x": 1253.6,
+      "y": -391.5
     },
     {
       "id": "bug",
@@ -1921,9 +1921,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 718.5,
-      "y": -878.7
+      "cefr": "B2",
+      "x": 45.8,
+      "y": -491.4
     },
     {
       "id": "cancer",
@@ -1941,9 +1941,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1149.1,
-      "y": -906.1
+      "cefr": "B2",
+      "x": 174.3,
+      "y": -503.4
     },
     {
       "id": "cheek",
@@ -1961,9 +1961,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1003.8,
-      "y": -366.1
+      "cefr": "B2",
+      "x": 1007.6,
+      "y": -505.4
     },
     {
       "id": "chest",
@@ -1982,8 +1982,8 @@
       "groupId": "sb3_med",
       "isCenter": false,
       "cefr": "B1",
-      "x": 684.3,
-      "y": -329.8
+      "x": 909,
+      "y": -725.3
     },
     {
       "id": "clinic",
@@ -2001,9 +2001,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 966.4,
-      "y": -459.3
+      "cefr": "B2",
+      "x": 812,
+      "y": -794.9
     },
     {
       "id": "collapse",
@@ -2011,7 +2011,7 @@
       "phonetic": "/kəˈlæps/",
       "phoneticUs": "/kəˈlæps/",
       "phoneticUk": "/kəˈlæps/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 倒塌；崩溃；晕倒；n. 崩溃；倒塌",
       "meanings": [
         {
@@ -2025,9 +2025,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 917.6,
-      "y": -894.7
+      "cefr": "B2",
+      "x": 316.5,
+      "y": -755.2
     },
     {
       "id": "complaint",
@@ -2046,8 +2046,8 @@
       "groupId": "sb3_med",
       "isCenter": false,
       "cefr": "B1",
-      "x": 665.7,
-      "y": -931.9
+      "x": 170.1,
+      "y": -714.4
     },
     {
       "id": "cure",
@@ -2055,7 +2055,7 @@
       "phonetic": "/kjʊr/",
       "phoneticUs": "/kjʊr/",
       "phoneticUk": "/kjʊə/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 治愈；矫正；n. 疗法；良药",
       "meanings": [
         {
@@ -2069,9 +2069,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 649.2,
-      "y": -470.3
+      "cefr": "B2",
+      "x": 959.4,
+      "y": -259
     },
     {
       "id": "diabetes",
@@ -2089,9 +2089,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1066.4,
-      "y": -990
+      "cefr": "B2",
+      "x": 306.4,
+      "y": -838.3
     },
     {
       "id": "disorder",
@@ -2109,9 +2109,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1305.6,
-      "y": -750.8
+      "cefr": "B2",
+      "x": 271.7,
+      "y": -659
     },
     {
       "id": "elbow",
@@ -2129,9 +2129,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 768.7,
-      "y": -114.2
+      "cefr": "B2",
+      "x": 1133.3,
+      "y": -605
     },
     {
       "id": "exposure",
@@ -2149,9 +2149,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 472.8,
-      "y": -896.6
+      "cefr": "B2",
+      "x": 126.8,
+      "y": -402.6
     },
     {
       "id": "fever",
@@ -2169,9 +2169,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1023.7,
-      "y": -924.3
+      "cefr": "B2",
+      "x": 429.3,
+      "y": -790.9
     },
     {
       "id": "harm",
@@ -2189,9 +2189,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 639.1,
-      "y": -664.3
+      "cefr": "B2",
+      "x": 800,
+      "y": -677.7
     },
     {
       "id": "heal",
@@ -2209,9 +2209,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 628.6,
-      "y": -573.8
+      "cefr": "B2",
+      "x": 655.2,
+      "y": -127.3
     },
     {
       "id": "healthcare",
@@ -2229,9 +2229,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1140.7,
-      "y": -525.8
+      "cefr": "B2",
+      "x": 925.2,
+      "y": -928.9
     },
     {
       "id": "heel",
@@ -2249,9 +2249,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 737.5,
-      "y": -186.5
+      "cefr": "B2",
+      "x": 1182.3,
+      "y": -782
     },
     {
       "id": "hip",
@@ -2269,9 +2269,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 491,
-      "y": -177.7
+      "cefr": "B2",
+      "x": 855.4,
+      "y": -534.9
     },
     {
       "id": "immune",
@@ -2289,9 +2289,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 529.7,
-      "y": -976.6
+      "cefr": "B2",
+      "x": 464.5,
+      "y": -686
     },
     {
       "id": "infection",
@@ -2309,9 +2309,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 811,
-      "y": -949.6
+      "cefr": "B2",
+      "x": 424,
+      "y": -892.9
     },
     {
       "id": "injure",
@@ -2330,8 +2330,8 @@
       "groupId": "sb3_med",
       "isCenter": false,
       "cefr": "B1",
-      "x": 871.9,
-      "y": -628.3
+      "x": 953.2,
+      "y": -793.2
     },
     {
       "id": "injured",
@@ -2350,8 +2350,8 @@
       "groupId": "sb3_med",
       "isCenter": false,
       "cefr": "B1",
-      "x": 427.7,
-      "y": -689.6
+      "x": 829.6,
+      "y": -864.1
     },
     {
       "id": "lip",
@@ -2370,8 +2370,8 @@
       "groupId": "sb3_med",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1133.8,
-      "y": -204.6
+      "x": 1219.1,
+      "y": -461.9
     },
     {
       "id": "lung",
@@ -2389,9 +2389,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1253.7,
-      "y": -356.5
+      "cefr": "B2",
+      "x": 1079.9,
+      "y": -308.2
     },
     {
       "id": "mental",
@@ -2410,8 +2410,8 @@
       "groupId": "sb3_med",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1014.8,
-      "y": -659.1
+      "x": 495.6,
+      "y": -567.8
     },
     {
       "id": "mild",
@@ -2430,8 +2430,8 @@
       "groupId": "sb3_med",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1205.3,
-      "y": -821.4
+      "x": 307.1,
+      "y": -505.1
     },
     {
       "id": "nail",
@@ -2450,8 +2450,8 @@
       "groupId": "sb3_med",
       "isCenter": false,
       "cefr": "B1",
-      "x": 621.3,
-      "y": -124.1
+      "x": 1023.1,
+      "y": -577.7
     },
     {
       "id": "nerve",
@@ -2469,9 +2469,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 989.8,
-      "y": -219.1
+      "cefr": "B2",
+      "x": 1139.8,
+      "y": -381.1
     },
     {
       "id": "nursing",
@@ -2489,9 +2489,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1138.8,
-      "y": -385.6
+      "cefr": "B2",
+      "x": 943,
+      "y": -999.2
     },
     {
       "id": "obesity",
@@ -2509,9 +2509,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 763.1,
-      "y": -1004.7
+      "cefr": "B2",
+      "x": 255.8,
+      "y": -432.9
     },
     {
       "id": "operate",
@@ -2529,9 +2529,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 332.9,
-      "y": -621
+      "cefr": "B2",
+      "x": 897.3,
+      "y": -180.5
     },
     {
       "id": "palm",
@@ -2549,9 +2549,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 598.4,
-      "y": -205.9
+      "cefr": "B2",
+      "x": 1038.4,
+      "y": -666.2
     },
     {
       "id": "pandemic",
@@ -2559,7 +2559,7 @@
       "phonetic": "/pænˈdemɪk/",
       "phoneticUs": "/pænˈdemɪk/",
       "phoneticUk": "/pænˈdemɪk/",
-      "pos": "n.",
+      "pos": "n. / adj.",
       "meaning": "n. 大流行病；adj. 全球大流行的",
       "meanings": [
         {
@@ -2573,9 +2573,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1157.6,
-      "y": -597.8
+      "cefr": "B2",
+      "x": 667.9,
+      "y": -785
     },
     {
       "id": "pharmacy",
@@ -2593,9 +2593,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 908.3,
-      "y": -305.8
+      "cefr": "B2",
+      "x": 765.9,
+      "y": -951.3
     },
     {
       "id": "poison",
@@ -2603,7 +2603,7 @@
       "phonetic": "/ˈpɔɪzn/",
       "phoneticUs": "/ˈpɔɪzn/",
       "phoneticUk": "/ˈpɔɪzn/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 毒药；毒物；v. 毒害；使中毒",
       "meanings": [
         {
@@ -2618,8 +2618,8 @@
       "groupId": "sb3_med",
       "isCenter": false,
       "cefr": "B1",
-      "x": 300.1,
-      "y": -725.6
+      "x": 90.8,
+      "y": -642.5
     },
     {
       "id": "poisonous",
@@ -2638,8 +2638,8 @@
       "groupId": "sb3_med",
       "isCenter": false,
       "cefr": "B1",
-      "x": 386.5,
-      "y": -959.6
+      "x": 190.3,
+      "y": -786.6
     },
     {
       "id": "pregnant",
@@ -2657,9 +2657,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1080.9,
-      "y": -764
+      "cefr": "B2",
+      "x": 357.1,
+      "y": -358.2
     },
     {
       "id": "recover",
@@ -2677,9 +2677,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 308.7,
-      "y": -307.6
+      "cefr": "B2",
+      "x": 967.1,
+      "y": -368.2
     },
     {
       "id": "recovery",
@@ -2697,9 +2697,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 100.7,
-      "y": -411.3
+      "cefr": "B2",
+      "x": 1209,
+      "y": -283.5
     },
     {
       "id": "scratch",
@@ -2717,9 +2717,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 701.6,
-      "y": -791.8
+      "cefr": "B2",
+      "x": 594.6,
+      "y": -633.4
     },
     {
       "id": "skull",
@@ -2737,9 +2737,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1150.6,
-      "y": -286.4
+      "cefr": "B2",
+      "x": 1171.6,
+      "y": -531
     },
     {
       "id": "stroke",
@@ -2757,9 +2757,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 930.3,
-      "y": -997.2
+      "cefr": "B2",
+      "x": 138.1,
+      "y": -576.6
     },
     {
       "id": "suffer",
@@ -2778,8 +2778,8 @@
       "groupId": "sb3_med",
       "isCenter": false,
       "cefr": "B1",
-      "x": 786.4,
-      "y": -704.7
+      "x": 384.1,
+      "y": -432
     },
     {
       "id": "suffering",
@@ -2797,9 +2797,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 821.7,
-      "y": -828.8
+      "cefr": "B2",
+      "x": 689,
+      "y": -701.5
     },
     {
       "id": "surgeon",
@@ -2817,9 +2817,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 506.5,
-      "y": -617.5
+      "cefr": "B2",
+      "x": 772.9,
+      "y": -149.9
     },
     {
       "id": "surgery",
@@ -2837,9 +2837,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 430.7,
-      "y": -476.2
+      "cefr": "B2",
+      "x": 738.5,
+      "y": -328.2
     },
     {
       "id": "symptom",
@@ -2858,8 +2858,8 @@
       "groupId": "sb3_med",
       "isCenter": false,
       "cefr": "B1",
-      "x": 915.2,
-      "y": -775.3
+      "x": 384.2,
+      "y": -625.8
     },
     {
       "id": "tear",
@@ -2867,7 +2867,7 @@
       "phonetic": "/ter/",
       "phoneticUs": "/ter/",
       "phoneticUk": "/teə/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 撕破；撕裂；n. 眼泪（读 /tɪr/）",
       "meanings": [
         {
@@ -2881,9 +2881,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 588.4,
-      "y": -841
+      "cefr": "B2",
+      "x": 695.4,
+      "y": -866.1
     },
     {
       "id": "therapist",
@@ -2901,9 +2901,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 799.9,
-      "y": -276.9
+      "cefr": "B2",
+      "x": 811.8,
+      "y": -1024.6
     },
     {
       "id": "therapy",
@@ -2921,9 +2921,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 772.9,
-      "y": -419.7
+      "cefr": "B2",
+      "x": 645.8,
+      "y": -968.2
     },
     {
       "id": "throat",
@@ -2942,8 +2942,8 @@
       "groupId": "sb3_med",
       "isCenter": false,
       "cefr": "B1",
-      "x": 872.6,
-      "y": -207.5
+      "x": 1276.5,
+      "y": -546.5
     },
     {
       "id": "thumb",
@@ -2961,9 +2961,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 472.7,
-      "y": -271.1
+      "cefr": "B2",
+      "x": 1056.8,
+      "y": -930.3
     },
     {
       "id": "tiny",
@@ -2982,8 +2982,8 @@
       "groupId": "sb3_med",
       "isCenter": false,
       "cefr": "B1",
-      "x": 438.8,
-      "y": -795.7
+      "x": 560.7,
+      "y": -739.8
     },
     {
       "id": "tissue",
@@ -3001,9 +3001,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1030.2,
-      "y": -144.3
+      "cefr": "B2",
+      "x": 1250.7,
+      "y": -623.7
     },
     {
       "id": "toe",
@@ -3022,8 +3022,8 @@
       "groupId": "sb3_med",
       "isCenter": false,
       "cefr": "B1",
-      "x": 539.1,
-      "y": -423.8
+      "x": 1075.4,
+      "y": -760.7
     },
     {
       "id": "tongue",
@@ -3042,8 +3042,8 @@
       "groupId": "sb3_med",
       "isCenter": false,
       "cefr": "B1",
-      "x": 922.8,
-      "y": -133.8
+      "x": 1145.6,
+      "y": -688.3
     },
     {
       "id": "treat",
@@ -3051,7 +3051,7 @@
       "phonetic": "/triːt/",
       "phoneticUs": "/triːt/",
       "phoneticUk": "/triːt/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 对待；款待；治疗；n. 款待；乐事；请客",
       "meanings": [
         {
@@ -3066,8 +3066,8 @@
       "groupId": "sb3_med",
       "isCenter": false,
       "cefr": "B1",
-      "x": 216.4,
-      "y": -581
+      "x": 552.3,
+      "y": -197
     },
     {
       "id": "treatment",
@@ -3086,8 +3086,8 @@
       "groupId": "sb3_med",
       "isCenter": true,
       "cefr": "B1",
-      "x": 761.7,
-      "y": -546.7
+      "x": 684.6,
+      "y": -558
     },
     {
       "id": "unconscious",
@@ -3105,9 +3105,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1047.5,
-      "y": -836.7
+      "cefr": "B2",
+      "x": 547.1,
+      "y": -830.9
     },
     {
       "id": "vaccinate",
@@ -3125,9 +3125,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 310.6,
-      "y": -820.6
+      "cefr": "B2",
+      "x": 61.4,
+      "y": -770.4
     },
     {
       "id": "vaccination",
@@ -3145,9 +3145,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 267.6,
-      "y": -892.3
+      "cefr": "B2",
+      "x": -11.9,
+      "y": -696.4
     },
     {
       "id": "vaccine",
@@ -3165,9 +3165,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 542.6,
-      "y": -753.7
+      "cefr": "B2",
+      "x": 273.7,
+      "y": -584.5
     },
     {
       "id": "wound",
@@ -3175,7 +3175,7 @@
       "phonetic": "/wuːnd/",
       "phoneticUs": "/wuːnd/",
       "phoneticUk": "/wuːnd/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 伤口；创伤；v. 使受伤",
       "meanings": [
         {
@@ -3189,9 +3189,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 204.7,
-      "y": -489.2
+      "cefr": "B2",
+      "x": 523.6,
+      "y": -282.4
     },
     {
       "id": "wrist",
@@ -3209,9 +3209,9 @@
       ],
       "groupId": "sb3_med",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 452.2,
-      "y": -354.2
+      "cefr": "B2",
+      "x": 1150.1,
+      "y": -861.9
     },
     {
       "id": "alcohol",
@@ -3230,8 +3230,8 @@
       "groupId": "sb3_diet",
       "isCenter": false,
       "cefr": "B1",
-      "x": 2395.8,
-      "y": -756.6
+      "x": 2440.6,
+      "y": -585.7
     },
     {
       "id": "alcoholic",
@@ -3250,8 +3250,8 @@
       "groupId": "sb3_diet",
       "isCenter": false,
       "cefr": "B1",
-      "x": 2198.9,
-      "y": -906.4
+      "x": 2315.7,
+      "y": -508.5
     },
     {
       "id": "bake",
@@ -3270,8 +3270,8 @@
       "groupId": "sb3_diet",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1994.7,
-      "y": -442
+      "x": 1913.5,
+      "y": -826
     },
     {
       "id": "balanced",
@@ -3289,9 +3289,9 @@
       ],
       "groupId": "sb3_diet",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2268.3,
-      "y": -532
+      "cefr": "B2",
+      "x": 2313.4,
+      "y": -627.2
     },
     {
       "id": "bite",
@@ -3299,7 +3299,7 @@
       "phonetic": "/baɪt/",
       "phoneticUs": "/baɪt/",
       "phoneticUk": "/baɪt/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 咬；叮；刺痛；n. 咬；一口",
       "meanings": [
         {
@@ -3314,8 +3314,8 @@
       "groupId": "sb3_diet",
       "isCenter": false,
       "cefr": "B1",
-      "x": 2340.9,
-      "y": -326.6
+      "x": 2201.6,
+      "y": -324.8
     },
     {
       "id": "chop",
@@ -3333,9 +3333,9 @@
       ],
       "groupId": "sb3_diet",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1932.2,
-      "y": -516.1
+      "cefr": "B2",
+      "x": 1637.5,
+      "y": -846
     },
     {
       "id": "consume",
@@ -3354,8 +3354,8 @@
       "groupId": "sb3_diet",
       "isCenter": false,
       "cefr": "B1",
-      "x": 2190.2,
-      "y": -731.9
+      "x": 2228.8,
+      "y": -690.4
     },
     {
       "id": "consumer",
@@ -3374,8 +3374,8 @@
       "groupId": "sb3_diet",
       "isCenter": false,
       "cefr": "B1",
-      "x": 2484.2,
-      "y": -531.2
+      "x": 2384.7,
+      "y": -787.7
     },
     {
       "id": "dairy",
@@ -3383,7 +3383,7 @@
       "phonetic": "/ˈderi/",
       "phoneticUs": "/ˈderi/",
       "phoneticUk": "/ˈdeəri/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 奶制的；乳品的；n. 乳品店；奶牛场",
       "meanings": [
         {
@@ -3397,9 +3397,9 @@
       ],
       "groupId": "sb3_diet",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2090.7,
-      "y": -818.6
+      "cefr": "B2",
+      "x": 1974.6,
+      "y": -686.1
     },
     {
       "id": "drunk",
@@ -3418,8 +3418,8 @@
       "groupId": "sb3_diet",
       "isCenter": false,
       "cefr": "B1",
-      "x": 2350.2,
-      "y": -860.6
+      "x": 2144.8,
+      "y": -503
     },
     {
       "id": "flavour",
@@ -3437,9 +3437,9 @@
       ],
       "groupId": "sb3_diet",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2283.2,
-      "y": -246.3
+      "cefr": "B2",
+      "x": 1816.7,
+      "y": -491.7
     },
     {
       "id": "flour",
@@ -3458,8 +3458,8 @@
       "groupId": "sb3_diet",
       "isCenter": false,
       "cefr": "B1",
-      "x": 2169.1,
-      "y": -212.2
+      "x": 2061.5,
+      "y": -292.7
     },
     {
       "id": "fry",
@@ -3478,8 +3478,8 @@
       "groupId": "sb3_diet",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1897.8,
-      "y": -623.5
+      "x": 1509.3,
+      "y": -783.6
     },
     {
       "id": "grain",
@@ -3498,8 +3498,8 @@
       "groupId": "sb3_diet",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1960.5,
-      "y": -862
+      "x": 1865.6,
+      "y": -745.3
     },
     {
       "id": "grocery",
@@ -3517,9 +3517,9 @@
       ],
       "groupId": "sb3_diet",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2428.5,
-      "y": -413.2
+      "cefr": "B2",
+      "x": 2542.4,
+      "y": -671
     },
     {
       "id": "herb",
@@ -3537,9 +3537,9 @@
       ],
       "groupId": "sb3_diet",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2050.2,
-      "y": -187.2
+      "cefr": "B2",
+      "x": 1935.2,
+      "y": -285.8
     },
     {
       "id": "ingredient",
@@ -3558,8 +3558,8 @@
       "groupId": "sb3_diet",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1770,
-      "y": -464.2
+      "x": 1739.8,
+      "y": -687.3
     },
     {
       "id": "medication",
@@ -3577,9 +3577,9 @@
       ],
       "groupId": "sb3_diet",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1993,
-      "y": -752.9
+      "cefr": "B2",
+      "x": 2191.7,
+      "y": -569.1
     },
     {
       "id": "mineral",
@@ -3597,9 +3597,9 @@
       ],
       "groupId": "sb3_diet",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1846.6,
-      "y": -922.7
+      "cefr": "B2",
+      "x": 1619.1,
+      "y": -738.8
     },
     {
       "id": "mix",
@@ -3607,7 +3607,7 @@
       "phonetic": "/mɪks/",
       "phoneticUs": "/mɪks/",
       "phoneticUk": "/mɪks/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 混合；调配；融合；n. 混合物；组合",
       "meanings": [
         {
@@ -3622,8 +3622,8 @@
       "groupId": "sb3_diet",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1704.8,
-      "y": -301.5
+      "x": 1694.3,
+      "y": -513.6
     },
     {
       "id": "mixture",
@@ -3642,8 +3642,8 @@
       "groupId": "sb3_diet",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1514.1,
-      "y": -206.6
+      "x": 1477.5,
+      "y": -423.9
     },
     {
       "id": "nutrition",
@@ -3661,9 +3661,9 @@
       ],
       "groupId": "sb3_diet",
       "isCenter": true,
-      "cefr": "B1",
-      "x": 2041.9,
-      "y": -582.8
+      "cefr": "B2",
+      "x": 1993.5,
+      "y": -598.1
     },
     {
       "id": "organic",
@@ -3681,9 +3681,9 @@
       ],
       "groupId": "sb3_diet",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2104,
-      "y": -370.9
+      "cefr": "B2",
+      "x": 2015.5,
+      "y": -452.9
     },
     {
       "id": "pan",
@@ -3702,8 +3702,8 @@
       "groupId": "sb3_diet",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1787.4,
-      "y": -602.7
+      "x": 1779.3,
+      "y": -866.2
     },
     {
       "id": "pill",
@@ -3721,9 +3721,9 @@
       ],
       "groupId": "sb3_diet",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2055.3,
-      "y": -931.7
+      "cefr": "B2",
+      "x": 2131.2,
+      "y": -398.8
     },
     {
       "id": "portion",
@@ -3741,9 +3741,9 @@
       ],
       "groupId": "sb3_diet",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2229.1,
-      "y": -368.9
+      "cefr": "B2",
+      "x": 2451.7,
+      "y": -477
     },
     {
       "id": "pot",
@@ -3762,8 +3762,8 @@
       "groupId": "sb3_diet",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1676.1,
-      "y": -627.3
+      "x": 1596.8,
+      "y": -617
     },
     {
       "id": "protein",
@@ -3781,9 +3781,9 @@
       ],
       "groupId": "sb3_diet",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1855,
-      "y": -735.4
+      "cefr": "B2",
+      "x": 1754.5,
+      "y": -600
     },
     {
       "id": "raw",
@@ -3801,9 +3801,9 @@
       ],
       "groupId": "sb3_diet",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1913.8,
-      "y": -225
+      "cefr": "B2",
+      "x": 2115.5,
+      "y": -653
     },
     {
       "id": "slice",
@@ -3811,7 +3811,7 @@
       "phonetic": "/slaɪs/",
       "phoneticUs": "/slaɪs/",
       "phoneticUk": "/slaɪs/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 切片；n. 薄片",
       "meanings": [
         {
@@ -3826,8 +3826,8 @@
       "groupId": "sb3_diet",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1567.5,
-      "y": -556.1
+      "x": 1500.1,
+      "y": -557
     },
     {
       "id": "spice",
@@ -3845,9 +3845,9 @@
       ],
       "groupId": "sb3_diet",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1932.2,
-      "y": -298.3
+      "cefr": "B2",
+      "x": 1865.9,
+      "y": -569.5
     },
     {
       "id": "spicy",
@@ -3866,8 +3866,8 @@
       "groupId": "sb3_diet",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1869,
-      "y": -376.7
+      "x": 1807.7,
+      "y": -351.5
     },
     {
       "id": "tin",
@@ -3886,8 +3886,8 @@
       "groupId": "sb3_diet",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1546.6,
-      "y": -454.3
+      "x": 1489.1,
+      "y": -683.7
     },
     {
       "id": "vitamin",
@@ -3905,9 +3905,9 @@
       ],
       "groupId": "sb3_diet",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1725,
-      "y": -876
+      "cefr": "B2",
+      "x": 1752.7,
+      "y": -775.1
     },
     {
       "id": "well-being",
@@ -3925,9 +3925,9 @@
       ],
       "groupId": "sb3_diet",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1632.4,
-      "y": -804.2
+      "cefr": "B2",
+      "x": 1673.7,
+      "y": -416.4
     },
     {
       "id": "wheat",
@@ -3945,9 +3945,9 @@
       ],
       "groupId": "sb3_diet",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1636.5,
-      "y": -716.8
+      "cefr": "B2",
+      "x": 1587.4,
+      "y": -484.6
     },
     {
       "id": "accommodate",
@@ -3965,9 +3965,9 @@
       ],
       "groupId": "sb3_build",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2435.9,
-      "y": 654.6
+      "cefr": "B2",
+      "x": -2334.3,
+      "y": 737
     },
     {
       "id": "accommodation",
@@ -3986,8 +3986,8 @@
       "groupId": "sb3_build",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2542.6,
-      "y": 819.2
+      "x": -2309.4,
+      "y": 962.3
     },
     {
       "id": "aspect",
@@ -4005,9 +4005,9 @@
       ],
       "groupId": "sb3_build",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2553.9,
-      "y": 650.8
+      "cefr": "B2",
+      "x": -2054,
+      "y": 741.8
     },
     {
       "id": "basement",
@@ -4025,9 +4025,9 @@
       ],
       "groupId": "sb3_build",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1722.2,
-      "y": 615.4
+      "cefr": "B2",
+      "x": -2520.3,
+      "y": 731
     },
     {
       "id": "block",
@@ -4035,7 +4035,7 @@
       "phonetic": "/blɑːk/",
       "phoneticUs": "/blɑːk/",
       "phoneticUk": "/blɒk/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 街区；木块；石块；v. 阻塞；阻挡；封锁",
       "meanings": [
         {
@@ -4050,8 +4050,8 @@
       "groupId": "sb3_build",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2455.5,
-      "y": 742.6
+      "x": -2128.6,
+      "y": 815.8
     },
     {
       "id": "ceiling",
@@ -4070,8 +4070,8 @@
       "groupId": "sb3_build",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1848.1,
-      "y": 604
+      "x": -2445.7,
+      "y": 678.1
     },
     {
       "id": "central",
@@ -4090,8 +4090,8 @@
       "groupId": "sb3_build",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2479.9,
-      "y": 518.8
+      "x": -2364.2,
+      "y": 508.2
     },
     {
       "id": "construct",
@@ -4109,9 +4109,9 @@
       ],
       "groupId": "sb3_build",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2223,
-      "y": 412.5
+      "cefr": "B2",
+      "x": -2327.5,
+      "y": 433.6
     },
     {
       "id": "construction",
@@ -4129,9 +4129,9 @@
       ],
       "groupId": "sb3_build",
       "isCenter": true,
-      "cefr": "B1",
-      "x": -2146.5,
-      "y": 486.2
+      "cefr": "B2",
+      "x": -1990,
+      "y": 613.2
     },
     {
       "id": "corridor",
@@ -4149,9 +4149,9 @@
       ],
       "groupId": "sb3_build",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1830.4,
-      "y": 449.9
+      "cefr": "B2",
+      "x": -2202.3,
+      "y": 755.3
     },
     {
       "id": "cottage",
@@ -4170,8 +4170,8 @@
       "groupId": "sb3_build",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2168.9,
-      "y": 225.7
+      "x": -2226.7,
+      "y": 475.1
     },
     {
       "id": "covered",
@@ -4190,8 +4190,8 @@
       "groupId": "sb3_build",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1598.8,
-      "y": 361.1
+      "x": -2156.7,
+      "y": 985.7
     },
     {
       "id": "crack",
@@ -4199,7 +4199,7 @@
       "phonetic": "/kræk/",
       "phoneticUs": "/kræk/",
       "phoneticUk": "/kræk/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 裂缝；裂纹；爆裂声；v. 破裂；砸开；破解",
       "meanings": [
         {
@@ -4213,9 +4213,9 @@
       ],
       "groupId": "sb3_build",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1887.9,
-      "y": 379
+      "cefr": "B2",
+      "x": -1959.4,
+      "y": 413.6
     },
     {
       "id": "deck",
@@ -4233,9 +4233,9 @@
       ],
       "groupId": "sb3_build",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1723.8,
-      "y": 319.6
+      "cefr": "B2",
+      "x": -2061.2,
+      "y": 917.9
     },
     {
       "id": "decorate",
@@ -4254,8 +4254,8 @@
       "groupId": "sb3_build",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2002.2,
-      "y": 424.1
+      "x": -2136.2,
+      "y": 592.9
     },
     {
       "id": "decoration",
@@ -4273,9 +4273,9 @@
       ],
       "groupId": "sb3_build",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2441.8,
-      "y": 431
+      "cefr": "B2",
+      "x": -2191.8,
+      "y": 390.4
     },
     {
       "id": "development",
@@ -4294,8 +4294,8 @@
       "groupId": "sb3_build",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2654.9,
-      "y": 535.8
+      "x": -2493.9,
+      "y": 470.8
     },
     {
       "id": "dig",
@@ -4313,9 +4313,9 @@
       ],
       "groupId": "sb3_build",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1877.9,
-      "y": 304.7
+      "cefr": "B2",
+      "x": -1638,
+      "y": 640.7
     },
     {
       "id": "dirt",
@@ -4334,8 +4334,8 @@
       "groupId": "sb3_build",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2252,
-      "y": 551.8
+      "x": -2114.2,
+      "y": 672.1
     },
     {
       "id": "draft",
@@ -4353,9 +4353,9 @@
       ],
       "groupId": "sb3_build",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1898.1,
-      "y": 197.1
+      "cefr": "B2",
+      "x": -1811.8,
+      "y": 396.4
     },
     {
       "id": "dump",
@@ -4373,9 +4373,9 @@
       ],
       "groupId": "sb3_build",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1853.3,
-      "y": 128.2
+      "cefr": "B2",
+      "x": -1659.2,
+      "y": 423.3
     },
     {
       "id": "entrance",
@@ -4394,8 +4394,8 @@
       "groupId": "sb3_build",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1766.1,
-      "y": 246.5
+      "x": -1975.3,
+      "y": 846.9
     },
     {
       "id": "estate",
@@ -4413,9 +4413,9 @@
       ],
       "groupId": "sb3_build",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2293.1,
-      "y": 176.5
+      "cefr": "B2",
+      "x": -2294.2,
+      "y": 318.9
     },
     {
       "id": "exit",
@@ -4423,7 +4423,7 @@
       "phonetic": "/ˈeɡzɪt/",
       "phoneticUs": "/ˈeɡzɪt/",
       "phoneticUk": "/ˈeksɪt/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 出口；退场；v. 退出；离开",
       "meanings": [
         {
@@ -4437,9 +4437,9 @@
       ],
       "groupId": "sb3_build",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1687.9,
-      "y": 515.6
+      "cefr": "B2",
+      "x": -2176.3,
+      "y": 910.4
     },
     {
       "id": "facility",
@@ -4457,9 +4457,9 @@
       ],
       "groupId": "sb3_build",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2346.2,
-      "y": 99
+      "cefr": "B2",
+      "x": -2262.9,
+      "y": 235
     },
     {
       "id": "fence",
@@ -4478,8 +4478,8 @@
       "groupId": "sb3_build",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1940.5,
-      "y": 832
+      "x": -1847.8,
+      "y": 837
     },
     {
       "id": "fixed",
@@ -4498,8 +4498,8 @@
       "groupId": "sb3_build",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2311.6,
-      "y": 473.9
+      "x": -2262,
+      "y": 818
     },
     {
       "id": "foundation",
@@ -4517,9 +4517,9 @@
       ],
       "groupId": "sb3_build",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2376,
-      "y": 583.2
+      "cefr": "B2",
+      "x": -2260.2,
+      "y": 611.5
     },
     {
       "id": "framework",
@@ -4537,9 +4537,9 @@
       ],
       "groupId": "sb3_build",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2570.2,
-      "y": 465.3
+      "cefr": "B2",
+      "x": -2435.4,
+      "y": 790.9
     },
     {
       "id": "garage",
@@ -4558,8 +4558,8 @@
       "groupId": "sb3_build",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1589.8,
-      "y": 577
+      "x": -2367.4,
+      "y": 859.7
     },
     {
       "id": "greenhouse",
@@ -4577,9 +4577,9 @@
       ],
       "groupId": "sb3_build",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1823.6,
-      "y": 769.7
+      "cefr": "B2",
+      "x": -1738.7,
+      "y": 906.1
     },
     {
       "id": "heating",
@@ -4598,8 +4598,8 @@
       "groupId": "sb3_build",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2010.9,
-      "y": 219.7
+      "x": -2048.2,
+      "y": 539.6
     },
     {
       "id": "household",
@@ -4617,9 +4617,9 @@
       ],
       "groupId": "sb3_build",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2632,
-      "y": 322.6
+      "cefr": "B2",
+      "x": -2189.6,
+      "y": 158.5
     },
     {
       "id": "housing",
@@ -4637,9 +4637,9 @@
       ],
       "groupId": "sb3_build",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2600.5,
-      "y": 243
+      "cefr": "B2",
+      "x": -2096.4,
+      "y": 219.6
     },
     {
       "id": "indoor",
@@ -4658,8 +4658,8 @@
       "groupId": "sb3_build",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2211.2,
-      "y": 332.7
+      "x": -1932.9,
+      "y": 469.4
     },
     {
       "id": "indoors",
@@ -4678,8 +4678,8 @@
       "groupId": "sb3_build",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2361.4,
-      "y": 369.6
+      "x": -2162.7,
+      "y": 528.5
     },
     {
       "id": "infrastructure",
@@ -4697,9 +4697,9 @@
       ],
       "groupId": "sb3_build",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2604.7,
-      "y": 412.7
+      "cefr": "B2",
+      "x": -2451.1,
+      "y": 386.4
     },
     {
       "id": "isolated",
@@ -4717,9 +4717,9 @@
       ],
       "groupId": "sb3_build",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2063.5,
-      "y": 872.7
+      "cefr": "B2",
+      "x": -1602.1,
+      "y": 850.6
     },
     {
       "id": "lighting",
@@ -4737,9 +4737,9 @@
       ],
       "groupId": "sb3_build",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2483.1,
-      "y": 347.6
+      "cefr": "B2",
+      "x": -2129.6,
+      "y": 300.7
     },
     {
       "id": "mess",
@@ -4758,8 +4758,8 @@
       "groupId": "sb3_build",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2193.3,
-      "y": 148.3
+      "x": -2095.5,
+      "y": 453
     },
     {
       "id": "monument",
@@ -4777,9 +4777,9 @@
       ],
       "groupId": "sb3_build",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2580.1,
-      "y": 165.2
+      "cefr": "B2",
+      "x": -1979.9,
+      "y": 166.4
     },
     {
       "id": "neat",
@@ -4797,9 +4797,9 @@
       ],
       "groupId": "sb3_build",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2421.7,
-      "y": 217.1
+      "cefr": "B2",
+      "x": -1963.3,
+      "y": 288.1
     },
     {
       "id": "neighbourhood",
@@ -4818,8 +4818,8 @@
       "groupId": "sb3_build",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2368.9,
-      "y": 291.1
+      "x": -2049.8,
+      "y": 355
     },
     {
       "id": "old-fashioned",
@@ -4838,8 +4838,8 @@
       "groupId": "sb3_build",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2719.8,
-      "y": 777.6
+      "x": -2455.7,
+      "y": 911.9
     },
     {
       "id": "outdoor",
@@ -4858,8 +4858,8 @@
       "groupId": "sb3_build",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2072.1,
-      "y": 691.8
+      "x": -1717.9,
+      "y": 714.5
     },
     {
       "id": "outdoors",
@@ -4878,8 +4878,8 @@
       "groupId": "sb3_build",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1867.4,
-      "y": 690.3
+      "x": -1496.7,
+      "y": 701.3
     },
     {
       "id": "outer",
@@ -4897,9 +4897,9 @@
       ],
       "groupId": "sb3_build",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1978.7,
-      "y": 547.8
+      "cefr": "B2",
+      "x": -1475.4,
+      "y": 784.7
     },
     {
       "id": "rebuild",
@@ -4917,9 +4917,9 @@
       ],
       "groupId": "sb3_build",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1970.2,
-      "y": 100.6
+      "cefr": "B2",
+      "x": -1837.3,
+      "y": 327.7
     },
     {
       "id": "rent",
@@ -4927,7 +4927,7 @@
       "phonetic": "/rent/",
       "phoneticUs": "/rent/",
       "phoneticUk": "/rent/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 租金；房租；v. 租用；出租",
       "meanings": [
         {
@@ -4942,8 +4942,8 @@
       "groupId": "sb3_build",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2464.3,
-      "y": 126.7
+      "x": -1855.6,
+      "y": 221.2
     },
     {
       "id": "restore",
@@ -4961,9 +4961,9 @@
       ],
       "groupId": "sb3_build",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2064.6,
-      "y": 287.6
+      "cefr": "B2",
+      "x": -1775.4,
+      "y": 517.7
     },
     {
       "id": "ruin",
@@ -4971,7 +4971,7 @@
       "phonetic": "/ˈruːɪn/",
       "phoneticUs": "/ˈruːɪn/",
       "phoneticUk": "/ˈruːɪn/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 毁坏；破坏；n. 废墟；毁灭",
       "meanings": [
         {
@@ -4985,9 +4985,9 @@
       ],
       "groupId": "sb3_build",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2076.9,
-      "y": 143.9
+      "cefr": "B2",
+      "x": -1559.2,
+      "y": 396.6
     },
     {
       "id": "shelter",
@@ -4995,7 +4995,7 @@
       "phonetic": "/ˈʃeltər/",
       "phoneticUs": "/ˈʃeltər/",
       "phoneticUk": "/ˈʃeltə/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 庇护；护佑；n. 避难所",
       "meanings": [
         {
@@ -5009,9 +5009,9 @@
       ],
       "groupId": "sb3_build",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2385.7,
-      "y": 832.4
+      "cefr": "B2",
+      "x": -2556.9,
+      "y": 851.4
     },
     {
       "id": "signature",
@@ -5029,9 +5029,9 @@
       ],
       "groupId": "sb3_build",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2139.2,
-      "y": 75.8
+      "cefr": "B2",
+      "x": -1693.6,
+      "y": 336.8
     },
     {
       "id": "silent",
@@ -5050,8 +5050,8 @@
       "groupId": "sb3_build",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2713.2,
-      "y": 651.6
+      "x": -2516.8,
+      "y": 567.2
     },
     {
       "id": "stuff",
@@ -5059,7 +5059,7 @@
       "phonetic": "/stʌf/",
       "phoneticUs": "/stʌf/",
       "phoneticUk": "/stʌf/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 东西；物品；材料；v. 填满；塞进",
       "meanings": [
         {
@@ -5074,8 +5074,8 @@
       "groupId": "sb3_build",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2614.4,
-      "y": 722.3
+      "x": -2622.3,
+      "y": 785.6
     },
     {
       "id": "surround",
@@ -5093,9 +5093,9 @@
       ],
       "groupId": "sb3_build",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2198.4,
-      "y": 836.1
+      "cefr": "B2",
+      "x": -1634.8,
+      "y": 545.2
     },
     {
       "id": "surrounding",
@@ -5113,9 +5113,9 @@
       ],
       "groupId": "sb3_build",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2161.9,
-      "y": 1004.7
+      "cefr": "B2",
+      "x": -1413,
+      "y": 446.8
     },
     {
       "id": "tank",
@@ -5133,9 +5133,9 @@
       ],
       "groupId": "sb3_build",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1599.5,
-      "y": 445
+      "cefr": "B2",
+      "x": -2357.4,
+      "y": 655.6
     },
     {
       "id": "tight",
@@ -5154,8 +5154,8 @@
       "groupId": "sb3_build",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2597.5,
-      "y": 588.2
+      "x": -2573.1,
+      "y": 645.9
     },
     {
       "id": "treasure",
@@ -5173,9 +5173,9 @@
       ],
       "groupId": "sb3_build",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2708.8,
-      "y": 483
+      "cefr": "B2",
+      "x": -2397.9,
+      "y": 585.1
     },
     {
       "id": "yard",
@@ -5194,8 +5194,8 @@
       "groupId": "sb3_build",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2273.5,
-      "y": 739.5
+      "x": -1509.6,
+      "y": 610
     },
     {
       "id": "alarm",
@@ -5203,7 +5203,7 @@
       "phonetic": "/əˈlɑːrm/",
       "phoneticUs": "/əˈlɑːrm/",
       "phoneticUk": "/əˈlɑːm/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 警报；闹钟；惊恐；v. 使惊恐；向……报警",
       "meanings": [
         {
@@ -5218,8 +5218,8 @@
       "groupId": "sb3_item",
       "isCenter": false,
       "cefr": "B1",
-      "x": -185.1,
-      "y": 450
+      "x": -118.3,
+      "y": 494.2
     },
     {
       "id": "attachment",
@@ -5237,9 +5237,9 @@
       ],
       "groupId": "sb3_item",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -167.4,
-      "y": 353.4
+      "cefr": "B2",
+      "x": -117.8,
+      "y": 397.8
     },
     {
       "id": "basket",
@@ -5257,9 +5257,9 @@
       ],
       "groupId": "sb3_item",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -310.6,
-      "y": 600.3
+      "cefr": "B2",
+      "x": -227.2,
+      "y": 560.3
     },
     {
       "id": "battery",
@@ -5278,8 +5278,8 @@
       "groupId": "sb3_item",
       "isCenter": false,
       "cefr": "B1",
-      "x": -406.1,
-      "y": 691.7
+      "x": -243.4,
+      "y": 678.5
     },
     {
       "id": "bell",
@@ -5298,8 +5298,8 @@
       "groupId": "sb3_item",
       "isCenter": false,
       "cefr": "B1",
-      "x": -572.4,
-      "y": 697.6
+      "x": -514.3,
+      "y": 714.6
     },
     {
       "id": "brick",
@@ -5317,9 +5317,9 @@
       ],
       "groupId": "sb3_item",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -797.4,
-      "y": 709.1
+      "cefr": "B2",
+      "x": -781.6,
+      "y": 744.4
     },
     {
       "id": "cable",
@@ -5337,9 +5337,9 @@
       ],
       "groupId": "sb3_item",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -430.5,
-      "y": 612.6
+      "cefr": "B2",
+      "x": -348.5,
+      "y": 745.1
     },
     {
       "id": "candle",
@@ -5357,9 +5357,9 @@
       ],
       "groupId": "sb3_item",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -494.4,
-      "y": 875.6
+      "cefr": "B2",
+      "x": -445.7,
+      "y": 898.8
     },
     {
       "id": "chain",
@@ -5367,7 +5367,7 @@
       "phonetic": "/tʃeɪn/",
       "phoneticUs": "/tʃeɪn/",
       "phoneticUk": "/tʃeɪn/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 链条；连锁店；一系列；v. 用链条拴住",
       "meanings": [
         {
@@ -5382,8 +5382,8 @@
       "groupId": "sb3_item",
       "isCenter": false,
       "cefr": "B1",
-      "x": -865.4,
-      "y": 389.8
+      "x": -838,
+      "y": 608.1
     },
     {
       "id": "circuit",
@@ -5401,9 +5401,9 @@
       ],
       "groupId": "sb3_item",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -626.3,
-      "y": 618.7
+      "cefr": "B2",
+      "x": -493.3,
+      "y": 612.1
     },
     {
       "id": "clip",
@@ -5421,9 +5421,9 @@
       ],
       "groupId": "sb3_item",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -827.3,
-      "y": 320.2
+      "cefr": "B2",
+      "x": -814.6,
+      "y": 421.5
     },
     {
       "id": "coloured",
@@ -5442,8 +5442,8 @@
       "groupId": "sb3_item",
       "isCenter": false,
       "cefr": "B1",
-      "x": -618.5,
-      "y": 857.2
+      "x": -566.3,
+      "y": 867.5
     },
     {
       "id": "component",
@@ -5461,9 +5461,9 @@
       ],
       "groupId": "sb3_item",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -216.5,
-      "y": 267.9
+      "cefr": "B2",
+      "x": -153.6,
+      "y": 302.7
     },
     {
       "id": "console",
@@ -5481,9 +5481,9 @@
       ],
       "groupId": "sb3_item",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -594.2,
-      "y": 409.7
+      "cefr": "B2",
+      "x": -337.1,
+      "y": 613.5
     },
     {
       "id": "container",
@@ -5502,8 +5502,8 @@
       "groupId": "sb3_item",
       "isCenter": false,
       "cefr": "B1",
-      "x": -481.3,
-      "y": 457.9
+      "x": -448.9,
+      "y": 493.6
     },
     {
       "id": "curtain",
@@ -5522,8 +5522,8 @@
       "groupId": "sb3_item",
       "isCenter": false,
       "cefr": "B1",
-      "x": -364,
-      "y": 821.8
+      "x": -323,
+      "y": 841.6
     },
     {
       "id": "dust",
@@ -5542,8 +5542,8 @@
       "groupId": "sb3_item",
       "isCenter": false,
       "cefr": "B1",
-      "x": -755,
-      "y": 890.2
+      "x": -687.2,
+      "y": 926.9
     },
     {
       "id": "electronics",
@@ -5561,9 +5561,9 @@
       ],
       "groupId": "sb3_item",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -426,
-      "y": 374.8
+      "cefr": "B2",
+      "x": -365.9,
+      "y": 421.5
     },
     {
       "id": "envelope",
@@ -5581,9 +5581,9 @@
       ],
       "groupId": "sb3_item",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -272.2,
-      "y": 521
+      "cefr": "B2",
+      "x": -235.1,
+      "y": 474.1
     },
     {
       "id": "hook",
@@ -5591,7 +5591,7 @@
       "phonetic": "/hʊk/",
       "phoneticUs": "/hʊk/",
       "phoneticUk": "/hʊk/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 挂钩；鱼钩；v. 勾住；钩住吸引",
       "meanings": [
         {
@@ -5605,9 +5605,9 @@
       ],
       "groupId": "sb3_item",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -938.2,
-      "y": 290
+      "cefr": "B2",
+      "x": -836.4,
+      "y": 327.2
     },
     {
       "id": "iron",
@@ -5615,7 +5615,7 @@
       "phonetic": "/ˈaɪərn/",
       "phoneticUs": "/ˈaɪərn/",
       "phoneticUk": "/ˈaɪən/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 铁；熨斗；v. 熨烫；烫平",
       "meanings": [
         {
@@ -5630,8 +5630,8 @@
       "groupId": "sb3_item",
       "isCenter": false,
       "cefr": "B1",
-      "x": -907.9,
-      "y": 897.2
+      "x": -898.2,
+      "y": 909.7
     },
     {
       "id": "keyboard",
@@ -5650,8 +5650,8 @@
       "groupId": "sb3_item",
       "isCenter": false,
       "cefr": "B1",
-      "x": -287.7,
-      "y": 184
+      "x": -296.6,
+      "y": 235.9
     },
     {
       "id": "kit",
@@ -5669,9 +5669,9 @@
       ],
       "groupId": "sb3_item",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -365.3,
-      "y": 247.3
+      "cefr": "B2",
+      "x": -422.6,
+      "y": 277
     },
     {
       "id": "ladder",
@@ -5689,9 +5689,9 @@
       ],
       "groupId": "sb3_item",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -996,
-      "y": 771.5
+      "cefr": "B2",
+      "x": -969.5,
+      "y": 822.4
     },
     {
       "id": "lens",
@@ -5709,9 +5709,9 @@
       ],
       "groupId": "sb3_item",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -717.3,
-      "y": 303.1
+      "cefr": "B2",
+      "x": -709,
+      "y": 362.7
     },
     {
       "id": "motor",
@@ -5719,7 +5719,7 @@
       "phonetic": "/ˈmoʊtər/",
       "phoneticUs": "/ˈmoʊtər/",
       "phoneticUk": "/ˈməʊtə/",
-      "pos": "n.",
+      "pos": "n. / adj.",
       "meaning": "n. 发动机；马达；adj. 机动车的；驱动的",
       "meanings": [
         {
@@ -5733,9 +5733,9 @@
       ],
       "groupId": "sb3_item",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -488.5,
-      "y": 766.2
+      "cefr": "B2",
+      "x": -503.8,
+      "y": 440.5
     },
     {
       "id": "needle",
@@ -5754,8 +5754,8 @@
       "groupId": "sb3_item",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1045.6,
-      "y": 268.7
+      "x": -949.4,
+      "y": 287.9
     },
     {
       "id": "net",
@@ -5763,7 +5763,7 @@
       "phonetic": "/net/",
       "phoneticUs": "/net/",
       "phoneticUk": "/net/",
-      "pos": "n.",
+      "pos": "n. / adj.",
       "meaning": "n. 网；球网；互联网；adj. 净的；纯的",
       "meanings": [
         {
@@ -5778,8 +5778,8 @@
       "groupId": "sb3_item",
       "isCenter": false,
       "cefr": "B1",
-      "x": -747.5,
-      "y": 794
+      "x": -690.4,
+      "y": 814.5
     },
     {
       "id": "packet",
@@ -5797,9 +5797,9 @@
       ],
       "groupId": "sb3_item",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -483.4,
-      "y": 301.2
+      "cefr": "B2",
+      "x": -376.4,
+      "y": 348.3
     },
     {
       "id": "pile",
@@ -5807,7 +5807,7 @@
       "phonetic": "/paɪl/",
       "phoneticUs": "/paɪl/",
       "phoneticUk": "/paɪl/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 一堆；一摞；v. 堆放；堆积",
       "meanings": [
         {
@@ -5821,9 +5821,9 @@
       ],
       "groupId": "sb3_item",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -876.5,
-      "y": 827.2
+      "cefr": "B2",
+      "x": -793,
+      "y": 893.8
     },
     {
       "id": "pin",
@@ -5831,7 +5831,7 @@
       "phonetic": "/pɪn/",
       "phoneticUs": "/pɪn/",
       "phoneticUk": "/pɪn/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 大头针；别针；胸针；v. 用针别住；固定",
       "meanings": [
         {
@@ -5846,8 +5846,8 @@
       "groupId": "sb3_item",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1167.9,
-      "y": 332.2
+      "x": -1069.4,
+      "y": 324.5
     },
     {
       "id": "pipe",
@@ -5866,8 +5866,8 @@
       "groupId": "sb3_item",
       "isCenter": false,
       "cefr": "B1",
-      "x": -295,
-      "y": 383.8
+      "x": -278.1,
+      "y": 336.1
     },
     {
       "id": "remote",
@@ -5886,8 +5886,8 @@
       "groupId": "sb3_item",
       "isCenter": false,
       "cefr": "B1",
-      "x": -488.3,
-      "y": 183.2
+      "x": -513.4,
+      "y": 217.3
     },
     {
       "id": "robot",
@@ -5906,8 +5906,8 @@
       "groupId": "sb3_item",
       "isCenter": false,
       "cefr": "B1",
-      "x": -851.3,
-      "y": 473.5
+      "x": -595.9,
+      "y": 501.7
     },
     {
       "id": "rope",
@@ -5926,8 +5926,8 @@
       "groupId": "sb3_item",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1202.5,
-      "y": 490.4
+      "x": -1153.5,
+      "y": 546.7
     },
     {
       "id": "sensor",
@@ -5945,9 +5945,9 @@
       ],
       "groupId": "sb3_item",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -437.5,
-      "y": 532.5
+      "cefr": "B2",
+      "x": -716.6,
+      "y": 490.7
     },
     {
       "id": "sharp",
@@ -5966,8 +5966,8 @@
       "groupId": "sb3_item",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1006.8,
-      "y": 669
+      "x": -989.5,
+      "y": 722.6
     },
     {
       "id": "shelf",
@@ -5986,8 +5986,8 @@
       "groupId": "sb3_item",
       "isCenter": false,
       "cefr": "B1",
-      "x": -704.3,
-      "y": 380.8
+      "x": -477.4,
+      "y": 368.1
     },
     {
       "id": "shell",
@@ -6006,8 +6006,8 @@
       "groupId": "sb3_item",
       "isCenter": false,
       "cefr": "B1",
-      "x": -927.7,
-      "y": 577.3
+      "x": -960.7,
+      "y": 626.2
     },
     {
       "id": "string",
@@ -6026,8 +6026,8 @@
       "groupId": "sb3_item",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1003.9,
-      "y": 453.6
+      "x": -961.5,
+      "y": 473.9
     },
     {
       "id": "substance",
@@ -6046,8 +6046,8 @@
       "groupId": "sb3_item",
       "isCenter": true,
       "cefr": "B1",
-      "x": -728.3,
-      "y": 525.7
+      "x": -689.2,
+      "y": 568.5
     },
     {
       "id": "switch",
@@ -6055,7 +6055,7 @@
       "phonetic": "/swɪtʃ/",
       "phoneticUs": "/swɪtʃ/",
       "phoneticUk": "/swɪtʃ/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 开关；转变；v. 转换；切换；开关",
       "meanings": [
         {
@@ -6070,8 +6070,8 @@
       "groupId": "sb3_item",
       "isCenter": false,
       "cefr": "B1",
-      "x": -596,
-      "y": 486.5
+      "x": -460.3,
+      "y": 789.7
     },
     {
       "id": "tap",
@@ -6089,9 +6089,9 @@
       ],
       "groupId": "sb3_item",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -586.1,
-      "y": 254.3
+      "cefr": "B2",
+      "x": -562.2,
+      "y": 333.1
     },
     {
       "id": "tube",
@@ -6110,8 +6110,8 @@
       "groupId": "sb3_item",
       "isCenter": false,
       "cefr": "B1",
-      "x": -601.1,
-      "y": 325.5
+      "x": -645.8,
+      "y": 281
     },
     {
       "id": "wire",
@@ -6129,9 +6129,9 @@
       ],
       "groupId": "sb3_item",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -712,
-      "y": 453.6
+      "cefr": "B2",
+      "x": -606.2,
+      "y": 422.3
     },
     {
       "id": "wrap",
@@ -6149,9 +6149,9 @@
       ],
       "groupId": "sb3_item",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1385.8,
-      "y": 389.2
+      "cefr": "B2",
+      "x": -1199,
+      "y": 385.1
     },
     {
       "id": "analyse",
@@ -6170,8 +6170,8 @@
       "groupId": "sb3_cog",
       "isCenter": false,
       "cefr": "B1",
-      "x": 500.3,
-      "y": 710.3
+      "x": 852.8,
+      "y": 703.5
     },
     {
       "id": "analysis",
@@ -6190,8 +6190,8 @@
       "groupId": "sb3_cog",
       "isCenter": true,
       "cefr": "B1",
-      "x": 572.6,
-      "y": 542.1
+      "x": 585.4,
+      "y": 633.9
     },
     {
       "id": "anticipate",
@@ -6209,9 +6209,9 @@
       ],
       "groupId": "sb3_cog",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1010.5,
-      "y": 663.3
+      "cefr": "B2",
+      "x": 469.3,
+      "y": 156.7
     },
     {
       "id": "apparent",
@@ -6229,9 +6229,9 @@
       ],
       "groupId": "sb3_cog",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 665.6,
-      "y": 883.3
+      "cefr": "B2",
+      "x": 1077.3,
+      "y": 841.9
     },
     {
       "id": "apparently",
@@ -6249,9 +6249,9 @@
       ],
       "groupId": "sb3_cog",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 529.7,
-      "y": 881.9
+      "cefr": "B2",
+      "x": 940.5,
+      "y": 809.3
     },
     {
       "id": "assume",
@@ -6269,9 +6269,9 @@
       ],
       "groupId": "sb3_cog",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 809.5,
-      "y": 563.1
+      "cefr": "B2",
+      "x": 588.5,
+      "y": 447.1
     },
     {
       "id": "assumption",
@@ -6289,9 +6289,9 @@
       ],
       "groupId": "sb3_cog",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1047.7,
-      "y": 827.1
+      "cefr": "B2",
+      "x": 801.5,
+      "y": 397.3
     },
     {
       "id": "awareness",
@@ -6309,9 +6309,9 @@
       ],
       "groupId": "sb3_cog",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 320.7,
-      "y": 619.1
+      "cefr": "B2",
+      "x": 422.3,
+      "y": 807.1
     },
     {
       "id": "certainty",
@@ -6329,9 +6329,9 @@
       ],
       "groupId": "sb3_cog",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 714.1,
-      "y": 291.2
+      "cefr": "B2",
+      "x": 268.4,
+      "y": 629.5
     },
     {
       "id": "conscious",
@@ -6349,9 +6349,9 @@
       ],
       "groupId": "sb3_cog",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 78.5,
-      "y": 665.3
+      "cefr": "B2",
+      "x": 152,
+      "y": 886.2
     },
     {
       "id": "consideration",
@@ -6369,9 +6369,9 @@
       ],
       "groupId": "sb3_cog",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 272.6,
-      "y": 835.5
+      "cefr": "B2",
+      "x": 596.8,
+      "y": 924.3
     },
     {
       "id": "consistent",
@@ -6389,9 +6389,9 @@
       ],
       "groupId": "sb3_cog",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 58.6,
-      "y": 586.5
+      "cefr": "B2",
+      "x": 442.5,
+      "y": 987.5
     },
     {
       "id": "consistently",
@@ -6409,9 +6409,9 @@
       ],
       "groupId": "sb3_cog",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 109.5,
-      "y": 783.8
+      "cefr": "B2",
+      "x": 293.6,
+      "y": 951.2
     },
     {
       "id": "deliberate",
@@ -6429,9 +6429,9 @@
       ],
       "groupId": "sb3_cog",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 187.6,
-      "y": 525
+      "cefr": "B2",
+      "x": 289.3,
+      "y": 851.2
     },
     {
       "id": "deliberately",
@@ -6449,9 +6449,9 @@
       ],
       "groupId": "sb3_cog",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 120.2,
-      "y": 447.3
+      "cefr": "B2",
+      "x": 117.3,
+      "y": 786.5
     },
     {
       "id": "derive",
@@ -6469,9 +6469,9 @@
       ],
       "groupId": "sb3_cog",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 323.3,
-      "y": 765.3
+      "cefr": "B2",
+      "x": 855.9,
+      "y": 887.4
     },
     {
       "id": "emphasis",
@@ -6489,9 +6489,9 @@
       ],
       "groupId": "sb3_cog",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 369.9,
-      "y": 479.8
+      "cefr": "B2",
+      "x": 349.9,
+      "y": 700
     },
     {
       "id": "emphasize",
@@ -6509,9 +6509,9 @@
       ],
       "groupId": "sb3_cog",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 158.3,
-      "y": 358.2
+      "cefr": "B2",
+      "x": 125.9,
+      "y": 697.8
     },
     {
       "id": "estimate",
@@ -6519,7 +6519,7 @@
       "phonetic": "/ˈestɪmeɪt/",
       "phoneticUs": "/ˈestɪmeɪt/",
       "phoneticUk": "/ˈestɪmeɪt/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 估计；估算；n. 估计；预算报价",
       "meanings": [
         {
@@ -6533,9 +6533,9 @@
       ],
       "groupId": "sb3_cog",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 416.9,
-      "y": 827
+      "cefr": "B2",
+      "x": 737.6,
+      "y": 846.7
     },
     {
       "id": "evident",
@@ -6553,9 +6553,9 @@
       ],
       "groupId": "sb3_cog",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 216.4,
-      "y": 724.2
+      "cefr": "B2",
+      "x": 627.3,
+      "y": 781.2
     },
     {
       "id": "expectation",
@@ -6573,9 +6573,9 @@
       ],
       "groupId": "sb3_cog",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1032.6,
-      "y": 538.9
+      "cefr": "B2",
+      "x": 422.8,
+      "y": 322.2
     },
     {
       "id": "genuinely",
@@ -6593,9 +6593,9 @@
       ],
       "groupId": "sb3_cog",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 295.6,
-      "y": 412.8
+      "cefr": "B2",
+      "x": 130.8,
+      "y": 582.5
     },
     {
       "id": "phenomenon",
@@ -6613,9 +6613,9 @@
       ],
       "groupId": "sb3_cog",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 273.3,
-      "y": 672.2
+      "cefr": "B2",
+      "x": 681.7,
+      "y": 705.7
     },
     {
       "id": "proof",
@@ -6633,9 +6633,9 @@
       ],
       "groupId": "sb3_cog",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 523.1,
-      "y": 403.3
+      "cefr": "B2",
+      "x": 343.1,
+      "y": 485.3
     },
     {
       "id": "recall",
@@ -6653,9 +6653,9 @@
       ],
       "groupId": "sb3_cog",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 952.7,
-      "y": 429.7
+      "cefr": "B2",
+      "x": 710.2,
+      "y": 304.1
     },
     {
       "id": "reckon",
@@ -6673,9 +6673,9 @@
       ],
       "groupId": "sb3_cog",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 809,
-      "y": 397.7
+      "cefr": "B2",
+      "x": 573.5,
+      "y": 277
     },
     {
       "id": "recognition",
@@ -6693,9 +6693,9 @@
       ],
       "groupId": "sb3_cog",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 530.2,
-      "y": 229.6
+      "cefr": "B2",
+      "x": 111.7,
+      "y": 495.2
     },
     {
       "id": "regard",
@@ -6703,7 +6703,7 @@
       "phonetic": "/rɪˈɡɑːrd/",
       "phoneticUs": "/rɪˈɡɑːrd/",
       "phoneticUk": "/rɪˈɡɑːd/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 将……视为；看待；n. 关注；问候；尊重",
       "meanings": [
         {
@@ -6717,9 +6717,9 @@
       ],
       "groupId": "sb3_cog",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 440.6,
-      "y": 345.2
+      "cefr": "B2",
+      "x": 439.2,
+      "y": 547.2
     },
     {
       "id": "remarkable",
@@ -6737,9 +6737,9 @@
       ],
       "groupId": "sb3_cog",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 247.3,
-      "y": 225.6
+      "cefr": "B2",
+      "x": 485.5,
+      "y": 713.8
     },
     {
       "id": "resolution",
@@ -6757,9 +6757,9 @@
       ],
       "groupId": "sb3_cog",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 686.2,
-      "y": 197.2
+      "cefr": "B2",
+      "x": 1024.6,
+      "y": 502.5
     },
     {
       "id": "resolve",
@@ -6777,9 +6777,9 @@
       ],
       "groupId": "sb3_cog",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 655.8,
-      "y": 375.8
+      "cefr": "B2",
+      "x": 805.1,
+      "y": 534.8
     },
     {
       "id": "truly",
@@ -6797,9 +6797,9 @@
       ],
       "groupId": "sb3_cog",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 305.5,
-      "y": 325.5
+      "cefr": "B2",
+      "x": 126,
+      "y": 351.8
     },
     {
       "id": "trust",
@@ -6807,7 +6807,7 @@
       "phonetic": "/trʌst/",
       "phoneticUs": "/trʌst/",
       "phoneticUk": "/trʌst/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 信任；信赖；v. 信任；托付",
       "meanings": [
         {
@@ -6821,9 +6821,9 @@
       ],
       "groupId": "sb3_cog",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 399.1,
-      "y": 253.4
+      "cefr": "B2",
+      "x": 199.5,
+      "y": 418.1
     },
     {
       "id": "absolute",
@@ -6841,9 +6841,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2124,
-      "y": 763.6
+      "cefr": "B2",
+      "x": 2132.8,
+      "y": 805.5
     },
     {
       "id": "acceptable",
@@ -6861,9 +6861,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1598.7,
-      "y": 834.9
+      "cefr": "B2",
+      "x": 2429.6,
+      "y": 838.1
     },
     {
       "id": "accidentally",
@@ -6881,9 +6881,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2285.8,
-      "y": 585.1
+      "cefr": "B2",
+      "x": 2367.8,
+      "y": 286.3
     },
     {
       "id": "accurate",
@@ -6901,9 +6901,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": true,
-      "cefr": "B1",
-      "x": 1911.2,
-      "y": 517.9
+      "cefr": "B2",
+      "x": 1983.2,
+      "y": 589.9
     },
     {
       "id": "additional",
@@ -6921,9 +6921,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2245.3,
-      "y": 421.7
+      "cefr": "B2",
+      "x": 2115.3,
+      "y": 355
     },
     {
       "id": "additionally",
@@ -6941,9 +6941,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2547.3,
-      "y": 526
+      "cefr": "B2",
+      "x": 2294.3,
+      "y": 221.8
     },
     {
       "id": "adequate",
@@ -6961,9 +6961,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1852.9,
-      "y": 718.8
+      "cefr": "B2",
+      "x": 2295.8,
+      "y": 679.9
     },
     {
       "id": "afterwards",
@@ -6981,9 +6981,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1557.9,
-      "y": 360.2
+      "cefr": "B2",
+      "x": 1646.6,
+      "y": 903.4
     },
     {
       "id": "altogether",
@@ -7001,9 +7001,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1431.8,
-      "y": 300.6
+      "cefr": "B2",
+      "x": 1912.1,
+      "y": 255.6
     },
     {
       "id": "associated",
@@ -7021,9 +7021,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1928.2,
-      "y": 223.6
+      "cefr": "B2",
+      "x": 1477.1,
+      "y": 384.2
     },
     {
       "id": "basically",
@@ -7041,9 +7041,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1791.2,
-      "y": 153.5
+      "cefr": "B2",
+      "x": 1796.3,
+      "y": 211.5
     },
     {
       "id": "beneficial",
@@ -7061,9 +7061,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1863.3,
-      "y": 948.8
+      "cefr": "B2",
+      "x": 2274.8,
+      "y": 853.1
     },
     {
       "id": "broad",
@@ -7081,9 +7081,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1658.9,
-      "y": 688.4
+      "cefr": "B2",
+      "x": 1625.1,
+      "y": 655
     },
     {
       "id": "broadly",
@@ -7101,9 +7101,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1455,
-      "y": 814.3
+      "cefr": "B2",
+      "x": 1548.4,
+      "y": 839.7
     },
     {
       "id": "closely",
@@ -7121,9 +7121,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1477,
-      "y": 713.5
+      "cefr": "B2",
+      "x": 1428.7,
+      "y": 780.1
     },
     {
       "id": "commonly",
@@ -7141,9 +7141,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1497.7,
-      "y": 896.7
+      "cefr": "B2",
+      "x": 1307.8,
+      "y": 719.9
     },
     {
       "id": "complicated",
@@ -7161,9 +7161,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1883.5,
-      "y": 852.2
+      "cefr": "B2",
+      "x": 2589.5,
+      "y": 805.8
     },
     {
       "id": "considerable",
@@ -7181,9 +7181,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1332.3,
-      "y": 239.7
+      "cefr": "B2",
+      "x": 1461.4,
+      "y": 298
     },
     {
       "id": "considerably",
@@ -7201,9 +7201,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1400.1,
-      "y": 138.5
+      "cefr": "B2",
+      "x": 1684.4,
+      "y": 158.2
     },
     {
       "id": "constant",
@@ -7221,9 +7221,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1596,
-      "y": 412.8
+      "cefr": "B2",
+      "x": 2234.1,
+      "y": 448.7
     },
     {
       "id": "constantly",
@@ -7241,9 +7241,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1767.2,
-      "y": 242.1
+      "cefr": "B2",
+      "x": 2298.4,
+      "y": 606.2
     },
     {
       "id": "crucial",
@@ -7261,9 +7261,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1739.5,
-      "y": 809.7
+      "cefr": "B2",
+      "x": 2564,
+      "y": 682.6
     },
     {
       "id": "deeply",
@@ -7281,9 +7281,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2320.7,
-      "y": 997.1
+      "cefr": "B2",
+      "x": 2275,
+      "y": 1002.1
     },
     {
       "id": "define",
@@ -7302,8 +7302,8 @@
       "groupId": "sb3_prec",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1672.2,
-      "y": 89.6
+      "x": 1533.8,
+      "y": 219.8
     },
     {
       "id": "detailed",
@@ -7321,9 +7321,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1547.1,
-      "y": 113
+      "cefr": "B2",
+      "x": 1565.2,
+      "y": 129.3
     },
     {
       "id": "dramatically",
@@ -7341,9 +7341,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1281.2,
-      "y": 526
+      "cefr": "B2",
+      "x": 2439.6,
+      "y": 551.8
     },
     {
       "id": "entire",
@@ -7361,9 +7361,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1884.8,
-      "y": 637.8
+      "cefr": "B2",
+      "x": 1851.5,
+      "y": 412.7
     },
     {
       "id": "entirely",
@@ -7381,9 +7381,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1614.3,
-      "y": 635
+      "cefr": "B2",
+      "x": 1834.9,
+      "y": 620.7
     },
     {
       "id": "essentially",
@@ -7401,9 +7401,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1345.3,
-      "y": 749.5
+      "cefr": "B2",
+      "x": 1334.4,
+      "y": 589.1
     },
     {
       "id": "extensive",
@@ -7421,9 +7421,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1386,
-      "y": 592.4
+      "cefr": "B2",
+      "x": 1425.1,
+      "y": 680
     },
     {
       "id": "extent",
@@ -7441,9 +7441,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1523.3,
-      "y": 570.4
+      "cefr": "B2",
+      "x": 1456,
+      "y": 612.9
     },
     {
       "id": "extraordinary",
@@ -7461,9 +7461,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1719.3,
-      "y": 896.6
+      "cefr": "B2",
+      "x": 2595.8,
+      "y": 606.6
     },
     {
       "id": "familiar",
@@ -7482,8 +7482,8 @@
       "groupId": "sb3_prec",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1604.7,
-      "y": 757.1
+      "x": 2462,
+      "y": 747.8
     },
     {
       "id": "firmly",
@@ -7501,9 +7501,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2212.7,
-      "y": 956.2
+      "cefr": "B2",
+      "x": 2136.7,
+      "y": 1032.5
     },
     {
       "id": "frequent",
@@ -7521,9 +7521,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1306.9,
-      "y": 453.9
+      "cefr": "B2",
+      "x": 2142.2,
+      "y": 617.3
     },
     {
       "id": "fully",
@@ -7541,9 +7541,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2343.3,
-      "y": 867
+      "cefr": "B2",
+      "x": 2015.2,
+      "y": 967.8
     },
     {
       "id": "gradually",
@@ -7561,9 +7561,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1409.4,
-      "y": 393.1
+      "cefr": "B2",
+      "x": 2415.1,
+      "y": 465.6
     },
     {
       "id": "greatly",
@@ -7581,9 +7581,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2030.4,
-      "y": 975.4
+      "cefr": "B2",
+      "x": 2353.1,
+      "y": 929.6
     },
     {
       "id": "identical",
@@ -7601,9 +7601,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2110.8,
-      "y": 535.3
+      "cefr": "B2",
+      "x": 1663.4,
+      "y": 581.9
     },
     {
       "id": "increasingly",
@@ -7621,9 +7621,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1635.3,
-      "y": 182.8
+      "cefr": "B2",
+      "x": 2558.6,
+      "y": 488.6
     },
     {
       "id": "inevitable",
@@ -7641,9 +7641,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2440.6,
-      "y": 592.7
+      "cefr": "B2",
+      "x": 1922.6,
+      "y": 310.2
     },
     {
       "id": "inevitably",
@@ -7661,9 +7661,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2722.8,
-      "y": 570.3
+      "cefr": "B2",
+      "x": 1874.3,
+      "y": 91.1
     },
     {
       "id": "initial",
@@ -7681,9 +7681,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1869,
-      "y": 303.1
+      "cefr": "B2",
+      "x": 1895,
+      "y": 825.7
     },
     {
       "id": "initially",
@@ -7701,9 +7701,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2101.7,
-      "y": 377.8
+      "cefr": "B2",
+      "x": 1931,
+      "y": 1053.1
     },
     {
       "id": "inner",
@@ -7721,9 +7721,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1739.6,
-      "y": 589.8
+      "cefr": "B2",
+      "x": 1784.1,
+      "y": 530.9
     },
     {
       "id": "instant",
@@ -7731,7 +7731,7 @@
       "phonetic": "/ˈɪnstənt/",
       "phoneticUs": "/ˈɪnstənt/",
       "phoneticUk": "/ˈɪnstənt/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 即时的；立刻的；速食的；n. 瞬间；片刻",
       "meanings": [
         {
@@ -7745,9 +7745,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1995.3,
-      "y": 135.7
+      "cefr": "B2",
+      "x": 1760,
+      "y": 1042.7
     },
     {
       "id": "instantly",
@@ -7765,9 +7765,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1716.3,
-      "y": 377.5
+      "cefr": "B2",
+      "x": 1880.2,
+      "y": 981.8
     },
     {
       "id": "intended",
@@ -7785,9 +7785,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2411.9,
-      "y": 473.7
+      "cefr": "B2",
+      "x": 2180.1,
+      "y": 275.2
     },
     {
       "id": "internal",
@@ -7805,9 +7805,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1789.4,
-      "y": 451.1
+      "cefr": "B2",
+      "x": 1920.8,
+      "y": 522.1
     },
     {
       "id": "largely",
@@ -7825,9 +7825,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1425.2,
-      "y": 656.3
+      "cefr": "B2",
+      "x": 1491.5,
+      "y": 541.1
     },
     {
       "id": "latest",
@@ -7835,7 +7835,7 @@
       "phonetic": "/ˈleɪtɪst/",
       "phoneticUs": "/ˈleɪtɪst/",
       "phoneticUk": "/ˈleɪtɪst/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 最新的；最近的；n. 最新事物；最新消息",
       "meanings": [
         {
@@ -7850,8 +7850,8 @@
       "groupId": "sb3_prec",
       "isCenter": false,
       "cefr": "B1",
-      "x": 2094.8,
-      "y": 288.2
+      "x": 1744.4,
+      "y": 965.6
     },
     {
       "id": "likewise",
@@ -7869,9 +7869,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1688.9,
-      "y": 536.7
+      "cefr": "B2",
+      "x": 1623.5,
+      "y": 418.8
     },
     {
       "id": "literally",
@@ -7889,9 +7889,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2508.2,
-      "y": 346.6
+      "cefr": "B2",
+      "x": 2328.4,
+      "y": 157
     },
     {
       "id": "mainly",
@@ -7910,8 +7910,8 @@
       "groupId": "sb3_prec",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1452,
-      "y": 510.1
+      "x": 1406.9,
+      "y": 477.9
     },
     {
       "id": "newly",
@@ -7929,9 +7929,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1866.6,
-      "y": 83.3
+      "cefr": "B2",
+      "x": 1691.3,
+      "y": 816.3
     },
     {
       "id": "numerous",
@@ -7949,9 +7949,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2539.1,
-      "y": 420.4
+      "cefr": "B2",
+      "x": 2181.8,
+      "y": 163.9
     },
     {
       "id": "ongoing",
@@ -7969,9 +7969,9 @@
       ],
       "groupId": "sb3_prec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1479.5,
-      "y": 200.8
+      "cefr": "B2",
+      "x": 2553.7,
+      "y": 409.3
     },
     {
       "id": "originally",
@@ -7990,8 +7990,8 @@
       "groupId": "sb3_prec",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1581.7,
-      "y": 252.6
+      "x": 1674.6,
+      "y": 732.6
     },
     {
       "id": "perfectly",
@@ -8010,8 +8010,8 @@
       "groupId": "sb3_prec",
       "isCenter": false,
       "cefr": "B1",
-      "x": 2105.6,
-      "y": 905
+      "x": 2146.3,
+      "y": 946.4
     },
     {
       "id": "personally",
@@ -8030,8 +8030,8 @@
       "groupId": "sb3_prec",
       "isCenter": false,
       "cefr": "B1",
-      "x": 2392.2,
-      "y": 285.7
+      "x": 2085.4,
+      "y": 103.1
     },
     {
       "id": "possibly",
@@ -8050,8 +8050,8 @@
       "groupId": "sb3_prec",
       "isCenter": false,
       "cefr": "B1",
-      "x": 2263,
-      "y": 247.9
+      "x": 2052.9,
+      "y": 218
     },
     {
       "id": "repeated",
@@ -8070,8 +8070,8 @@
       "groupId": "sb3_prec",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1285.8,
-      "y": 333.1
+      "x": 2465.1,
+      "y": 346.8
     },
     {
       "id": "similarity",
@@ -8090,8 +8090,8 @@
       "groupId": "sb3_prec",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1595.2,
-      "y": 484.7
+      "x": 1619.9,
+      "y": 489.9
     },
     {
       "id": "similarly",
@@ -8110,8 +8110,8 @@
       "groupId": "sb3_prec",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1673.3,
-      "y": 304.9
+      "x": 1724.1,
+      "y": 355.4
     },
     {
       "id": "strongly",
@@ -8130,8 +8130,8 @@
       "groupId": "sb3_prec",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1997.5,
-      "y": 885.2
+      "x": 1922.3,
+      "y": 899.5
     },
     {
       "id": "successfully",
@@ -8150,8 +8150,8 @@
       "groupId": "sb3_prec",
       "isCenter": false,
       "cefr": "B1",
-      "x": 2137.2,
-      "y": 198.6
+      "x": 1937.8,
+      "y": 163.4
     },
     {
       "id": "typically",
@@ -8170,8 +8170,8 @@
       "groupId": "sb3_prec",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1960.5,
-      "y": 439.2
+      "x": 1657.1,
+      "y": 283.2
     }
   ],
   "edges": [
@@ -10292,7 +10292,7 @@
     {
       "id": "e_303",
       "source": "assume",
-      "target": "anticipate",
+      "target": "assumption",
       "groupId": "sb3_cog",
       "relation": "topic"
     },
@@ -10417,8 +10417,8 @@
     },
     {
       "id": "e_321",
-      "source": "anticipate",
-      "target": "assumption",
+      "source": "expectation",
+      "target": "anticipate",
       "groupId": "sb3_cog",
       "relation": "topic"
     },

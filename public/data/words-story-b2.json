@@ -97,7 +97,7 @@
       ],
       "groupId": "sb2_char",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1861.4,
       "y": -221
     },
@@ -127,7 +127,7 @@
       "phonetic": "/kɑːm/",
       "phoneticUs": "/kɑːm/",
       "phoneticUk": "/kɑːm/",
-      "pos": "adj.",
+      "pos": "adj. / v.",
       "meaning": "adj. 平静的；冷静的；沉着的；v. 使平静；使镇定",
       "meanings": [
         {
@@ -161,7 +161,7 @@
       ],
       "groupId": "sb2_char",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1659.7,
       "y": -357.3
     },
@@ -191,7 +191,7 @@
       "phonetic": "/ˌkærəktəˈrɪstɪk/",
       "phoneticUs": "/ˌkærəktəˈrɪstɪk/",
       "phoneticUk": "/ˌkærəktəˈrɪstɪk/",
-      "pos": "n.",
+      "pos": "n. / adj.",
       "meaning": "n. 特征；特点；品质；adj. 典型的；特有的",
       "meanings": [
         {
@@ -205,7 +205,7 @@
       ],
       "groupId": "sb2_char",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2728.2,
       "y": -670.3
     },
@@ -225,7 +225,7 @@
       ],
       "groupId": "sb2_char",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1920.3,
       "y": -466.4
     },
@@ -265,7 +265,7 @@
       ],
       "groupId": "sb2_char",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1980.5,
       "y": -184.7
     },
@@ -305,7 +305,7 @@
       ],
       "groupId": "sb2_char",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2167.7,
       "y": -642.8
     },
@@ -325,7 +325,7 @@
       ],
       "groupId": "sb2_char",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2092,
       "y": -574
     },
@@ -335,7 +335,7 @@
       "phonetic": "/daɪˈnæmɪk/",
       "phoneticUs": "/daɪˈnæmɪk/",
       "phoneticUk": "/daɪˈnæmɪk/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 充满活力的；动态的；n. 动力；动态关系",
       "meanings": [
         {
@@ -349,7 +349,7 @@
       ],
       "groupId": "sb2_char",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2088.4,
       "y": -121.6
     },
@@ -369,7 +369,7 @@
       ],
       "groupId": "sb2_char",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1614.9,
       "y": -482.9
     },
@@ -389,7 +389,7 @@
       ],
       "groupId": "sb2_char",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2701.7,
       "y": -360.2
     },
@@ -409,7 +409,7 @@
       ],
       "groupId": "sb2_char",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2874.3,
       "y": -478.4
     },
@@ -419,7 +419,7 @@
       "phonetic": "/ˈiːvl/",
       "phoneticUs": "/ˈiːvl/",
       "phoneticUk": "/ˈiːvl/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 邪恶的；有害的；n. 邪恶；祸害",
       "meanings": [
         {
@@ -433,7 +433,7 @@
       ],
       "groupId": "sb2_char",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2396.4,
       "y": -659.5
     },
@@ -453,7 +453,7 @@
       ],
       "groupId": "sb2_char",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2012.4,
       "y": -922.2
     },
@@ -473,7 +473,7 @@
       ],
       "groupId": "sb2_char",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2624.9,
       "y": -578.4
     },
@@ -513,7 +513,7 @@
       ],
       "groupId": "sb2_char",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2117.8,
       "y": -975.9
     },
@@ -553,7 +553,7 @@
       ],
       "groupId": "sb2_char",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2089.3,
       "y": -254.5
     },
@@ -593,7 +593,7 @@
       ],
       "groupId": "sb2_char",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2104.4,
       "y": -433.8
     },
@@ -623,7 +623,7 @@
       "phonetic": "/kɪs/",
       "phoneticUs": "/kɪs/",
       "phoneticUk": "/kɪs/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 吻；亲吻；n. 吻；轻触",
       "meanings": [
         {
@@ -657,7 +657,7 @@
       ],
       "groupId": "sb2_char",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2236.4,
       "y": -176.9
     },
@@ -677,7 +677,7 @@
       ],
       "groupId": "sb2_char",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2240.4,
       "y": -269
     },
@@ -697,7 +697,7 @@
       ],
       "groupId": "sb2_char",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2284.4,
       "y": -368.9
     },
@@ -707,7 +707,7 @@
       "phonetic": "/ˈmɔːrəl/",
       "phoneticUs": "/ˈmɔːrəl/",
       "phoneticUk": "/ˈmɒrəl/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 道德的；有品德的；n. 道德规范；寓意",
       "meanings": [
         {
@@ -721,7 +721,7 @@
       ],
       "groupId": "sb2_char",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2500.3,
       "y": -474.6
     },
@@ -741,7 +741,7 @@
       ],
       "groupId": "sb2_char",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2717.8,
       "y": -481
     },
@@ -761,7 +761,7 @@
       ],
       "groupId": "sb2_char",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2387.9,
       "y": -303.5
     },
@@ -801,7 +801,7 @@
       ],
       "groupId": "sb2_char",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2372.6,
       "y": -223.2
     },
@@ -881,7 +881,7 @@
       ],
       "groupId": "sb2_char",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2284.2,
       "y": -727.6
     },
@@ -941,7 +941,7 @@
       ],
       "groupId": "sb2_char",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1719.4,
       "y": -545.5
     },
@@ -1041,7 +1041,7 @@
       ],
       "groupId": "sb2_char",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2330.2,
       "y": -450.7
     },
@@ -1061,7 +1061,7 @@
       ],
       "groupId": "sb2_char",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1977.9,
       "y": -618.6
     },
@@ -1101,7 +1101,7 @@
       ],
       "groupId": "sb2_char",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1705.8,
       "y": -621.7
     },
@@ -1181,7 +1181,7 @@
       ],
       "groupId": "sb2_char",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2232.6,
       "y": -817.6
     },
@@ -1201,7 +1201,7 @@
       ],
       "groupId": "sb2_char",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2558.1,
       "y": -810.7
     },
@@ -1241,7 +1241,7 @@
       ],
       "groupId": "sb2_char",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2313.4,
       "y": -872.7
     },
@@ -1261,7 +1261,7 @@
       ],
       "groupId": "sb2_char",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2383.2,
       "y": -927.8
     },
@@ -1281,7 +1281,7 @@
       ],
       "groupId": "sb2_char",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2143.6,
       "y": -765.1
     },
@@ -1381,7 +1381,7 @@
       ],
       "groupId": "sb2_rel",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -725.2,
       "y": -367.2
     },
@@ -1411,7 +1411,7 @@
       "phonetic": "/ˈkʌmfərt/",
       "phoneticUs": "/ˈkʌmfərt/",
       "phoneticUk": "/ˈkʌmfət/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 舒适；安慰；v. 安慰；抚慰",
       "meanings": [
         {
@@ -1425,7 +1425,7 @@
       ],
       "groupId": "sb2_rel",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -887.7,
       "y": -214.9
     },
@@ -1435,7 +1435,7 @@
       "phonetic": "/dɪˈlaɪt/",
       "phoneticUs": "/dɪˈlaɪt/",
       "phoneticUk": "/dɪˈlaɪt/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 欢欣；乐事；v. 使高兴；使欣喜",
       "meanings": [
         {
@@ -1449,7 +1449,7 @@
       ],
       "groupId": "sb2_rel",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1170.1,
       "y": -442.4
     },
@@ -1469,7 +1469,7 @@
       ],
       "groupId": "sb2_rel",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1384.9,
       "y": -414.2
     },
@@ -1479,7 +1479,7 @@
       "phonetic": "/dɪsˈlaɪk/",
       "phoneticUs": "/dɪsˈlaɪk/",
       "phoneticUk": "/dɪsˈlaɪk/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 不喜欢；厌恶；n. 反感；嫌恶",
       "meanings": [
         {
@@ -1513,7 +1513,7 @@
       ],
       "groupId": "sb2_rel",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -237.8,
       "y": -440.5
     },
@@ -1533,7 +1533,7 @@
       ],
       "groupId": "sb2_rel",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -344.8,
       "y": -306
     },
@@ -1553,7 +1553,7 @@
       ],
       "groupId": "sb2_rel",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -830.7,
       "y": -615.4
     },
@@ -1663,7 +1663,7 @@
       "phonetic": "/meɪt/",
       "phoneticUs": "/meɪt/",
       "phoneticUk": "/meɪt/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 伙伴；同事；配偶；v. 交配；配对",
       "meanings": [
         {
@@ -1677,7 +1677,7 @@
       ],
       "groupId": "sb2_rel",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -228.7,
       "y": -592.1
     },
@@ -1697,7 +1697,7 @@
       ],
       "groupId": "sb2_rel",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -271.2,
       "y": -519.6
     },
@@ -1717,7 +1717,7 @@
       ],
       "groupId": "sb2_rel",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -686.2,
       "y": -921.8
     },
@@ -1757,7 +1757,7 @@
       ],
       "groupId": "sb2_rel",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -930.2,
       "y": -326.1
     },
@@ -1777,7 +1777,7 @@
       ],
       "groupId": "sb2_rel",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -604.7,
       "y": -655.6
     },
@@ -1807,7 +1807,7 @@
       "phonetic": "/rɪˈɡret/",
       "phoneticUs": "/rɪˈɡret/",
       "phoneticUk": "/rɪˈɡret/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 遗憾；后悔；v. 遗憾；懊悔",
       "meanings": [
         {
@@ -1821,7 +1821,7 @@
       ],
       "groupId": "sb2_rel",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -912,
       "y": -442.7
     },
@@ -1871,7 +1871,7 @@
       "phonetic": "/ˈrelətɪv/",
       "phoneticUs": "/ˈrelətɪv/",
       "phoneticUk": "/ˈrelətɪv/",
-      "pos": "n.",
+      "pos": "n. / adj.",
       "meaning": "n. 亲戚；亲属；adj. 相对的；比较的；相关的",
       "meanings": [
         {
@@ -1905,7 +1905,7 @@
       ],
       "groupId": "sb2_rel",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -470.1,
       "y": -323
     },
@@ -1945,7 +1945,7 @@
       ],
       "groupId": "sb2_rel",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -501.7,
       "y": -891.4
     },
@@ -1985,7 +1985,7 @@
       ],
       "groupId": "sb2_rel",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -845.1,
       "y": -863.8
     },
@@ -2005,7 +2005,7 @@
       ],
       "groupId": "sb2_rel",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -660.8,
       "y": -739.5
     },
@@ -2025,7 +2025,7 @@
       ],
       "groupId": "sb2_rel",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1197.6,
       "y": -622.6
     },
@@ -2065,7 +2065,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 746.5,
       "y": -332
     },
@@ -2125,7 +2125,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 1008.5,
       "y": -356.3
     },
@@ -2145,7 +2145,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 1223.5,
       "y": -125
     },
@@ -2165,7 +2165,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 741.3,
       "y": -98.1
     },
@@ -2185,7 +2185,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 608.8,
       "y": -146.8
     },
@@ -2195,7 +2195,7 @@
       "phonetic": "/kənˈsɜːrn/",
       "phoneticUs": "/kənˈsɜːrn/",
       "phoneticUk": "/kənˈsɜːn/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 担忧；关切；关心的事；v. 涉及；使担忧",
       "meanings": [
         {
@@ -2209,7 +2209,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 1352.8,
       "y": -491.7
     },
@@ -2229,7 +2229,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 1293.8,
       "y": -613
     },
@@ -2289,7 +2289,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 1131.6,
       "y": -624.5
     },
@@ -2299,7 +2299,7 @@
       "phonetic": "/ˈkɑːntent/",
       "phoneticUs": "/ˈkɑːntent/",
       "phoneticUk": "/ˈkɒntent/",
-      "pos": "n.",
+      "pos": "n. / adj.",
       "meaning": "n. 内容；目录；含量；adj. 满足的；满意的",
       "meanings": [
         {
@@ -2333,7 +2333,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 1440.3,
       "y": -420.4
     },
@@ -2353,7 +2353,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 1511.7,
       "y": -497.3
     },
@@ -2373,7 +2373,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 1126.6,
       "y": -177.6
     },
@@ -2393,7 +2393,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 914.9,
       "y": -230.7
     },
@@ -2403,7 +2403,7 @@
       "phonetic": "/dɪˈzaɪər/",
       "phoneticUs": "/dɪˈzaɪər/",
       "phoneticUk": "/dɪˈzaɪə/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 渴望；欲望；愿望；v. 渴望；期望",
       "meanings": [
         {
@@ -2417,7 +2417,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 1430,
       "y": -567
     },
@@ -2437,7 +2437,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 1151.9,
       "y": -434.6
     },
@@ -2477,7 +2477,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 1075,
       "y": -288.4
     },
@@ -2537,7 +2537,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 1068.2,
       "y": -758.6
     },
@@ -2557,7 +2557,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 922.4,
       "y": -702
     },
@@ -2597,7 +2597,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 953.6,
       "y": -784.5
     },
@@ -2607,7 +2607,7 @@
       "phonetic": "/ˈfænsi/",
       "phoneticUs": "/ˈfænsi/",
       "phoneticUk": "/ˈfænsi/",
-      "pos": "adj.",
+      "pos": "adj. / v.",
       "meaning": "adj. 精致的；昂贵的；花哨的；v. 想要；喜欢；设想",
       "meanings": [
         {
@@ -2641,7 +2641,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 710.3,
       "y": -532.1
     },
@@ -2701,7 +2701,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 699.2,
       "y": -626.8
     },
@@ -2761,7 +2761,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 1286.5,
       "y": -848.3
     },
@@ -2781,7 +2781,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 974.2,
       "y": -860.5
     },
@@ -2801,7 +2801,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 1180.6,
       "y": -923.8
     },
@@ -2821,7 +2821,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 1098.7,
       "y": -861.2
     },
@@ -2841,7 +2841,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 504.4,
       "y": -304.8
     },
@@ -2861,7 +2861,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 1217.2,
       "y": -555.1
     },
@@ -2881,7 +2881,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 1399.5,
       "y": -749.2
     },
@@ -2901,7 +2901,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 634.8,
       "y": -712.6
     },
@@ -2981,7 +2981,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 803.3,
       "y": -433.8
     },
@@ -3021,7 +3021,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 536.5,
       "y": -852.5
     },
@@ -3061,7 +3061,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 1019.3,
       "y": -935.4
     },
@@ -3121,7 +3121,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 705.9,
       "y": -796.9
     },
@@ -3141,7 +3141,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 748.4,
       "y": -999.4
     },
@@ -3161,7 +3161,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 584.4,
       "y": -992.6
     },
@@ -3181,7 +3181,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 234.9,
       "y": -509.9
     },
@@ -3201,7 +3201,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -18.4,
       "y": -537.1
     },
@@ -3221,7 +3221,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 205.1,
       "y": -685.1
     },
@@ -3241,7 +3241,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 721.3,
       "y": -184.6
     },
@@ -3251,7 +3251,7 @@
       "phonetic": "/ʃɑːk/",
       "phoneticUs": "/ʃɑːk/",
       "phoneticUk": "/ʃɒk/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 震惊；休克；冲击；v. 使震惊",
       "meanings": [
         {
@@ -3265,7 +3265,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 1522,
       "y": -631.4
     },
@@ -3285,7 +3285,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 1193.7,
       "y": -781.4
     },
@@ -3325,7 +3325,7 @@
       ],
       "groupId": "sb2_mood",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 639,
       "y": -921.1
     },
@@ -3355,7 +3355,7 @@
       "phonetic": "/ʌpˈset/",
       "phoneticUs": "/ʌpˈset/",
       "phoneticUk": "/ʌpˈset/",
-      "pos": "adj.",
+      "pos": "adj. / v.",
       "meaning": "adj. 心烦的；难过的；不适的；v. 使心烦；打翻；扰乱",
       "meanings": [
         {
@@ -3379,7 +3379,7 @@
       "phonetic": "/ˈwʌndər/",
       "phoneticUs": "/ˈwʌndər/",
       "phoneticUk": "/ˈwʌndə/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 想知道；感到惊讶；n. 奇迹；惊奇",
       "meanings": [
         {
@@ -3413,7 +3413,7 @@
       ],
       "groupId": "sb2_style",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 2572.8,
       "y": -162.6
     },
@@ -3453,7 +3453,7 @@
       ],
       "groupId": "sb2_style",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 2427.9,
       "y": -629.5
     },
@@ -3493,7 +3493,7 @@
       ],
       "groupId": "sb2_style",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 1888.1,
       "y": -331.4
     },
@@ -3533,7 +3533,7 @@
       ],
       "groupId": "sb2_style",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 2409.4,
       "y": -252.1
     },
@@ -3563,7 +3563,7 @@
       "phonetic": "/ˈkɑːtn/",
       "phoneticUs": "/ˈkɑːtn/",
       "phoneticUk": "/ˈkɒtn/",
-      "pos": "n.",
+      "pos": "n. / adj.",
       "meaning": "n. 棉花；棉布；adj. 棉制的",
       "meanings": [
         {
@@ -3597,7 +3597,7 @@
       ],
       "groupId": "sb2_style",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 2830.5,
       "y": -362.9
     },
@@ -3617,7 +3617,7 @@
       ],
       "groupId": "sb2_style",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 2666.9,
       "y": -102.6
     },
@@ -3637,7 +3637,7 @@
       ],
       "groupId": "sb2_style",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 2700,
       "y": -183.7
     },
@@ -3677,7 +3677,7 @@
       ],
       "groupId": "sb2_style",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 2501.3,
       "y": -90.6
     },
@@ -3697,7 +3697,7 @@
       ],
       "groupId": "sb2_style",
       "isCenter": true,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 2333.1,
       "y": -468.8
     },
@@ -3717,7 +3717,7 @@
       ],
       "groupId": "sb2_style",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 2236.2,
       "y": -662.4
     },
@@ -3757,7 +3757,7 @@
       ],
       "groupId": "sb2_style",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 2036.2,
       "y": -738.5
     },
@@ -3767,7 +3767,7 @@
       "phonetic": "/flæʃ/",
       "phoneticUs": "/flæʃ/",
       "phoneticUk": "/flæʃ/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 闪光；闪现；一瞬间；v. 闪耀",
       "meanings": [
         {
@@ -3781,7 +3781,7 @@
       ],
       "groupId": "sb2_style",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 2593.9,
       "y": -238.6
     },
@@ -3801,7 +3801,7 @@
       ],
       "groupId": "sb2_style",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 2868.3,
       "y": -498.3
     },
@@ -3861,7 +3861,7 @@
       ],
       "groupId": "sb2_style",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 2692.8,
       "y": -298.7
     },
@@ -3881,7 +3881,7 @@
       ],
       "groupId": "sb2_style",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 2267.6,
       "y": -191
     },
@@ -3901,7 +3901,7 @@
       ],
       "groupId": "sb2_style",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 1867.9,
       "y": -540.6
     },
@@ -3911,7 +3911,7 @@
       "phonetic": "/ˈleðər/",
       "phoneticUs": "/ˈleðər/",
       "phoneticUk": "/ˈleðə/",
-      "pos": "n.",
+      "pos": "n. / adj.",
       "meaning": "n. 皮革；adj. 皮质的",
       "meanings": [
         {
@@ -3945,7 +3945,7 @@
       ],
       "groupId": "sb2_style",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 2768.4,
       "y": -429
     },
@@ -3965,7 +3965,7 @@
       ],
       "groupId": "sb2_style",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 1838.7,
       "y": -611.5
     },
@@ -3985,7 +3985,7 @@
       ],
       "groupId": "sb2_style",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 2668.8,
       "y": -628.2
     },
@@ -4005,7 +4005,7 @@
       ],
       "groupId": "sb2_style",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 2028.9,
       "y": -512.2
     },
@@ -4025,7 +4025,7 @@
       ],
       "groupId": "sb2_style",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 2255.6,
       "y": -265.6
     },
@@ -4045,7 +4045,7 @@
       ],
       "groupId": "sb2_style",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 2466.3,
       "y": -171.6
     },
@@ -4065,7 +4065,7 @@
       ],
       "groupId": "sb2_style",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 2321.9,
       "y": -334.1
     },
@@ -4085,7 +4085,7 @@
       ],
       "groupId": "sb2_style",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 2606.1,
       "y": -367.3
     },
@@ -4105,7 +4105,7 @@
       ],
       "groupId": "sb2_style",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 2851,
       "y": -588.1
     },
@@ -4145,7 +4145,7 @@
       ],
       "groupId": "sb2_style",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 2216.3,
       "y": -808.7
     },
@@ -4165,7 +4165,7 @@
       ],
       "groupId": "sb2_style",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 2790.8,
       "y": -680.2
     },
@@ -4185,7 +4185,7 @@
       ],
       "groupId": "sb2_style",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 2239.4,
       "y": -398.2
     },
@@ -4205,7 +4205,7 @@
       ],
       "groupId": "sb2_style",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 2070.4,
       "y": -170.2
     },
@@ -4215,7 +4215,7 @@
       "phonetic": "/tæˈtuː/",
       "phoneticUs": "/tæˈtuː/",
       "phoneticUk": "/təˈtuː/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 文身；v. 给……文身",
       "meanings": [
         {
@@ -4229,7 +4229,7 @@
       ],
       "groupId": "sb2_style",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 2536.3,
       "y": -441.6
     },
@@ -4249,7 +4249,7 @@
       ],
       "groupId": "sb2_style",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 2439.7,
       "y": -391.8
     },
@@ -4289,7 +4289,7 @@
       ],
       "groupId": "sb2_style",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 2559.8,
       "y": -692.8
     },
@@ -4309,7 +4309,7 @@
       ],
       "groupId": "sb2_style",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 2131.3,
       "y": -330
     },
@@ -4329,7 +4329,7 @@
       ],
       "groupId": "sb2_style",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 1918.3,
       "y": -224
     },
@@ -4359,7 +4359,7 @@
       "phonetic": "/ˌækəˈdemɪk/",
       "phoneticUs": "/ˌækəˈdemɪk/",
       "phoneticUk": "/ˌækəˈdemɪk/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 学术的；院校的；学业的；n. 大学教师；学者",
       "meanings": [
         {
@@ -4393,7 +4393,7 @@
       ],
       "groupId": "sb2_edu",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2010.1,
       "y": 401.9
     },
@@ -4453,7 +4453,7 @@
       ],
       "groupId": "sb2_edu",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2165.1,
       "y": 518.8
     },
@@ -4493,7 +4493,7 @@
       ],
       "groupId": "sb2_edu",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2393,
       "y": 937.5
     },
@@ -4513,7 +4513,7 @@
       ],
       "groupId": "sb2_edu",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2565.8,
       "y": 931.8
     },
@@ -4533,7 +4533,7 @@
       ],
       "groupId": "sb2_edu",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2697.2,
       "y": 861
     },
@@ -4553,7 +4553,7 @@
       ],
       "groupId": "sb2_edu",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1755.5,
       "y": 381.5
     },
@@ -4593,7 +4593,7 @@
       ],
       "groupId": "sb2_edu",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1788.1,
       "y": 676.3
     },
@@ -4613,7 +4613,7 @@
       ],
       "groupId": "sb2_edu",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1936.9,
       "y": 816.3
     },
@@ -4693,7 +4693,7 @@
       ],
       "groupId": "sb2_edu",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1630.5,
       "y": 906.9
     },
@@ -4733,7 +4733,7 @@
       ],
       "groupId": "sb2_edu",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2118.3,
       "y": 464.6
     },
@@ -4753,7 +4753,7 @@
       ],
       "groupId": "sb2_edu",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2707.4,
       "y": 762.4
     },
@@ -4763,7 +4763,7 @@
       "phonetic": "/ɡreɪd/",
       "phoneticUs": "/ɡreɪd/",
       "phoneticUk": "/ɡreɪd/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 成绩；等级；年级；v. 评分；分级",
       "meanings": [
         {
@@ -4787,7 +4787,7 @@
       "phonetic": "/ˈɡrædʒuət/",
       "phoneticUs": "/ˈɡrædʒuət/",
       "phoneticUk": "/ˈɡrædʒuət/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 大学毕业生；v. 毕业；获得学位",
       "meanings": [
         {
@@ -4811,7 +4811,7 @@
       "phonetic": "/ˈɑːnər/",
       "phoneticUs": "/ˈɑːnər/",
       "phoneticUk": "/ˈɒnə/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 致敬；崇敬；n. 荣誉；敬意",
       "meanings": [
         {
@@ -4825,7 +4825,7 @@
       ],
       "groupId": "sb2_edu",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2281.6,
       "y": 694.2
     },
@@ -4845,7 +4845,7 @@
       ],
       "groupId": "sb2_edu",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1545.8,
       "y": 842.4
     },
@@ -4865,7 +4865,7 @@
       ],
       "groupId": "sb2_edu",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1764.7,
       "y": 954.7
     },
@@ -4875,7 +4875,7 @@
       "phonetic": "/ˌɪntəˈlektʃuəl/",
       "phoneticUs": "/ˌɪntəˈlektʃuəl/",
       "phoneticUk": "/ˌɪntəˈlektʃuəl/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 智力的；理智的；学术的；n. 知识分子；脑力工作者",
       "meanings": [
         {
@@ -4889,7 +4889,7 @@
       ],
       "groupId": "sb2_edu",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1908.7,
       "y": 623.8
     },
@@ -4909,7 +4909,7 @@
       ],
       "groupId": "sb2_edu",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1527.9,
       "y": 768.5
     },
@@ -4929,7 +4929,7 @@
       ],
       "groupId": "sb2_edu",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1643.3,
       "y": 721.3
     },
@@ -4949,7 +4949,7 @@
       ],
       "groupId": "sb2_edu",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1793.7,
       "y": 166.5
     },
@@ -4969,7 +4969,7 @@
       ],
       "groupId": "sb2_edu",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1549.6,
       "y": 548.1
     },
@@ -5059,7 +5059,7 @@
       "phonetic": "/ˈredʒɪstər/",
       "phoneticUs": "/ˈredʒɪstər/",
       "phoneticUk": "/ˈredʒɪstə/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 登记簿；花名册；语域；v. 登记；注册；表达",
       "meanings": [
         {
@@ -5073,7 +5073,7 @@
       ],
       "groupId": "sb2_edu",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2474.7,
       "y": 778.1
     },
@@ -5093,7 +5093,7 @@
       ],
       "groupId": "sb2_edu",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2669,
       "y": 664.1
     },
@@ -5133,7 +5133,7 @@
       ],
       "groupId": "sb2_edu",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2574.1,
       "y": 459.2
     },
@@ -5143,7 +5143,7 @@
       "phonetic": "/ˈrʌbər/",
       "phoneticUs": "/ˈrʌbər/",
       "phoneticUk": "/ˈrʌbə/",
-      "pos": "n.",
+      "pos": "n. / adj.",
       "meaning": "n. 橡胶；橡皮擦；adj. 橡胶制的",
       "meanings": [
         {
@@ -5157,7 +5157,7 @@
       ],
       "groupId": "sb2_edu",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1660.8,
       "y": 579
     },
@@ -5167,7 +5167,7 @@
       "phonetic": "/ˈsæmpl/",
       "phoneticUs": "/ˈsæmpl/",
       "phoneticUk": "/ˈsɑːmpl/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 样品；样本；范例；v. 抽样检验；品尝",
       "meanings": [
         {
@@ -5201,7 +5201,7 @@
       ],
       "groupId": "sb2_edu",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2130.8,
       "y": 760.5
     },
@@ -5221,7 +5221,7 @@
       ],
       "groupId": "sb2_edu",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1999.6,
       "y": 680.4
     },
@@ -5261,7 +5261,7 @@
       ],
       "groupId": "sb2_edu",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1922.8,
       "y": 139.5
     },
@@ -5281,7 +5281,7 @@
       ],
       "groupId": "sb2_edu",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1970.9,
       "y": 912.4
     },
@@ -5291,7 +5291,7 @@
       "phonetic": "/ˈsiːniər/",
       "phoneticUs": "/ˈsiːniər/",
       "phoneticUk": "/ˈsiːniə/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 资深的；高级的；年长的；n. 年长者；高年级学生",
       "meanings": [
         {
@@ -5305,7 +5305,7 @@
       ],
       "groupId": "sb2_edu",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2065.7,
       "y": 846.2
     },
@@ -5325,7 +5325,7 @@
       ],
       "groupId": "sb2_edu",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1791.1,
       "y": 518.5
     },
@@ -5335,7 +5335,7 @@
       "phonetic": "/set/",
       "phoneticUs": "/set/",
       "phoneticUk": "/set/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 设定；设置；放置；n. 一套；一组；集合",
       "meanings": [
         {
@@ -5379,7 +5379,7 @@
       "phonetic": "/ˈspeʃəlɪst/",
       "phoneticUs": "/ˈspeʃəlɪst/",
       "phoneticUk": "/ˈspeʃəlɪst/",
-      "pos": "n.",
+      "pos": "n. / adj.",
       "meaning": "n. 专家；专科医生；adj. 专业的",
       "meanings": [
         {
@@ -5393,7 +5393,7 @@
       ],
       "groupId": "sb2_edu",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2137.6,
       "y": 635.6
     },
@@ -5413,7 +5413,7 @@
       ],
       "groupId": "sb2_edu",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2229.5,
       "y": 573.3
     },
@@ -5493,7 +5493,7 @@
       ],
       "groupId": "sb2_edu",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2515.9,
       "y": 620.6
     },
@@ -5513,7 +5513,7 @@
       ],
       "groupId": "sb2_edu",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1677.3,
       "y": 482.9
     },
@@ -5573,7 +5573,7 @@
       ],
       "groupId": "sb2_edu",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -2232.3,
       "y": 250.9
     },
@@ -5613,7 +5613,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1148.3,
       "y": 824.4
     },
@@ -5633,7 +5633,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -574.8,
       "y": 284.6
     },
@@ -5653,7 +5653,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -872.1,
       "y": 756
     },
@@ -5673,7 +5673,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": true,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -729.1,
       "y": 553
     },
@@ -5693,7 +5693,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -922.1,
       "y": 358.9
     },
@@ -5713,7 +5713,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -727,
       "y": 933.9
     },
@@ -5733,7 +5733,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -962.4,
       "y": 215.7
     },
@@ -5753,7 +5753,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -902.8,
       "y": 572.2
     },
@@ -5773,7 +5773,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -954.7,
       "y": 809.5
     },
@@ -5793,7 +5793,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -652,
       "y": 847.9
     },
@@ -5813,7 +5813,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1049.4,
       "y": 888.1
     },
@@ -5833,7 +5833,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -846.2,
       "y": 889.5
     },
@@ -5853,7 +5853,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -957.9,
       "y": 953.3
     },
@@ -5893,7 +5893,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -594.5,
       "y": 521.9
     },
@@ -5903,7 +5903,7 @@
       "phonetic": "/foʊk/",
       "phoneticUs": "/foʊk/",
       "phoneticUk": "/fəʊk/",
-      "pos": "n.",
+      "pos": "n. / adj.",
       "meaning": "n. 人们；民谣；家人；adj. 民间的；民俗的",
       "meanings": [
         {
@@ -5927,7 +5927,7 @@
       "phonetic": "/freɪm/",
       "phoneticUs": "/freɪm/",
       "phoneticUk": "/freɪm/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 框架；镜框；画面；v. 给……装框；构思",
       "meanings": [
         {
@@ -5981,7 +5981,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1022,
       "y": 484.8
     },
@@ -6001,7 +6001,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1225.7,
       "y": 615.1
     },
@@ -6021,7 +6021,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -432.4,
       "y": 242.7
     },
@@ -6041,7 +6041,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -700.5,
       "y": 234.7
     },
@@ -6061,7 +6061,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1277.4,
       "y": 537.5
     },
@@ -6081,7 +6081,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1297.9,
       "y": 452.1
     },
@@ -6101,7 +6101,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1178.6,
       "y": 397.2
     },
@@ -6121,7 +6121,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1067.5,
       "y": 759.7
     },
@@ -6141,7 +6141,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -820.5,
       "y": 176.4
     },
@@ -6161,7 +6161,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -385.9,
       "y": 323.7
     },
@@ -6181,7 +6181,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -228.1,
       "y": 668
     },
@@ -6211,7 +6211,7 @@
       "phonetic": "/ˈmædʒɪk/",
       "phoneticUs": "/ˈmædʒɪk/",
       "phoneticUk": "/ˈmædʒɪk/",
-      "pos": "n.",
+      "pos": "n. / adj.",
       "meaning": "n. 魔术；魔法；魅力；adj. 神奇的；有魔力的",
       "meanings": [
         {
@@ -6235,7 +6235,7 @@
       "phonetic": "/ˈmæstər/",
       "phoneticUs": "/ˈmæstər/",
       "phoneticUk": "/ˈmɑːstə/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 大师；硕士；主人；v. 精通；掌握",
       "meanings": [
         {
@@ -6249,7 +6249,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -754.4,
       "y": 369.7
     },
@@ -6269,7 +6269,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -954.7,
       "y": 694.3
     },
@@ -6289,7 +6289,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -221.5,
       "y": 584.9
     },
@@ -6309,7 +6309,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -472.7,
       "y": 155
     },
@@ -6349,7 +6349,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -622.4,
       "y": 353.5
     },
@@ -6359,7 +6359,7 @@
       "phonetic": "/ˈnærətɪv/",
       "phoneticUs": "/ˈnærətɪv/",
       "phoneticUk": "/ˈnærətɪv/",
-      "pos": "n.",
+      "pos": "n. / adj.",
       "meaning": "n. 叙事；故事；记叙文；adj. 叙事的；叙述性的",
       "meanings": [
         {
@@ -6393,7 +6393,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -348.3,
       "y": 455.2
     },
@@ -6413,7 +6413,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -458.9,
       "y": 778.1
     },
@@ -6513,7 +6513,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1110.8,
       "y": 322.7
     },
@@ -6533,7 +6533,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1181.6,
       "y": 731.4
     },
@@ -6553,7 +6553,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1017.4,
       "y": 621.9
     },
@@ -6593,7 +6593,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -682.6,
       "y": 152.8
     },
@@ -6613,7 +6613,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1144.4,
       "y": 493.4
     },
@@ -6653,7 +6653,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1105.1,
       "y": 560.4
     },
@@ -6673,7 +6673,7 @@
       ],
       "groupId": "sb2_art",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": -1046.8,
       "y": 415.1
     },
@@ -6713,7 +6713,7 @@
       ],
       "groupId": "sb2_media",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 854.2,
       "y": 731.3
     },
@@ -6733,7 +6733,7 @@
       ],
       "groupId": "sb2_media",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 511.5,
       "y": 618.4
     },
@@ -6743,7 +6743,7 @@
       "phonetic": "/bɪd/",
       "phoneticUs": "/bɪd/",
       "phoneticUk": "/bɪd/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 出价；投标；争取；v. 出价",
       "meanings": [
         {
@@ -6757,7 +6757,7 @@
       ],
       "groupId": "sb2_media",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 323.9,
       "y": 444.8
     },
@@ -6777,7 +6777,7 @@
       ],
       "groupId": "sb2_media",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 718.9,
       "y": 573.3
     },
@@ -6797,7 +6797,7 @@
       ],
       "groupId": "sb2_media",
       "isCenter": true,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 674.1,
       "y": 631.6
     },
@@ -6817,7 +6817,7 @@
       ],
       "groupId": "sb2_media",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 514,
       "y": 230.2
     },
@@ -6827,7 +6827,7 @@
       "phonetic": "/ˈkæptʃər/",
       "phoneticUs": "/ˈkæptʃər/",
       "phoneticUk": "/ˈkæptʃə/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 捕捉；记录；捕获；n. 捕获；战利品",
       "meanings": [
         {
@@ -6841,7 +6841,7 @@
       ],
       "groupId": "sb2_media",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 779.6,
       "y": 518.7
     },
@@ -6851,7 +6851,7 @@
       "phonetic": "/kæst/",
       "phoneticUs": "/kæst/",
       "phoneticUk": "/kɑːst/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 全体演员阵容；石膏模；v. 投射；选派角色",
       "meanings": [
         {
@@ -6865,7 +6865,7 @@
       ],
       "groupId": "sb2_media",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 998.7,
       "y": 780.1
     },
@@ -6905,7 +6905,7 @@
       ],
       "groupId": "sb2_media",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 392.7,
       "y": 559.5
     },
@@ -6925,7 +6925,7 @@
       ],
       "groupId": "sb2_media",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 1013.8,
       "y": 491.2
     },
@@ -6935,7 +6935,7 @@
       "phonetic": "/ˈkɑːmɪk/",
       "phoneticUs": "/ˈkɑːmɪk/",
       "phoneticUk": "/ˈkɒmɪk/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 喜剧的；滑稽的；n. 连环漫画；喜剧演员",
       "meanings": [
         {
@@ -6949,7 +6949,7 @@
       ],
       "groupId": "sb2_media",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 657.2,
       "y": 176.8
     },
@@ -6969,7 +6969,7 @@
       ],
       "groupId": "sb2_media",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 1148.6,
       "y": 477.6
     },
@@ -7009,7 +7009,7 @@
       ],
       "groupId": "sb2_media",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 1079.4,
       "y": 713.3
     },
@@ -7029,7 +7029,7 @@
       ],
       "groupId": "sb2_media",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 703.6,
       "y": 832
     },
@@ -7089,7 +7089,7 @@
       ],
       "groupId": "sb2_media",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 797.6,
       "y": 136.8
     },
@@ -7139,7 +7139,7 @@
       "phonetic": "/ɪɡˈzɪbɪt/",
       "phoneticUs": "/ɪɡˈzɪbɪt/",
       "phoneticUk": "/ɪɡˈzɪbɪt/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 展览；展示；显露；n. 展品；证据",
       "meanings": [
         {
@@ -7153,7 +7153,7 @@
       ],
       "groupId": "sb2_media",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 303,
       "y": 360.5
     },
@@ -7193,7 +7193,7 @@
       ],
       "groupId": "sb2_media",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 1126.3,
       "y": 222.3
     },
@@ -7203,7 +7203,7 @@
       "phonetic": "/hoʊst/",
       "phoneticUs": "/hoʊst/",
       "phoneticUk": "/həʊst/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 主人；东道主；节目主持人；v. 主办；主持；招待",
       "meanings": [
         {
@@ -7257,7 +7257,7 @@
       ],
       "groupId": "sb2_media",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 651.6,
       "y": 355.5
     },
@@ -7267,7 +7267,7 @@
       "phonetic": "/ˈmuːvɪŋ/",
       "phoneticUs": "/ˈmuːvɪŋ/",
       "phoneticUk": "/ˈmuːvɪŋ/",
-      "pos": "v-ing",
+      "pos": "v-ing / adj.",
       "meaning": "v-ing 移动；前进（move 的动名词/分词）；adj. 动人的；令人感动的；移动中的",
       "meanings": [
         {
@@ -7281,7 +7281,7 @@
       ],
       "groupId": "sb2_media",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 926.7,
       "y": 99.4
     },
@@ -7301,7 +7301,7 @@
       ],
       "groupId": "sb2_media",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 806.8,
       "y": 373.5
     },
@@ -7321,7 +7321,7 @@
       ],
       "groupId": "sb2_media",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 606.4,
       "y": 502
     },
@@ -7341,7 +7341,7 @@
       ],
       "groupId": "sb2_media",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 831.7,
       "y": 447
     },
@@ -7361,7 +7361,7 @@
       ],
       "groupId": "sb2_media",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 538.7,
       "y": 367.9
     },
@@ -7391,7 +7391,7 @@
       "phonetic": "/plɑːt/",
       "phoneticUs": "/plɑːt/",
       "phoneticUk": "/plɒt/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 故事情节；阴谋；小块地；v. 密谋；绘制图表",
       "meanings": [
         {
@@ -7435,7 +7435,7 @@
       "phonetic": "/ˈpriːvjuː/",
       "phoneticUs": "/ˈpriːvjuː/",
       "phoneticUk": "/ˈpriːvjuː/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 预览；预告片；预展；v. 预览；预演",
       "meanings": [
         {
@@ -7449,7 +7449,7 @@
       ],
       "groupId": "sb2_media",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 889.4,
       "y": 514.6
     },
@@ -7529,7 +7529,7 @@
       ],
       "groupId": "sb2_media",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 425.8,
       "y": 387.3
     },
@@ -7549,7 +7549,7 @@
       ],
       "groupId": "sb2_media",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 309.9,
       "y": 811.9
     },
@@ -7559,7 +7559,7 @@
       "phonetic": "/rɪˈliːs/",
       "phoneticUs": "/rɪˈliːs/",
       "phoneticUk": "/rɪˈliːs/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 释放；发布；发行；松开；n. 释放；公开发行；版本",
       "meanings": [
         {
@@ -7593,7 +7593,7 @@
       ],
       "groupId": "sb2_media",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 432.2,
       "y": 481.4
     },
@@ -7613,7 +7613,7 @@
       ],
       "groupId": "sb2_media",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 120.1,
       "y": 555.4
     },
@@ -7633,7 +7633,7 @@
       ],
       "groupId": "sb2_media",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 511.3,
       "y": 769.9
     },
@@ -7673,7 +7673,7 @@
       ],
       "groupId": "sb2_media",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 367.9,
       "y": 282.3
     },
@@ -7693,7 +7693,7 @@
       ],
       "groupId": "sb2_media",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 754.1,
       "y": 308
     },
@@ -7703,7 +7703,7 @@
       "phonetic": "/slaɪd/",
       "phoneticUs": "/slaɪd/",
       "phoneticUk": "/slaɪd/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 幻灯片；滑梯；v. 滑动；悄悄移动",
       "meanings": [
         {
@@ -7717,7 +7717,7 @@
       ],
       "groupId": "sb2_media",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 672,
       "y": 246.1
     },
@@ -7737,7 +7737,7 @@
       ],
       "groupId": "sb2_media",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 993.5,
       "y": 170.4
     },
@@ -7777,7 +7777,7 @@
       ],
       "groupId": "sb2_media",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 475.9,
       "y": 314.8
     },
@@ -7797,7 +7797,7 @@
       ],
       "groupId": "sb2_media",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 871.5,
       "y": 265.1
     },
@@ -7837,7 +7837,7 @@
       ],
       "groupId": "sb2_media",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 252,
       "y": 511.8
     },
@@ -7857,7 +7857,7 @@
       ],
       "groupId": "sb2_media",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 776.6,
       "y": 205.9
     },
@@ -7917,7 +7917,7 @@
       ],
       "groupId": "sb2_eval",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 2400.1,
       "y": 724.8
     },
@@ -8107,7 +8107,7 @@
       "phonetic": "/ˈtʃælɪndʒ/",
       "phoneticUs": "/ˈtʃælɪndʒ/",
       "phoneticUk": "/ˈtʃælɪndʒ/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 挑战；难题；质疑；v. 向……挑战",
       "meanings": [
         {
@@ -8161,7 +8161,7 @@
       ],
       "groupId": "sb2_eval",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 2634.9,
       "y": 889.3
     },
@@ -8181,7 +8181,7 @@
       ],
       "groupId": "sb2_eval",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 2558.9,
       "y": 835.7
     },
@@ -8211,7 +8211,7 @@
       "phonetic": "/dɪˈvaɪd/",
       "phoneticUs": "/dɪˈvaɪd/",
       "phoneticUk": "/dɪˈvaɪd/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 分开；划分；除以；n. 分歧；分界线",
       "meanings": [
         {
@@ -8305,7 +8305,7 @@
       ],
       "groupId": "sb2_eval",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 2447.7,
       "y": 776.9
     },
@@ -8345,7 +8345,7 @@
       ],
       "groupId": "sb2_eval",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 2328.9,
       "y": 627.3
     },
@@ -8395,7 +8395,7 @@
       "phonetic": "/ˈfeɪvər/",
       "phoneticUs": "/ˈfeɪvər/",
       "phoneticUk": "/ˈfeɪvə/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 恩惠；帮助；赞成；偏爱；v. 赞成；偏袒；有利于",
       "meanings": [
         {
@@ -8419,7 +8419,7 @@
       "phonetic": "/foʊld/",
       "phoneticUs": "/foʊld/",
       "phoneticUk": "/fəʊld/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 折叠；合拢；n. 褶痕；折叠部分",
       "meanings": [
         {
@@ -8513,7 +8513,7 @@
       ],
       "groupId": "sb2_eval",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 2258.7,
       "y": 772.4
     },
@@ -8563,7 +8563,7 @@
       "phonetic": "/ˈɪnfluəns/",
       "phoneticUs": "/ˈɪnfluəns/",
       "phoneticUk": "/ˈɪnfluəns/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 影响；影响力；v. 影响；左右",
       "meanings": [
         {
@@ -8727,7 +8727,7 @@
       "phonetic": "/ˈpreʃər/",
       "phoneticUs": "/ˈpreʃər/",
       "phoneticUk": "/ˈpreʃə/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 压力；压强；紧迫感；v. 向……施压",
       "meanings": [
         {
@@ -8871,7 +8871,7 @@
       "phonetic": "/rɪˈspekt/",
       "phoneticUs": "/rɪˈspekt/",
       "phoneticUk": "/rɪˈspekt/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 尊重；敬意；方面；v. 尊重；遵守",
       "meanings": [
         {
@@ -8895,7 +8895,7 @@
       "phonetic": "/roʊl/",
       "phoneticUs": "/roʊl/",
       "phoneticUk": "/rəʊl/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 滚动；卷起；摇晃；n. 卷；名单；小圆面包",
       "meanings": [
         {
@@ -8919,7 +8919,7 @@
       "phonetic": "/ʃuːt/",
       "phoneticUs": "/ʃuːt/",
       "phoneticUk": "/ʃuːt/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 射击；拍摄；投篮；n. 嫩芽；拍摄活动",
       "meanings": [
         {
@@ -8943,7 +8943,7 @@
       "phonetic": "/stɪk/",
       "phoneticUs": "/stɪk/",
       "phoneticUk": "/stɪk/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 坚持（stick to）；粘贴；卡住；n. 棍；枝条；条状物",
       "meanings": [
         {
@@ -8967,7 +8967,7 @@
       "phonetic": "/trɪk/",
       "phoneticUs": "/trɪk/",
       "phoneticUk": "/trɪk/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 诡计；把戏；诀窍；v. 欺骗；哄骗",
       "meanings": [
         {
@@ -9001,7 +9001,7 @@
       ],
       "groupId": "sb2_eval",
       "isCenter": false,
-      "cefr": "B1",
+      "cefr": "B2",
       "x": 2046.3,
       "y": 638.6
     }

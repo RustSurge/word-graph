@@ -97,9 +97,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1827.9,
-      "y": -293.8
+      "cefr": "B2",
+      "x": -2231,
+      "y": -635.8
     },
     {
       "id": "alien",
@@ -107,7 +107,7 @@
       "phonetic": "/ˈeɪliən/",
       "phoneticUs": "/ˈeɪliən/",
       "phoneticUk": "/ˈeɪliən/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 陌生的；外星的；异域的；n. 外星人；外国人",
       "meanings": [
         {
@@ -121,9 +121,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2159.3,
-      "y": -457
+      "cefr": "B2",
+      "x": -1736.6,
+      "y": -797.7
     },
     {
       "id": "belief",
@@ -142,8 +142,8 @@
       "groupId": "sb4_soc",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2115,
-      "y": -148.1
+      "x": -2212.3,
+      "y": -705.8
     },
     {
       "id": "captain",
@@ -162,8 +162,8 @@
       "groupId": "sb4_soc",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2008,
-      "y": -834.8
+      "x": -1554.7,
+      "y": -493.3
     },
     {
       "id": "ceremony",
@@ -182,8 +182,8 @@
       "groupId": "sb4_soc",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1639.9,
-      "y": -115.8
+      "x": -2260.6,
+      "y": -462.1
     },
     {
       "id": "citizen",
@@ -201,9 +201,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": true,
-      "cefr": "B1",
-      "x": -2015.2,
-      "y": -494.3
+      "cefr": "B2",
+      "x": -2003.8,
+      "y": -502.2
     },
     {
       "id": "civil",
@@ -221,9 +221,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1758.7,
-      "y": -170.8
+      "cefr": "B2",
+      "x": -2394.8,
+      "y": -512.3
     },
     {
       "id": "custom",
@@ -242,8 +242,8 @@
       "groupId": "sb4_soc",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1854.2,
-      "y": -104.1
+      "x": -2126.3,
+      "y": -463.3
     },
     {
       "id": "disability",
@@ -261,9 +261,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1544.9,
-      "y": -267.8
+      "cefr": "B2",
+      "x": -1706.1,
+      "y": -84.4
     },
     {
       "id": "disabled",
@@ -281,9 +281,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1479.5,
-      "y": -339.4
+      "cefr": "B2",
+      "x": -1833.7,
+      "y": -132.8
     },
     {
       "id": "diverse",
@@ -301,9 +301,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1675.5,
-      "y": -238.5
+      "cefr": "B2",
+      "x": -1881.6,
+      "y": -54.9
     },
     {
       "id": "diversity",
@@ -321,9 +321,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1738,
-      "y": -392.2
+      "cefr": "B2",
+      "x": -1888.5,
+      "y": -256.3
     },
     {
       "id": "domestic",
@@ -341,9 +341,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1571.8,
-      "y": -404
+      "cefr": "B2",
+      "x": -2011.9,
+      "y": -104.4
     },
     {
       "id": "dominant",
@@ -361,9 +361,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1964.7,
-      "y": -167.9
+      "cefr": "B2",
+      "x": -2491.3,
+      "y": -582.7
     },
     {
       "id": "dominate",
@@ -381,9 +381,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2048.1,
-      "y": -238.8
+      "cefr": "B2",
+      "x": -2498.8,
+      "y": -692.7
     },
     {
       "id": "donate",
@@ -402,8 +402,8 @@
       "groupId": "sb4_soc",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1903.8,
-      "y": -783.1
+      "x": -1617.1,
+      "y": -407.1
     },
     {
       "id": "donation",
@@ -421,9 +421,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2028.5,
-      "y": -960
+      "cefr": "B2",
+      "x": -1406.6,
+      "y": -468.4
     },
     {
       "id": "duty",
@@ -442,8 +442,8 @@
       "groupId": "sb4_soc",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2123.5,
-      "y": -320.2
+      "x": -1920.5,
+      "y": -343.5
     },
     {
       "id": "faith",
@@ -461,9 +461,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2211.8,
-      "y": -182.3
+      "cefr": "B2",
+      "x": -2076.8,
+      "y": -578.5
     },
     {
       "id": "firefighter",
@@ -481,9 +481,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2283.5,
-      "y": -828.3
+      "cefr": "B2",
+      "x": -1524.9,
+      "y": -586.6
     },
     {
       "id": "firework",
@@ -501,9 +501,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1991,
-      "y": -312.7
+      "cefr": "B2",
+      "x": -2483.2,
+      "y": -776.8
     },
     {
       "id": "freedom",
@@ -521,9 +521,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1811.7,
-      "y": -476.4
+      "cefr": "B2",
+      "x": -2260.9,
+      "y": -206.9
     },
     {
       "id": "gay",
@@ -541,9 +541,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1454.7,
-      "y": -465.3
+      "cefr": "B2",
+      "x": -2127.4,
+      "y": -167.4
     },
     {
       "id": "gender",
@@ -561,9 +561,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1736.1,
-      "y": -551.3
+      "cefr": "B2",
+      "x": -2083.6,
+      "y": -250.4
     },
     {
       "id": "globe",
@@ -581,9 +581,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2032.6,
-      "y": -388.6
+      "cefr": "B2",
+      "x": -2394.8,
+      "y": -643.9
     },
     {
       "id": "heaven",
@@ -601,9 +601,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2502.9,
-      "y": -193.6
+      "cefr": "B2",
+      "x": -2675.1,
+      "y": -343.4
     },
     {
       "id": "hell",
@@ -621,9 +621,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2744.3,
-      "y": -287.3
+      "cefr": "B2",
+      "x": -2569,
+      "y": -354.7
     },
     {
       "id": "holy",
@@ -641,9 +641,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2622.6,
-      "y": -242.6
+      "cefr": "B2",
+      "x": -2772.6,
+      "y": -418.3
     },
     {
       "id": "homeless",
@@ -661,9 +661,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2089.2,
-      "y": -587.2
+      "cefr": "B2",
+      "x": -1893.5,
+      "y": -845.1
     },
     {
       "id": "immigrant",
@@ -682,8 +682,8 @@
       "groupId": "sb4_soc",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2541.4,
-      "y": -561
+      "x": -2129.2,
+      "y": -838.4
     },
     {
       "id": "immigration",
@@ -701,9 +701,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2773.5,
-      "y": -631
+      "cefr": "B2",
+      "x": -2090,
+      "y": -1013.5
     },
     {
       "id": "independence",
@@ -721,9 +721,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1513.4,
-      "y": -656.4
+      "cefr": "B2",
+      "x": -2418.3,
+      "y": -186.9
     },
     {
       "id": "inhabitant",
@@ -741,9 +741,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2188.1,
-      "y": -663.9
+      "cefr": "B2",
+      "x": -1756.3,
+      "y": -896.2
     },
     {
       "id": "integrate",
@@ -761,9 +761,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1593,
-      "y": -512.1
+      "cefr": "B2",
+      "x": -2086.7,
+      "y": -347.3
     },
     {
       "id": "lord",
@@ -781,9 +781,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2677.8,
-      "y": -356.2
+      "cefr": "B2",
+      "x": -2729.8,
+      "y": -498.1
     },
     {
       "id": "mission",
@@ -801,9 +801,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1923.8,
-      "y": -420.5
+      "cefr": "B2",
+      "x": -2376.3,
+      "y": -717.5
     },
     {
       "id": "mosque",
@@ -821,9 +821,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2313.4,
-      "y": -201.3
+      "cefr": "B2",
+      "x": -2086.6,
+      "y": -655.3
     },
     {
       "id": "native",
@@ -831,7 +831,7 @@
       "phonetic": "/ˈneɪtɪv/",
       "phoneticUs": "/ˈneɪtɪv/",
       "phoneticUk": "/ˈneɪtɪv/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 本地的；出生地的；母语的；n. 本地人；土生生物",
       "meanings": [
         {
@@ -846,8 +846,8 @@
       "groupId": "sb4_soc",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2287.4,
-      "y": -735.6
+      "x": -1903.3,
+      "y": -931.5
     },
     {
       "id": "poverty",
@@ -866,8 +866,8 @@
       "groupId": "sb4_soc",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1614.4,
-      "y": -591.9
+      "x": -2393.6,
+      "y": -242.2
     },
     {
       "id": "pray",
@@ -886,8 +886,8 @@
       "groupId": "sb4_soc",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2516,
-      "y": -389.8
+      "x": -2550.4,
+      "y": -508
     },
     {
       "id": "prayer",
@@ -906,8 +906,8 @@
       "groupId": "sb4_soc",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2722.3,
-      "y": -435.3
+      "x": -2752.3,
+      "y": -584.2
     },
     {
       "id": "priest",
@@ -926,8 +926,8 @@
       "groupId": "sb4_soc",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2413.1,
-      "y": -260.7
+      "x": -2114.7,
+      "y": -741.4
     },
     {
       "id": "refugee",
@@ -945,9 +945,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2413.4,
-      "y": -670.1
+      "cefr": "B2",
+      "x": -2025.7,
+      "y": -903.8
     },
     {
       "id": "religion",
@@ -966,8 +966,8 @@
       "groupId": "sb4_soc",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2237,
-      "y": -352.1
+      "x": -2295.1,
+      "y": -582.8
     },
     {
       "id": "religious",
@@ -986,8 +986,8 @@
       "groupId": "sb4_soc",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2440.5,
-      "y": -327.4
+      "x": -2256.5,
+      "y": -774.1
     },
     {
       "id": "rescue",
@@ -1005,9 +1005,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1810.8,
-      "y": -845.5
+      "cefr": "B2",
+      "x": -1586,
+      "y": -666.9
     },
     {
       "id": "resident",
@@ -1015,7 +1015,7 @@
       "phonetic": "/ˈrezɪdənt/",
       "phoneticUs": "/ˈrezɪdənt/",
       "phoneticUk": "/ˈrezɪdənt/",
-      "pos": "n.",
+      "pos": "n. / adj.",
       "meaning": "n. 居民；住户；adj. 居住的；常驻的",
       "meanings": [
         {
@@ -1029,9 +1029,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2314.9,
-      "y": -561.9
+      "cefr": "B2",
+      "x": -1963.6,
+      "y": -740.1
     },
     {
       "id": "servant",
@@ -1050,8 +1050,8 @@
       "groupId": "sb4_soc",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1916.5,
-      "y": -898.2
+      "x": -1700.4,
+      "y": -697.2
     },
     {
       "id": "spiritual",
@@ -1069,9 +1069,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2687,
-      "y": -519.9
+      "cefr": "B2",
+      "x": -2662.2,
+      "y": -661
     },
     {
       "id": "supporter",
@@ -1090,8 +1090,8 @@
       "groupId": "sb4_soc",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2119.8,
-      "y": -874.8
+      "x": -1943.6,
+      "y": -638.7
     },
     {
       "id": "temple",
@@ -1109,9 +1109,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2389.8,
-      "y": -474
+      "cefr": "B2",
+      "x": -2367.1,
+      "y": -807.1
     },
     {
       "id": "tribe",
@@ -1129,9 +1129,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2507.2,
-      "y": -731.6
+      "cefr": "B2",
+      "x": -2142.8,
+      "y": -909.3
     },
     {
       "id": "truth",
@@ -1150,8 +1150,8 @@
       "groupId": "sb4_soc",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1797.6,
-      "y": -760.9
+      "x": -2315.7,
+      "y": -295.8
     },
     {
       "id": "unemployed",
@@ -1170,8 +1170,8 @@
       "groupId": "sb4_soc",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1657.3,
-      "y": -708.7
+      "x": -2440.3,
+      "y": -337.5
     },
     {
       "id": "unemployment",
@@ -1190,8 +1190,8 @@
       "groupId": "sb4_soc",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1548.8,
-      "y": -768.5
+      "x": -2441.5,
+      "y": -427
     },
     {
       "id": "vision",
@@ -1209,9 +1209,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1688.8,
-      "y": -802.9
+      "cefr": "B2",
+      "x": -2183.2,
+      "y": -535.9
     },
     {
       "id": "voluntary",
@@ -1229,9 +1229,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2229.9,
-      "y": -921.4
+      "cefr": "B2",
+      "x": -1825.9,
+      "y": -709.5
     },
     {
       "id": "volunteer",
@@ -1239,7 +1239,7 @@
       "phonetic": "/ˌvɑːlənˈtɪr/",
       "phoneticUs": "/ˌvɑːlənˈtɪr/",
       "phoneticUk": "/ˌvɒlənˈtɪə/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 自愿做；志愿服务；n. 志愿者",
       "meanings": [
         {
@@ -1254,8 +1254,8 @@
       "groupId": "sb4_soc",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2062.7,
-      "y": -725.4
+      "x": -1758.7,
+      "y": -541.7
     },
     {
       "id": "welfare",
@@ -1273,9 +1273,9 @@
       ],
       "groupId": "sb4_soc",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1794.1,
-      "y": -629.9
+      "cefr": "B2",
+      "x": -2218.6,
+      "y": -370.8
     },
     {
       "id": "authority",
@@ -1294,8 +1294,8 @@
       "groupId": "sb4_gov",
       "isCenter": false,
       "cefr": "B1",
-      "x": -387.6,
-      "y": -314.6
+      "x": -335.9,
+      "y": -569.9
     },
     {
       "id": "ban",
@@ -1303,7 +1303,7 @@
       "phonetic": "/bæn/",
       "phoneticUs": "/bæn/",
       "phoneticUk": "/bæn/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 禁止；取缔；n. 禁令；禁止",
       "meanings": [
         {
@@ -1318,8 +1318,8 @@
       "groupId": "sb4_gov",
       "isCenter": false,
       "cefr": "B1",
-      "x": -636.4,
-      "y": -376.4
+      "x": -603.7,
+      "y": -222
     },
     {
       "id": "campaign",
@@ -1327,7 +1327,7 @@
       "phonetic": "/kæmˈpeɪn/",
       "phoneticUs": "/kæmˈpeɪn/",
       "phoneticUk": "/kæmˈpeɪn/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 运动；活动；战役；v. 参加运动；竞选",
       "meanings": [
         {
@@ -1342,8 +1342,8 @@
       "groupId": "sb4_gov",
       "isCenter": false,
       "cefr": "B1",
-      "x": -428.5,
-      "y": -489.3
+      "x": -702.4,
+      "y": -532.6
     },
     {
       "id": "civilization",
@@ -1361,9 +1361,9 @@
       ],
       "groupId": "sb4_gov",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -12.8,
-      "y": -413.2
+      "cefr": "B2",
+      "x": -300.6,
+      "y": -644.7
     },
     {
       "id": "colony",
@@ -1381,9 +1381,9 @@
       ],
       "groupId": "sb4_gov",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -261.1,
-      "y": -277
+      "cefr": "B2",
+      "x": -337.5,
+      "y": -715.9
     },
     {
       "id": "conservative",
@@ -1391,7 +1391,7 @@
       "phonetic": "/kənˈsɜːrvətɪv/",
       "phoneticUs": "/kənˈsɜːrvətɪv/",
       "phoneticUk": "/kənˈsɜːvətɪv/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 保守的；谨慎的；守旧的；n. 保守派人士",
       "meanings": [
         {
@@ -1405,9 +1405,9 @@
       ],
       "groupId": "sb4_gov",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -390.3,
-      "y": -739.2
+      "cefr": "B2",
+      "x": -1055.4,
+      "y": -494.3
     },
     {
       "id": "council",
@@ -1425,9 +1425,9 @@
       ],
       "groupId": "sb4_gov",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -140.1,
-      "y": -263.2
+      "cefr": "B2",
+      "x": -298.3,
+      "y": -404.7
     },
     {
       "id": "democracy",
@@ -1445,9 +1445,9 @@
       ],
       "groupId": "sb4_gov",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -285.4,
-      "y": -440.3
+      "cefr": "B2",
+      "x": -499.5,
+      "y": -761.1
     },
     {
       "id": "democratic",
@@ -1465,9 +1465,9 @@
       ],
       "groupId": "sb4_gov",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -24,
-      "y": -537.8
+      "cefr": "B2",
+      "x": -253.7,
+      "y": -817.2
     },
     {
       "id": "elect",
@@ -1485,9 +1485,9 @@
       ],
       "groupId": "sb4_gov",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -526,
-      "y": -403.1
+      "cefr": "B2",
+      "x": -721.7,
+      "y": -664.4
     },
     {
       "id": "election",
@@ -1506,8 +1506,8 @@
       "groupId": "sb4_gov",
       "isCenter": false,
       "cefr": "B1",
-      "x": -692.1,
-      "y": -553.5
+      "x": -633.7,
+      "y": -751.9
     },
     {
       "id": "empire",
@@ -1525,9 +1525,9 @@
       ],
       "groupId": "sb4_gov",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -124.9,
-      "y": -473.9
+      "cefr": "B2",
+      "x": -362.2,
+      "y": -879
     },
     {
       "id": "ethnic",
@@ -1545,9 +1545,9 @@
       ],
       "groupId": "sb4_gov",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -268.3,
-      "y": -677.5
+      "cefr": "B2",
+      "x": -912.2,
+      "y": -542.3
     },
     {
       "id": "federal",
@@ -1565,9 +1565,9 @@
       ],
       "groupId": "sb4_gov",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -216.7,
-      "y": -548.5
+      "cefr": "B2",
+      "x": -384.3,
+      "y": -954.5
     },
     {
       "id": "flag",
@@ -1586,8 +1586,8 @@
       "groupId": "sb4_gov",
       "isCenter": false,
       "cefr": "B1",
-      "x": -760.7,
-      "y": -476
+      "x": -817,
+      "y": -467.6
     },
     {
       "id": "global",
@@ -1606,8 +1606,8 @@
       "groupId": "sb4_gov",
       "isCenter": false,
       "cefr": "B1",
-      "x": -820.7,
-      "y": -400.6
+      "x": -589.9,
+      "y": -393.2
     },
     {
       "id": "globalization",
@@ -1625,9 +1625,9 @@
       ],
       "groupId": "sb4_gov",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1215.2,
-      "y": -383.5
+      "cefr": "B2",
+      "x": -756,
+      "y": -231.9
     },
     {
       "id": "govern",
@@ -1645,9 +1645,9 @@
       ],
       "groupId": "sb4_gov",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -214.6,
-      "y": -183.4
+      "cefr": "B2",
+      "x": -159.9,
+      "y": -452.1
     },
     {
       "id": "governor",
@@ -1665,9 +1665,9 @@
       ],
       "groupId": "sb4_gov",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -336.1,
-      "y": -152.1
+      "cefr": "B2",
+      "x": -92.1,
+      "y": -534.3
     },
     {
       "id": "majority",
@@ -1685,9 +1685,9 @@
       ],
       "groupId": "sb4_gov",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -655.9,
-      "y": -920.4
+      "cefr": "B2",
+      "x": -1044.6,
+      "y": -598.1
     },
     {
       "id": "mayor",
@@ -1705,9 +1705,9 @@
       ],
       "groupId": "sb4_gov",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -456.1,
-      "y": -143.6
+      "cefr": "B2",
+      "x": -513.7,
+      "y": -670.1
     },
     {
       "id": "minister",
@@ -1725,9 +1725,9 @@
       ],
       "groupId": "sb4_gov",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -581.4,
-      "y": -199.6
+      "cefr": "B2",
+      "x": -150.3,
+      "y": -608.7
     },
     {
       "id": "minority",
@@ -1745,9 +1745,9 @@
       ],
       "groupId": "sb4_gov",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -520,
-      "y": -725.5
+      "cefr": "B2",
+      "x": -834.2,
+      "y": -722.9
     },
     {
       "id": "nation",
@@ -1766,8 +1766,8 @@
       "groupId": "sb4_gov",
       "isCenter": false,
       "cefr": "B1",
-      "x": -331.3,
-      "y": -599.8
+      "x": -491,
+      "y": -894.1
     },
     {
       "id": "norm",
@@ -1785,9 +1785,9 @@
       ],
       "groupId": "sb4_gov",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -856.9,
-      "y": -559.5
+      "cefr": "B2",
+      "x": -755.9,
+      "y": -303.5
     },
     {
       "id": "official",
@@ -1795,7 +1795,7 @@
       "phonetic": "/əˈfɪʃl/",
       "phoneticUs": "/əˈfɪʃl/",
       "phoneticUk": "/əˈfɪʃl/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 官方的；正式的；公务的；n. 官员；高级职员",
       "meanings": [
         {
@@ -1810,8 +1810,8 @@
       "groupId": "sb4_gov",
       "isCenter": false,
       "cefr": "B1",
-      "x": -165.5,
-      "y": -359
+      "x": -77.1,
+      "y": -676.4
     },
     {
       "id": "parliament",
@@ -1829,9 +1829,9 @@
       ],
       "groupId": "sb4_gov",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -611.1,
-      "y": -288.1
+      "cefr": "B2",
+      "x": -213.1,
+      "y": -735
     },
     {
       "id": "policy",
@@ -1850,8 +1850,8 @@
       "groupId": "sb4_gov",
       "isCenter": true,
       "cefr": "B1",
-      "x": -548.6,
-      "y": -483.8
+      "x": -613,
+      "y": -594.5
     },
     {
       "id": "political",
@@ -1870,8 +1870,8 @@
       "groupId": "sb4_gov",
       "isCenter": false,
       "cefr": "B1",
-      "x": -495,
-      "y": -799.3
+      "x": -1039,
+      "y": -842
     },
     {
       "id": "politician",
@@ -1890,8 +1890,8 @@
       "groupId": "sb4_gov",
       "isCenter": false,
       "cefr": "B1",
-      "x": -813.5,
-      "y": -813
+      "x": -1176,
+      "y": -568.9
     },
     {
       "id": "politics",
@@ -1910,8 +1910,8 @@
       "groupId": "sb4_gov",
       "isCenter": false,
       "cefr": "B1",
-      "x": -648.8,
-      "y": -680.6
+      "x": -930.2,
+      "y": -658
     },
     {
       "id": "progressive",
@@ -1929,9 +1929,9 @@
       ],
       "groupId": "sb4_gov",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -558.5,
-      "y": -859.6
+      "cefr": "B2",
+      "x": -1184.6,
+      "y": -781.7
     },
     {
       "id": "protester",
@@ -1949,9 +1949,9 @@
       ],
       "groupId": "sb4_gov",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -455.9,
-      "y": -557.6
+      "cefr": "B2",
+      "x": -792.8,
+      "y": -602.5
     },
     {
       "id": "racial",
@@ -1969,9 +1969,9 @@
       ],
       "groupId": "sb4_gov",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -251,
-      "y": -771.7
+      "cefr": "B2",
+      "x": -607.5,
+      "y": -825.9
     },
     {
       "id": "racism",
@@ -1989,9 +1989,9 @@
       ],
       "groupId": "sb4_gov",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -368.7,
-      "y": -837.4
+      "cefr": "B2",
+      "x": -743.8,
+      "y": -874.8
     },
     {
       "id": "racist",
@@ -1999,7 +1999,7 @@
       "phonetic": "/ˈreɪsɪst/",
       "phoneticUs": "/ˈreɪsɪst/",
       "phoneticUk": "/ˈreɪsɪst/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 种族主义的；n. 种族主义者",
       "meanings": [
         {
@@ -2013,9 +2013,9 @@
       ],
       "groupId": "sb4_gov",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -352.4,
-      "y": -904
+      "cefr": "B2",
+      "x": -889.4,
+      "y": -907.7
     },
     {
       "id": "representative",
@@ -2023,7 +2023,7 @@
       "phonetic": "/ˌreprɪˈzentətɪv/",
       "phoneticUs": "/ˌreprɪˈzentətɪv/",
       "phoneticUk": "/ˌreprɪˈzentətɪv/",
-      "pos": "n.",
+      "pos": "n. / adj.",
       "meaning": "n. 代表；代理人；adj. 有代表性的",
       "meanings": [
         {
@@ -2037,9 +2037,9 @@
       ],
       "groupId": "sb4_gov",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -438.3,
-      "y": -661.8
+      "cefr": "B2",
+      "x": -893.7,
+      "y": -815.2
     },
     {
       "id": "revolution",
@@ -2057,9 +2057,9 @@
       ],
       "groupId": "sb4_gov",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -122.6,
-      "y": -610.4
+      "cefr": "B2",
+      "x": -750.4,
+      "y": -798.4
     },
     {
       "id": "royal",
@@ -2078,8 +2078,8 @@
       "groupId": "sb4_gov",
       "isCenter": false,
       "cefr": "B1",
-      "x": -893.4,
-      "y": -736.4
+      "x": -1162,
+      "y": -673.8
     },
     {
       "id": "slogan",
@@ -2097,9 +2097,9 @@
       ],
       "groupId": "sb4_gov",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -764.7,
-      "y": -715.6
+      "cefr": "B2",
+      "x": -621.1,
+      "y": -902.8
     },
     {
       "id": "status",
@@ -2117,9 +2117,9 @@
       ],
       "groupId": "sb4_gov",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -688.6,
-      "y": -834.7
+      "cefr": "B2",
+      "x": -1064.1,
+      "y": -754.2
     },
     {
       "id": "union",
@@ -2138,8 +2138,8 @@
       "groupId": "sb4_gov",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1009.7,
-      "y": -289.6
+      "x": -617.2,
+      "y": -101.6
     },
     {
       "id": "unite",
@@ -2157,9 +2157,9 @@
       ],
       "groupId": "sb4_gov",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -985.1,
-      "y": -527.5
+      "cefr": "B2",
+      "x": -481.5,
+      "y": -242
     },
     {
       "id": "unity",
@@ -2177,9 +2177,9 @@
       ],
       "groupId": "sb4_gov",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1033.6,
-      "y": -429.7
+      "cefr": "B2",
+      "x": -800.7,
+      "y": -382.6
     },
     {
       "id": "vote",
@@ -2187,7 +2187,7 @@
       "phonetic": "/voʊt/",
       "phoneticUs": "/voʊt/",
       "phoneticUk": "/vəʊt/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 投票；选票；表决；v. 投票；选举",
       "meanings": [
         {
@@ -2202,8 +2202,8 @@
       "groupId": "sb4_gov",
       "isCenter": false,
       "cefr": "B1",
-      "x": -890.6,
-      "y": -646.1
+      "x": -540.8,
+      "y": -966.8
     },
     {
       "id": "voting",
@@ -2221,9 +2221,9 @@
       ],
       "groupId": "sb4_gov",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -558.4,
-      "y": -614.5
+      "cefr": "B2",
+      "x": -723.6,
+      "y": -953.2
     },
     {
       "id": "accuse",
@@ -2241,9 +2241,9 @@
       ],
       "groupId": "sb4_law",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1116.7,
-      "y": -243.9
+      "cefr": "B2",
+      "x": 507.7,
+      "y": -347.7
     },
     {
       "id": "arrest",
@@ -2251,7 +2251,7 @@
       "phonetic": "/əˈrest/",
       "phoneticUs": "/əˈrest/",
       "phoneticUk": "/əˈrest/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 逮捕；拘留；阻止；n. 逮捕",
       "meanings": [
         {
@@ -2266,8 +2266,8 @@
       "groupId": "sb4_law",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1147.8,
-      "y": -349.7
+      "x": 489.3,
+      "y": -272.1
     },
     {
       "id": "charge",
@@ -2275,7 +2275,7 @@
       "phonetic": "/tʃɑːrdʒ/",
       "phoneticUs": "/tʃɑːrdʒ/",
       "phoneticUk": "/tʃɑːdʒ/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 费用；指控；主管；电荷；v. 收费；充电",
       "meanings": [
         {
@@ -2290,8 +2290,8 @@
       "groupId": "sb4_law",
       "isCenter": false,
       "cefr": "B1",
-      "x": 941.8,
-      "y": -535.3
+      "x": 389.9,
+      "y": -374.2
     },
     {
       "id": "clue",
@@ -2310,8 +2310,8 @@
       "groupId": "sb4_law",
       "isCenter": false,
       "cefr": "B1",
-      "x": 963.1,
-      "y": -638.7
+      "x": 683.3,
+      "y": -639.1
     },
     {
       "id": "conspiracy",
@@ -2329,9 +2329,9 @@
       ],
       "groupId": "sb4_law",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 872.6,
-      "y": -919.5
+      "cefr": "B2",
+      "x": 276.2,
+      "y": -611.4
     },
     {
       "id": "court",
@@ -2350,8 +2350,8 @@
       "groupId": "sb4_law",
       "isCenter": true,
       "cefr": "B1",
-      "x": 823.1,
-      "y": -484
+      "x": 656.7,
+      "y": -553.9
     },
     {
       "id": "defence",
@@ -2369,9 +2369,9 @@
       ],
       "groupId": "sb4_law",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 410.8,
-      "y": -332.1
+      "cefr": "B2",
+      "x": 1142.7,
+      "y": -493.3
     },
     {
       "id": "defend",
@@ -2389,9 +2389,9 @@
       ],
       "groupId": "sb4_law",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 205.7,
-      "y": -290.9
+      "cefr": "B2",
+      "x": 1355.3,
+      "y": -518.1
     },
     {
       "id": "defender",
@@ -2409,9 +2409,9 @@
       ],
       "groupId": "sb4_law",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 228.1,
-      "y": -443.1
+      "cefr": "B2",
+      "x": 1287.7,
+      "y": -631.3
     },
     {
       "id": "divorce",
@@ -2419,7 +2419,7 @@
       "phonetic": "/dɪˈvɔːrs/",
       "phoneticUs": "/dɪˈvɔːrs/",
       "phoneticUk": "/dɪˈvɔːs/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 离婚；脱离；v. 离婚；分离",
       "meanings": [
         {
@@ -2433,9 +2433,9 @@
       ],
       "groupId": "sb4_law",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1300.1,
-      "y": -495.8
+      "cefr": "B2",
+      "x": 370.4,
+      "y": -777.8
     },
     {
       "id": "forbid",
@@ -2453,9 +2453,9 @@
       ],
       "groupId": "sb4_law",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1297.4,
-      "y": -585.8
+      "cefr": "B2",
+      "x": 291.3,
+      "y": -472.1
     },
     {
       "id": "fraud",
@@ -2473,9 +2473,9 @@
       ],
       "groupId": "sb4_law",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1093.3,
-      "y": -144.5
+      "cefr": "B2",
+      "x": 816.2,
+      "y": -197.6
     },
     {
       "id": "guilty",
@@ -2494,8 +2494,8 @@
       "groupId": "sb4_law",
       "isCenter": false,
       "cefr": "B1",
-      "x": 722.4,
-      "y": -340.2
+      "x": 1119.7,
+      "y": -568.3
     },
     {
       "id": "hearing",
@@ -2513,9 +2513,9 @@
       ],
       "groupId": "sb4_law",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 725.8,
-      "y": -554.5
+      "cefr": "B2",
+      "x": 1096.9,
+      "y": -646.8
     },
     {
       "id": "illegal",
@@ -2534,8 +2534,8 @@
       "groupId": "sb4_law",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1266.4,
-      "y": -279.3
+      "x": 696.8,
+      "y": -119.9
     },
     {
       "id": "innocent",
@@ -2554,8 +2554,8 @@
       "groupId": "sb4_law",
       "isCenter": false,
       "cefr": "B1",
-      "x": 636.9,
-      "y": -619.2
+      "x": 1149.9,
+      "y": -719.9
     },
     {
       "id": "inspector",
@@ -2573,9 +2573,9 @@
       ],
       "groupId": "sb4_law",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1172.9,
-      "y": -651.6
+      "cefr": "B2",
+      "x": 561.7,
+      "y": -639.3
     },
     {
       "id": "investigation",
@@ -2593,9 +2593,9 @@
       ],
       "groupId": "sb4_law",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 631.4,
-      "y": -718.7
+      "cefr": "B2",
+      "x": 231.2,
+      "y": -781.4
     },
     {
       "id": "jail",
@@ -2603,7 +2603,7 @@
       "phonetic": "/dʒeɪl/",
       "phoneticUs": "/dʒeɪl/",
       "phoneticUk": "/dʒeɪl/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 监狱；看守所；v. 监禁",
       "meanings": [
         {
@@ -2617,9 +2617,9 @@
       ],
       "groupId": "sb4_law",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 843.5,
-      "y": -565.5
+      "cefr": "B2",
+      "x": 490.1,
+      "y": -420.2
     },
     {
       "id": "judge",
@@ -2627,7 +2627,7 @@
       "phonetic": "/dʒʌdʒ/",
       "phoneticUs": "/dʒʌdʒ/",
       "phoneticUk": "/dʒʌdʒ/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 法官；裁判；v. 判断；评判；审判",
       "meanings": [
         {
@@ -2642,8 +2642,8 @@
       "groupId": "sb4_law",
       "isCenter": false,
       "cefr": "B1",
-      "x": 519.3,
-      "y": -648.9
+      "x": 1029.5,
+      "y": -751.6
     },
     {
       "id": "jury",
@@ -2661,9 +2661,9 @@
       ],
       "groupId": "sb4_law",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 408.2,
-      "y": -589.1
+      "cefr": "B2",
+      "x": 917.3,
+      "y": -787.5
     },
     {
       "id": "justice",
@@ -2681,9 +2681,9 @@
       ],
       "groupId": "sb4_law",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 359.4,
-      "y": -508.9
+      "cefr": "B2",
+      "x": 797,
+      "y": -750
     },
     {
       "id": "killing",
@@ -2702,8 +2702,8 @@
       "groupId": "sb4_law",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1111.1,
-      "y": -819.8
+      "x": 293.9,
+      "y": -704.2
     },
     {
       "id": "legal",
@@ -2722,8 +2722,8 @@
       "groupId": "sb4_law",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1025.6,
-      "y": -310.8
+      "x": 614.4,
+      "y": -294
     },
     {
       "id": "murder",
@@ -2731,7 +2731,7 @@
       "phonetic": "/ˈmɜːrdər/",
       "phoneticUs": "/ˈmɜːrdər/",
       "phoneticUk": "/ˈmɜːdə/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 谋杀；凶杀案；v. 谋杀；杀害",
       "meanings": [
         {
@@ -2746,8 +2746,8 @@
       "groupId": "sb4_law",
       "isCenter": false,
       "cefr": "B1",
-      "x": 997.8,
-      "y": -880.5
+      "x": 322.4,
+      "y": -853
     },
     {
       "id": "obligation",
@@ -2765,9 +2765,9 @@
       ],
       "groupId": "sb4_law",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1317.9,
-      "y": -675.8
+      "cefr": "B2",
+      "x": 621.3,
+      "y": -760
     },
     {
       "id": "offence",
@@ -2785,9 +2785,9 @@
       ],
       "groupId": "sb4_law",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 957.2,
-      "y": -146.2
+      "cefr": "B2",
+      "x": 572.6,
+      "y": -124.8
     },
     {
       "id": "offend",
@@ -2805,9 +2805,9 @@
       ],
       "groupId": "sb4_law",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1232.1,
-      "y": -190.5
+      "cefr": "B2",
+      "x": 463.3,
+      "y": -157.4
     },
     {
       "id": "offender",
@@ -2825,9 +2825,9 @@
       ],
       "groupId": "sb4_law",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1277.3,
-      "y": -365.1
+      "cefr": "B2",
+      "x": 363.5,
+      "y": -222.1
     },
     {
       "id": "penalty",
@@ -2845,9 +2845,9 @@
       ],
       "groupId": "sb4_law",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1162.2,
-      "y": -431.8
+      "cefr": "B2",
+      "x": 418.8,
+      "y": -482.3
     },
     {
       "id": "prisoner",
@@ -2866,8 +2866,8 @@
       "groupId": "sb4_law",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1046,
-      "y": -475.6
+      "x": 520.2,
+      "y": -563.8
     },
     {
       "id": "privacy",
@@ -2885,9 +2885,9 @@
       ],
       "groupId": "sb4_law",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 995.7,
-      "y": -756.6
+      "cefr": "B2",
+      "x": 175.3,
+      "y": -529.5
     },
     {
       "id": "prohibit",
@@ -2905,9 +2905,9 @@
       ],
       "groupId": "sb4_law",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 821.6,
-      "y": -647.4
+      "cefr": "B2",
+      "x": 140.9,
+      "y": -618
     },
     {
       "id": "punish",
@@ -2926,8 +2926,8 @@
       "groupId": "sb4_law",
       "isCenter": false,
       "cefr": "B1",
-      "x": 957.3,
-      "y": -379.8
+      "x": 627.7,
+      "y": -428.3
     },
     {
       "id": "punishment",
@@ -2946,8 +2946,8 @@
       "groupId": "sb4_law",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1165.8,
-      "y": -525.3
+      "x": 388.3,
+      "y": -546.9
     },
     {
       "id": "regulate",
@@ -2965,9 +2965,9 @@
       ],
       "groupId": "sb4_law",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 898.8,
-      "y": -803.5
+      "cefr": "B2",
+      "x": 461.4,
+      "y": -839.5
     },
     {
       "id": "regulation",
@@ -2985,9 +2985,9 @@
       ],
       "groupId": "sb4_law",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1062.7,
-      "y": -593.1
+      "cefr": "B2",
+      "x": 407.8,
+      "y": -639.7
     },
     {
       "id": "rob",
@@ -3005,9 +3005,9 @@
       ],
       "groupId": "sb4_law",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 748.5,
-      "y": -872.7
+      "cefr": "B2",
+      "x": 700.9,
+      "y": -855.7
     },
     {
       "id": "robbery",
@@ -3025,9 +3025,9 @@
       ],
       "groupId": "sb4_law",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 727.1,
-      "y": -785
+      "cefr": "B2",
+      "x": 606.2,
+      "y": -948.5
     },
     {
       "id": "scandal",
@@ -3045,9 +3045,9 @@
       ],
       "groupId": "sb4_law",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 814.4,
-      "y": -216.9
+      "cefr": "B2",
+      "x": 356.9,
+      "y": -297.9
     },
     {
       "id": "shooting",
@@ -3065,9 +3065,9 @@
       ],
       "groupId": "sb4_law",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 621.8,
-      "y": -846.5
+      "cefr": "B2",
+      "x": 301.6,
+      "y": -919.7
     },
     {
       "id": "terms",
@@ -3085,9 +3085,9 @@
       ],
       "groupId": "sb4_law",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1199.2,
-      "y": -742.5
+      "cefr": "B2",
+      "x": 175.1,
+      "y": -697.5
     },
     {
       "id": "theft",
@@ -3105,9 +3105,9 @@
       ],
       "groupId": "sb4_law",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1080.4,
-      "y": -703.8
+      "cefr": "B2",
+      "x": 570.3,
+      "y": -882.7
     },
     {
       "id": "trial",
@@ -3125,9 +3125,9 @@
       ],
       "groupId": "sb4_law",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 564.6,
-      "y": -464.4
+      "cefr": "B2",
+      "x": 916.1,
+      "y": -607.3
     },
     {
       "id": "witness",
@@ -3145,9 +3145,9 @@
       ],
       "groupId": "sb4_law",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 879.2,
-      "y": -726.6
+      "cefr": "B2",
+      "x": 488.7,
+      "y": -751.6
     },
     {
       "id": "apology",
@@ -3165,9 +3165,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2766.3,
-      "y": -378.6
+      "cefr": "B2",
+      "x": 2600.1,
+      "y": -388.8
     },
     {
       "id": "armed",
@@ -3185,9 +3185,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2243.1,
-      "y": -908.5
+      "cefr": "B2",
+      "x": 1817.6,
+      "y": -580.6
     },
     {
       "id": "arms",
@@ -3205,9 +3205,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2114.2,
-      "y": -922.5
+      "cefr": "B2",
+      "x": 2075.7,
+      "y": -507.4
     },
     {
       "id": "battle",
@@ -3215,7 +3215,7 @@
       "phonetic": "/ˈbætl/",
       "phoneticUs": "/ˈbætl/",
       "phoneticUk": "/ˈbætl/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 战役；战斗；斗争；v. 搏斗",
       "meanings": [
         {
@@ -3230,8 +3230,8 @@
       "groupId": "sb4_sec",
       "isCenter": false,
       "cefr": "B1",
-      "x": 2141.2,
-      "y": -512.1
+      "x": 1949.5,
+      "y": -789.6
     },
     {
       "id": "beg",
@@ -3249,9 +3249,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2173.4,
-      "y": -730.5
+      "cefr": "B2",
+      "x": 2161.1,
+      "y": -436.1
     },
     {
       "id": "blame",
@@ -3259,7 +3259,7 @@
       "phonetic": "/bleɪm/",
       "phoneticUs": "/bleɪm/",
       "phoneticUk": "/bleɪm/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 责怪；归咎于；n. 责备；责任",
       "meanings": [
         {
@@ -3273,9 +3273,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2504.1,
-      "y": -460.3
+      "cefr": "B2",
+      "x": 2493.3,
+      "y": -552.2
     },
     {
       "id": "bomb",
@@ -3283,7 +3283,7 @@
       "phonetic": "/bɑːm/",
       "phoneticUs": "/bɑːm/",
       "phoneticUk": "/bɒm/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 炸弹；v. 轰炸；投弹于",
       "meanings": [
         {
@@ -3298,8 +3298,8 @@
       "groupId": "sb4_sec",
       "isCenter": false,
       "cefr": "B1",
-      "x": 2550.5,
-      "y": -213.7
+      "x": 2477.5,
+      "y": -264
     },
     {
       "id": "bombing",
@@ -3317,9 +3317,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2439.6,
-      "y": -154
+      "cefr": "B2",
+      "x": 2066.7,
+      "y": -188.4
     },
     {
       "id": "bullet",
@@ -3337,9 +3337,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2075.1,
-      "y": -459.3
+      "cefr": "B2",
+      "x": 2033.1,
+      "y": -851.3
     },
     {
       "id": "chase",
@@ -3357,9 +3357,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1800.4,
-      "y": -682.3
+      "cefr": "B2",
+      "x": 1923.6,
+      "y": -354.8
     },
     {
       "id": "command",
@@ -3367,7 +3367,7 @@
       "phonetic": "/kəˈmænd/",
       "phoneticUs": "/kəˈmænd/",
       "phoneticUk": "/kəˈmɑːnd/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 命令；指挥权；掌控力；v. 指挥；命令",
       "meanings": [
         {
@@ -3381,9 +3381,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2216.9,
-      "y": -442.5
+      "cefr": "B2",
+      "x": 2074.7,
+      "y": -920.7
     },
     {
       "id": "commander",
@@ -3401,9 +3401,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2000,
-      "y": -410.1
+      "cefr": "B2",
+      "x": 1976.2,
+      "y": -448.1
     },
     {
       "id": "conflict",
@@ -3411,7 +3411,7 @@
       "phonetic": "/ˈkɑːnflɪkt/",
       "phoneticUs": "/ˈkɑːnflɪkt/",
       "phoneticUk": "/ˈkɒnflɪkt/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 冲突；矛盾；争执；v. 冲突；抵触",
       "meanings": [
         {
@@ -3425,9 +3425,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2470,
-      "y": -713.9
+      "cefr": "B2",
+      "x": 2418.4,
+      "y": -708.4
     },
     {
       "id": "crisis",
@@ -3445,9 +3445,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1619.4,
-      "y": -453.8
+      "cefr": "B2",
+      "x": 1794.2,
+      "y": -910.9
     },
     {
       "id": "deadly",
@@ -3465,9 +3465,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2746.7,
-      "y": -849.2
+      "cefr": "B2",
+      "x": 2592.5,
+      "y": -653.7
     },
     {
       "id": "defeat",
@@ -3475,7 +3475,7 @@
       "phonetic": "/dɪˈfiːt/",
       "phoneticUs": "/dɪˈfiːt/",
       "phoneticUk": "/dɪˈfiːt/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 击败；挫败；n. 失败；战败",
       "meanings": [
         {
@@ -3489,9 +3489,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2657.8,
-      "y": -684
+      "cefr": "B2",
+      "x": 2648.4,
+      "y": -744.2
     },
     {
       "id": "deserve",
@@ -3509,9 +3509,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2659.6,
-      "y": -441.7
+      "cefr": "B2",
+      "x": 2467.2,
+      "y": -370.2
     },
     {
       "id": "dismiss",
@@ -3529,9 +3529,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2781.5,
-      "y": -487.7
+      "cefr": "B2",
+      "x": 2744.3,
+      "y": -422.6
     },
     {
       "id": "emergency",
@@ -3550,8 +3550,8 @@
       "groupId": "sb4_sec",
       "isCenter": false,
       "cefr": "B1",
-      "x": 2349.5,
-      "y": -752.7
+      "x": 2516.3,
+      "y": -770.8
     },
     {
       "id": "enemy",
@@ -3570,8 +3570,8 @@
       "groupId": "sb4_sec",
       "isCenter": false,
       "cefr": "B1",
-      "x": 2636.4,
-      "y": -797
+      "x": 2643.3,
+      "y": -831.1
     },
     {
       "id": "explode",
@@ -3590,8 +3590,8 @@
       "groupId": "sb4_sec",
       "isCenter": false,
       "cefr": "B1",
-      "x": 2324.6,
-      "y": -123.2
+      "x": 2043.7,
+      "y": -272.6
     },
     {
       "id": "explosion",
@@ -3610,8 +3610,8 @@
       "groupId": "sb4_sec",
       "isCenter": false,
       "cefr": "B1",
-      "x": 2201.3,
-      "y": -114.7
+      "x": 2428.2,
+      "y": -174.4
     },
     {
       "id": "fault",
@@ -3629,9 +3629,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2648.1,
-      "y": -328.6
+      "cefr": "B2",
+      "x": 2335.3,
+      "y": -419.6
     },
     {
       "id": "fighting",
@@ -3650,8 +3650,8 @@
       "groupId": "sb4_sec",
       "isCenter": false,
       "cefr": "B1",
-      "x": 2755.5,
-      "y": -748.6
+      "x": 2513.2,
+      "y": -867.7
     },
     {
       "id": "force",
@@ -3659,7 +3659,7 @@
       "phonetic": "/fɔːrs/",
       "phoneticUs": "/fɔːrs/",
       "phoneticUk": "/fɔːs/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 力量；武力；势力；v. 强迫；迫使",
       "meanings": [
         {
@@ -3674,8 +3674,8 @@
       "groupId": "sb4_sec",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1899.9,
-      "y": -352.9
+      "x": 1946.5,
+      "y": -705.8
     },
     {
       "id": "forgive",
@@ -3693,9 +3693,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2655.7,
-      "y": -534.2
+      "cefr": "B2",
+      "x": 2645,
+      "y": -487
     },
     {
       "id": "guard",
@@ -3703,7 +3703,7 @@
       "phonetic": "/ɡɑːrd/",
       "phoneticUs": "/ɡɑːrd/",
       "phoneticUk": "/ɡɑːd/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 警卫；守卫；防护装置；v. 守卫；看守；保卫",
       "meanings": [
         {
@@ -3718,8 +3718,8 @@
       "groupId": "sb4_sec",
       "isCenter": false,
       "cefr": "B1",
-      "x": 2524.3,
-      "y": -767.8
+      "x": 2387.9,
+      "y": -769.1
     },
     {
       "id": "hunger",
@@ -3737,9 +3737,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1788.9,
-      "y": -341.5
+      "cefr": "B2",
+      "x": 1897.1,
+      "y": -859.2
     },
     {
       "id": "impose",
@@ -3757,9 +3757,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2608.5,
-      "y": -610.6
+      "cefr": "B2",
+      "x": 2773.6,
+      "y": -522.9
     },
     {
       "id": "incident",
@@ -3777,9 +3777,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2409.6,
-      "y": -812.3
+      "cefr": "B2",
+      "x": 2037.4,
+      "y": -599.4
     },
     {
       "id": "invade",
@@ -3797,9 +3797,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2516.8,
-      "y": -870.4
+      "cefr": "B2",
+      "x": 2410.6,
+      "y": -838.1
     },
     {
       "id": "invasion",
@@ -3817,9 +3817,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2623.2,
-      "y": -915.3
+      "cefr": "B2",
+      "x": 2598.9,
+      "y": -922.6
     },
     {
       "id": "military",
@@ -3827,7 +3827,7 @@
       "phonetic": "/ˈmɪləteri/",
       "phoneticUs": "/ˈmɪləteri/",
       "phoneticUk": "/ˈmɪlətri/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 军事的；军用的；n. 军队；军方",
       "meanings": [
         {
@@ -3841,9 +3841,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2130.4,
-      "y": -656.6
+      "cefr": "B2",
+      "x": 2043.7,
+      "y": -674
     },
     {
       "id": "nightmare",
@@ -3861,9 +3861,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2090.2,
-      "y": -291.1
+      "cefr": "B2",
+      "x": 2292.2,
+      "y": -139
     },
     {
       "id": "obey",
@@ -3881,9 +3881,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2481.4,
-      "y": -625.7
+      "cefr": "B2",
+      "x": 2688.4,
+      "y": -588.8
     },
     {
       "id": "offensive",
@@ -3901,9 +3901,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2770.2,
-      "y": -592.6
+      "cefr": "B2",
+      "x": 2740.6,
+      "y": -668.2
     },
     {
       "id": "private",
@@ -3922,8 +3922,8 @@
       "groupId": "sb4_sec",
       "isCenter": false,
       "cefr": "B1",
-      "x": 2264,
-      "y": -816.5
+      "x": 2275.4,
+      "y": -814.5
     },
     {
       "id": "protection",
@@ -3941,9 +3941,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2102.4,
-      "y": -799.3
+      "cefr": "B2",
+      "x": 2205.8,
+      "y": -951.1
     },
     {
       "id": "protest",
@@ -3951,7 +3951,7 @@
       "phonetic": "/ˈproʊtest/",
       "phoneticUs": "/ˈproʊtest/",
       "phoneticUk": "/ˈprəʊtest/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 抗议；反对；v. 抗议；抗辩",
       "meanings": [
         {
@@ -3966,8 +3966,8 @@
       "groupId": "sb4_sec",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1735,
-      "y": -621.4
+      "x": 1813.3,
+      "y": -333.5
     },
     {
       "id": "pursue",
@@ -3985,9 +3985,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1877.1,
-      "y": -430.6
+      "cefr": "B2",
+      "x": 1725.4,
+      "y": -685
     },
     {
       "id": "pursuit",
@@ -4005,9 +4005,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1772.8,
-      "y": -462.3
+      "cefr": "B2",
+      "x": 1677.5,
+      "y": -358.7
     },
     {
       "id": "resist",
@@ -4025,9 +4025,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1995.1,
-      "y": -769.3
+      "cefr": "B2",
+      "x": 1705.2,
+      "y": -495.8
     },
     {
       "id": "restrict",
@@ -4045,9 +4045,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2160.3,
-      "y": -852.7
+      "cefr": "B2",
+      "x": 2077.1,
+      "y": -768.8
     },
     {
       "id": "restriction",
@@ -4065,9 +4065,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2015.9,
-      "y": -700.9
+      "cefr": "B2",
+      "x": 2160.1,
+      "y": -862.6
     },
     {
       "id": "safety",
@@ -4086,8 +4086,8 @@
       "groupId": "sb4_sec",
       "isCenter": false,
       "cefr": "B1",
-      "x": 2270.7,
-      "y": -664.4
+      "x": 2250.2,
+      "y": -696.4
     },
     {
       "id": "scare",
@@ -4095,7 +4095,7 @@
       "phonetic": "/sker/",
       "phoneticUs": "/sker/",
       "phoneticUk": "/skeə/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 惊吓；使害怕；n. 惊恐；虚惊",
       "meanings": [
         {
@@ -4109,9 +4109,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1631.2,
-      "y": -591.3
+      "cefr": "B2",
+      "x": 1682.9,
+      "y": -876.2
     },
     {
       "id": "scream",
@@ -4119,7 +4119,7 @@
       "phonetic": "/skriːm/",
       "phoneticUs": "/skriːm/",
       "phoneticUk": "/skriːm/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 尖叫；高声呼喊；n. 尖叫声",
       "meanings": [
         {
@@ -4133,9 +4133,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1963.6,
-      "y": -599.8
+      "cefr": "B2",
+      "x": 1927.4,
+      "y": -533.3
     },
     {
       "id": "security",
@@ -4154,8 +4154,8 @@
       "groupId": "sb4_sec",
       "isCenter": true,
       "cefr": "B1",
-      "x": 2245.9,
-      "y": -541.5
+      "x": 2196.5,
+      "y": -551.7
     },
     {
       "id": "seeker",
@@ -4173,9 +4173,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1728.3,
-      "y": -528.7
+      "cefr": "B2",
+      "x": 1842.6,
+      "y": -743.6
     },
     {
       "id": "settler",
@@ -4193,9 +4193,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1674.6,
-      "y": -381.8
+      "cefr": "B2",
+      "x": 1582.8,
+      "y": -558.7
     },
     {
       "id": "slave",
@@ -4213,9 +4213,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1563.7,
-      "y": -525.4
+      "cefr": "B2",
+      "x": 1599,
+      "y": -643.2
     },
     {
       "id": "spite",
@@ -4233,9 +4233,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1910.3,
-      "y": -835.5
+      "cefr": "B2",
+      "x": 1756.6,
+      "y": -417.4
     },
     {
       "id": "tease",
@@ -4253,9 +4253,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1815,
-      "y": -803.3
+      "cefr": "B2",
+      "x": 1706.3,
+      "y": -599.8
     },
     {
       "id": "terrify",
@@ -4273,9 +4273,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2105.3,
-      "y": -190.9
+      "cefr": "B2",
+      "x": 2156.4,
+      "y": -117.4
     },
     {
       "id": "terror",
@@ -4293,9 +4293,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2310,
-      "y": -306.7
+      "cefr": "B2",
+      "x": 2257.5,
+      "y": -315.7
     },
     {
       "id": "terrorism",
@@ -4313,9 +4313,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2521.5,
-      "y": -295.5
+      "cefr": "B2",
+      "x": 2050.3,
+      "y": -360
     },
     {
       "id": "terrorist",
@@ -4333,9 +4333,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2768.3,
-      "y": -244.5
+      "cefr": "B2",
+      "x": 1890.8,
+      "y": -212.4
     },
     {
       "id": "threat",
@@ -4353,9 +4353,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1836,
-      "y": -556.5
+      "cefr": "B2",
+      "x": 1827.3,
+      "y": -671.9
     },
     {
       "id": "threaten",
@@ -4373,9 +4373,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1889.5,
-      "y": -737.5
+      "cefr": "B2",
+      "x": 1558.8,
+      "y": -718.7
     },
     {
       "id": "troop",
@@ -4393,9 +4393,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1960.6,
-      "y": -516.8
+      "cefr": "B2",
+      "x": 1853.1,
+      "y": -481.7
     },
     {
       "id": "victim",
@@ -4414,8 +4414,8 @@
       "groupId": "sb4_sec",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1713.1,
-      "y": -750
+      "x": 1788.5,
+      "y": -820.1
     },
     {
       "id": "violence",
@@ -4433,9 +4433,9 @@
       ],
       "groupId": "sb4_sec",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2368.8,
-      "y": -886.5
+      "cefr": "B2",
+      "x": 2437.7,
+      "y": -939
     },
     {
       "id": "violent",
@@ -4454,8 +4454,8 @@
       "groupId": "sb4_sec",
       "isCenter": false,
       "cefr": "B1",
-      "x": 2486.3,
-      "y": -949.3
+      "x": 2310.4,
+      "y": -893.1
     },
     {
       "id": "warn",
@@ -4474,8 +4474,8 @@
       "groupId": "sb4_sec",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1635.4,
-      "y": -691.9
+      "x": 1672.9,
+      "y": -770.1
     },
     {
       "id": "warning",
@@ -4494,8 +4494,8 @@
       "groupId": "sb4_sec",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1532.9,
-      "y": -650.2
+      "x": 1568.9,
+      "y": -824.2
     },
     {
       "id": "weapon",
@@ -4514,8 +4514,8 @@
       "groupId": "sb4_sec",
       "isCenter": false,
       "cefr": "B1",
-      "x": 2011.5,
-      "y": -865.4
+      "x": 1968.5,
+      "y": -927.1
     },
     {
       "id": "appeal",
@@ -4523,7 +4523,7 @@
       "phonetic": "/əˈpiːl/",
       "phoneticUs": "/əˈpiːl/",
       "phoneticUk": "/əˈpiːl/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 呼吁；吸引力；上诉；v. 呼吁；吸引",
       "meanings": [
         {
@@ -4537,9 +4537,9 @@
       ],
       "groupId": "sb4_debate",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1642.8,
-      "y": 380.4
+      "cefr": "B2",
+      "x": -2008.1,
+      "y": 897.5
     },
     {
       "id": "approval",
@@ -4557,9 +4557,9 @@
       ],
       "groupId": "sb4_debate",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1512.7,
-      "y": 326.9
+      "cefr": "B2",
+      "x": -1647.7,
+      "y": 961.2
     },
     {
       "id": "approve",
@@ -4577,9 +4577,9 @@
       ],
       "groupId": "sb4_debate",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1661.1,
-      "y": 464.5
+      "cefr": "B2",
+      "x": -1697.1,
+      "y": 795.8
     },
     {
       "id": "bias",
@@ -4597,9 +4597,9 @@
       ],
       "groupId": "sb4_debate",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1936.5,
-      "y": 960
+      "cefr": "B2",
+      "x": -1628.6,
+      "y": 554.5
     },
     {
       "id": "challenging",
@@ -4617,9 +4617,9 @@
       ],
       "groupId": "sb4_debate",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2215.7,
-      "y": 866.4
+      "cefr": "B2",
+      "x": -1484.8,
+      "y": 480.5
     },
     {
       "id": "cheat",
@@ -4627,7 +4627,7 @@
       "phonetic": "/tʃiːt/",
       "phoneticUs": "/tʃiːt/",
       "phoneticUk": "/tʃiːt/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 作弊；欺骗；n. 骗子；欺骗行为",
       "meanings": [
         {
@@ -4642,8 +4642,8 @@
       "groupId": "sb4_debate",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1826.6,
-      "y": 901.5
+      "x": -1501.1,
+      "y": 385.9
     },
     {
       "id": "claim",
@@ -4651,7 +4651,7 @@
       "phonetic": "/kleɪm/",
       "phoneticUs": "/kleɪm/",
       "phoneticUk": "/kleɪm/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 声称；主张；索赔；n. 声明",
       "meanings": [
         {
@@ -4666,8 +4666,8 @@
       "groupId": "sb4_debate",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1833.5,
-      "y": 359.5
+      "x": -1896.7,
+      "y": 708
     },
     {
       "id": "conclude",
@@ -4686,8 +4686,8 @@
       "groupId": "sb4_debate",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1972.7,
-      "y": 244
+      "x": -1827.9,
+      "y": 886.8
     },
     {
       "id": "conclusion",
@@ -4706,8 +4706,8 @@
       "groupId": "sb4_debate",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1851.4,
-      "y": 85.9
+      "x": -1998.3,
+      "y": 1013.5
     },
     {
       "id": "controversy",
@@ -4725,9 +4725,9 @@
       ],
       "groupId": "sb4_debate",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2061.6,
-      "y": 909.2
+      "cefr": "B2",
+      "x": -1503.9,
+      "y": 278.2
     },
     {
       "id": "convincing",
@@ -4745,9 +4745,9 @@
       ],
       "groupId": "sb4_debate",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2180.6,
-      "y": 788.8
+      "cefr": "B2",
+      "x": -1920.2,
+      "y": 441.5
     },
     {
       "id": "coverage",
@@ -4765,9 +4765,9 @@
       ],
       "groupId": "sb4_debate",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2270.3,
-      "y": 470.5
+      "cefr": "B2",
+      "x": -2259.2,
+      "y": 203.8
     },
     {
       "id": "critic",
@@ -4785,9 +4785,9 @@
       ],
       "groupId": "sb4_debate",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1741.1,
-      "y": 822.6
+      "cefr": "B2",
+      "x": -1586.7,
+      "y": 199.6
     },
     {
       "id": "criticism",
@@ -4805,9 +4805,9 @@
       ],
       "groupId": "sb4_debate",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1962.6,
-      "y": 766.2
+      "cefr": "B2",
+      "x": -1720.5,
+      "y": 400.8
     },
     {
       "id": "criticize",
@@ -4825,9 +4825,9 @@
       ],
       "groupId": "sb4_debate",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2083.1,
-      "y": 625.5
+      "cefr": "B2",
+      "x": -1700,
+      "y": 232.1
     },
     {
       "id": "debate",
@@ -4845,9 +4845,9 @@
       ],
       "groupId": "sb4_debate",
       "isCenter": true,
-      "cefr": "B1",
-      "x": -1969.2,
-      "y": 550.6
+      "cefr": "B2",
+      "x": -1996,
+      "y": 514.8
     },
     {
       "id": "decline",
@@ -4855,7 +4855,7 @@
       "phonetic": "/dɪˈklaɪn/",
       "phoneticUs": "/dɪˈklaɪn/",
       "phoneticUk": "/dɪˈklaɪn/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 下降；衰退；婉言谢绝；n. 下降；衰落；减少",
       "meanings": [
         {
@@ -4869,9 +4869,9 @@
       ],
       "groupId": "sb4_debate",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1757,
-      "y": 711
+      "cefr": "B2",
+      "x": -1765.7,
+      "y": 285.6
     },
     {
       "id": "deny",
@@ -4889,9 +4889,9 @@
       ],
       "groupId": "sb4_debate",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1647.2,
-      "y": 280.8
+      "cefr": "B2",
+      "x": -1947.9,
+      "y": 830.2
     },
     {
       "id": "determination",
@@ -4909,9 +4909,9 @@
       ],
       "groupId": "sb4_debate",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2441.7,
-      "y": 716.8
+      "cefr": "B2",
+      "x": -2392.4,
+      "y": 492.6
     },
     {
       "id": "differ",
@@ -4929,9 +4929,9 @@
       ],
       "groupId": "sb4_debate",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1888.3,
-      "y": 678.2
+      "cefr": "B2",
+      "x": -2059.9,
+      "y": 395
     },
     {
       "id": "disagreement",
@@ -4949,9 +4949,9 @@
       ],
       "groupId": "sb4_debate",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1614.4,
-      "y": 684.2
+      "cefr": "B2",
+      "x": -1637.7,
+      "y": 338.9
     },
     {
       "id": "distinct",
@@ -4969,9 +4969,9 @@
       ],
       "groupId": "sb4_debate",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2286.5,
-      "y": 719.9
+      "cefr": "B2",
+      "x": -2153.1,
+      "y": 321.9
     },
     {
       "id": "division",
@@ -4989,9 +4989,9 @@
       ],
       "groupId": "sb4_debate",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2038.3,
-      "y": 480.6
+      "cefr": "B2",
+      "x": -1872.3,
+      "y": 194.1
     },
     {
       "id": "doubt",
@@ -4999,7 +4999,7 @@
       "phonetic": "/daʊt/",
       "phoneticUs": "/daʊt/",
       "phoneticUk": "/daʊt/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 怀疑；不相信；n. 怀疑；疑虑；疑问",
       "meanings": [
         {
@@ -5014,8 +5014,8 @@
       "groupId": "sb4_debate",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2155.7,
-      "y": 532.9
+      "x": -2117.5,
+      "y": 673.5
     },
     {
       "id": "editorial",
@@ -5033,9 +5033,9 @@
       ],
       "groupId": "sb4_debate",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2245.1,
-      "y": 306.9
+      "cefr": "B2",
+      "x": -2398.6,
+      "y": 587.2
     },
     {
       "id": "enquiry",
@@ -5053,9 +5053,9 @@
       ],
       "groupId": "sb4_debate",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2175.7,
-      "y": 409.5
+      "cefr": "B2",
+      "x": -2544,
+      "y": 363.1
     },
     {
       "id": "excuse",
@@ -5063,7 +5063,7 @@
       "phonetic": "/ɪkˈskjuːs/",
       "phoneticUs": "/ɪkˈskjuːs/",
       "phoneticUk": "/ɪkˈskjuːs/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 借口；理由；v. 原谅；免除",
       "meanings": [
         {
@@ -5077,9 +5077,9 @@
       ],
       "groupId": "sb4_debate",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1743.8,
-      "y": 209.4
+      "cefr": "B2",
+      "x": -2106.5,
+      "y": 824.7
     },
     {
       "id": "headline",
@@ -5098,8 +5098,8 @@
       "groupId": "sb4_debate",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2152.3,
-      "y": 232.6
+      "x": -2397.3,
+      "y": 218.1
     },
     {
       "id": "highlight",
@@ -5107,7 +5107,7 @@
       "phonetic": "/ˈhaɪlaɪt/",
       "phoneticUs": "/ˈhaɪlaɪt/",
       "phoneticUk": "/ˈhaɪlaɪt/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 突出；强调；高亮标注；n. 最精彩的部分；亮点",
       "meanings": [
         {
@@ -5122,8 +5122,8 @@
       "groupId": "sb4_debate",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2278.8,
-      "y": 219.3
+      "x": -2528.8,
+      "y": 277.9
     },
     {
       "id": "ignore",
@@ -5142,8 +5142,8 @@
       "groupId": "sb4_debate",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1590.3,
-      "y": 604.6
+      "x": -1989.5,
+      "y": 226.7
     },
     {
       "id": "impact",
@@ -5151,7 +5151,7 @@
       "phonetic": "/ˈɪmpækt/",
       "phoneticUs": "/ˈɪmpækt/",
       "phoneticUk": "/ˈɪmpækt/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 影响；冲击；作用；v. 影响",
       "meanings": [
         {
@@ -5166,8 +5166,8 @@
       "groupId": "sb4_debate",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2149.8,
-      "y": 698
+      "x": -2131.7,
+      "y": 247.1
     },
     {
       "id": "journalism",
@@ -5185,9 +5185,9 @@
       ],
       "groupId": "sb4_debate",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2142,
-      "y": 151.4
+      "cefr": "B2",
+      "x": -2540.5,
+      "y": 529
     },
     {
       "id": "oppose",
@@ -5205,9 +5205,9 @@
       ],
       "groupId": "sb4_debate",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1777.1,
-      "y": 542.5
+      "cefr": "B2",
+      "x": -1886.6,
+      "y": 341.4
     },
     {
       "id": "opposed",
@@ -5225,9 +5225,9 @@
       ],
       "groupId": "sb4_debate",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1930,
-      "y": 420.8
+      "cefr": "B2",
+      "x": -2006.3,
+      "y": 154.9
     },
     {
       "id": "opposition",
@@ -5245,9 +5245,9 @@
       ],
       "groupId": "sb4_debate",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1534.9,
-      "y": 525.8
+      "cefr": "B2",
+      "x": -1760.2,
+      "y": 135.1
     },
     {
       "id": "perspective",
@@ -5265,9 +5265,9 @@
       ],
       "groupId": "sb4_debate",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2280.6,
-      "y": 555.8
+      "cefr": "B2",
+      "x": -2183,
+      "y": 439.5
     },
     {
       "id": "preference",
@@ -5285,9 +5285,9 @@
       ],
       "groupId": "sb4_debate",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2543.6,
-      "y": 594.6
+      "cefr": "B2",
+      "x": -2243.3,
+      "y": 626.9
     },
     {
       "id": "press",
@@ -5295,7 +5295,7 @@
       "phonetic": "/pres/",
       "phoneticUs": "/pres/",
       "phoneticUk": "/pres/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 按；压；敦促；n. 新闻界；报刊；印刷机",
       "meanings": [
         {
@@ -5310,8 +5310,8 @@
       "groupId": "sb4_debate",
       "isCenter": false,
       "cefr": "B1",
-      "x": -2042,
-      "y": 338.9
+      "x": -2312.5,
+      "y": 406
     },
     {
       "id": "pretend",
@@ -5330,8 +5330,8 @@
       "groupId": "sb4_debate",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1857.6,
-      "y": 179.5
+      "x": -2067.8,
+      "y": 749.2
     },
     {
       "id": "reporting",
@@ -5349,9 +5349,9 @@
       ],
       "groupId": "sb4_debate",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2006.8,
-      "y": 163.3
+      "cefr": "B2",
+      "x": -2533.3,
+      "y": 437.7
     },
     {
       "id": "reputation",
@@ -5369,9 +5369,9 @@
       ],
       "groupId": "sb4_debate",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2532.7,
-      "y": 515
+      "cefr": "B2",
+      "x": -2013.5,
+      "y": 312.1
     },
     {
       "id": "stance",
@@ -5389,9 +5389,9 @@
       ],
       "groupId": "sb4_debate",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2420.7,
-      "y": 646.4
+      "cefr": "B2",
+      "x": -2106,
+      "y": 590.5
     },
     {
       "id": "suspect",
@@ -5399,7 +5399,7 @@
       "phonetic": "/səˈspekt/",
       "phoneticUs": "/səˈspekt/",
       "phoneticUk": "/səˈspekt/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 怀疑；猜疑；n. 嫌疑人",
       "meanings": [
         {
@@ -5413,9 +5413,9 @@
       ],
       "groupId": "sb4_debate",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2423,
-      "y": 451.4
+      "cefr": "B2",
+      "x": -2271.9,
+      "y": 555.4
     },
     {
       "id": "uncertainty",
@@ -5433,9 +5433,9 @@
       ],
       "groupId": "sb4_debate",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2444.9,
-      "y": 379.1
+      "cefr": "B2",
+      "x": -2410.1,
+      "y": 341.5
     },
     {
       "id": "viewpoint",
@@ -5453,9 +5453,9 @@
       ],
       "groupId": "sb4_debate",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -2303,
-      "y": 384.1
+      "cefr": "B2",
+      "x": -2276.7,
+      "y": 280.7
     },
     {
       "id": "acknowledge",
@@ -5473,9 +5473,9 @@
       ],
       "groupId": "sb4_probe",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -859.5,
-      "y": 317.2
+      "cefr": "B2",
+      "x": -209.9,
+      "y": 990.3
     },
     {
       "id": "assure",
@@ -5493,9 +5493,9 @@
       ],
       "groupId": "sb4_probe",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1233.5,
-      "y": 527.3
+      "cefr": "B2",
+      "x": -329.9,
+      "y": 986.7
     },
     {
       "id": "cite",
@@ -5513,9 +5513,9 @@
       ],
       "groupId": "sb4_probe",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -411.5,
-      "y": 573.1
+      "cefr": "B2",
+      "x": -516.5,
+      "y": 293.4
     },
     {
       "id": "concept",
@@ -5533,9 +5533,9 @@
       ],
       "groupId": "sb4_probe",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -729.5,
-      "y": 322.5
+      "cefr": "B2",
+      "x": -235.9,
+      "y": 537.1
     },
     {
       "id": "criterion",
@@ -5553,9 +5553,9 @@
       ],
       "groupId": "sb4_probe",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1077.3,
-      "y": 822.1
+      "cefr": "B2",
+      "x": -1249.3,
+      "y": 612
     },
     {
       "id": "distinguish",
@@ -5573,9 +5573,9 @@
       ],
       "groupId": "sb4_probe",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -956.1,
-      "y": 540.1
+      "cefr": "B2",
+      "x": -598.8,
+      "y": 524.4
     },
     {
       "id": "evaluate",
@@ -5593,9 +5593,9 @@
       ],
       "groupId": "sb4_probe",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -999.5,
-      "y": 660.6
+      "cefr": "B2",
+      "x": -801.5,
+      "y": 593.5
     },
     {
       "id": "evaluation",
@@ -5613,9 +5613,9 @@
       ],
       "groupId": "sb4_probe",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1294.2,
-      "y": 922.4
+      "cefr": "B2",
+      "x": -654.9,
+      "y": 458.7
     },
     {
       "id": "examine",
@@ -5634,8 +5634,8 @@
       "groupId": "sb4_probe",
       "isCenter": false,
       "cefr": "B1",
-      "x": -383.7,
-      "y": 849
+      "x": -247.4,
+      "y": 276
     },
     {
       "id": "expose",
@@ -5653,9 +5653,9 @@
       ],
       "groupId": "sb4_probe",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -280.1,
-      "y": 717.5
+      "cefr": "B2",
+      "x": -336.2,
+      "y": 341.1
     },
     {
       "id": "finding",
@@ -5673,9 +5673,9 @@
       ],
       "groupId": "sb4_probe",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -530.9,
-      "y": 844
+      "cefr": "B2",
+      "x": -732.5,
+      "y": 315.1
     },
     {
       "id": "hypothesis",
@@ -5693,9 +5693,9 @@
       ],
       "groupId": "sb4_probe",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -482.3,
-      "y": 278.9
+      "cefr": "B2",
+      "x": -36.8,
+      "y": 424.7
     },
     {
       "id": "implication",
@@ -5713,9 +5713,9 @@
       ],
       "groupId": "sb4_probe",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1219,
-      "y": 363.8
+      "cefr": "B2",
+      "x": -450.7,
+      "y": 982.4
     },
     {
       "id": "imply",
@@ -5733,9 +5733,9 @@
       ],
       "groupId": "sb4_probe",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1057.9,
-      "y": 298.2
+      "cefr": "B2",
+      "x": -574.9,
+      "y": 964.3
     },
     {
       "id": "indication",
@@ -5753,9 +5753,9 @@
       ],
       "groupId": "sb4_probe",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -672.4,
-      "y": 809.4
+      "cefr": "B2",
+      "x": -392.8,
+      "y": 251.5
     },
     {
       "id": "infer",
@@ -5773,9 +5773,9 @@
       ],
       "groupId": "sb4_probe",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1247.6,
-      "y": 443.6
+      "cefr": "B2",
+      "x": -542,
+      "y": 890.4
     },
     {
       "id": "inquiry",
@@ -5793,9 +5793,9 @@
       ],
       "groupId": "sb4_probe",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -504.6,
-      "y": 671.5
+      "cefr": "B2",
+      "x": -486.4,
+      "y": 363.9
     },
     {
       "id": "insight",
@@ -5813,9 +5813,9 @@
       ],
       "groupId": "sb4_probe",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -581.1,
-      "y": 210.5
+      "cefr": "B2",
+      "x": -428.1,
+      "y": 458.5
     },
     {
       "id": "investigate",
@@ -5834,8 +5834,8 @@
       "groupId": "sb4_probe",
       "isCenter": true,
       "cefr": "B1",
-      "x": -777.1,
-      "y": 544.1
+      "x": -506.3,
+      "y": 591.2
     },
     {
       "id": "issue",
@@ -5843,7 +5843,7 @@
       "phonetic": "/ˈɪʃuː/",
       "phoneticUs": "/ˈɪʃuː/",
       "phoneticUk": "/ˈɪʃuː/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 议题；问题；期刊号；v. 发布；签发",
       "meanings": [
         {
@@ -5858,8 +5858,8 @@
       "groupId": "sb4_probe",
       "isCenter": false,
       "cefr": "B1",
-      "x": -393.9,
-      "y": 777.7
+      "x": -525.9,
+      "y": 191.1
     },
     {
       "id": "judgement",
@@ -5877,9 +5877,9 @@
       ],
       "groupId": "sb4_probe",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -893.4,
-      "y": 472.9
+      "cefr": "B2",
+      "x": -1024.7,
+      "y": 640.7
     },
     {
       "id": "justify",
@@ -5897,9 +5897,9 @@
       ],
       "groupId": "sb4_probe",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1101.7,
-      "y": 507.5
+      "cefr": "B2",
+      "x": -794,
+      "y": 450.4
     },
     {
       "id": "logical",
@@ -5917,9 +5917,9 @@
       ],
       "groupId": "sb4_probe",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -769.9,
-      "y": 199.6
+      "cefr": "B2",
+      "x": -237.2,
+      "y": 405.8
     },
     {
       "id": "notion",
@@ -5937,9 +5937,9 @@
       ],
       "groupId": "sb4_probe",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -942,
-      "y": 248.6
+      "cefr": "B2",
+      "x": -203.6,
+      "y": 698.6
     },
     {
       "id": "observation",
@@ -5957,9 +5957,9 @@
       ],
       "groupId": "sb4_probe",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -382.4,
-      "y": 644.7
+      "cefr": "B2",
+      "x": -637.8,
+      "y": 246.8
     },
     {
       "id": "observe",
@@ -5977,9 +5977,9 @@
       ],
       "groupId": "sb4_probe",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -566.2,
-      "y": 516.7
+      "cefr": "B2",
+      "x": -692.6,
+      "y": 381.6
     },
     {
       "id": "observer",
@@ -5997,9 +5997,9 @@
       ],
       "groupId": "sb4_probe",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -314.2,
-      "y": 415
+      "cefr": "B2",
+      "x": -921.5,
+      "y": 343.7
     },
     {
       "id": "perceive",
@@ -6017,9 +6017,9 @@
       ],
       "groupId": "sb4_probe",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -418.6,
-      "y": 476.9
+      "cefr": "B2",
+      "x": -894.2,
+      "y": 262.1
     },
     {
       "id": "perception",
@@ -6037,9 +6037,9 @@
       ],
       "groupId": "sb4_probe",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -581.4,
-      "y": 351.5
+      "cefr": "B2",
+      "x": -662.7,
+      "y": 170.9
     },
     {
       "id": "philosophy",
@@ -6057,9 +6057,9 @@
       ],
       "groupId": "sb4_probe",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -630,
-      "y": 137.3
+      "cefr": "B2",
+      "x": -27.5,
+      "y": 619.3
     },
     {
       "id": "principle",
@@ -6077,9 +6077,9 @@
       ],
       "groupId": "sb4_probe",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -775.6,
-      "y": 123.5
+      "cefr": "B2",
+      "x": -19.6,
+      "y": 514.3
     },
     {
       "id": "prove",
@@ -6098,8 +6098,8 @@
       "groupId": "sb4_probe",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1032,
-      "y": 428.5
+      "x": -379.8,
+      "y": 820.9
     },
     {
       "id": "psychological",
@@ -6117,9 +6117,9 @@
       ],
       "groupId": "sb4_probe",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -646.1,
-      "y": 725.1
+      "cefr": "B2",
+      "x": -725.1,
+      "y": 901.7
     },
     {
       "id": "psychologist",
@@ -6137,9 +6137,9 @@
       ],
       "groupId": "sb4_probe",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -664.5,
-      "y": 624.2
+      "cefr": "B2",
+      "x": -889.1,
+      "y": 834.6
     },
     {
       "id": "psychology",
@@ -6157,9 +6157,9 @@
       ],
       "groupId": "sb4_probe",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -868.6,
-      "y": 722.3
+      "cefr": "B2",
+      "x": -689.3,
+      "y": 728.3
     },
     {
       "id": "questionnaire",
@@ -6177,9 +6177,9 @@
       ],
       "groupId": "sb4_probe",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -232.7,
-      "y": 611.4
+      "cefr": "B2",
+      "x": -284.6,
+      "y": 191.9
     },
     {
       "id": "reflect",
@@ -6198,8 +6198,8 @@
       "groupId": "sb4_probe",
       "isCenter": false,
       "cefr": "B1",
-      "x": -442,
-      "y": 380.1
+      "x": -765.7,
+      "y": 237.8
     },
     {
       "id": "reject",
@@ -6218,8 +6218,8 @@
       "groupId": "sb4_probe",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1189.5,
-      "y": 610.1
+      "x": -913.8,
+      "y": 428.2
     },
     {
       "id": "represent",
@@ -6238,8 +6238,8 @@
       "groupId": "sb4_probe",
       "isCenter": false,
       "cefr": "B1",
-      "x": -731.6,
-      "y": 414.6
+      "x": -844.2,
+      "y": 176.2
     },
     {
       "id": "require",
@@ -6258,8 +6258,8 @@
       "groupId": "sb4_probe",
       "isCenter": false,
       "cefr": "B1",
-      "x": -1213,
-      "y": 704.7
+      "x": -1017.7,
+      "y": 502.4
     },
     {
       "id": "reveal",
@@ -6277,9 +6277,9 @@
       ],
       "groupId": "sb4_probe",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -302.9,
-      "y": 537.5
+      "cefr": "B2",
+      "x": -424,
+      "y": 158.3
     },
     {
       "id": "speculate",
@@ -6297,9 +6297,9 @@
       ],
       "groupId": "sb4_probe",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1084.1,
-      "y": 226.7
+      "cefr": "B2",
+      "x": -538.3,
+      "y": 712.2
     },
     {
       "id": "speculation",
@@ -6317,9 +6317,9 @@
       ],
       "groupId": "sb4_probe",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -1227.2,
-      "y": 289.5
+      "cefr": "B2",
+      "x": -604.8,
+      "y": 813.1
     },
     {
       "id": "thesis",
@@ -6337,9 +6337,9 @@
       ],
       "groupId": "sb4_probe",
       "isCenter": false,
-      "cefr": "B1",
-      "x": -901.2,
-      "y": 169.3
+      "cefr": "B2",
+      "x": -118.4,
+      "y": 352.7
     },
     {
       "id": "aggressive",
@@ -6357,9 +6357,9 @@
       ],
       "groupId": "sb4_pros",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 4.3,
-      "y": 576.4
+      "cefr": "B2",
+      "x": 309.5,
+      "y": 830.9
     },
     {
       "id": "appropriate",
@@ -6377,9 +6377,9 @@
       ],
       "groupId": "sb4_pros",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1047.2,
-      "y": 503.6
+      "cefr": "B2",
+      "x": 1046.2,
+      "y": 693.2
     },
     {
       "id": "controversial",
@@ -6397,9 +6397,9 @@
       ],
       "groupId": "sb4_pros",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 252,
-      "y": 475.9
+      "cefr": "B2",
+      "x": 251.8,
+      "y": 531.3
     },
     {
       "id": "conventional",
@@ -6417,9 +6417,9 @@
       ],
       "groupId": "sb4_pros",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 883.8,
-      "y": 694.9
+      "cefr": "B2",
+      "x": 1176.7,
+      "y": 411.8
     },
     {
       "id": "critical",
@@ -6437,9 +6437,9 @@
       ],
       "groupId": "sb4_pros",
       "isCenter": true,
-      "cefr": "B1",
-      "x": 541.6,
-      "y": 562.2
+      "cefr": "B2",
+      "x": 711.2,
+      "y": 603
     },
     {
       "id": "critically",
@@ -6457,9 +6457,9 @@
       ],
       "groupId": "sb4_pros",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 324.9,
-      "y": 198.6
+      "cefr": "B2",
+      "x": 353,
+      "y": 301.4
     },
     {
       "id": "desperate",
@@ -6477,9 +6477,9 @@
       ],
       "groupId": "sb4_pros",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 267.6,
-      "y": 698.5
+      "cefr": "B2",
+      "x": 690.6,
+      "y": 915.9
     },
     {
       "id": "desperately",
@@ -6497,9 +6497,9 @@
       ],
       "groupId": "sb4_pros",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 148.5,
-      "y": 761.9
+      "cefr": "B2",
+      "x": 349.3,
+      "y": 601.5
     },
     {
       "id": "equivalent",
@@ -6507,7 +6507,7 @@
       "phonetic": "/ɪˈkwɪvələnt/",
       "phoneticUs": "/ɪˈkwɪvələnt/",
       "phoneticUk": "/ɪˈkwɪvələnt/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 等同的；等值的；n. 等价物；对应词",
       "meanings": [
         {
@@ -6521,9 +6521,9 @@
       ],
       "groupId": "sb4_pros",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 926.4,
-      "y": 389.6
+      "cefr": "B2",
+      "x": 1018.3,
+      "y": 354.6
     },
     {
       "id": "excessive",
@@ -6541,9 +6541,9 @@
       ],
       "groupId": "sb4_pros",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 509,
-      "y": 637.8
+      "cefr": "B2",
+      "x": 382.1,
+      "y": 468.4
     },
     {
       "id": "fake",
@@ -6561,9 +6561,9 @@
       ],
       "groupId": "sb4_pros",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 478.5,
-      "y": 207.7
+      "cefr": "B2",
+      "x": 494.8,
+      "y": 258.4
     },
     {
       "id": "frightening",
@@ -6582,8 +6582,8 @@
       "groupId": "sb4_pros",
       "isCenter": false,
       "cefr": "B1",
-      "x": 497.8,
-      "y": 911.6
+      "x": 795,
+      "y": 833.3
     },
     {
       "id": "furious",
@@ -6601,9 +6601,9 @@
       ],
       "groupId": "sb4_pros",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 10,
-      "y": 481.7
+      "cefr": "B2",
+      "x": 199.4,
+      "y": 633.4
     },
     {
       "id": "harmful",
@@ -6621,9 +6621,9 @@
       ],
       "groupId": "sb4_pros",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 316.1,
-      "y": 893.8
+      "cefr": "B2",
+      "x": 543,
+      "y": 955.6
     },
     {
       "id": "horrible",
@@ -6642,8 +6642,8 @@
       "groupId": "sb4_pros",
       "isCenter": false,
       "cefr": "B1",
-      "x": 375.4,
-      "y": 621.9
+      "x": 405.1,
+      "y": 656
     },
     {
       "id": "mad",
@@ -6662,8 +6662,8 @@
       "groupId": "sb4_pros",
       "isCenter": false,
       "cefr": "B1",
-      "x": 112.2,
-      "y": 412.6
+      "x": 537.5,
+      "y": 861.9
     },
     {
       "id": "miserable",
@@ -6681,9 +6681,9 @@
       ],
       "groupId": "sb4_pros",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 167.3,
-      "y": 638.5
+      "cefr": "B2",
+      "x": 394.9,
+      "y": 909.1
     },
     {
       "id": "nasty",
@@ -6701,9 +6701,9 @@
       ],
       "groupId": "sb4_pros",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 293.9,
-      "y": 778.9
+      "cefr": "B2",
+      "x": 215.7,
+      "y": 739.4
     },
     {
       "id": "neutral",
@@ -6721,9 +6721,9 @@
       ],
       "groupId": "sb4_pros",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1037.4,
-      "y": 623.7
+      "cefr": "B2",
+      "x": 1195.5,
+      "y": 613.8
     },
     {
       "id": "objective",
@@ -6731,7 +6731,7 @@
       "phonetic": "/əbˈdʒektɪv/",
       "phoneticUs": "/əbˈdʒektɪv/",
       "phoneticUk": "/əbˈdʒektɪv/",
-      "pos": "n.",
+      "pos": "n. / adj.",
       "meaning": "n. 目标；宗旨；adj. 客观的；不带偏见的",
       "meanings": [
         {
@@ -6745,9 +6745,9 @@
       ],
       "groupId": "sb4_pros",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 817.3,
-      "y": 531.4
+      "cefr": "B2",
+      "x": 971.5,
+      "y": 534.9
     },
     {
       "id": "painful",
@@ -6766,8 +6766,8 @@
       "groupId": "sb4_pros",
       "isCenter": false,
       "cefr": "B1",
-      "x": 434.2,
-      "y": 747.9
+      "x": 562.7,
+      "y": 770.4
     },
     {
       "id": "reasonable",
@@ -6785,9 +6785,9 @@
       ],
       "groupId": "sb4_pros",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 748.6,
-      "y": 373.3
+      "cefr": "B2",
+      "x": 874,
+      "y": 397.3
     },
     {
       "id": "reasonably",
@@ -6805,9 +6805,9 @@
       ],
       "groupId": "sb4_pros",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 941.8,
-      "y": 262.2
+      "cefr": "B2",
+      "x": 1107.2,
+      "y": 486.5
     },
     {
       "id": "risky",
@@ -6825,9 +6825,9 @@
       ],
       "groupId": "sb4_pros",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 256.2,
-      "y": 348.8
+      "cefr": "B2",
+      "x": 528.2,
+      "y": 443.2
     },
     {
       "id": "severe",
@@ -6845,9 +6845,9 @@
       ],
       "groupId": "sb4_pros",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 392.6,
-      "y": 534.3
+      "cefr": "B2",
+      "x": 719.7,
+      "y": 447.1
     },
     {
       "id": "severely",
@@ -6865,9 +6865,9 @@
       ],
       "groupId": "sb4_pros",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 688.6,
-      "y": 546.1
+      "cefr": "B2",
+      "x": 775.8,
+      "y": 524.7
     },
     {
       "id": "shocking",
@@ -6885,9 +6885,9 @@
       ],
       "groupId": "sb4_pros",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 243.2,
-      "y": 567.2
+      "cefr": "B2",
+      "x": 459.5,
+      "y": 709.7
     },
     {
       "id": "strict",
@@ -6905,9 +6905,9 @@
       ],
       "groupId": "sb4_pros",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 373.9,
-      "y": 280.8
+      "cefr": "B2",
+      "x": 552.7,
+      "y": 328.2
     },
     {
       "id": "tough",
@@ -6925,9 +6925,9 @@
       ],
       "groupId": "sb4_pros",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 517.9,
-      "y": 425.1
+      "cefr": "B2",
+      "x": 522.8,
+      "y": 550.1
     },
     {
       "id": "unacceptable",
@@ -6945,9 +6945,9 @@
       ],
       "groupId": "sb4_pros",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 221.2,
-      "y": 267
+      "cefr": "B2",
+      "x": 293.4,
+      "y": 404.7
     },
     {
       "id": "unfair",
@@ -6966,8 +6966,8 @@
       "groupId": "sb4_pros",
       "isCenter": false,
       "cefr": "B1",
-      "x": 704.7,
-      "y": 246.1
+      "x": 799.9,
+      "y": 269.4
     },
     {
       "id": "unfortunate",
@@ -6985,9 +6985,9 @@
       ],
       "groupId": "sb4_pros",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 453.7,
-      "y": 134.3
+      "cefr": "B2",
+      "x": 442.3,
+      "y": 192.9
     },
     {
       "id": "unpleasant",
@@ -7006,8 +7006,8 @@
       "groupId": "sb4_pros",
       "isCenter": false,
       "cefr": "B1",
-      "x": 615.3,
-      "y": 171.9
+      "x": 641.6,
+      "y": 203.2
     },
     {
       "id": "urgent",
@@ -7025,9 +7025,9 @@
       ],
       "groupId": "sb4_pros",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 350.8,
-      "y": 412
+      "cefr": "B2",
+      "x": 428.2,
+      "y": 378.5
     },
     {
       "id": "valid",
@@ -7045,9 +7045,9 @@
       ],
       "groupId": "sb4_pros",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 492.6,
-      "y": 341.2
+      "cefr": "B2",
+      "x": 602.5,
+      "y": 381.8
     },
     {
       "id": "aside",
@@ -7065,9 +7065,9 @@
       ],
       "groupId": "sb4_conn",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2408,
-      "y": 815.4
+      "cefr": "B2",
+      "x": 1926.1,
+      "y": 868.3
     },
     {
       "id": "barely",
@@ -7085,9 +7085,9 @@
       ],
       "groupId": "sb4_conn",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2209.5,
-      "y": 508.6
+      "cefr": "B2",
+      "x": 1723,
+      "y": 646.2
     },
     {
       "id": "besides",
@@ -7095,7 +7095,7 @@
       "phonetic": "/bɪˈsaɪdz/",
       "phoneticUs": "/bɪˈsaɪdz/",
       "phoneticUk": "/bɪˈsaɪdz/",
-      "pos": "prep.",
+      "pos": "prep. / adv.",
       "meaning": "prep. 除……之外（还）；adv. 此外；而且",
       "meanings": [
         {
@@ -7109,9 +7109,9 @@
       ],
       "groupId": "sb4_conn",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2222.2,
-      "y": 700.1
+      "cefr": "B2",
+      "x": 1785.2,
+      "y": 741
     },
     {
       "id": "beyond",
@@ -7119,7 +7119,7 @@
       "phonetic": "/bɪˈjɑːnd/",
       "phoneticUs": "/bɪˈjɑːnd/",
       "phoneticUk": "/bɪˈjɒnd/",
-      "pos": "prep.",
+      "pos": "prep. / adv.",
       "meaning": "prep. 超出；在……之外；超越；adv. 在更远处；在另一边",
       "meanings": [
         {
@@ -7133,9 +7133,9 @@
       ],
       "groupId": "sb4_conn",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2260.1,
-      "y": 870.3
+      "cefr": "B2",
+      "x": 1592.1,
+      "y": 856.9
     },
     {
       "id": "circumstance",
@@ -7153,9 +7153,9 @@
       ],
       "groupId": "sb4_conn",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1513.3,
-      "y": 542.6
+      "cefr": "B2",
+      "x": 2442.6,
+      "y": 558.8
     },
     {
       "id": "consequently",
@@ -7173,9 +7173,9 @@
       ],
       "groupId": "sb4_conn",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2322,
-      "y": 578.2
+      "cefr": "B2",
+      "x": 1683.2,
+      "y": 544.3
     },
     {
       "id": "despite",
@@ -7194,8 +7194,8 @@
       "groupId": "sb4_conn",
       "isCenter": true,
       "cefr": "B1",
-      "x": 2052.7,
-      "y": 558.4
+      "x": 1945,
+      "y": 594.4
     },
     {
       "id": "exception",
@@ -7213,9 +7213,9 @@
       ],
       "groupId": "sb4_conn",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1273.2,
-      "y": 531.1
+      "cefr": "B2",
+      "x": 2544,
+      "y": 399.3
     },
     {
       "id": "furthermore",
@@ -7233,9 +7233,9 @@
       ],
       "groupId": "sb4_conn",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2522.9,
-      "y": 686.5
+      "cefr": "B2",
+      "x": 1421.5,
+      "y": 637.4
     },
     {
       "id": "hardly",
@@ -7254,8 +7254,8 @@
       "groupId": "sb4_conn",
       "isCenter": false,
       "cefr": "B1",
-      "x": 2288,
-      "y": 321.9
+      "x": 2011.1,
+      "y": 411.8
     },
     {
       "id": "hence",
@@ -7273,9 +7273,9 @@
       ],
       "groupId": "sb4_conn",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2337.4,
-      "y": 429.9
+      "cefr": "B2",
+      "x": 1752.1,
+      "y": 378.8
     },
     {
       "id": "instance",
@@ -7293,9 +7293,9 @@
       ],
       "groupId": "sb4_conn",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2543.2,
-      "y": 583.5
+      "cefr": "B2",
+      "x": 1682.8,
+      "y": 327.8
     },
     {
       "id": "meanwhile",
@@ -7314,8 +7314,8 @@
       "groupId": "sb4_conn",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1950.7,
-      "y": 486.4
+      "x": 2416.5,
+      "y": 468.6
     },
     {
       "id": "moreover",
@@ -7333,9 +7333,9 @@
       ],
       "groupId": "sb4_conn",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2551.1,
-      "y": 489.6
+      "cefr": "B2",
+      "x": 1584.7,
+      "y": 275.3
     },
     {
       "id": "nevertheless",
@@ -7353,9 +7353,9 @@
       ],
       "groupId": "sb4_conn",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2267.2,
-      "y": 244.3
+      "cefr": "B2",
+      "x": 1433.3,
+      "y": 408.4
     },
     {
       "id": "nor",
@@ -7374,8 +7374,8 @@
       "groupId": "sb4_conn",
       "isCenter": false,
       "cefr": "B1",
-      "x": 2418.5,
-      "y": 300.8
+      "x": 1565.8,
+      "y": 387.8
     },
     {
       "id": "otherwise",
@@ -7393,9 +7393,9 @@
       ],
       "groupId": "sb4_conn",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2355.6,
-      "y": 185.2
+      "cefr": "B2",
+      "x": 1869.8,
+      "y": 265.5
     },
     {
       "id": "overall",
@@ -7403,7 +7403,7 @@
       "phonetic": "/ˌoʊvərˈɔːl/",
       "phoneticUs": "/ˌoʊvərˈɔːl/",
       "phoneticUk": "/ˌəʊvərˈɔːl/",
-      "pos": "adj.",
+      "pos": "adj. / adv.",
       "meaning": "adj. 整体的；总体的；全面的；adv. 总体上；总的来说",
       "meanings": [
         {
@@ -7417,9 +7417,9 @@
       ],
       "groupId": "sb4_conn",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2113,
-      "y": 843.7
+      "cefr": "B2",
+      "x": 1542.1,
+      "y": 768.8
     },
     {
       "id": "partly",
@@ -7437,9 +7437,9 @@
       ],
       "groupId": "sb4_conn",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1994.7,
-      "y": 766.8
+      "cefr": "B2",
+      "x": 1565.8,
+      "y": 676.6
     },
     {
       "id": "rarely",
@@ -7458,8 +7458,8 @@
       "groupId": "sb4_conn",
       "isCenter": false,
       "cefr": "B1",
-      "x": 2030,
-      "y": 402
+      "x": 1808,
+      "y": 493.5
     },
     {
       "id": "roughly",
@@ -7477,9 +7477,9 @@
       ],
       "groupId": "sb4_conn",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2145.6,
-      "y": 304.9
+      "cefr": "B2",
+      "x": 1901.3,
+      "y": 345.4
     },
     {
       "id": "slightly",
@@ -7498,8 +7498,8 @@
       "groupId": "sb4_conn",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1934.7,
-      "y": 303.7
+      "x": 1566,
+      "y": 522.2
     },
     {
       "id": "somehow",
@@ -7517,9 +7517,9 @@
       ],
       "groupId": "sb4_conn",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1828,
-      "y": 243.9
+      "cefr": "B2",
+      "x": 1507.1,
+      "y": 469.8
     },
     {
       "id": "somewhat",
@@ -7537,9 +7537,9 @@
       ],
       "groupId": "sb4_conn",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2069.8,
-      "y": 243.6
+      "cefr": "B2",
+      "x": 1639.6,
+      "y": 454
     },
     {
       "id": "though",
@@ -7547,7 +7547,7 @@
       "phonetic": "/ðoʊ/",
       "phoneticUs": "/ðoʊ/",
       "phoneticUk": "/ðəʊ/",
-      "pos": "conj.",
+      "pos": "conj. / adv.",
       "meaning": "conj. 虽然；尽管；adv. 不过；可是（放句尾）",
       "meanings": [
         {
@@ -7562,8 +7562,8 @@
       "groupId": "sb4_conn",
       "isCenter": false,
       "cefr": "B1",
-      "x": 2171.9,
-      "y": 370.9
+      "x": 1757,
+      "y": 430.4
     },
     {
       "id": "thus",
@@ -7581,9 +7581,9 @@
       ],
       "groupId": "sb4_conn",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 2458.9,
-      "y": 417
+      "cefr": "B2",
+      "x": 1434.7,
+      "y": 554.4
     },
     {
       "id": "unless",
@@ -7602,8 +7602,8 @@
       "groupId": "sb4_conn",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1894.4,
-      "y": 412.3
+      "x": 2138,
+      "y": 476.7
     },
     {
       "id": "unlike",
@@ -7622,8 +7622,8 @@
       "groupId": "sb4_conn",
       "isCenter": false,
       "cefr": "B1",
-      "x": 2177.9,
-      "y": 175.6
+      "x": 1468.4,
+      "y": 327.7
     },
     {
       "id": "whatever",
@@ -7631,7 +7631,7 @@
       "phonetic": "/wʌtˈevər/",
       "phoneticUs": "/wʌtˈevər/",
       "phoneticUk": "/wɒtˈevə/",
-      "pos": "det.",
+      "pos": "det. / pron. / adv.",
       "meaning": "det. 无论什么；任何；pron. 无论什么；adv. 究竟（用于疑问句加强语气）",
       "meanings": [
         {
@@ -7650,8 +7650,8 @@
       "groupId": "sb4_conn",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1747.1,
-      "y": 372.8
+      "x": 2304.1,
+      "y": 395.8
     },
     {
       "id": "whenever",
@@ -7670,8 +7670,8 @@
       "groupId": "sb4_conn",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1600.8,
-      "y": 416.2
+      "x": 2159.5,
+      "y": 371.4
     },
     {
       "id": "whereas",
@@ -7689,9 +7689,9 @@
       ],
       "groupId": "sb4_conn",
       "isCenter": false,
-      "cefr": "B1",
-      "x": 1760,
-      "y": 546.5
+      "cefr": "B2",
+      "x": 2200,
+      "y": 550.5
     },
     {
       "id": "whether",
@@ -7710,8 +7710,8 @@
       "groupId": "sb4_conn",
       "isCenter": false,
       "cefr": "B1",
-      "x": 2002.3,
-      "y": 181.3
+      "x": 1734.2,
+      "y": 242.2
     },
     {
       "id": "within",
@@ -7730,8 +7730,8 @@
       "groupId": "sb4_conn",
       "isCenter": false,
       "cefr": "B1",
-      "x": 1983.2,
-      "y": 663.6
+      "x": 1748.9,
+      "y": 906.3
     }
   ],
   "edges": [
@@ -8382,7 +8382,7 @@
     {
       "id": "e_93",
       "source": "global",
-      "target": "union",
+      "target": "globalization",
       "groupId": "sb4_gov",
       "relation": "topic"
     },
@@ -8451,8 +8451,8 @@
     },
     {
       "id": "e_103",
-      "source": "union",
-      "target": "globalization",
+      "source": "unite",
+      "target": "union",
       "groupId": "sb4_gov",
       "relation": "topic"
     },
@@ -9621,7 +9621,7 @@
     {
       "id": "e_270",
       "source": "evaluate",
-      "target": "criterion",
+      "target": "evaluation",
       "groupId": "sb4_probe",
       "relation": "topic"
     },
@@ -9823,8 +9823,8 @@
     },
     {
       "id": "e_299",
-      "source": "criterion",
-      "target": "evaluation",
+      "source": "judgement",
+      "target": "criterion",
       "groupId": "sb4_probe",
       "relation": "topic"
     },

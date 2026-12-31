@@ -945,7 +945,7 @@
       "phonetic": "/ˈækses/",
       "phoneticUs": "/ˈækses/",
       "phoneticUk": "/ˈækses/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 入口；通道；访问权限；v. 访问；存取；获取",
       "meanings": [
         {
@@ -1031,7 +1031,7 @@
       "phonetic": "/əˈkaʊnt/",
       "phoneticUs": "/əˈkaʊnt/",
       "phoneticUk": "/əˈkaʊnt/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 账户；账目；叙述；v. 解释；占（比例）",
       "meanings": [
         {
@@ -2254,7 +2254,7 @@
       "phonetic": "/eɪd/",
       "phoneticUs": "/eɪd/",
       "phoneticUk": "/eɪd/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 援助；帮助；辅助器具；v. 援助",
       "meanings": [
         {
@@ -2299,7 +2299,7 @@
       "phonetic": "/eɪm/",
       "phoneticUs": "/eɪm/",
       "phoneticUk": "/eɪm/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 目的；目标；瞄准；v. 瞄准；旨在；致力于",
       "meanings": [
         {
@@ -3927,7 +3927,7 @@
       "phonetic": "/əˈsoʊsieɪt/",
       "phoneticUs": "/əˈsoʊsieɪt/",
       "phoneticUk": "/əˈsəʊsieɪt/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 联想；联系；交往；n. 同事；伙伴",
       "meanings": [
         {
@@ -4065,7 +4065,7 @@
       "phonetic": "/əˈtempt/",
       "phoneticUs": "/əˈtempt/",
       "phoneticUk": "/əˈtempt/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 尝试；企图；v. 尝试；试图",
       "meanings": [
         {
@@ -4288,7 +4288,7 @@
       "phonetic": "/ˈbæləns/",
       "phoneticUs": "/ˈbæləns/",
       "phoneticUk": "/ˈbæləns/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 平衡；均衡；余额；v. 使平衡；权衡",
       "meanings": [
         {
@@ -4415,7 +4415,7 @@
       "phonetic": "/beɪs/",
       "phoneticUs": "/beɪs/",
       "phoneticUk": "/beɪs/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 基础；底座；基地；v. 以……为基础；把基地设在",
       "meanings": [
         {
@@ -6754,7 +6754,7 @@
       "phonetic": "/ˈkæpʃn/",
       "phoneticUs": "/ˈkæpʃn/",
       "phoneticUk": "/ˈkæpʃn/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 图片说明文字；字幕；v. 加说明文字",
       "meanings": [
         {
@@ -7403,7 +7403,7 @@
       "phonetic": "/tʃiːf/",
       "phoneticUs": "/tʃiːf/",
       "phoneticUk": "/tʃiːf/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 主要的；首席的；n. 首领；负责人",
       "meanings": [
         {
@@ -8318,7 +8318,7 @@
       "phonetic": "/kəˈmɜːrʃl/",
       "phoneticUs": "/kəˈmɜːrʃl/",
       "phoneticUk": "/kəˈmɜːʃl/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 商业的；营利的；n. 商业广告",
       "meanings": [
         {
@@ -8363,7 +8363,7 @@
       "phonetic": "/kəˈmɪʃn/",
       "phoneticUs": "/kəˈmɪʃn/",
       "phoneticUk": "/kəˈmɪʃn/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 委员会；佣金；委托；v. 委托制作；任命",
       "meanings": [
         {
@@ -9133,7 +9133,7 @@
       "phonetic": "/ˈkɑːntækt/",
       "phoneticUs": "/ˈkɑːntækt/",
       "phoneticUk": "/ˈkɒntækt/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 联系；接触；联系人；v. 联系；联络",
       "meanings": [
         {
@@ -9178,7 +9178,7 @@
       "phonetic": "/ˈkɑːntrækt/",
       "phoneticUs": "/ˈkɑːntrækt/",
       "phoneticUk": "/ˈkɒntrækt/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 合同；契约；v. 订立合同；收缩",
       "meanings": [
         {
@@ -9473,7 +9473,7 @@
       "phonetic": "/kɔːr/",
       "phoneticUs": "/kɔːr/",
       "phoneticUk": "/kɔː/",
-      "pos": "n.",
+      "pos": "n. / adj.",
       "meaning": "n. 核心；果心；要点；adj. 核心的；基础的",
       "meanings": [
         {
@@ -9790,7 +9790,7 @@
       "phonetic": "/ˈkaʊntər/",
       "phoneticUs": "/ˈkaʊntər/",
       "phoneticUk": "/ˈkaʊntə/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 柜台；计数器；v. 反驳；抵制",
       "meanings": [
         {
@@ -10097,7 +10097,7 @@
       "phonetic": "/ˈkɜːrənt/",
       "phoneticUs": "/ˈkɜːrənt/",
       "phoneticUk": "/ˈkʌrənt/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 当前的；现行的；流行的；n. 水流；气流；电流",
       "meanings": [
         {
@@ -11026,7 +11026,7 @@
       "phonetic": "/dɪˈpɑːzɪt/",
       "phoneticUs": "/dɪˈpɑːzɪt/",
       "phoneticUk": "/dɪˈpɒzɪt/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 定金；存款；沉积物；v. 存入；存放",
       "meanings": [
         {
@@ -11512,7 +11512,7 @@
       "phonetic": "/ˈdɪskaʊnt/",
       "phoneticUs": "/ˈdɪskaʊnt/",
       "phoneticUk": "/ˈdɪskaʊnt/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 折扣；减价；v. 打折；低估",
       "meanings": [
         {
@@ -11598,7 +11598,7 @@
       "phonetic": "/dɪˈspleɪ/",
       "phoneticUs": "/dɪˈspleɪ/",
       "phoneticUk": "/dɪˈspleɪ/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 展示；陈列；显示器；v. 展示；显露",
       "meanings": [
         {
@@ -13663,7 +13663,7 @@
       "phonetic": "/ɪksˈtʃeɪndʒ/",
       "phoneticUs": "/ɪksˈtʃeɪndʒ/",
       "phoneticUk": "/ɪksˈtʃeɪndʒ/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 交换；交流；兑换；v. 交换",
       "meanings": [
         {
@@ -13708,7 +13708,7 @@
       "phonetic": "/ɪɡˈzekjətɪv/",
       "phoneticUs": "/ɪɡˈzekjətɪv/",
       "phoneticUk": "/ɪɡˈzekjətɪv/",
-      "pos": "n.",
+      "pos": "n. / adj.",
       "meaning": "n. 主管；行政领导；adj. 行政的；执行的",
       "meanings": [
         {
@@ -14103,7 +14103,7 @@
       "phonetic": "/ˈekspɔːrt/",
       "phoneticUs": "/ˈekspɔːrt/",
       "phoneticUk": "/ˈekspɔːt/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 出口商品；输出；v. 出口；导出",
       "meanings": [
         {
@@ -15032,7 +15032,7 @@
       "phonetic": "/faɪl/",
       "phoneticUs": "/faɪl/",
       "phoneticUk": "/faɪl/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 文件；文件夹；档案；v. 归档；提交申请",
       "meanings": [
         {
@@ -15218,7 +15218,7 @@
       "phonetic": "/ˈfaɪnæns/",
       "phoneticUs": "/ˈfaɪnæns/",
       "phoneticUk": "/ˈfaɪnæns/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 金融；财政；资金；v. 为……提供资金",
       "meanings": [
         {
@@ -15304,7 +15304,7 @@
       "phonetic": "/fɜːrm/",
       "phoneticUs": "/fɜːrm/",
       "phoneticUk": "/fɜːm/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 坚定的；稳固的；牢靠的；n. 公司；企业",
       "meanings": [
         {
@@ -16408,7 +16408,7 @@
       "phonetic": "/ˌfʊl ˈtaɪm/",
       "phoneticUs": "/ˌfʊl ˈtaɪm/",
       "phoneticUk": "/ˌfʊl ˈtaɪm/",
-      "pos": "adj.",
+      "pos": "adj. / adv.",
       "meaning": "adj. 全职的；全日制的；adv. 全职地",
       "meanings": [
         {
@@ -16509,7 +16509,7 @@
       "phonetic": "/fʌnd/",
       "phoneticUs": "/fʌnd/",
       "phoneticUk": "/fʌnd/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 资金；基金；专款；v. 资助；为……提供资金",
       "meanings": [
         {
@@ -16688,7 +16688,7 @@
       "phonetic": "/ɡeɪn/",
       "phoneticUs": "/ɡeɪn/",
       "phoneticUk": "/ɡeɪn/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 获得；赢得；增加；n. 收益；收获；增长",
       "meanings": [
         {
@@ -17241,7 +17241,7 @@
       "phonetic": "/ɡrænt/",
       "phoneticUs": "/ɡrænt/",
       "phoneticUk": "/ɡrɑːnt/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 授予；准予；承认；n. 拨款；资助金",
       "meanings": [
         {
@@ -17420,7 +17420,7 @@
       "phonetic": "/ˌɡærənˈtiː/",
       "phoneticUs": "/ˌɡærənˈtiː/",
       "phoneticUk": "/ˌɡærənˈtiː/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 保证；保修单；担保；v. 保证",
       "meanings": [
         {
@@ -18686,7 +18686,7 @@
       "phonetic": "/ˈhaɪər/",
       "phoneticUs": "/ˈhaɪər/",
       "phoneticUk": "/ˈhaɪə/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 雇用；租用；n. 租用；租金",
       "meanings": [
         {
@@ -19337,7 +19337,7 @@
       "phonetic": "/ˈhɜːri/",
       "phoneticUs": "/ˈhɜːri/",
       "phoneticUk": "/ˈhʌri/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 匆忙；急忙；v. 赶快；催促",
       "meanings": [
         {
@@ -19742,7 +19742,7 @@
       "phonetic": "/ˈɪmpɔːrt/",
       "phoneticUs": "/ˈɪmpɔːrt/",
       "phoneticUk": "/ˈɪmpɔːt/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 进口商品；输入；v. 进口；引入；导入",
       "meanings": [
         {
@@ -21519,7 +21519,7 @@
       "phonetic": "/ˈleɪbl/",
       "phoneticUs": "/ˈleɪbl/",
       "phoneticUk": "/ˈleɪbl/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 标签；商标；称号；v. 贴标签；把……归类",
       "meanings": [
         {
@@ -21650,7 +21650,7 @@
       "phonetic": "/læk/",
       "phoneticUs": "/læk/",
       "phoneticUk": "/læk/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 缺乏；不足；短缺；v. 缺乏；没有；缺少",
       "meanings": [
         {
@@ -22755,7 +22755,7 @@
       "phonetic": "/ˌlɔːŋ ˈtɜːrm/",
       "phoneticUs": "/ˌlɔːŋ ˈtɜːrm/",
       "phoneticUk": "/ˌlɒŋ ˈtɜːm/",
-      "pos": "adj.",
+      "pos": "adj. / adv.",
       "meaning": "adj. 长期的；长远的；adv. 长期地",
       "meanings": [
         {
@@ -24652,7 +24652,7 @@
       "phonetic": "/ˈmɑːnɪtər/",
       "phoneticUs": "/ˈmɑːnɪtər/",
       "phoneticUk": "/ˈmɒnɪtə/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 显示屏；监测仪；班长；v. 监测；监控",
       "meanings": [
         {
@@ -24697,7 +24697,7 @@
       "phonetic": "/ˈmʌnθli/",
       "phoneticUs": "/ˈmʌnθli/",
       "phoneticUk": "/ˈmʌnθli/",
-      "pos": "adj.",
+      "pos": "adj. / adv.",
       "meaning": "adj. 每月的；按月的；adv. 每月一次地",
       "meanings": [
         {
@@ -27440,7 +27440,7 @@
       "phonetic": "/ˈaʊtlaɪn/",
       "phoneticUs": "/ˈaʊtlaɪn/",
       "phoneticUk": "/ˈaʊtlaɪn/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 提纲；轮廓；v. 概述；勾勒",
       "meanings": [
         {
@@ -27756,7 +27756,7 @@
       "phonetic": "/ˈpækɪdʒ/",
       "phoneticUs": "/ˈpækɪdʒ/",
       "phoneticUk": "/ˈpækɪdʒ/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 包裹；一揽子计划；软件包；v. 包装；打包",
       "meanings": [
         {
@@ -28020,7 +28020,7 @@
       "phonetic": "/ˌpɑːrt ˈtaɪm/",
       "phoneticUs": "/ˌpɑːrt ˈtaɪm/",
       "phoneticUk": "/ˌpɑːt ˈtaɪm/",
-      "pos": "adj.",
+      "pos": "adj. / adv.",
       "meaning": "adj. 兼职的；部分时间的；adv. 兼职地",
       "meanings": [
         {
@@ -29409,7 +29409,7 @@
       "phonetic": "/preɪz/",
       "phoneticUs": "/preɪz/",
       "phoneticUk": "/preɪz/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 赞美；称赞；v. 赞美；表扬",
       "meanings": [
         {
@@ -31103,7 +31103,7 @@
       "phonetic": "/ˈpɜːrtʃəs/",
       "phoneticUs": "/ˈpɜːrtʃəs/",
       "phoneticUk": "/ˈpɜːtʃəs/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 购买；购得物；v. 购买；采购",
       "meanings": [
         {
@@ -31375,7 +31375,7 @@
       "phonetic": "/kwoʊt/",
       "phoneticUs": "/kwoʊt/",
       "phoneticUk": "/kwəʊt/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 引用；引述；报价；n. 引文",
       "meanings": [
         {
@@ -32007,7 +32007,7 @@
       "phonetic": "/rɪˈkruːt/",
       "phoneticUs": "/rɪˈkruːt/",
       "phoneticUk": "/rɪˈkruːt/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 招募；吸收新成员；n. 新兵；新成员",
       "meanings": [
         {
@@ -32231,7 +32231,7 @@
       "phonetic": "/ˈriːfʌnd/",
       "phoneticUs": "/ˈriːfʌnd/",
       "phoneticUk": "/ˈriːfʌnd/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 退款；退还金；v. 退还；退款",
       "meanings": [
         {
@@ -32399,7 +32399,7 @@
       "phonetic": "/rɪˈmɑːrk/",
       "phoneticUs": "/rɪˈmɑːrk/",
       "phoneticUk": "/rɪˈmɑːk/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 话语；评语；v. 评论；谈及",
       "meanings": [
         {
@@ -33190,7 +33190,7 @@
       "phonetic": "/rɪˈwɔːrd/",
       "phoneticUs": "/rɪˈwɔːrd/",
       "phoneticUk": "/rɪˈwɔːd/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 奖励；回报；报酬；v. 奖励；酬谢",
       "meanings": [
         {
@@ -34993,7 +34993,7 @@
       "phonetic": "/ʃɪft/",
       "phoneticUs": "/ʃɪft/",
       "phoneticUk": "/ʃɪft/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 轮班；转变；换挡；v. 转移；改变；移动",
       "meanings": [
         {
@@ -35351,7 +35351,7 @@
       "phonetic": "/ˈsɪɡnəl/",
       "phoneticUs": "/ˈsɪɡnəl/",
       "phoneticUk": "/ˈsɪɡnəl/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 信号；暗号；标志；v. 发信号；示意",
       "meanings": [
         {
@@ -36668,7 +36668,7 @@
       "phonetic": "/ˈspɑːnsər/",
       "phoneticUs": "/ˈspɑːnsər/",
       "phoneticUk": "/ˈspɒnsə/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 赞助商；发起人；v. 赞助；发起",
       "meanings": [
         {
@@ -36963,7 +36963,7 @@
       "phonetic": "/ˈstændərd/",
       "phoneticUs": "/ˈstændərd/",
       "phoneticUk": "/ˈstændəd/",
-      "pos": "n.",
+      "pos": "n. / adj.",
       "meaning": "n. 标准；水准；规范；adj. 标准的；常规的",
       "meanings": [
         {
@@ -37919,7 +37919,7 @@
       "phonetic": "/səˈplaɪ/",
       "phoneticUs": "/səˈplaɪ/",
       "phoneticUk": "/səˈplaɪ/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 供应；供给；补给品；v. 供应；提供",
       "meanings": [
         {
@@ -38206,7 +38206,7 @@
       "phonetic": "/tæks/",
       "phoneticUs": "/tæks/",
       "phoneticUk": "/tæks/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 税；税款；v. 向……征税",
       "meanings": [
         {
@@ -39628,7 +39628,7 @@
       "phonetic": "/tɪl/",
       "phoneticUs": "/tɪl/",
       "phoneticUk": "/tɪl/",
-      "pos": "conj.",
+      "pos": "conj. / prep.",
       "meaning": "conj. 直到……为止；prep. 直到",
       "meanings": [
         {
@@ -40091,7 +40091,7 @@
       "phonetic": "/treɪd/",
       "phoneticUs": "/treɪd/",
       "phoneticUk": "/treɪd/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 贸易；行业；交易；v. 做买卖；交换",
       "meanings": [
         {
@@ -40981,7 +40981,7 @@
       "phonetic": "/ˌʌpˈdeɪt/",
       "phoneticUs": "/ˌʌpˈdeɪt/",
       "phoneticUk": "/ˌʌpˈdeɪt/",
-      "pos": "v.",
+      "pos": "v. / n.",
       "meaning": "v. 更新；使现代化；n. 更新；最新消息",
       "meanings": [
         {
@@ -41164,7 +41164,7 @@
       "phonetic": "/ˈvæljuː/",
       "phoneticUs": "/ˈvæljuː/",
       "phoneticUk": "/ˈvæljuː/",
-      "pos": "n.",
+      "pos": "n. / v.",
       "meaning": "n. 价值；价值观；数值；v. 重视；珍惜；估价",
       "meanings": [
         {
@@ -42093,7 +42093,7 @@
       "phonetic": "/ˈwiːkli/",
       "phoneticUs": "/ˈwiːkli/",
       "phoneticUk": "/ˈwiːkli/",
-      "pos": "adj.",
+      "pos": "adj. / adv.",
       "meaning": "adj. 每周的；一周一次的；adv. 每周一次地",
       "meanings": [
         {
@@ -43493,7 +43493,7 @@
       "phonetic": "/wɜːrθ/",
       "phoneticUs": "/wɜːrθ/",
       "phoneticUk": "/wɜːθ/",
-      "pos": "adj.",
+      "pos": "adj. / n.",
       "meaning": "adj. 值得的；价值……的；n. 价值；意义",
       "meanings": [
         {

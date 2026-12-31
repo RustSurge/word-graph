@@ -5,6 +5,7 @@ import {
   CalendarCheck2,
   Check,
   CheckCircle2,
+  ChevronDown,
   ChevronLeft,
   ChevronRight,
   Clock,
@@ -94,6 +95,7 @@ interface PlanModuleProps {
 
 function getDeckRecommendTag(deckId: string): string | null {
   if (deckId === 'story-a1') return '追剧零基础'
+  if (deckId === 'story-b1') return '追剧职场'
   if (deckId === 'cet4-01') return '轻松起步'
   if (deckId === 'oxford-a1') return '零基础推荐'
   return null
@@ -199,6 +201,9 @@ export function PlanModule({
   const [draftDeckId, setDraftDeckId] = useState(
     () => activePlan?.deckId ?? DEFAULT_PLAN_DECK_ID
   )
+  const [expandedSeries, setExpandedSeries] = useState<Record<string, boolean>>(() => ({
+    [getDeckById(activePlan?.deckId ?? DEFAULT_PLAN_DECK_ID).series]: true,
+  }))
   const [draftDays, setDraftDays] = useState(
     () => activePlan?.totalDays ?? DEFAULT_PLAN_DAYS
   )
@@ -240,6 +245,13 @@ export function PlanModule({
       active = false
     }
   }, [editing])
+
+  // Ensure the series containing the currently selected draft deck is expanded when editing
+  useEffect(() => {
+    if (!editing) return
+    const targetSeries = getDeckById(draftDeckId).series
+    setExpandedSeries((prev) => (prev[targetSeries] ? prev : { ...prev, [targetSeries]: true }))
+  }, [editing, draftDeckId])
 
   // Open setup when all plans are reset; auto-exit initial setup when cloud plan finishes loading
   useEffect(() => {
@@ -555,85 +567,131 @@ export function PlanModule({
                     </span>
                   </div>
 
-                  <div className="space-y-3">
-                    {seriesGroups.map((group) => (
-                      <div key={group.series} className="space-y-1.5">
-                        <div className={`text-[11px] font-semibold px-0.5 ${tCfg.mutedTextClass}`}>
-                          {group.series}
-                        </div>
-                        <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-2">
-                          {group.decks.map((deck) => {
-                            const selected = deck.id === draftDeckId
-                            const tag = getDeckRecommendTag(deck.id)
-                            const hasSavedPlan = Boolean(planStore?.plans[deck.id])
-                            const cachedDs = vocabService.getCachedDataset(deck.vocabUrl)
-                            const stats = cachedDs
-                              ? summarizeDeckProgress(progressMap, cachedDs.nodes)
-                              : null
-                            return (
-                              <button
-                                key={deck.id}
-                                type="button"
-                                onClick={() => handlePickDraftDeck(deck.id)}
-                                className={`p-3 rounded-xl border text-left transition cursor-pointer ${
-                                  selected
-                                    ? `${tCfg.accentSoftClass} border-current/40`
-                                    : `${tCfg.subtleBgClass} ${tCfg.borderClass} ${tCfg.hoverBgClass}`
+                  <div className="space-y-2.5">
+                    {seriesGroups.map((group) => {
+                      const isExpanded = Boolean(expandedSeries[group.series])
+                      const savedPlanCount = group.decks.filter(
+                        (d) => Boolean(planStore?.plans[d.id])
+                      ).length
+                      return (
+                        <div
+                          key={group.series}
+                          className={`rounded-xl border overflow-hidden ${tCfg.borderClass}`}
+                        >
+                          <button
+                            type="button"
+                            aria-expanded={isExpanded}
+                            onClick={() =>
+                              setExpandedSeries((prev) => ({
+                                ...prev,
+                                [group.series]: !prev[group.series],
+                              }))
+                            }
+                            className={`w-full px-3 py-2 flex items-center justify-between gap-2 text-xs transition cursor-pointer ${
+                              isExpanded ? tCfg.subtleBgClass : ''
+                            } ${tCfg.hoverBgClass}`}
+                          >
+                            <span className="flex items-center gap-1.5 min-w-0">
+                              <ChevronDown
+                                className={`w-3.5 h-3.5 shrink-0 transition-transform duration-150 ${tCfg.mutedTextClass} ${
+                                  isExpanded ? 'rotate-0' : '-rotate-90'
                                 }`}
-                              >
-                                <div className="flex items-center justify-between gap-1.5">
-                                  <div className="flex items-center gap-1.5 min-w-0">
-                                    <span className="font-mono text-xs font-bold">
-                                      {formatDeckFraction(deck)}
-                                    </span>
-                                    <span className="text-xs font-semibold truncate">
-                                      {deck.subtitle}
-                                    </span>
-                                  </div>
-                                  {selected && <Check className="w-3.5 h-3.5 shrink-0" />}
-                                </div>
-                                <div className={`mt-1 text-[11px] font-mono tabular-nums ${tCfg.mutedTextClass}`}>
-                                  {deck.wordCount} 词 · {deck.sentenceCount ?? 0} 句
-                                  {stats && stats.knownCount > 0 ? ` · 已会 ${stats.knownCount}` : ''}
-                                </div>
-                                {(tag || hasSavedPlan) && (
-                                  <div className="mt-1.5 flex items-center gap-1 flex-wrap">
-                                    {tag && (
-                                      <span
-                                        className="px-1.5 py-0.5 rounded text-[10px] font-semibold"
-                                        style={{
-                                          backgroundColor:
-                                            deck.id === 'cet4-01'
-                                              ? tCfg.isDark
-                                                ? 'rgba(34, 197, 94, 0.18)'
-                                                : 'rgba(22, 163, 74, 0.12)'
-                                              : `${tCfg.swatch}1E`,
-                                          color:
-                                            deck.id === 'cet4-01'
-                                              ? tCfg.isDark
-                                                ? '#4ADE80'
-                                                : '#15803D'
-                                              : tCfg.swatch,
-                                        }}
-                                      >
-                                        {tag}
-                                      </span>
+                              />
+                              <span className="font-semibold truncate">{group.series}</span>
+                              {savedPlanCount > 0 && (
+                                <span
+                                  className={`px-1.5 py-0.5 rounded text-[10px] font-medium shrink-0 border ${tCfg.borderClass} ${tCfg.mutedTextClass}`}
+                                >
+                                  已有 {savedPlanCount} 个计划
+                                </span>
+                              )}
+                            </span>
+                            <span
+                              className={`font-mono text-[11px] tabular-nums shrink-0 ${tCfg.mutedTextClass}`}
+                            >
+                              {group.decks.length} 辑 · {group.totalWords} 词
+                            </span>
+                          </button>
+                          {isExpanded && (
+                            <div className="p-2 grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-2">
+                              {group.decks.map((deck) => {
+                                const selected = deck.id === draftDeckId
+                                const tag = getDeckRecommendTag(deck.id)
+                                const hasSavedPlan = Boolean(planStore?.plans[deck.id])
+                                const cachedDs = vocabService.getCachedDataset(deck.vocabUrl)
+                                const stats = cachedDs
+                                  ? summarizeDeckProgress(progressMap, cachedDs.nodes)
+                                  : null
+                                return (
+                                  <button
+                                    key={deck.id}
+                                    type="button"
+                                    onClick={() => handlePickDraftDeck(deck.id)}
+                                    className={`p-3 rounded-xl border text-left transition cursor-pointer ${
+                                      selected
+                                        ? `${tCfg.accentSoftClass} border-current/40`
+                                        : `${tCfg.subtleBgClass} ${tCfg.borderClass} ${tCfg.hoverBgClass}`
+                                    }`}
+                                  >
+                                    <div className="flex items-center justify-between gap-1.5">
+                                      <div className="flex items-center gap-1.5 min-w-0">
+                                        <span className="font-mono text-xs font-bold">
+                                          {formatDeckFraction(deck)}
+                                        </span>
+                                        <span className="text-xs font-semibold truncate">
+                                          {deck.subtitle}
+                                        </span>
+                                      </div>
+                                      {selected && <Check className="w-3.5 h-3.5 shrink-0" />}
+                                    </div>
+                                    <div
+                                      className={`mt-1 text-[11px] font-mono tabular-nums ${tCfg.mutedTextClass}`}
+                                    >
+                                      {deck.wordCount} 词 · {deck.sentenceCount ?? 0} 句
+                                      {stats && stats.knownCount > 0
+                                        ? ` · 已会 ${stats.knownCount}`
+                                        : ''}
+                                    </div>
+                                    {(tag || hasSavedPlan) && (
+                                      <div className="mt-1.5 flex items-center gap-1 flex-wrap">
+                                        {tag && (
+                                          <span
+                                            className="px-1.5 py-0.5 rounded text-[10px] font-semibold"
+                                            style={{
+                                              backgroundColor:
+                                                deck.id === 'cet4-01'
+                                                  ? tCfg.isDark
+                                                    ? 'rgba(34, 197, 94, 0.18)'
+                                                    : 'rgba(22, 163, 74, 0.12)'
+                                                  : `${tCfg.swatch}1E`,
+                                              color:
+                                                deck.id === 'cet4-01'
+                                                  ? tCfg.isDark
+                                                    ? '#4ADE80'
+                                                    : '#15803D'
+                                                  : tCfg.swatch,
+                                            }}
+                                          >
+                                            {tag}
+                                          </span>
+                                        )}
+                                        {hasSavedPlan && (
+                                          <span
+                                            className={`px-1.5 py-0.5 rounded text-[10px] border ${tCfg.borderClass} ${tCfg.mutedTextClass}`}
+                                          >
+                                            已有进度
+                                          </span>
+                                        )}
+                                      </div>
                                     )}
-                                    {hasSavedPlan && (
-                                      <span
-                                        className={`px-1.5 py-0.5 rounded text-[10px] border ${tCfg.borderClass} ${tCfg.mutedTextClass}`}
-                                      >
-                                        已有进度
-                                      </span>
-                                    )}
-                                  </div>
-                                )}
-                              </button>
-                            )
-                          })}
+                                  </button>
+                                )
+                              })}
+                            </div>
+                          )}
                         </div>
-                      </div>
-                    ))}
+                      )
+                    })}
                   </div>
                 </div>
 

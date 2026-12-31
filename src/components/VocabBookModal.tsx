@@ -212,6 +212,16 @@ export function VocabBookModal({
       .map((e) => ({ deck: e.deck, count: deckCountMap.get(e.deck.id) ?? 0 }))
   }, [allEntries, resolvedAll, statusFilter])
 
+  const groupedDeckOptions = useMemo(() => {
+    const map = new Map<string, typeof deckOptions>()
+    for (const opt of deckOptions) {
+      const list = map.get(opt.deck.series) ?? []
+      list.push(opt)
+      map.set(opt.deck.series, list)
+    }
+    return Array.from(map.entries()).map(([series, items]) => ({ series, items }))
+  }, [deckOptions])
+
   const filteredItems = useMemo(() => {
     const q = searchQuery.trim().toLowerCase()
     return resolvedAll.filter((item) => {
@@ -522,10 +532,14 @@ export function VocabBookModal({
                 <option value="all" className="text-slate-900">
                   全部词库
                 </option>
-                {deckOptions.map(({ deck, count }) => (
-                  <option key={deck.id} value={deck.id} className="text-slate-900">
-                    {deck.shortSeries} · {formatDeckFraction(deck)} ({count})
-                  </option>
+                {groupedDeckOptions.map(({ series, items }) => (
+                  <optgroup key={series} label={series} className="text-slate-900">
+                    {items.map(({ deck, count }) => (
+                      <option key={deck.id} value={deck.id} className="text-slate-900">
+                        {deck.shortSeries} · {formatDeckFraction(deck)} ({count})
+                      </option>
+                    ))}
+                  </optgroup>
                 ))}
               </select>
             </div>

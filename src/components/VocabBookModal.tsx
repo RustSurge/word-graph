@@ -34,7 +34,7 @@ import {
   type SpeechAccent,
 } from '../services/vocabService'
 import type { AppModule } from '../types/essay'
-import type { PlanVocabSession } from '../types/plan'
+import type { PlanVocabSession, StudyPlanStore } from '../types/plan'
 import type { WordLearningStatus, WordProgressMap } from '../types/progress'
 import type { ThemeMode } from '../types/vocab'
 import { VocabQuizTab } from './VocabQuizTab'
@@ -50,6 +50,7 @@ interface VocabBookModalProps {
   activeDeckId: string
   theme: ThemeMode
   progressMap: WordProgressMap
+  planStore?: StudyPlanStore | null
   stats: { newCount: number; knownCount: number; totalCount: number }
   scopedSession?: PlanVocabSession | null
   onClearScopedSession?: () => void
@@ -67,6 +68,7 @@ export function VocabBookModal({
   activeDeckId,
   theme,
   progressMap,
+  planStore = null,
   stats,
   scopedSession = null,
   onClearScopedSession,
@@ -605,6 +607,7 @@ export function VocabBookModal({
             <VocabStatsTab
               entries={allEntries}
               progressMap={progressMap}
+              planStore={planStore}
               theme={theme}
               onSelectDeckFilter={(deckId) => {
                 setStatusFilter('all')

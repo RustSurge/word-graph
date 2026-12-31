@@ -7,6 +7,7 @@ import {
   ChevronLeft,
   ChevronRight,
   CornerDownRight,
+  Ear,
   Eye,
   EyeOff,
   Headphones,
@@ -215,6 +216,8 @@ export function EssayModule({
   const [revealedIds, setRevealedIds] = useState<Set<string>>(() => new Set())
   const [highlightVocab, setHighlightVocab] = useState(true)
   const [onlyNewSentences, setOnlyNewSentences] = useState(false)
+  const [blindListen, setBlindListen] = useState(false)
+  const [blindRevealedIds, setBlindRevealedIds] = useState<Set<string>>(() => new Set())
   const [activeParaId, setActiveParaId] = useState<string | null>(null)
   const [chapterMenuOpen, setChapterMenuOpen] = useState(false)
   const [hoveredWord, setHoveredWord] = useState<HoveredWordInfo | null>(null)
@@ -313,6 +316,8 @@ export function EssayModule({
     setClozeActive(false)
     setClozeAnswers({})
     setClozeFrozenKeys(null)
+    setBlindListen(false)
+    setBlindRevealedIds(new Set())
     setActiveParaId(essay.paragraphs[0]?.id ?? null)
     setChapterMenuOpen(false)
   }, [essay])
@@ -365,6 +370,8 @@ export function EssayModule({
 
     setInitialized(true)
     setClozeActive(false)
+    setBlindListen(false)
+    setBlindRevealedIds(new Set())
     setOnlyNewSentences(false)
     if (matchedParaId) {
       programmaticTargetTopRef.current = null
@@ -631,6 +638,14 @@ export function EssayModule({
       sentenceId: item.sentenceId,
       wordIndex: item.wordIndex,
     })
+    if (blindListen) {
+      setBlindRevealedIds((prev) => {
+        if (prev.has(item.sentenceId)) return prev
+        const next = new Set(prev)
+        next.add(item.sentenceId)
+        return next
+      })
+    }
     setEssayQuery('')
     setSearchFocused(false)
     setSearchActiveIdx(0)
@@ -1129,6 +1144,8 @@ export function EssayModule({
       setClozeFrozenKeys(nextFrozen)
       setClozeAnswers({})
       setHoveredWord(null)
+      setBlindListen(false)
+      setBlindRevealedIds(new Set())
       setClozeActive(true)
 
       // Hide right-panel word detail if it would spoil one of the blank targets
@@ -1598,6 +1615,71 @@ export function EssayModule({
     scrollSentenceIntoView,
   ])
 
+  const handleToggleBlindListen = useCallback(() => {
+    setBlindListen((prev) => {
+      const next = !prev
+      setBlindRevealedIds(new Set())
+      if (next) {
+        setClozeActive(false)
+        setSelection(null)
+        setHoveredWord(null)
+      }
+      return next
+    })
+  }, [])
+
+  const handleToggleBlindReveal = useCallback((sentenceId: string) => {
+    setBlindRevealedIds((prev) => {
+      const next = new Set(prev)
+      if (next.has(sentenceId)) next.delete(sentenceId)
+      else next.add(sentenceId)
+      return next
+    })
+  }, [])
+
+  const handleBlindSlowPlay = useCallback(() => {
+    if (playerStatus === 'playing') {
+      togglePlayPause()
+      return
+    }
+    saveSpeechRate(0.75)
+    setSpeechRate(0.75)
+    playerConfigRef.current.speechRate = 0.75
+    if (matchingPlanFocus && matchingPlanFocus.sentenceIds.length > 0) {
+      const firstId = matchingPlanFocus.sentenceIds.find((id) => visiblePlaylistMap.has(id))
+      if (firstId) {
+        playSentenceById(firstId, {
+          scope: 'plan',
+          scopeSentenceIds: matchingPlanFocus.sentenceIds,
+          rate: 0.75,
+          resetLoop: true,
+        })
+        return
+      }
+    }
+    const startId = getChapterAwareStartId()
+    if (startId) {
+      playSentenceById(startId, { scope: 'all', rate: 0.75, resetLoop: true })
+    }
+  }, [
+    playerStatus,
+    togglePlayPause,
+    matchingPlanFocus,
+    visiblePlaylistMap,
+    playSentenceById,
+    getChapterAwareStartId,
+  ])
+
+  const blindTotalCount = visibleEssaySentences.length
+  const blindRevealedCount = useMemo(() => {
+    if (!blindListen || blindRevealedIds.size === 0) return 0
+    let count = 0
+    for (const s of visibleEssaySentences) {
+      if (blindRevealedIds.has(s.id)) count += 1
+    }
+    return count
+  }, [blindListen, blindRevealedIds, visibleEssaySentences])
+
   useEffect(() => {
     return () => {
       clearNextTimer()
@@ -1644,6 +1726,17 @@ export function EssayModule({
 
     handledPlanFocusIdRef.current = focusKey
     setInitialized(true)
+
+    if (matchingPlanFocus.blindMode === true) {
+      setClozeActive(false)
+      setBlindListen(true)
+      setBlindRevealedIds(new Set())
+      setSelection(null)
+      setHoveredWord(null)
+    } else if (matchingPlanFocus.blindMode === false) {
+      setBlindListen(false)
+      setBlindRevealedIds(new Set())
+    }
 
     if (matchingPlanFocus.clozeMode === true) {
       activateCloze(
@@ -1762,6 +1855,7 @@ export function EssayModule({
           ? sentenceMap.get(selection.sentenceId)
           : essay.paragraphs[0]?.sentences[0]
         if (!currentSentence) return
+        if (blindListen && !blindRevealedIds.has(currentSentence.id)) return
 
         const selectableWords = (renderedTokensBySentence.get(currentSentence.id) ?? []).filter(
           (seg) =>
@@ -1813,6 +1907,8 @@ export function EssayModule({
     togglePlayPause,
     clozeActive,
     unsolvedClozeState.blankKeys,
+    blindListen,
+    blindRevealedIds,
   ])
 
   return (
@@ -2009,6 +2105,20 @@ export function EssayModule({
             >
               <PenLine className="w-3.5 h-3.5 shrink-0" />
               <span className="hidden lg:inline">挖空</span>
+            </button>
+
+            <button
+              type="button"
+              disabled={!essay}
+              onClick={handleToggleBlindListen}
+              aria-pressed={blindListen}
+              className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap shrink-0 transition cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed ${
+                blindListen ? tCfg.accentSoftClass : `${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`
+              }`}
+              title={blindListen ? '退出盲听练习模式' : '开启盲听磨耳模式（模糊英文与中文，点击单句核对）'}
+            >
+              <Ear className="w-3.5 h-3.5 shrink-0" />
+              <span className="hidden lg:inline">盲听</span>
             </button>
 
             <ToolbarUserControls
@@ -2591,6 +2701,73 @@ export function EssayModule({
                 </div>
               )}
 
+              {blindListen && (
+                <div
+                  role="region"
+                  aria-label="盲听练习控制栏"
+                  className={`shrink-0 px-4 sm:px-6 md:px-7 py-2 border-b flex flex-wrap items-center justify-between gap-2 text-xs ${tCfg.subtleBgClass} ${tCfg.borderClass}`}
+                >
+                  <div className="flex items-center gap-2 flex-wrap">
+                    <span className="inline-flex items-center gap-1.5 font-semibold">
+                      <Ear className="w-3.5 h-3.5 shrink-0" style={{ color: tCfg.swatch }} />
+                      <span>盲听练习</span>
+                    </span>
+                    <span className={`font-mono text-[11px] tabular-nums ${tCfg.mutedTextClass}`}>
+                      · 已核对 <strong className={tCfg.pageTextClass}>{blindRevealedCount}</strong> /{' '}
+                      {blindTotalCount} 句
+                    </span>
+                  </div>
+
+                  <div className="flex items-center gap-1.5 flex-wrap">
+                    <button
+                      type="button"
+                      onClick={handleBlindSlowPlay}
+                      className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg font-semibold transition cursor-pointer hover:opacity-90 ${tCfg.accentBtnClass}`}
+                    >
+                      {playerStatus === 'playing' ? (
+                        <Pause className="w-3 h-3" />
+                      ) : (
+                        <Headphones className="w-3 h-3" />
+                      )}
+                      <span>{playerStatus === 'playing' ? '暂停' : '0.75x 慢速磨耳'}</span>
+                    </button>
+
+                    <button
+                      type="button"
+                      disabled={blindTotalCount === 0}
+                      onClick={() => {
+                        if (blindTotalCount > 0 && blindRevealedCount === blindTotalCount) {
+                          setBlindRevealedIds(new Set())
+                        } else {
+                          setBlindRevealedIds(new Set(visibleEssaySentences.map((s) => s.id)))
+                        }
+                      }}
+                      className={`inline-flex items-center gap-1 px-2 py-1 rounded-lg border text-[11px] font-medium transition cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed ${tCfg.borderClass} ${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`}
+                    >
+                      {blindTotalCount > 0 && blindRevealedCount === blindTotalCount ? (
+                        <EyeOff className="w-3 h-3" />
+                      ) : (
+                        <Eye className="w-3 h-3" />
+                      )}
+                      <span>
+                        {blindTotalCount > 0 && blindRevealedCount === blindTotalCount
+                          ? '全部遮罩'
+                          : '全部揭示'}
+                      </span>
+                    </button>
+
+                    <button
+                      type="button"
+                      onClick={handleToggleBlindListen}
+                      className={`inline-flex items-center gap-1 px-2 py-1 rounded-lg border text-[11px] font-medium transition cursor-pointer ${tCfg.borderClass} ${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`}
+                    >
+                      <X className="w-3 h-3" />
+                      <span>退出盲听</span>
+                    </button>
+                  </div>
+                </div>
+              )}
+
               <div
                 ref={readerScrollRef}
                 className="flex-1 min-h-0 overflow-y-auto thin-scrollbar p-4 sm:p-6 md:p-7"
@@ -2694,6 +2871,7 @@ export function EssayModule({
                         const isPlayerCurrent = playerSentenceId === sentence.id
                         const isPlayerPlayingThis = isPlayerCurrent && playerStatus === 'playing'
                         const isPlanSentence = Boolean(planFocusSentenceIdSet?.has(sentence.id))
+                        const isBlindHidden = blindListen && !blindRevealedIds.has(sentence.id)
 
                         return (
                           <div
@@ -2715,17 +2893,51 @@ export function EssayModule({
                             }
                             className={`group rounded-xl p-3.5 transition-colors border ${tCfg.subtleBgClass} ${tCfg.borderClass}`}
                           >
-                            {isPlanSentence && matchingPlanFocus && (
-                              <div className="mb-1.5 flex items-center gap-1.5">
-                                <span
-                                  className={`px-1.5 py-0.5 rounded text-[10px] font-mono font-bold ${tCfg.accentSoftClass}`}
-                                >
-                                  Day {matchingPlanFocus.dayIndex} 今日句
-                                </span>
+                            {(isPlanSentence && matchingPlanFocus) || blindListen ? (
+                              <div className="mb-1.5 flex items-center gap-1.5 flex-wrap">
+                                {isPlanSentence && matchingPlanFocus && (
+                                  <span
+                                    className={`px-1.5 py-0.5 rounded text-[10px] font-mono font-bold ${tCfg.accentSoftClass}`}
+                                  >
+                                    Day {matchingPlanFocus.dayIndex} 今日句
+                                  </span>
+                                )}
+                                {blindListen && (
+                                  <button
+                                    type="button"
+                                    onClick={() => handleToggleBlindReveal(sentence.id)}
+                                    className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-full border text-[10px] font-medium transition cursor-pointer ${
+                                      isBlindHidden
+                                        ? `${tCfg.accentSoftClass} border-transparent`
+                                        : `${tCfg.borderClass} ${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`
+                                    }`}
+                                  >
+                                    {isBlindHidden ? (
+                                      <Ear className="w-2.5 h-2.5" />
+                                    ) : (
+                                      <Eye className="w-2.5 h-2.5" />
+                                    )}
+                                    <span>
+                                      {isBlindHidden ? '盲听中 · 点击核对原文' : '已核对 · 重新遮罩'}
+                                    </span>
+                                  </button>
+                                )}
                               </div>
-                            )}
+                            ) : null}
                             <div className="flex items-start gap-2">
-                              <p className="flex-1 min-w-0 text-[17px] sm:text-[18px] leading-[1.9] tracking-[0.01em] font-normal">
+                              <p
+                                onClick={
+                                  isBlindHidden
+                                    ? () => handleToggleBlindReveal(sentence.id)
+                                    : undefined
+                                }
+                                title={isBlindHidden ? '点击核对原文' : undefined}
+                                className={`flex-1 min-w-0 text-[17px] sm:text-[18px] leading-[1.9] tracking-[0.01em] font-normal transition-all duration-200 ${
+                                  isBlindHidden
+                                    ? 'blur-[7px] opacity-25 hover:opacity-40 select-none cursor-pointer'
+                                    : ''
+                                }`}
+                              >
                                 {tokens.map((seg, idx) => {
                                   if (!seg.isWord || !seg.lookupKey) {
                                     return <span key={idx}>{seg.text}</span>
@@ -2947,6 +3159,7 @@ export function EssayModule({
                                       key={idx}
                                       type="button"
                                       onMouseEnter={(e) => {
+                                        if (isBlindHidden) return
                                         if (
                                           typeof window !== 'undefined' &&
                                           window.matchMedia('(hover: hover) and (pointer: fine)').matches &&
@@ -2979,6 +3192,7 @@ export function EssayModule({
                                         )
                                       }}
                                       onClick={() => {
+                                        if (isBlindHidden) return
                                         setHoveredWord(null)
                                         setSelection({
                                           word: lower,
@@ -2986,7 +3200,10 @@ export function EssayModule({
                                           wordIndex: currentWordIdx,
                                         })
                                       }}
-                                      className="inline rounded-md px-0.5 pb-[2px] -mx-0.5 transition-[background-color,box-shadow,color] duration-150 cursor-pointer align-baseline font-medium"
+                                      tabIndex={isBlindHidden ? -1 : undefined}
+                                      className={`inline rounded-md px-0.5 pb-[2px] -mx-0.5 transition-[background-color,box-shadow,color] duration-150 align-baseline font-medium ${
+                                        isBlindHidden ? 'pointer-events-none' : 'cursor-pointer'
+                                      }`}
                                       style={wordStyle}
                                       aria-label={
                                         hoverSummaryMeaning ? `${hoverWord}，${hoverSummaryMeaning}` : hoverWord
@@ -3066,13 +3283,25 @@ export function EssayModule({
                             </div>
 
                             <p
-                              onClick={() => handleToggleRevealSentence(sentence.id)}
+                              onClick={() =>
+                                isBlindHidden
+                                  ? handleToggleBlindReveal(sentence.id)
+                                  : handleToggleRevealSentence(sentence.id)
+                              }
                               className={`mt-2 text-xs sm:text-[13px] leading-relaxed transition-all duration-200 ${tCfg.mutedTextClass} ${
-                                showTranslation || revealedIds.has(sentence.id)
-                                  ? 'blur-0 opacity-100'
-                                  : 'blur-[5px] opacity-35 hover:opacity-55 select-none cursor-pointer'
-                              } ${!showTranslation && revealedIds.has(sentence.id) ? 'cursor-pointer' : ''}`}
-                              title={showTranslation ? undefined : '点击显示或隐藏译文'}
+                                isBlindHidden
+                                  ? 'blur-[6px] opacity-20 hover:opacity-35 select-none cursor-pointer'
+                                  : showTranslation || revealedIds.has(sentence.id)
+                                    ? 'blur-0 opacity-100'
+                                    : 'blur-[5px] opacity-35 hover:opacity-55 select-none cursor-pointer'
+                              } ${!isBlindHidden && !showTranslation && revealedIds.has(sentence.id) ? 'cursor-pointer' : ''}`}
+                              title={
+                                isBlindHidden
+                                  ? '点击核对原文与译文'
+                                  : showTranslation
+                                    ? undefined
+                                    : '点击显示或隐藏译文'
+                              }
                             >
                               {sentence.zh}
                             </p>
@@ -3144,7 +3373,11 @@ export function EssayModule({
 
             {/* Right: Deep Word Analysis Card (PC side panel / Mobile bottom sheet) */}
             <EssayWordPanel
-              selectedWord={selection?.word ?? null}
+              selectedWord={
+                blindListen && selection && !blindRevealedIds.has(selection.sentenceId)
+                  ? null
+                  : (selection?.word ?? null)
+              }
               sentence={selectedSentence}
               detail={selectedDetail}
               sentenceRole={selectedSentenceRole}

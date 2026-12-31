@@ -420,6 +420,7 @@ export function App() {
             activeDeckId={activeDeckId}
             theme={theme}
             progressMap={authProgress.progressMap}
+            planStore={studyPlan.store}
             stats={authProgress.stats}
             scopedSession={planVocabSession}
             onClearScopedSession={handleClearPlanVocabSession}

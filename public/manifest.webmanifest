@@ -1,0 +1,32 @@
+{
+  "name": "英语词汇图谱 · Word Graph",
+  "short_name": "词汇图谱",
+  "description": "交互式英语词汇知识图谱、情景剧语境短文精读、盲听与挖空自测、30日艾宾浩斯学习计划",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "lang": "zh-CN",
+  "theme_color": "#edf1f7",
+  "background_color": "#edf1f7",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

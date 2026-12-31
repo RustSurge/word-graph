@@ -66,6 +66,7 @@ export interface PlanEssayFocus {
   focusId?: number
   clozeMode?: boolean
   clozeWordKeys?: string[]
+  blindMode?: boolean
 }
 
 export interface PlanVocabSession {

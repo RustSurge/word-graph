@@ -3,12 +3,15 @@ import { BarChart3, ChevronDown, Network } from 'lucide-react'
 import { formatDeckFraction } from '../constants/decks'
 import { getThemeConfig } from '../constants/themes'
 import { summarizeAllDecksProgress, type DeckSearchEntry } from '../services/vocabService'
+import type { StudyPlanStore } from '../types/plan'
 import type { WordProgressMap } from '../types/progress'
 import type { ThemeMode } from '../types/vocab'
+import { LearningHeatmap } from './LearningHeatmap'
 
 interface VocabStatsTabProps {
   entries: DeckSearchEntry[]
   progressMap: WordProgressMap
+  planStore?: StudyPlanStore | null
   theme: ThemeMode
   onSelectDeckFilter: (deckId: string) => void
   onOpenDeckGraph: (deckId: string, firstWordId: string) => void
@@ -17,6 +20,7 @@ interface VocabStatsTabProps {
 export function VocabStatsTab({
   entries,
   progressMap,
+  planStore = null,
   theme,
   onSelectDeckFilter,
   onOpenDeckGraph,
@@ -161,6 +165,13 @@ export function VocabStatsTab({
           )}
         </div>
       </div>
+
+      {/* 90-day Learning Activity Heatmap & 8-week Trend */}
+      <LearningHeatmap
+        progressMap={progressMap}
+        planStore={planStore}
+        theme={theme}
+      />
 
       {/* Per-Series Deck Breakdown */}
       {seriesGroups.map((group) => {

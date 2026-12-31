@@ -1,5 +1,6 @@
-import { BookMarked } from 'lucide-react'
+import { BookMarked, Smartphone } from 'lucide-react'
 import { getThemeConfig } from '../constants/themes'
+import { usePwaInstall } from '../hooks/usePwaInstall'
 import type { AuthUser, WordLearningStatus, WordProgressMap } from '../types/progress'
 import type { ThemeMode } from '../types/vocab'
 import { AccountMenuButton } from './AccountMenuButton'
@@ -30,6 +31,7 @@ export function ToolbarUserControls({
 }: ToolbarUserControlsProps) {
   const tCfg = getThemeConfig(theme)
   const { newCount, totalCount } = userToolbar.stats
+  const { canInstall, promptInstall } = usePwaInstall()
 
   return (
     <>
@@ -61,6 +63,21 @@ export function ToolbarUserControls({
           </span>
         )}
       </button>
+
+      {canInstall && (
+        <button
+          type="button"
+          onClick={() => {
+            void promptInstall()
+          }}
+          className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap shrink-0 transition cursor-pointer ${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`}
+          title="安装到手机或桌面主屏幕，支持离线阅读"
+          aria-label="安装应用"
+        >
+          <Smartphone className="w-3.5 h-3.5 shrink-0" />
+          <span className="hidden xl:inline">安装</span>
+        </button>
+      )}
 
       <ThemePicker theme={theme} onChangeTheme={onChangeTheme} />
 

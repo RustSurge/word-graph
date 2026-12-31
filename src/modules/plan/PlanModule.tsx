@@ -9,6 +9,7 @@ import {
   ChevronLeft,
   ChevronRight,
   Clock,
+  Ear,
   Flame,
   Headphones,
   HelpCircle,
@@ -22,6 +23,7 @@ import {
   Sparkles,
   Volume2,
 } from 'lucide-react'
+import { LearningHeatmap } from '../../components/LearningHeatmap'
 import { ModuleSwitcher } from '../../components/ModuleSwitcher'
 import { ToolbarUserControls, type UserToolbarBundle } from '../../components/ToolbarUserControls'
 import { WordProgressToggle } from '../../components/WordProgressToggle'
@@ -1232,6 +1234,28 @@ export function PlanModule({
                                   autoPlay: true,
                                   rate: 0.75,
                                   clozeMode: false,
+                                  blindMode: true,
+                                  clozeWordKeys: clozeWordKeysForDay,
+                                })
+                              }
+                              className={`inline-flex items-center gap-1 px-3 py-1.5 rounded-lg border text-xs font-medium transition cursor-pointer ${tCfg.borderClass} ${tCfg.hoverBgClass}`}
+                            >
+                              <Ear className="w-3.5 h-3.5" />
+                              <span>0.75x 盲听</span>
+                            </button>
+                            <button
+                              type="button"
+                              onClick={() =>
+                                onOpenPlanEssay({
+                                  deckId: activePlan.deckId,
+                                  dayIndex: selectedDay.dayIndex,
+                                  sentenceIds: selectedDay.isReviewDay
+                                    ? recentReviewSentenceIds
+                                    : selectedDay.sentenceIds,
+                                  autoPlay: true,
+                                  rate: 0.75,
+                                  clozeMode: false,
+                                  blindMode: false,
                                   clozeWordKeys: clozeWordKeysForDay,
                                 })
                               }
@@ -1252,6 +1276,7 @@ export function PlanModule({
                                   autoPlay: true,
                                   rate: 1,
                                   clozeMode: false,
+                                  blindMode: false,
                                   clozeWordKeys: clozeWordKeysForDay,
                                 })
                               }
@@ -1515,6 +1540,7 @@ export function PlanModule({
                                 autoPlay: true,
                                 rate: 0.75,
                                 clozeMode: true,
+                                blindMode: false,
                                 clozeWordKeys: clozeWordKeysForDay,
                               })
                             }
@@ -1686,6 +1712,13 @@ export function PlanModule({
                   </div>
                 </aside>
               </div>
+
+              <LearningHeatmap
+                compact
+                progressMap={progressMap}
+                planStore={planStore}
+                theme={theme}
+              />
             </>
           )}
         </div>

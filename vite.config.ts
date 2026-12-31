@@ -44,11 +44,39 @@ function minifyDistDataJson(): Plugin {
   }
 }
 
+function stampDistSw(dataVersion: string): Plugin {
+  return {
+    name: 'stamp-dist-sw',
+    apply: 'build',
+    closeBundle() {
+      const swPath = resolve(__dirname, 'dist/sw.js')
+      if (!existsSync(swPath)) return
+      const indexPath = resolve(__dirname, 'dist/index.html')
+      const indexHtml = existsSync(indexPath) ? readFileSync(indexPath, 'utf-8') : ''
+      const version = createHash('sha256')
+        .update(dataVersion)
+        .update(':')
+        .update(indexHtml)
+        .digest('hex')
+        .slice(0, 12)
+      const raw = readFileSync(swPath, 'utf-8')
+      if (!raw.includes('__WKG_CACHE_VERSION__')) {
+        console.warn('[stamp-sw] placeholder __WKG_CACHE_VERSION__ not found in dist/sw.js')
+        return
+      }
+      writeFileSync(swPath, raw.replaceAll('__WKG_CACHE_VERSION__', version), 'utf-8')
+      console.log(`[stamp-sw] stamped dist/sw.js with version ${version}`)
+    },
+  }
+}
+
+const dataVersion = computeDataVersion()
+
 export default defineConfig({
   define: {
-    __DATA_VERSION__: JSON.stringify(computeDataVersion()),
+    __DATA_VERSION__: JSON.stringify(dataVersion),
   },
-  plugins: [react(), tailwindcss(), minifyDistDataJson()],
+  plugins: [react(), tailwindcss(), minifyDistDataJson(), stampDistSw(dataVersion)],
   build: {
     rollupOptions: {
       output: {

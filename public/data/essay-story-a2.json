@@ -34021,7 +34021,7 @@
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "一个；一家",
         "formStatus": "不定冠词，先后修饰 bar 和 restaurant",
-        "collocation": "a cool small bar / a comfortable little restaurant",
+        "collocation": "a cool small bar / a comfortable little restaurant（很酷的小吧台 / 舒服的小餐厅）",
         "grammarNote": "形容词 cool 和 comfortable 都以辅音音素开头，前面都用不定冠词 a。"
       },
       "cool": {
@@ -34114,7 +34114,7 @@
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "并且；和",
         "formStatus": "并列连词，连接两个动作及三餐名词",
-        "collocation": "reads ... and asks ... / breakfast, lunch, and dinner",
+        "collocation": "reads ... and asks ... / breakfast, lunch, and dinner（先看……再问…… / 早饭、午饭和晚饭）",
         "grammarNote": "句子里出现了两次 and：第一次连接并列谓语 reads 与 asks，第二次收尾三餐并列清单。"
       },
       "asks": {
@@ -34135,7 +34135,7 @@
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "索要；点（餐）",
         "formStatus": "介词，与 asks 搭配构成固定短语",
-        "collocation": "ask the waiter for breakfast, lunch, and dinner",
+        "collocation": "ask the waiter for breakfast, lunch, and dinner（问服务员要早午晚三餐）",
         "grammarNote": "英语里“找服务员要某样东西”必须加介词 for，不能直接把两项宾语堆在 ask 后面。"
       },
       "breakfast": {
@@ -34242,7 +34242,7 @@
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "和",
         "formStatus": "并列连词，连接两项点的食物",
-        "collocation": "a salad and a thin sandwich",
+        "collocation": "a salad and a thin sandwich（一份沙拉和一份薄三明治）",
         "grammarNote": "把林小川点的两样轻食并列作为 orders 的宾语。"
       },
       "thin": {
@@ -34400,7 +34400,7 @@
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "一餐；菜肴",
         "formStatus": "单数可数名词，作引号内主语",
-        "collocation": "Tonight's special meal is not common food",
+        "collocation": "Tonight's special meal is not common food（今晚的特别餐不是普通菜）",
         "grammarNote": "单数主语 meal 后面搭配单数系动词 is；meal 侧重“完整的一顿饭”。"
       },
       "is": {
@@ -34465,7 +34465,7 @@
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "给；为……准备",
         "formStatus": "对象介词，重复三次对应三个人",
-        "collocation": "for Lin / for Sam / for Maya",
+        "collocation": "for Lin / for Sam / for Maya（给林小川 / 给山姆 / 给玛雅）",
         "grammarNote": "连续用三次“饮品 + for + 人名”的平行结构，句子节奏明快又整齐。"
       },
       "beer": {
@@ -34479,7 +34479,7 @@
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "和；以及",
         "formStatus": "并列连词，引出最后一项饮品",
-        "collocation": "..., and sweet wine for Maya",
+        "collocation": "..., and sweet wine for Maya（还给玛雅倒了甜葡萄酒）",
         "grammarNote": "三项并列时只在最后一项前放一个 and，符合英文自然的列举节奏。"
       },
       "sweet": {
@@ -34551,7 +34551,7 @@
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "但是；不过",
         "formStatus": "转折并列连词，连接前后评价",
-        "collocation": "..., \"but it is really delicious!\"",
+        "collocation": "..., \"but it is really delicious!\"（但真的太好吃了）",
         "grammarNote": "先说味道“很奇特”，再用 but 反转成“真的太好吃了”，语气活泼。"
       },
       "it": {
@@ -34730,7 +34730,7 @@
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "在……上面",
         "formStatus": "方位介词，与 puts 构成 put sth. on sth.",
-        "collocation": "put butter on his fifth sweet biscuit",
+        "collocation": "put butter on his fifth sweet biscuit（在第五块甜饼干上抹黄油）",
         "grammarNote": "黄油是涂在饼干表层的，所以必须用接触表面的介词 on。"
       },
       "his": {
@@ -34888,7 +34888,7 @@
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "问；询问",
         "formStatus": "一般现在时第三人称单数（原形 ask）",
-        "collocation": "asks if Auntie Rose needs a new waiter",
+        "collocation": "asks if Auntie Rose needs a new waiter（问萝丝阿姨要不要新服务员）",
         "grammarNote": "与前半句 leaves 共用主语 Sam，所以也要用第三人称单数形式。"
       },
       "if": {
@@ -35146,7 +35146,7 @@
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "那扇；那道（特指）",
         "formStatus": "定冠词，分别特指 front gate 与 low stone wall",
-        "collocation": "the front gate / the low stone wall",
+        "collocation": "the front gate / the low stone wall（前院大门 / 矮石墙）",
         "grammarNote": "都是自家院子里大家都知道的具体设施，所以两次都用定冠词 the。"
       },
       "front": {
@@ -35253,7 +35253,7 @@
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "地毯",
         "formStatus": "单数可数名词，作 gets 的宾语",
-        "collocation": "a soft new carpet across its ... floor",
+        "collocation": "a soft new carpet across its ... floor（铺满地板的柔软新地毯）",
         "grammarNote": "铺在整条走廊上的一整块地毯，可作单数可数名词使用。"
       },
       "across": {
@@ -35660,7 +35660,7 @@
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "和",
         "formStatus": "并列连词，连接两个需要换掉的物件",
-        "collocation": "her old lamp and broken mirror",
+        "collocation": "her old lamp and broken mirror（她的旧台灯和破镜子）",
         "grammarNote": "两样东西共用前面的限定词 her，语言简洁省力。"
       },
       "broken": {
@@ -35690,7 +35690,7 @@
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "那扇；那个（特指）",
         "formStatus": "定冠词，分别特指 bathroom door 和 toilet lock",
-        "collocation": "the bathroom door / the toilet lock",
+        "collocation": "the bathroom door / the toilet lock（浴室门 / 马桶门锁）",
         "grammarNote": "特指家里楼下的这扇浴室门和上面的锁，两处都用定冠词 the。"
       },
       "bathroom": {
@@ -35790,7 +35790,7 @@
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "而；并且",
         "formStatus": "并列连词，连接两人的分工动作",
-        "collocation": "I will pull, and you push!",
+        "collocation": "I will pull, and you push!（我来拉，你来推！）",
         "grammarNote": "把两个人的分工并列摆在一起，一拉一推配合感拉满。"
       },
       "you": {
@@ -35825,7 +35825,7 @@
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "那张；那个（特指）",
         "formStatus": "定冠词，分别特指 wide desk 和 corner",
-        "collocation": "the wide desk / the corner",
+        "collocation": "the wide desk / the corner（宽书桌 / 角落）",
         "grammarNote": "特指房间角落里正在挪动的那张书桌，两处都用定冠词 the。"
       },
       "wide": {

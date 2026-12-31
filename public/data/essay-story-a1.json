@@ -22911,7 +22911,7 @@
         "grammarNote": "英语里说停在门前、站在门口这类具体位置点时，常用介词 at，不用 in。"
       },
       "the": {
-        "posInSentence": "定冠词 (art.)",
+        "posInSentence": "冠词 (art.)",
         "meaningInSentence": "那扇；这扇（特指）",
         "formStatus": "冠词，修饰 wrong door",
         "collocation": "the wrong door（那扇错的门）",
@@ -22960,7 +22960,7 @@
         "grammarNote": "一般疑问句把 is 提前放到主语 this 前面，用来确认眼前这是不是枫叶小屋。"
       },
       "this": {
-        "posInSentence": "指示代词 (pron.)",
+        "posInSentence": "代词 (pron.)",
         "meaningInSentence": "这里；这栋（房子）",
         "formStatus": "单数指示代词，作疑问句主语",
         "collocation": "Is this Maple House?（这里是枫叶小屋吗？）",
@@ -22976,7 +22976,7 @@
     },
     "s2": {
       "a": {
-        "posInSentence": "不定冠词 (art.)",
+        "posInSentence": "冠词 (art.)",
         "meaningInSentence": "一位；一名",
         "formStatus": "冠词，本句出现两次（A small lady / a guest）",
         "collocation": "a small lady / a guest（一位娇小的女士 / 一位客人）",
@@ -23004,7 +23004,7 @@
         "grammarNote": "主语 a small lady 是单数第三人称，所以 open 词尾加 -s。"
       },
       "the": {
-        "posInSentence": "定冠词 (art.)",
+        "posInSentence": "冠词 (art.)",
         "meaningInSentence": "那扇",
         "formStatus": "冠词，修饰 door",
         "collocation": "opens the door（打开门）",
@@ -23069,7 +23069,7 @@
         "grammarNote": "用来直接回应上一句 Are you a guest?，先说 No 再接 sorry，礼貌纠正对方。"
       },
       "sorry": {
-        "posInSentence": "感叹词/形容词 (int./adj.)",
+        "posInSentence": "感叹词 (int.)",
         "meaningInSentence": "抱歉；不好意思",
         "formStatus": "口语独立致歉表达（省去 I'm）",
         "collocation": "No, sorry!（不是，抱歉！）",
@@ -23148,7 +23148,7 @@
         "grammarNote": "英语里“主语 + be + 形容词”不需要再加“很”，is kind 本身就能自然译成“很善良/很热情”。"
       },
       "that": {
-        "posInSentence": "限定词/指示代词 (det.)",
+        "posInSentence": "限定词 (det.)",
         "meaningInSentence": "那栋；那个",
         "formStatus": "单数指示词，修饰 house",
         "collocation": "That house（那栋房子）",
@@ -23162,7 +23162,7 @@
         "grammarNote": "这里的 house 是普通名词（小写），特指隔壁的枫叶小屋。"
       },
       "next to": {
-        "posInSentence": "介词短语 (prep. phr.)",
+        "posInSentence": "介词 (prep.)",
         "meaningInSentence": "在……旁边；紧挨着",
         "formStatus": "固定空间位置短语",
         "collocation": "next to mine（在我家旁边）",
@@ -23220,7 +23220,7 @@
         "grammarNote": "you 的主格和宾格长得一样，这里放在动词 thank 后面作动作的对象。"
       },
       "that": {
-        "posInSentence": "指示代词 (pron.)",
+        "posInSentence": "代词 (pron.)",
         "meaningInSentence": "那（指您指路这件事）",
         "formStatus": "单数指示代词，作主语",
         "collocation": "That helps a lot.（那帮了大忙啦。）",
@@ -23234,14 +23234,14 @@
         "grammarNote": "因为主语 that 是单数概念，所以 help 要加 -s，整句是超级地道的口语感谢。"
       },
       "a": {
-        "posInSentence": "不定冠词 (art.)",
+        "posInSentence": "冠词 (art.)",
         "meaningInSentence": "（构成短语 a lot，不单译）",
         "formStatus": "固定短语 a lot 的组成部分",
         "collocation": "a lot（很多；非常）",
         "grammarNote": "把 a lot 打包当成一个固定表达来记，在这里相当于副词“非常”。"
       },
       "lot": {
-        "posInSentence": "名词/副词短语 (phr.)",
+        "posInSentence": "名词 (n.)",
         "meaningInSentence": "很多；大（忙）",
         "formStatus": "固定短语 a lot 的组成部分",
         "collocation": "helps a lot（帮了大忙）",
@@ -23371,7 +23371,7 @@
         "grammarNote": "放在 Maya 后面用逗号隔开，用来进一步解释“玛雅是谁”，读起来非常友好。"
       },
       "everyone": {
-        "posInSentence": "不定代词 (pron.)",
+        "posInSentence": "代词 (pron.)",
         "meaningInSentence": "每个人；大家",
         "formStatus": "作主语，语法上视作单数第三人称",
         "collocation": "Everyone here is very friendly.（这里的人都很友善。）",
@@ -23422,7 +23422,7 @@
     },
     "s8": {
       "a": {
-        "posInSentence": "不定冠词 (art.)",
+        "posInSentence": "冠词 (art.)",
         "meaningInSentence": "一个",
         "formStatus": "冠词，修饰 tall guy，句首大写",
         "collocation": "A tall guy（一个高个子小哥）",
@@ -23464,7 +23464,7 @@
         "grammarNote": "超实用用法！英语里说“穿着衣服、戴着帽子”，除了 wear，也常用介词 in + 衣物/帽子。"
       },
       "an": {
-        "posInSentence": "不定冠词 (art.)",
+        "posInSentence": "冠词 (art.)",
         "meaningInSentence": "一顶；一个",
         "formStatus": "冠词，用于元音音素开头的 old 前",
         "collocation": "an old hat（一顶旧帽子）",
@@ -23492,7 +23492,7 @@
         "grammarNote": "这是完整句子 It is nice to meet you. 的口语省略版，初次见面必学。"
       },
       "to": {
-        "posInSentence": "不定式符号 (inf. marker)",
+        "posInSentence": "不定式符号 (inf.)",
         "meaningInSentence": "（连接动词 meet，不单独翻译）",
         "formStatus": "构成动词不定式 to meet",
         "collocation": "nice to meet you（很高兴认识你）",
@@ -23515,7 +23515,7 @@
     },
     "s9": {
       "this": {
-        "posInSentence": "指示代词 (pron.)",
+        "posInSentence": "代词 (pron.)",
         "meaningInSentence": "这位；这（介绍人）",
         "formStatus": "单数指示代词，作主语",
         "collocation": "This is Sam.（这是山姆。）",
@@ -23629,14 +23629,14 @@
         "grammarNote": "因为前面有 two，所以词尾加 -s 构成复数，指桌上的两只水杯或马克杯。"
       },
       "all right": {
-        "posInSentence": "感叹词短语 (int. phr.)",
+        "posInSentence": "感叹词 (int.)",
         "meaningInSentence": "行吧；好吧",
         "formStatus": "口语回应表达，独立成句",
         "collocation": "All right.（行吧。/ 好吧。）",
         "grammarNote": "表示山姆听完玛雅的打趣，嘴上答应下来“行吧，我大方点”，语气自然随和。"
       },
       "the": {
-        "posInSentence": "定冠词 (art.)",
+        "posInSentence": "冠词 (art.)",
         "meaningInSentence": "那个（特指）",
         "formStatus": "冠词，修饰 clean one",
         "collocation": "The clean one（干净的那个）",
@@ -23722,7 +23722,7 @@
         "grammarNote": "rice 是典型的不可数名词，不能加 a，也不能在词尾加 -s 变复数。"
       },
       "let's": {
-        "posInSentence": "缩写祈使结构 (contr.)",
+        "posInSentence": "动词短语 (v.)",
         "meaningInSentence": "咱们……吧；让我们……吧",
         "formStatus": "let us 的缩写，后接动词原形",
         "collocation": "Let's invite Auntie Rose!（咱们叫上萝丝阿姨吧！）",
@@ -23759,7 +23759,7 @@
         "grammarNote": "站在门这一具体位置点上，和 s1 的 stops at the wrong door 一样，用介词 at。"
       },
       "the": {
-        "posInSentence": "定冠词 (art.)",
+        "posInSentence": "冠词 (art.)",
         "meaningInSentence": "那扇；门",
         "formStatus": "冠词，修饰 door",
         "collocation": "at the door（在门口）",
@@ -23794,7 +23794,7 @@
         "grammarNote": "阿姨问“刚才是不是有人邀请我了？”，用过去式助动词 did 放句首，后面动词 invite 变回原形！"
       },
       "someone": {
-        "posInSentence": "不定代词 (pron.)",
+        "posInSentence": "代词 (pron.)",
         "meaningInSentence": "有人；某人",
         "formStatus": "肯定/趣味疑问句主语，视作单数",
         "collocation": "Did someone invite me?（是不是有人邀请我了？）",
@@ -23817,7 +23817,7 @@
     },
     "s13": {
       "everyone": {
-        "posInSentence": "不定代词 (pron.)",
+        "posInSentence": "代词 (pron.)",
         "meaningInSentence": "大家；每个人",
         "formStatus": "作主语，语法上视作单数第三人称",
         "collocation": "Everyone laughs together.（大家都笑成一团。）",
@@ -23873,7 +23873,7 @@
         "grammarNote": "比 like 的情感强烈得多，英语里常用 love 夸张又可爱地表达“我太喜欢啦”。"
       },
       "the": {
-        "posInSentence": "定冠词 (art.)",
+        "posInSentence": "冠词 (art.)",
         "meaningInSentence": "那扇（特指）",
         "formStatus": "冠词，修饰 wrong door",
         "collocation": "the wrong door（那扇敲错的门）",
@@ -23910,7 +23910,7 @@
         "grammarNote": "声音从门的一边传到另一边，英语里用介词 through，形象又精准。"
       },
       "the": {
-        "posInSentence": "定冠词 (art.)",
+        "posInSentence": "冠词 (art.)",
         "meaningInSentence": "那扇",
         "formStatus": "冠词，修饰 door",
         "collocation": "through the door（隔着门）",
@@ -23996,7 +23996,7 @@
         "grammarNote": "记住固定搭配 look at + 宾语，不能直接说 looks the clock 哦。"
       },
       "the": {
-        "posInSentence": "定冠词 (art.)",
+        "posInSentence": "冠词 (art.)",
         "meaningInSentence": "那个；这扇（特指）",
         "formStatus": "冠词，本句出现两次（the clock / The room window）",
         "collocation": "the clock / The room window（时钟 / 房间窗户）",
@@ -24103,7 +24103,7 @@
         "grammarNote": "引号里林小川自言自语，用第一人称 I 表达自己立刻要做的决定。"
       },
       "will": {
-        "posInSentence": "助动词/情态动词 (aux.)",
+        "posInSentence": "情态动词 (modal v.)",
         "meaningInSentence": "要；这就去",
         "formStatus": "一般将来时助动词，后接动词原形",
         "collocation": "I will close it（我这就把它关上）",
@@ -24147,7 +24147,7 @@
         "grammarNote": "房间这类封闭空间内部都用介词 in，放句首自然把画面从卧室切到厨房。"
       },
       "the": {
-        "posInSentence": "定冠词 (art.)",
+        "posInSentence": "冠词 (art.)",
         "meaningInSentence": "那个（特指）",
         "formStatus": "冠词，本句出现两次（the kitchen / the table）",
         "collocation": "the kitchen / the table（厨房 / 餐桌）",
@@ -24168,7 +24168,7 @@
         "grammarNote": "拼写小规则！try 以“辅音字母 + y”结尾，变第三人称单数要先改 y 为 i，再加 -es，变成 tries。"
       },
       "to": {
-        "posInSentence": "不定式符号 (inf. marker)",
+        "posInSentence": "不定式符号 (inf.)",
         "meaningInSentence": "（连接 try 和动作动词）",
         "formStatus": "固定结构 try to do 的组成部分",
         "collocation": "tries to stand ... and sleep（试图站着并睡觉）",
@@ -24247,7 +24247,7 @@
         "grammarNote": "主语 she 是单数第三人称，turn 要加 -s，表示转过身体去灶台旁。"
       },
       "to": {
-        "posInSentence": "不定式符号 (inf. marker)",
+        "posInSentence": "不定式符号 (inf.)",
         "meaningInSentence": "去（表示目的）",
         "formStatus": "构成不定式 to cook，作目的状语",
         "collocation": "turns to cook（转身去做饭）",
@@ -24305,7 +24305,7 @@
         "grammarNote": "注意对比！s10 里 clean 是形容词“干净的”，但这里放句首带宾语 table，变成了动词“擦干净/清洁”。"
       },
       "the": {
-        "posInSentence": "定冠词 (art.)",
+        "posInSentence": "冠词 (art.)",
         "meaningInSentence": "那张（特指）",
         "formStatus": "冠词，修饰 table",
         "collocation": "clean the table（擦桌子）",
@@ -24391,7 +24391,7 @@
         "grammarNote": "bring 表示从别处“带来/端来”到说话人或桌边，主语是 Maya 所以加 -s。"
       },
       "the": {
-        "posInSentence": "定冠词 (art.)",
+        "posInSentence": "冠词 (art.)",
         "meaningInSentence": "这些；那些（特指早餐）",
         "formStatus": "冠词，修饰 food",
         "collocation": "the food（这些食物）",
@@ -24412,7 +24412,7 @@
         "grammarNote": "小心这个高频陷阱！中文能说“一个面包”，但英文 bread 不可数，不能说 a bread。"
       },
       "an": {
-        "posInSentence": "不定冠词 (art.)",
+        "posInSentence": "冠词 (art.)",
         "meaningInSentence": "一个",
         "formStatus": "冠词，用于元音音素开头的 egg 前",
         "collocation": "an egg（一个鸡蛋）",
@@ -24505,7 +24505,7 @@
         "grammarNote": "表达“开始做某事”可以用 start to + 动词原形（主语是 he 所以加 -s）。"
       },
       "to": {
-        "posInSentence": "不定式符号 (inf. marker)",
+        "posInSentence": "不定式符号 (inf.)",
         "meaningInSentence": "（连接 start 和 drink）",
         "formStatus": "构成动词不定式 to drink",
         "collocation": "starts to drink（开始喝）",
@@ -24649,7 +24649,7 @@
         "grammarNote": "固定搭配 (be) ready to + 动词原形，这里省去了 he is，简洁描写出山姆喝完咖啡准备开动的状态。"
       },
       "to": {
-        "posInSentence": "不定式符号 (inf. marker)",
+        "posInSentence": "不定式符号 (inf.)",
         "meaningInSentence": "（连接 ready 和 eat）",
         "formStatus": "固定搭配 ready to do 的组成部分",
         "collocation": "ready to eat（准备开吃）",
@@ -24670,7 +24670,7 @@
         "grammarNote": "句首加 Now, 常用来轻巧地转折或引出下一件正事，像中文的“好了/话说回来”。"
       },
       "where": {
-        "posInSentence": "疑问副词 (adv.)",
+        "posInSentence": "副词 (adv.)",
         "meaningInSentence": "在哪里",
         "formStatus": "特殊疑问词，引导地点提问",
         "collocation": "where is my house key?（我的房子钥匙在哪里？）",
@@ -24749,7 +24749,7 @@
         "grammarNote": "把两个被翻找的容器并列作 check 的宾语。"
       },
       "the": {
-        "posInSentence": "定冠词 (art.)",
+        "posInSentence": "冠词 (art.)",
         "meaningInSentence": "那个；这扇（特指）",
         "formStatus": "冠词，本句出现两次（the big box / the door）",
         "collocation": "the big box near the door（门边那个大箱子）",
@@ -24793,7 +24793,7 @@
         "grammarNote": "look for 是“寻找的过程”，find 才是“真的找到了”！主语 Lin 是单数第三人称，加 -s。"
       },
       "the": {
-        "posInSentence": "定冠词 (art.)",
+        "posInSentence": "冠词 (art.)",
         "meaningInSentence": "那把；那个（特指）",
         "formStatus": "冠词，本句出现两次（the key / the bread bag）",
         "collocation": "the key / the bread bag（那把钥匙 / 面包袋）",
@@ -24828,7 +24828,7 @@
         "grammarNote": "装面包的袋子。迷糊的山姆连钥匙都放进面包袋了，笑果拉满！"
       },
       "everyone": {
-        "posInSentence": "不定代词 (pron.)",
+        "posInSentence": "代词 (pron.)",
         "meaningInSentence": "大家；所有人",
         "formStatus": "作主语，语法上视作单数第三人称",
         "collocation": "Everyone laughs at Sam.（大家都笑山姆。）",
@@ -24858,7 +24858,7 @@
         "grammarNote": "此处作专有屋名，所以首字母大写，视为单数，后面接系动词 is。"
       },
       "is": {
-        "posInSentence": "系动词 (v.)",
+        "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "是",
         "formStatus": "be 动词一般现在时第三人称单数，连接主语和表语 boring",
         "collocation": "is never boring（从来都不无聊）",
@@ -24930,7 +24930,7 @@
         "grammarNote": "英语表达“到了做某事的时间”常用 It is time for + 名词，这里 it 用来占位作主语。"
       },
       "is": {
-        "posInSentence": "系动词 (v.)",
+        "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "是；到了",
         "formStatus": "be 动词一般现在时第三人称单数，与主语 It 搭配",
         "collocation": "It is time for（到……的时间了）",
@@ -25051,7 +25051,7 @@
         "grammarNote": "both 用来指“两个人或物都”，在实义动词前、be 动词后；注意三个以上才用 all。"
       },
       "look": {
-        "posInSentence": "系动词 (v.)",
+        "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "看起来；显得",
         "formStatus": "一般现在时原形，与复数意义主语 You both 搭配",
         "collocation": "look so young（看起来好年轻）",
@@ -25079,7 +25079,7 @@
         "grammarNote": "who 问人的身份，当不知道有几个人时，后面的动词默认按单数处理，用 is。"
       },
       "is": {
-        "posInSentence": "助动词 (v.)",
+        "posInSentence": "助动词 (aux.)",
         "meaningInSentence": "正在（与 sitting 构成现在进行时）",
         "formStatus": "be 动词一般现在时第三人称单数，与现在分词 sitting 连用",
         "collocation": "is sitting with you（正坐在你们旁边）",
@@ -25144,7 +25144,7 @@
         "grammarNote": "因为主语是两个人，一般现在时动词不加 -s，直接用原形 say。"
       },
       "hello": {
-        "posInSentence": "感叹词 (interj.)",
+        "posInSentence": "感叹词 (int.)",
         "meaningInSentence": "你好（作 say 宾语表“问好”）",
         "formStatus": "在固定短语 say hello 中充当动词 say 的宾语",
         "collocation": "say hello（向你问好）",
@@ -25230,7 +25230,7 @@
         "grammarNote": "同样，aunt 放在名字前面作称呼时首字母大写；汉语的姑姑、阿姨、婶婶、舅妈在英语里统称 aunt。"
       },
       "are": {
-        "posInSentence": "系动词 (v.)",
+        "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "在（这里引申为“来这儿了”）",
         "formStatus": "be 动词一般现在时复数形式，配合复数主语",
         "collocation": "are here with your new cousin（带着你的小表亲来啦）",
@@ -25279,7 +25279,7 @@
         "grammarNote": "单数主语搭配过去式单数 be 动词 was。"
       },
       "was": {
-        "posInSentence": "助动词 (v.)",
+        "posInSentence": "助动词 (aux.)",
         "meaningInSentence": "（be 过去式，与 born 构成“出生了”）",
         "formStatus": "be 动词一般过去时单数形式，构成被动结构 was born",
         "collocation": "was just born（刚刚出生）",
@@ -25430,7 +25430,7 @@
         "grammarNote": "想表达“跟你同龄的人”，直接把 your age 放在名词后面就能用，非常地道简洁。"
       },
       "is": {
-        "posInSentence": "系动词 (v.)",
+        "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "是（与 married 表示“已婚状态”）",
         "formStatus": "be 动词一般现在时第三人称单数，配合 Every boy or girl",
         "collocation": "is married now（现在都结婚了）",
@@ -25537,7 +25537,7 @@
         "grammarNote": "问画面里的两个人是谁，所以配合复数 are they 使用。"
       },
       "are": {
-        "posInSentence": "系动词 (v.)",
+        "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "是",
         "formStatus": "be 动词一般现在时复数形式，倒装放在主语 they 之前构成疑问句",
         "collocation": "Who are they（他们是谁）",
@@ -25602,7 +25602,7 @@
         "grammarNote": "注意复数是不规则变化：women（不是 womans），读音也会跟着变。"
       },
       "is": {
-        "posInSentence": "系动词 (v.)",
+        "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "是",
         "formStatus": "be 动词一般现在时第三人称单数，句中出现两次，均移到句首构成一般疑问句",
         "collocation": "Is she your wife / Is that man a friend（她是你太太吗 / 那个男的是朋友吗）",
@@ -25660,7 +25660,7 @@
         "grammarNote": "laugh 词尾的 gh 发音像 /f/，变第三人称单数直接加 -s。"
       },
       "no": {
-        "posInSentence": "感叹词 (interj.)",
+        "posInSentence": "感叹词 (int.)",
         "meaningInSentence": "不；不是",
         "formStatus": "否定感叹词，直接回应梅阿姨的猜测",
         "collocation": "No! I am not her husband（不！我不是她丈夫）",
@@ -25674,7 +25674,7 @@
         "grammarNote": "英语里表示“我”的代词 I 无论出现在句首还是句中，永远必须大写！"
       },
       "am": {
-        "posInSentence": "系动词 (v.)",
+        "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "是",
         "formStatus": "be 动词一般现在时第一人称单数形式，句中出现两次",
         "collocation": "I am not / I am just（我不是 / 我只是）",
@@ -25809,7 +25809,7 @@
         "grammarNote": "介绍宠物或人的名字时，“…… name is …”是最基础通用的句型。"
       },
       "is": {
-        "posInSentence": "系动词 (v.)",
+        "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "是；叫",
         "formStatus": "be 动词一般现在时第三人称单数，连接 Its name 和 Tea",
         "collocation": "name is Tea（名字叫茶茶）",
@@ -25867,7 +25867,7 @@
         "grammarNote": "动词 wants 后面要接宾格 me，不能写成主格 I。"
       },
       "to": {
-        "posInSentence": "小品词 (part.)",
+        "posInSentence": "不定式符号 (inf.)",
         "meaningInSentence": "（不定式符号，无实义）",
         "formStatus": "不定式标记，放在动词原形 marry 前构成 to marry",
         "collocation": "wants me to marry（希望我结婚）",
@@ -25895,7 +25895,7 @@
         "grammarNote": "永远大写的 I，指代林小川自己。"
       },
       "am": {
-        "posInSentence": "系动词 (v.)",
+        "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "是（引申为“过得/状态……”）",
         "formStatus": "be 动词一般现在时第一人称单数，连接 I 和 fine",
         "collocation": "I am fine（我挺好的）",
@@ -26018,14 +26018,14 @@
     },
     "s39": {
       "oh": {
-        "posInSentence": "感叹词 (interj.)",
+        "posInSentence": "感叹词 (int.)",
         "meaningInSentence": "哎呀；哦",
         "formStatus": "感叹词，与 no 组成固定表达 Oh no",
         "collocation": "Oh no（哎呀；糟了）",
         "grammarNote": "林小川想赶紧溜出催婚话题，用 Oh no 假装信号/手机出问题，特别幽默！"
       },
       "no": {
-        "posInSentence": "感叹词 (interj.)",
+        "posInSentence": "感叹词 (int.)",
         "meaningInSentence": "不（与 oh 连用表“糟了”）",
         "formStatus": "感叹词，与 Oh 搭配表达慌张或懊恼",
         "collocation": "Oh no（哎呀；不好）",
@@ -26046,7 +26046,7 @@
         "grammarNote": "现代日常口语里，phone 可以直接指手机（也可说 mobile phone）。"
       },
       "is": {
-        "posInSentence": "系动词 (v.)",
+        "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "是（连接主语和并列形容词）",
         "formStatus": "be 动词一般现在时第三人称单数，配合单数主语 my phone",
         "collocation": "is old and slow（又旧又慢）",
@@ -26074,7 +26074,7 @@
         "grammarNote": "反义词是 fast（快的），这里形象地指手机老旧发卡。"
       },
       "bye": {
-        "posInSentence": "感叹词 (interj.)",
+        "posInSentence": "感叹词 (int.)",
         "meaningInSentence": "拜拜；再见",
         "formStatus": "道别感叹词，单独成句",
         "collocation": "Bye!（拜拜！）",
@@ -26118,7 +26118,7 @@
         "grammarNote": "英语说星期几、几点钟、天气如何时，常常用 It is ... 开头。"
       },
       "is": {
-        "posInSentence": "系动词 (v.)",
+        "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "是",
         "formStatus": "be 动词一般现在时第三人称单数，与 It 搭配",
         "collocation": "It is Monday morning（是星期一早晨）",
@@ -26204,7 +26204,7 @@
         "grammarNote": "英语报时总是用 It is 开头，表示“现在是……点”。"
       },
       "is": {
-        "posInSentence": "系动词 (v.)",
+        "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "是；已经（……点了）",
         "formStatus": "be 动词一般现在时第三人称单数",
         "collocation": "It is seven o'clock（七点钟啦）",
@@ -26232,7 +26232,7 @@
         "grammarNote": "这里是冲着林小川一个人喊，所以译为单数的“你”。"
       },
       "are": {
-        "posInSentence": "系动词 (v.)",
+        "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "（系动词，连接 you 和形容词 late）",
         "formStatus": "be 动词一般现在时，固定与主语 you 搭配",
         "collocation": "You are late（你迟到了）",
@@ -26283,7 +26283,7 @@
         "grammarNote": "因为昨天已经过去，所以紧跟的 be 动词必须用过去式 was，不能用 is。"
       },
       "was": {
-        "posInSentence": "系动词 (v.)",
+        "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "是（过去式）",
         "formStatus": "be 动词一般过去时单数形式，配合主语 Yesterday",
         "collocation": "Yesterday was Sunday（昨天是星期天）",
@@ -26527,7 +26527,7 @@
         "grammarNote": "询问“某物在哪儿”最基础的句型就是 Where is + 单数物品？"
       },
       "is": {
-        "posInSentence": "系动词 (v.)",
+        "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "是；在",
         "formStatus": "be 动词一般现在时第三人称单数，倒装放在 the car 前",
         "collocation": "Where is the car（汽车呢）",
@@ -26799,7 +26799,7 @@
         "grammarNote": "永远大写的代词 I。"
       },
       "am": {
-        "posInSentence": "系动词 (v.)",
+        "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "是（系动词，连接 I 和 early）",
         "formStatus": "be 动词一般现在时，固定配合主语 I",
         "collocation": "I am early（我来早了）",
@@ -26820,7 +26820,7 @@
         "grammarNote": "询问“某人/大家在哪儿”，用 Where is + 主语。"
       },
       "is": {
-        "posInSentence": "系动词 (v.)",
+        "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "是；在",
         "formStatus": "be 动词一般现在时第三人称单数，倒装放在 everyone 前",
         "collocation": "Where is everyone（大家都在哪儿）",
@@ -27022,7 +27022,7 @@
     },
     "s51": {
       "no": {
-        "posInSentence": "感叹词 (interj.)",
+        "posInSentence": "感叹词 (int.)",
         "meaningInSentence": "不行；不",
         "formStatus": "独立成句的否定感叹词，用来一口回绝林小川的打算",
         "collocation": "No! In the afternoon, we clean!（不行！下午我们得打扫！）",
@@ -27036,7 +27036,7 @@
         "grammarNote": "一天中较长的时间段（morning / afternoon / evening）固定搭配介词 in，具体时刻才用 at。"
       },
       "the": {
-        "posInSentence": "定冠词 (art.)",
+        "posInSentence": "冠词 (art.)",
         "meaningInSentence": "这（特指当天下午/晚上）",
         "formStatus": "定冠词，固定用于 afternoon、evening 这类时间段名词前",
         "collocation": "in the afternoon / in the evening（在下午 / 在晚上）",
@@ -27373,7 +27373,7 @@
         "grammarNote": "“在地上/地板上”固定用介词 on，搭配定冠词 the，组成 on the floor。"
       },
       "the": {
-        "posInSentence": "定冠词 (art.)",
+        "posInSentence": "冠词 (art.)",
         "meaningInSentence": "这（特指屋里的地板）",
         "formStatus": "定冠词，特指大家正待着的这间屋子的地板",
         "collocation": "on the floor（在地板上）",
@@ -27524,7 +27524,7 @@
         "grammarNote": "后文还会出现 Second 和 Third，用这三个词理步骤特别清楚。"
       },
       "let's": {
-        "posInSentence": "缩写结构 (contr.)",
+        "posInSentence": "动词短语 (v.)",
         "meaningInSentence": "咱们；让我们",
         "formStatus": "let us 的口语缩写，后接动词原形提出一起做事的建议",
         "collocation": "let's start（咱们开始吧）",
@@ -27545,7 +27545,7 @@
         "grammarNote": "by 除了“被/通过”，表示地点时就是“紧挨着、在……旁边”，非常实用。"
       },
       "the": {
-        "posInSentence": "定冠词 (art.)",
+        "posInSentence": "冠词 (art.)",
         "meaningInSentence": "这（特指屋里那张桌子）",
         "formStatus": "定冠词，修饰名词 table",
         "collocation": "by the table（在桌子旁边）",
@@ -27717,7 +27717,7 @@
         "grammarNote": "大彩蛋！这里 left 和前面的“左/左边”毫无关系，它是动词 leave（留下）的过去式。"
       },
       "a": {
-        "posInSentence": "不定冠词 (art.)",
+        "posInSentence": "冠词 (art.)",
         "meaningInSentence": "一张；一个",
         "formStatus": "不定冠词，修饰首次提到的单数可数名词 note",
         "collocation": "a note（一张纸条）",
@@ -27740,7 +27740,7 @@
         "grammarNote": "想表达“用某物做某事”，直接把 Use + 名词 放在祈使句开头就行。"
       },
       "her": {
-        "posInSentence": "限定词/代词 (det./pron.)",
+        "posInSentence": "限定词 / 代词 (det. / pron.)",
         "meaningInSentence": "她的；她",
         "formStatus": "句中出现两次：her number 中是形容词性物主代词，Tell her 中是宾格代词",
         "collocation": "Use her number / Tell her（用她的号码 / 告诉她）",
@@ -27826,7 +27826,7 @@
         "grammarNote": "表示“在某个房间里面”固定用介词 in，如 in the kitchen、in the bedroom。"
       },
       "the": {
-        "posInSentence": "定冠词 (art.)",
+        "posInSentence": "冠词 (art.)",
         "meaningInSentence": "这；这些",
         "formStatus": "定冠词，分别修饰 kitchen 和复数名词 cups",
         "collocation": "in the kitchen / by the cups（在厨房里 / 在杯子旁边）",
@@ -28098,7 +28098,7 @@
         "grammarNote": "平平淡淡的一句 Sam says，反衬后面“拿错钥匙”的爆笑反转。"
       },
       "oh": {
-        "posInSentence": "感叹词 (interj.)",
+        "posInSentence": "感叹词 (int.)",
         "meaningInSentence": "哦；哎呀",
         "formStatus": "感叹词，用于突然意识到弄错了",
         "collocation": "Oh, sorry!（哦，抱歉！）",
@@ -28135,7 +28135,7 @@
         "grammarNote": "想夸“真是个……的……！”就用这个固定句式：What a + 形容词 + 单数可数名词！"
       },
       "a": {
-        "posInSentence": "不定冠词 (art.)",
+        "posInSentence": "冠词 (art.)",
         "meaningInSentence": "一个",
         "formStatus": "不定冠词，位于 What 后、形容词 funny 前",
         "collocation": "What a funny end!（多好笑的结局啊！）",
@@ -28177,7 +28177,7 @@
         "grammarNote": "泛指“食物、吃的”时 food 通常是不可数名词，前面不用加 a，也不加 -s。"
       },
       "let's": {
-        "posInSentence": "缩写结构 (contr.)",
+        "posInSentence": "动词短语 (v.)",
         "meaningInSentence": "咱们；让我们",
         "formStatus": "let us 的口语缩写，后接动词原形 finish 和 shop",
         "collocation": "Let's finish and shop for dinner（咱们收尾去买晚饭吧）",
@@ -28228,7 +28228,7 @@
         "grammarNote": "we 是复数主语，所以后面的短语保持原形 have to，不变成 has to。"
       },
       "have to": {
-        "posInSentence": "情态短语 (modal)",
+        "posInSentence": "情态动词 (modal v.)",
         "meaningInSentence": "不得不；必须",
         "formStatus": "一般现在时形式，后接动词原形 buy",
         "collocation": "have to buy dinner（不得不去买晚饭）",
@@ -28263,7 +28263,7 @@
         "grammarNote": "过渡到第 6 集巷口小店场景，继续保持一般现在时的轻快叙述。"
       },
       "let's": {
-        "posInSentence": "缩写结构 (contr.)",
+        "posInSentence": "动词短语 (v.)",
         "meaningInSentence": "咱们；让我们",
         "formStatus": "let us 的缩写形式，提出一起去逛新店的主意",
         "collocation": "Let's try that new shop（咱们去试试那家新店吧）",
@@ -28479,7 +28479,7 @@
         "grammarNote": "口语里想否定某个东西，不必说完整句子，直接“Not + 名词短语”就特别干脆。"
       },
       "a": {
-        "posInSentence": "不定冠词 (art.)",
+        "posInSentence": "冠词 (art.)",
         "meaningInSentence": "一个",
         "formStatus": "不定冠词，修饰形容词短语 big blue bag",
         "collocation": "a big blue bag（一个大蓝袋子）",
@@ -28695,7 +28695,7 @@
     },
     "s72": {
       "one": {
-        "posInSentence": "数词/代词 (num./pron.)",
+        "posInSentence": "数词 / 代词 (num. / pron.)",
         "meaningInSentence": "一条（队伍）",
         "formStatus": "先作数词修饰 line，后作代词单独指代另一条队伍",
         "collocation": "One line is long, and one is short（一条队伍长，一条短）",
@@ -28760,7 +28760,7 @@
     },
     "s73": {
       "the": {
-        "posInSentence": "定冠词 (art.)",
+        "posInSentence": "冠词 (art.)",
         "meaningInSentence": "那条；这条",
         "formStatus": "定冠词，特指上一句刚提到过的短队伍",
         "collocation": "The short line（那条短队伍）",
@@ -28932,14 +28932,14 @@
     },
     "s75": {
       "oh": {
-        "posInSentence": "感叹词 (interj.)",
+        "posInSentence": "感叹词 (int.)",
         "meaningInSentence": "哦；哎呀",
         "formStatus": "感叹词，与 no 组成常见惊呼",
         "collocation": "Oh no（糟糕！/ 不妙！）",
         "grammarNote": "突然摸口袋发现坏事了，Oh no 是英语里最经典的“糟糕啦”反应。"
       },
       "no": {
-        "posInSentence": "感叹词 (interj.)",
+        "posInSentence": "感叹词 (int.)",
         "meaningInSentence": "不；糟糕",
         "formStatus": "感叹词，与 Oh 连用放大惊慌语气",
         "collocation": "Oh no!（糟糕！）",
@@ -29211,7 +29211,7 @@
         "grammarNote": "主语 Maya 是第三人称单数，动词 laugh 词尾加 -s。"
       },
       "thanks": {
-        "posInSentence": "感叹词 (interj.)",
+        "posInSentence": "感叹词 (int.)",
         "meaningInSentence": "谢谢",
         "formStatus": "常用口语道谢词，后接称呼语 Auntie Rose",
         "collocation": "Thanks, Auntie Rose!（谢谢萝丝阿姨！）",
@@ -29397,7 +29397,7 @@
         "grammarNote": "前面同样加 a；后面的 to write 紧跟着说明带这支笔的用途。"
       },
       "to": {
-        "posInSentence": "动词不定式符号 (to)",
+        "posInSentence": "不定式符号 (inf.)",
         "meaningInSentence": "来（用来）",
         "formStatus": "不定式标记，与动词原形 write 构成目的或用途",
         "collocation": "a pen to write（一支用来写东西的笔）",
@@ -29462,7 +29462,7 @@
         "grammarNote": "表达“喜欢做某事”既可以说 like to do（偏向具体的习惯或打算），也可以说 like doing。"
       },
       "to": {
-        "posInSentence": "动词不定式符号 (to)",
+        "posInSentence": "不定式符号 (inf.)",
         "meaningInSentence": "（不定式符号，连接动词）",
         "formStatus": "不定式标记，与动词原形 run 构成 like 的宾语",
         "collocation": "like to run（喜欢跑步）",
@@ -29569,7 +29569,7 @@
         "grammarNote": "表达“想要做某事”固定用 want to + 动词原形，主语是 I 所以用原形 want。"
       },
       "to": {
-        "posInSentence": "动词不定式符号 (to)",
+        "posInSentence": "不定式符号 (inf.)",
         "meaningInSentence": "（不定式符号，连接动词）",
         "formStatus": "不定式标记，与动词原形 sleep 构成 want 的宾语",
         "collocation": "want to sleep（想要睡觉）",
@@ -29827,7 +29827,7 @@
         "grammarNote": "玛雅用大狮子反衬那只小麻雀，吐槽幽默感拉满。"
       },
       "do": {
-        "posInSentence": "助动词 (aux. v.)",
+        "posInSentence": "助动词 (aux.)",
         "meaningInSentence": "（无实义，帮助构成一般疑问句）",
         "formStatus": "助动词，置于句首配合实义动词 miss 提问",
         "collocation": "Do you miss your bed?（你是想念你的床了吗？）",
@@ -29943,7 +29943,7 @@
     },
     "s87": {
       "hey": {
-        "posInSentence": "感叹词 (interj.)",
+        "posInSentence": "感叹词 (int.)",
         "meaningInSentence": "嘿",
         "formStatus": "口语招呼感叹词，用来吸引大家注意",
         "collocation": "Hey, smile!（嘿，笑一个！）",
@@ -30192,7 +30192,7 @@
         "grammarNote": "主语 Lin 是第三人称单数，动词 sit 词尾加 -s。"
       },
       "to": {
-        "posInSentence": "动词不定式符号 (to)",
+        "posInSentence": "不定式符号 (inf.)",
         "meaningInSentence": "来；为了",
         "formStatus": "不定式标记，与动词原形 read 一起表示目的",
         "collocation": "sits to read his book（坐下来看书）",
@@ -30501,7 +30501,7 @@
         "grammarNote": "主语 Auntie Rose 是第三人称单数，所以 sit 词尾加 -s。"
       },
       "next to": {
-        "posInSentence": "短语介词 (prep.)",
+        "posInSentence": "介词 (prep.)",
         "meaningInSentence": "紧挨着；在……旁边",
         "formStatus": "固定短语介词，引出位置对象 Lin",
         "collocation": "sits next to Lin（紧挨着林小川坐）",
@@ -30515,7 +30515,7 @@
         "grammarNote": "后半句的 both ... and ... 是黄金搭配，意思是“……和……两个都”，后面接复数概念，所以动词 share 用原形。"
       },
       "both": {
-        "posInSentence": "连词 / 限定词 (conj. / det.)",
+        "posInSentence": "连词 (conj.)",
         "meaningInSentence": "两者都（与 and 连用）",
         "formStatus": "与 and 组成并列关联结构 both Maya and Sam",
         "collocation": "both Maya and Sam（玛雅和山姆两人都）",
@@ -30808,7 +30808,7 @@
         "grammarNote": "记住不规则变化：good 的比较级不是 gooder，而是 better！只要看到后面有 than，就说明正在做比较。"
       },
       "than": {
-        "posInSentence": "介词 / 连词 (prep. / conj.)",
+        "posInSentence": "连词 (conj.)",
         "meaningInSentence": "比",
         "formStatus": "比较标志词，引出对比对象 before",
         "collocation": "better than before（比以前更好）",
@@ -31129,7 +31129,7 @@
         "grammarNote": "呼应前文玛雅给大家端出热汤做晚饭，山姆也要来露一手；记住 too 常用在肯定句句尾，also 常用在句中。"
       },
       "do": {
-        "posInSentence": "助动词 (aux. v.)",
+        "posInSentence": "助动词 (aux.)",
         "meaningInSentence": "（无实义，与 not 构成否定祈使句）",
         "formStatus": "助动词，置于句首与 not 一起构成“别……”",
         "collocation": "Do not laugh!（别笑！）",
@@ -31250,7 +31250,7 @@
         "grammarNote": "记住黄金铁律：介词（比如 without、in、on、for、about）后面如果接动词，动词必须变成 -ing 形式！所以这里说 without calling。"
       },
       "calling": {
-        "posInSentence": "动名词 (v.-ing)",
+        "posInSentence": "动名词 (v-ing)",
         "meaningInSentence": "叫；呼叫（医生）",
         "formStatus": "call 的 -ing 形式（动名词），作介词 without 的宾语",
         "collocation": "without calling a doctor（不用叫医生）",

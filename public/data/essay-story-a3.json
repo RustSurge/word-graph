@@ -31470,98 +31470,98 @@
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "在（某处）",
         "formStatus": "原形（介词）",
-        "collocation": "at Maple House",
+        "collocation": "at Maple House（在枫叶小屋）",
         "grammarNote": "引出地点状语 at Maple House，表示动作发生的场所。"
       },
       "house": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "小屋、房子（专名成分）",
         "formStatus": "单数（专有名词的一部分）",
-        "collocation": "Maple House",
+        "collocation": "Maple House（枫叶小屋）",
         "grammarNote": "与 Maple 构成专有地名 Maple House，首字母大写且前不加冠词。"
       },
       "already": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "已经、早就",
         "formStatus": "原形（副词）",
-        "collocation": "already had",
+        "collocation": "already had（早就有）",
         "grammarNote": "置于实义动词 had 之前，强调待打包的衣服数量早早就已经失控。"
       },
       "had": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "有、拥有",
         "formStatus": "have 的过去式",
-        "collocation": "had ... clothes left to pack",
+        "collocation": "had ... clothes left to pack（还有……衣服留着要打包）",
         "grammarNote": "一般过去时谓语动词，表达过去某刻林小川手里还留着很多衣服。"
       },
       "far": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "……得多、实在（加强程度）",
         "formStatus": "原形（程度副词）",
-        "collocation": "far too many",
+        "collocation": "far too many（实在太多）",
         "grammarNote": "修饰副词 too，构成 far too many，大幅强化“太多”的夸张语气。"
       },
       "too": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "太、过于",
         "formStatus": "原形（程度副词）",
-        "collocation": "too many clothes",
+        "collocation": "too many clothes（太多衣服）",
         "grammarNote": "修饰限定词 many，表达数量超出合理范围。"
       },
       "many": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "许多",
         "formStatus": "原形（数量限定词）",
-        "collocation": "too many clothes",
+        "collocation": "too many clothes（太多衣服）",
         "grammarNote": "修饰复数名词 clothes，表示可数数量之多。"
       },
       "clothes": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "衣服、衣物",
         "formStatus": "常用复数名词（无单数形）",
-        "collocation": "clothes left to pack",
+        "collocation": "clothes left to pack（留着要打包的衣服）",
         "grammarNote": "作为 had 的宾语，后接 left to pack 作后置定语。"
       },
       "left": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "剩下的、遗留的",
         "formStatus": "leave 的过去分词作形容词用",
-        "collocation": "clothes left to pack",
+        "collocation": "clothes left to pack（留着要打包的衣服）",
         "grammarNote": "置于名词 clothes 之后作后置定语，说明这些衣服尚未收拾完。"
       },
       "to": {
-        "posInSentence": "介词 (prep.)",
+        "posInSentence": "不定式符号 (inf.)",
         "meaningInSentence": "（不定式标记，无实义）",
-        "formStatus": "不定式符号（借用介词类标注）",
-        "collocation": "left to pack",
+        "formStatus": "不定式符号，接动词原形 pack",
+        "collocation": "left to pack（留着要打包的）",
         "grammarNote": "此处实际用作动词不定式标记，引出 to pack 说明留着衣服待办的动作。"
       },
       "pack": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "打包、装箱",
         "formStatus": "动词原形（不定式结构中）",
-        "collocation": "pack for their trip",
+        "collocation": "pack for their trip（为这趟旅行打包）",
         "grammarNote": "与 to 构成不定式，补充说明衣服“等着去打包”的用途。"
       },
       "for": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "为了、针对",
         "formStatus": "原形（介词）",
-        "collocation": "for their trip",
+        "collocation": "for their trip（为了他们的旅行）",
         "grammarNote": "引出目的状语，交代打包是为这趟旅行做准备。"
       },
       "their": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "他们的",
         "formStatus": "形容词性物主代词",
-        "collocation": "their trip",
+        "collocation": "their trip（他们的旅行）",
         "grammarNote": "修饰名词 trip，指代林小川一行人的共同行程。"
       },
       "trip": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "旅行、出行",
         "formStatus": "单数可数名词",
-        "collocation": "for their trip",
+        "collocation": "for their trip（为了他们的旅行）",
         "grammarNote": "作介词 for 的宾语，特指这次即将出发的短途旅行。"
       }
     },
@@ -31570,105 +31570,105 @@
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "笑着说、发笑",
         "formStatus": "laugh 的过去式",
-        "collocation": "Maya laughed, ...",
+        "collocation": "Maya laughed, ...（玛雅笑着说……）",
         "grammarNote": "叙事一般过去时动词，引出玛雅的直接引语并带出轻松打趣的语气。"
       },
       "do": {
         "posInSentence": "助动词 (aux.)",
         "meaningInSentence": "（构成疑问句，无实义）",
         "formStatus": "一般现在时助动词",
-        "collocation": "Do we really need ...?",
+        "collocation": "Do we really need ...?（我们真的需要……吗？）",
         "grammarNote": "置于主语 we 之前构成一般疑问句，配合实义动词原形 need。"
       },
       "we": {
         "posInSentence": "代词 (pron.)",
         "meaningInSentence": "我们",
         "formStatus": "人称代词主格（复数）",
-        "collocation": "Do we really need",
+        "collocation": "Do we really need（我们真的需要）",
         "grammarNote": "作疑问句主语，把林小川和同行伙伴都算在内。"
       },
       "really": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "真的、确实",
         "formStatus": "原形（副词）",
-        "collocation": "really need",
+        "collocation": "really need（真的需要）",
         "grammarNote": "置于助动词后、实义动词前，加强反问和吐槽的语气。"
       },
       "need": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "需要",
         "formStatus": "动词原形",
-        "collocation": "need a lot of extra winter clothing",
+        "collocation": "need a lot of extra winter clothing（需要很多额外的冬装）",
         "grammarNote": "受助动词 do 控制保持原形，后接名词短语作宾语。"
       },
       "a": {
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "一（构成数量短语）",
         "formStatus": "不定冠词",
-        "collocation": "a lot of",
+        "collocation": "a lot of（很多）",
         "grammarNote": "固定量词短语 a lot of 的组成部分，此处不可单独译作“一个”。"
       },
       "lot": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "许多（用于短语）",
         "formStatus": "单数形式（固定短语中）",
-        "collocation": "a lot of extra winter clothing",
+        "collocation": "a lot of extra winter clothing（很多额外的冬装）",
         "grammarNote": "与 a 和 of 构成 a lot of，表示“大量、许多”，后可接不可数名词。"
       },
       "of": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "……的（构成数量短语）",
         "formStatus": "原形（介词）",
-        "collocation": "a lot of ... clothing",
+        "collocation": "a lot of ... clothing（很多……衣服）",
         "grammarNote": "连接量词结构 a lot 与其后的不可数名词短语 winter clothing。"
       },
       "extra": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "额外的、多余的",
         "formStatus": "原形（形容词）",
-        "collocation": "extra winter clothing",
+        "collocation": "extra winter clothing（额外的冬装）",
         "grammarNote": "置于名词前作定语，凸显这些冬装根本没必要多带。"
       },
       "winter": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "冬季（作定语）",
         "formStatus": "单数名词作定语",
-        "collocation": "winter clothing",
+        "collocation": "winter clothing（冬装）",
         "grammarNote": "名词修饰名词 clothing，指代适合冬天穿的厚重衣物。"
       },
       "clothing": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "衣物、服装（总称）",
         "formStatus": "不可数名词",
-        "collocation": "winter clothing",
+        "collocation": "winter clothing（冬装）",
         "grammarNote": "表示衣物的统称，无复数形式，因此前面用 a lot of 而非 many。"
       },
       "for": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "为了、应对（某段时间）",
         "formStatus": "原形（介词）",
-        "collocation": "for three sunny days",
+        "collocation": "for three sunny days（就为了三天大晴天）",
         "grammarNote": "引出时间与场景条件，与“冬装”形成鲜明反差。"
       },
       "three": {
         "posInSentence": "数词 (num.)",
         "meaningInSentence": "三",
         "formStatus": "基数词",
-        "collocation": "three sunny days",
+        "collocation": "three sunny days（三天大晴天）",
         "grammarNote": "修饰复数名词 days，交代这趟出行只有三天。"
       },
       "sunny": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "晴朗的、阳光充足的",
         "formStatus": "原形（形容词）",
-        "collocation": "sunny days",
+        "collocation": "sunny days（晴天）",
         "grammarNote": "作定语修饰 days，与前面的 winter 制造喜剧冲突。"
       },
       "days": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "天、日子",
         "formStatus": "day 的复数形式",
-        "collocation": "three sunny days",
+        "collocation": "three sunny days（三天大晴天）",
         "grammarNote": "受数词 three 修饰用复数，作介词 for 的宾语。"
       }
     },
@@ -31677,105 +31677,105 @@
         "posInSentence": "代词 (pron.)",
         "meaningInSentence": "什么（构成假设句）",
         "formStatus": "疑问代词（固定句型）",
-        "collocation": "What if ...?",
+        "collocation": "What if ...?（万一……怎么办？）",
         "grammarNote": "与 if 组成固定口语疑问句型 What if...?，意为“万一……怎么办”。"
       },
       "if": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "如果、万一",
         "formStatus": "原形（连词）",
-        "collocation": "What if it gets cold?",
+        "collocation": "What if it gets cold?（万一变冷呢？）",
         "grammarNote": "引出假设条件从句，用一般现在时表达对未来降温的担忧。"
       },
       "it": {
         "posInSentence": "代词 (pron.)",
         "meaningInSentence": "（指代天气，无实义）",
         "formStatus": "非人称代词（主格）",
-        "collocation": "it gets cold",
+        "collocation": "it gets cold（天气变冷）",
         "grammarNote": "作为形式主语专门用来指代天气状况。"
       },
       "gets": {
         "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "变得、转（冷）",
         "formStatus": "get 的第三人称单数",
-        "collocation": "gets cold",
+        "collocation": "gets cold（变冷）",
         "grammarNote": "主语为 it 且处于一般现在时，后接形容词 cold 作表语。"
       },
       "cold": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "冷的、寒冷的",
         "formStatus": "原形（形容词）",
-        "collocation": "gets cold",
+        "collocation": "gets cold（变冷）",
         "grammarNote": "作系动词 gets 的表语，描述天气转冷的可能。"
       },
       "my": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "我的",
         "formStatus": "形容词性物主代词",
-        "collocation": "my shirt / my t-shirt",
+        "collocation": "my shirt / my t-shirt（我的衬衫 / 我的T恤）",
         "grammarNote": "分别修饰 shirt 和 t-shirt，说明说话人在盘算自己的叠穿方案。"
       },
       "shirt": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "衬衫",
         "formStatus": "单数可数名词",
-        "collocation": "My shirt covers my t-shirt",
+        "collocation": "My shirt covers my t-shirt（衬衫套在T恤外面）",
         "grammarNote": "作后一分句主语，属于叠穿中的中间层。"
       },
       "covers": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "遮盖、套在……外面",
         "formStatus": "cover 的第三人称单数",
-        "collocation": "covers my t-shirt",
+        "collocation": "covers my t-shirt（盖住我的T恤）",
         "grammarNote": "一般现在时谓语动词，形象描述把衬衫罩在T恤外面的动作。"
       },
       "t-shirt": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "T恤衫",
         "formStatus": "单数可数名词",
-        "collocation": "my t-shirt",
+        "collocation": "my t-shirt（我的T恤）",
         "grammarNote": "作 covers 的宾语，指最贴身的那一层短袖上衣。"
       },
       "and": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "而且、再",
         "formStatus": "原形（并列连词）",
-        "collocation": "shirt covers ..., and the sweater goes ...",
+        "collocation": "shirt covers ..., and the sweater goes ...（衬衫套在……外，毛衣再罩……）",
         "grammarNote": "连接两个顺承分句，一层层往外叠穿。"
       },
       "the": {
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "这件、那件",
         "formStatus": "定冠词",
-        "collocation": "the sweater",
+        "collocation": "the sweater（那件毛衣）",
         "grammarNote": "特指说话人面前或已打算好要穿的那件毛衣。"
       },
       "sweater": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "毛衣、套头衫",
         "formStatus": "单数可数名词",
-        "collocation": "the sweater goes over both",
+        "collocation": "the sweater goes over both（毛衣罩在两件最外面）",
         "grammarNote": "作第二个分句主语，是叠穿的最外层。"
       },
       "goes": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "穿在、罩在（某位置）",
         "formStatus": "go 的第三人称单数",
-        "collocation": "goes over both",
+        "collocation": "goes over both（罩在两件外面）",
         "grammarNote": "此处 go over 表示衣物叠放覆盖的位置，口语感很强。"
       },
       "over": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "在……外面、覆盖在……之上",
         "formStatus": "原形（介词）",
-        "collocation": "goes over both",
+        "collocation": "goes over both（罩在两件外面）",
         "grammarNote": "与 goes 搭配，交代毛衣套在里面两件衣服的最外层。"
       },
       "both": {
         "posInSentence": "代词 (pron.)",
         "meaningInSentence": "两件都、两者",
         "formStatus": "不定代词",
-        "collocation": "over both",
+        "collocation": "over both（罩在两件之上）",
         "grammarNote": "作介词 over 的宾语，回指前面的 shirt 和 t-shirt 这两件衣服。"
       }
     },
@@ -31784,98 +31784,98 @@
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "微笑着说",
         "formStatus": "smile 的过去式",
-        "collocation": "Auntie Rose smiled, ...",
+        "collocation": "Auntie Rose smiled, ...（萝丝阿姨微笑着说……）",
         "grammarNote": "一般过去时叙事动词，体现萝丝阿姨温柔打趣的语气。"
       },
       "you": {
         "posInSentence": "代词 (pron.)",
         "meaningInSentence": "你",
         "formStatus": "人称代词主格（单数）",
-        "collocation": "You can wear",
+        "collocation": "You can wear（你可以穿）",
         "grammarNote": "指代正忙着叠穿衣服的林小川。"
       },
       "can": {
         "posInSentence": "情态动词 (modal v.)",
         "meaningInSentence": "可以、能够",
         "formStatus": "原形（情态动词）",
-        "collocation": "can wear",
+        "collocation": "can wear（可以穿）",
         "grammarNote": "表达许可与合理选择，后接动词原形 wear。"
       },
       "wear": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "穿、穿着",
         "formStatus": "动词原形",
-        "collocation": "wear a jacket ... or that heavy coat",
+        "collocation": "wear a jacket ... or that heavy coat（穿夹克……或那件厚大衣）",
         "grammarNote": "紧跟情态动词 can 使用原形，表示穿在身上的状态。"
       },
       "a": {
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "一件",
         "formStatus": "不定冠词",
-        "collocation": "a jacket",
+        "collocation": "a jacket（一件夹克）",
         "grammarNote": "泛指任选的一件夹克，与后面特指的 that heavy coat 对比。"
       },
       "jacket": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "夹克、短外套",
         "formStatus": "单数可数名词",
-        "collocation": "a jacket",
+        "collocation": "a jacket（一件夹克）",
         "grammarNote": "与 heavy coat 构成二选一的并列宾语。"
       },
       "dear": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "亲爱的、孩子（称呼语）",
         "formStatus": "单数名词（呼语）",
-        "collocation": "..., dear, ...",
+        "collocation": "..., dear, ...（孩子）",
         "grammarNote": "插入句中的亲昵称呼语，前后用逗号隔开，很符合长辈口吻。"
       },
       "or": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "或者、还是",
         "formStatus": "原形（选择连词）",
-        "collocation": "a jacket ... or that heavy coat",
+        "collocation": "a jacket ... or that heavy coat（一件夹克或那件厚大衣）",
         "grammarNote": "表示二选一关系，与句末的 not both 呼应。"
       },
       "that": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "那件",
         "formStatus": "指示限定词（单数）",
-        "collocation": "that heavy coat",
+        "collocation": "that heavy coat（那件厚大衣）",
         "grammarNote": "指示说话人看到或刚才提到的那件厚大衣。"
       },
       "heavy": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "厚重的、沉甸甸的",
         "formStatus": "原形（形容词）",
-        "collocation": "heavy coat",
+        "collocation": "heavy coat（厚大衣）",
         "grammarNote": "修饰名词 coat，强调大衣保暖厚实，没必要再叠加外套。"
       },
       "coat": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "大衣、外套",
         "formStatus": "单数可数名词",
-        "collocation": "that heavy coat",
+        "collocation": "that heavy coat（那件厚大衣）",
         "grammarNote": "与 jacket 并列作 wear 的宾语，属于较长较厚的外衣。"
       },
       "not": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "不是、不能",
         "formStatus": "否定副词",
-        "collocation": "not both today",
+        "collocation": "not both today（今天不能两件都穿）",
         "grammarNote": "置于 both 前构成简短的补充否定，省略了重复的 you can wear。"
       },
       "both": {
         "posInSentence": "代词 (pron.)",
         "meaningInSentence": "两件都",
         "formStatus": "不定代词",
-        "collocation": "not both",
+        "collocation": "not both（不能两件都穿）",
         "grammarNote": "回指 jacket 和 coat 这两件外套，表达“不可兼穿”。"
       },
       "today": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "今天",
         "formStatus": "时间副词",
-        "collocation": "not both today",
+        "collocation": "not both today（今天不能两件都穿）",
         "grammarNote": "置于句尾作时间状语，限定是在今天这样的好天气里。"
       }
     },
@@ -31884,105 +31884,105 @@
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "挥舞、晃动",
         "formStatus": "wave 的过去式",
-        "collocation": "waved her red dress",
+        "collocation": "waved her red dress（挥了挥她的红连衣裙）",
         "grammarNote": "一般过去时谓语动词，与 said 并列描写玛雅连续的动作。"
       },
       "her": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "她的",
         "formStatus": "形容词性物主代词",
-        "collocation": "her red dress",
+        "collocation": "her red dress（她的红连衣裙）",
         "grammarNote": "修饰 red dress，表明这条连衣裙属于玛雅。"
       },
       "red": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "红色的",
         "formStatus": "原形（形容词）",
-        "collocation": "red dress",
+        "collocation": "red dress（红连衣裙）",
         "grammarNote": "前置定语描述连衣裙颜色，画面感鲜明。"
       },
       "dress": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "连衣裙",
         "formStatus": "单数可数名词",
-        "collocation": "her red dress",
+        "collocation": "her red dress（她的红连衣裙）",
         "grammarNote": "作 waved 的宾语，与下文引号里的半身裙 skirt 区分开。"
       },
       "and": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "并且、然后",
         "formStatus": "原形（并列连词）",
-        "collocation": "waved ... and said",
+        "collocation": "waved ... and said（挥着……并说）",
         "grammarNote": "连接两个一般过去时谓语动词，体现边挥裙子边说话。"
       },
       "said": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "说",
         "formStatus": "say 的过去式",
-        "collocation": "said, \"...\"",
+        "collocation": "said, \"...\"（说道）",
         "grammarNote": "引出玛雅后面的直接引语。"
       },
       "this": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "这条",
         "formStatus": "指示限定词（单数）",
-        "collocation": "this skirt",
+        "collocation": "this skirt（这条半身裙）",
         "grammarNote": "近指玛雅此刻拿起展示的这条半身裙。"
       },
       "skirt": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "半身裙、裙子",
         "formStatus": "单数可数名词",
-        "collocation": "This skirt is my best piece",
+        "collocation": "This skirt is my best piece（这条裙子是我最好的单品）",
         "grammarNote": "作引语中的主语，单数形式配系动词 is。"
       },
       "is": {
         "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "是",
         "formStatus": "be 的第三人称单数现在时",
-        "collocation": "This skirt is my best piece",
+        "collocation": "This skirt is my best piece（这条裙子是我最好的单品）",
         "grammarNote": "连接主语 this skirt 与表语 my best piece。"
       },
       "my": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "我的",
         "formStatus": "形容词性物主代词",
-        "collocation": "my best piece",
+        "collocation": "my best piece（我的最佳单品）",
         "grammarNote": "与最高级 best 搭配时，前面不再额外加定冠词 the。"
       },
       "best": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "最好的、最佳的",
         "formStatus": "good 的最高级",
-        "collocation": "my best piece",
+        "collocation": "my best piece（我的最佳单品）",
         "grammarNote": "修饰名词 piece，突出玛雅对这条裙子的偏爱。"
       },
       "piece": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "单品、一件衣服",
         "formStatus": "单数可数名词",
-        "collocation": "best piece for dinner photos",
+        "collocation": "best piece for dinner photos（拍晚餐照的最佳单品）",
         "grammarNote": "在穿搭语境中常用 piece 指代某一件具体的服装单品。"
       },
       "for": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "用于、适合",
         "formStatus": "原形（介词）",
-        "collocation": "for dinner photos",
+        "collocation": "for dinner photos（为了拍晚餐照）",
         "grammarNote": "引出这条裙子最派得上用场的场合。"
       },
       "dinner": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "晚餐（作定语）",
         "formStatus": "单数名词作定语",
-        "collocation": "dinner photos",
+        "collocation": "dinner photos（晚餐照）",
         "grammarNote": "名词作前置定语修饰 photos，表示“晚餐合影/晚餐照”。"
       },
       "photos": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "照片",
         "formStatus": "photo 的复数形式",
-        "collocation": "dinner photos",
+        "collocation": "dinner photos（晚餐照）",
         "grammarNote": "泛指要拍的晚餐照片，故用复数形式且无冠词。"
       }
     },
@@ -31991,105 +31991,105 @@
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "扔、抛",
         "formStatus": "throw 的过去式",
-        "collocation": "threw down his jeans",
+        "collocation": "threw down his jeans（把牛仔裤扔下）",
         "grammarNote": "与副词 down 构成短语 throw down，动作干脆随意。"
       },
       "down": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "往下、到一旁",
         "formStatus": "原形（副词小品词）",
-        "collocation": "threw down",
+        "collocation": "threw down（扔下）",
         "grammarNote": "配合动词 threw 表示“往下一扔、随手放下”。"
       },
       "his": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "他的",
         "formStatus": "形容词性物主代词",
-        "collocation": "his jeans",
+        "collocation": "his jeans（他的牛仔裤）",
         "grammarNote": "修饰复数名词 jeans，指明是山姆自己的牛仔裤。"
       },
       "jeans": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "牛仔裤",
         "formStatus": "复数名词（成双成对衣物）",
-        "collocation": "his jeans",
+        "collocation": "his jeans（他的牛仔裤）",
         "grammarNote": "裤装类名词在英语中通常只用复数形式，作 threw down 的宾语。"
       },
       "and": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "并、又",
         "formStatus": "原形（并列连词）",
-        "collocation": "threw down ... and laughed",
+        "collocation": "threw down ... and laughed（扔下……并笑着说）",
         "grammarNote": "连接山姆的两个连贯动作：扔下牛仔裤并笑起来。"
       },
       "laughed": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "笑着说",
         "formStatus": "laugh 的过去式",
-        "collocation": "and laughed, \"...\"",
+        "collocation": "and laughed, \"...\"（并笑着说）",
         "grammarNote": "一般过去时动词，引出山姆后面的打趣。"
       },
       "my": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "我的",
         "formStatus": "形容词性物主代词",
-        "collocation": "My trousers",
+        "collocation": "My trousers（我的长裤）",
         "grammarNote": "修饰 trousers，指代山姆原本想穿的那条长裤。"
       },
       "trousers": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "长裤（英式常用）",
         "formStatus": "复数名词（成双衣物）",
-        "collocation": "My trousers are wet",
+        "collocation": "My trousers are wet（我的长裤是湿的）",
         "grammarNote": "作主语时视作复数，因此后面必须搭配系动词 are。"
       },
       "are": {
         "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "是、处于……状态",
         "formStatus": "be 的复数一般现在时",
-        "collocation": "trousers are wet",
+        "collocation": "trousers are wet（长裤湿了）",
         "grammarNote": "与复数裤装名词 trousers 保持主谓一致。"
       },
       "wet": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "湿的、潮湿的",
         "formStatus": "原形（形容词）",
-        "collocation": "are wet",
+        "collocation": "are wet（是湿的）",
         "grammarNote": "作表语，交代长裤当下不能穿的原因。"
       },
       "so": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "所以、因此",
         "formStatus": "原形（并列连词）",
-        "collocation": "..., so old pants win today",
+        "collocation": "..., so old pants win today（所以今天旧裤子胜出）",
         "grammarNote": "引出结果分句，把长裤没干和穿旧裤子联系起来。"
       },
       "old": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "旧的",
         "formStatus": "原形（形容词）",
-        "collocation": "old pants",
+        "collocation": "old pants（旧裤子）",
         "grammarNote": "作定语修饰 pants，与湿了的长裤形成轻松对比。"
       },
       "pants": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "裤子（美式常用）",
         "formStatus": "复数名词（成双衣物）",
-        "collocation": "old pants win today",
+        "collocation": "old pants win today（今天旧裤子胜出）",
         "grammarNote": "作主语视为复数，故后接一般现在时原形动词 win。"
       },
       "win": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "胜出、赢",
         "formStatus": "动词原形（复数主语一般现在时）",
-        "collocation": "old pants win today",
+        "collocation": "old pants win today（今天旧裤子胜出）",
         "grammarNote": "拟人化的幽默说法，表示最终决定穿旧裤子。"
       },
       "today": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "今天",
         "formStatus": "时间副词",
-        "collocation": "win today",
+        "collocation": "win today（今天胜出）",
         "grammarNote": "置于句尾作时间状语，指代今天这天的穿搭选择。"
       }
     },
@@ -32098,77 +32098,77 @@
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "检查、翻看",
         "formStatus": "check 的过去式",
-        "collocation": "checked Sam's bag",
+        "collocation": "checked Sam's bag（翻看了山姆的包）",
         "grammarNote": "一般过去时谓语动词，与 asked 并列。"
       },
       "bag": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "包、行李袋",
         "formStatus": "单数可数名词",
-        "collocation": "Sam's bag",
+        "collocation": "Sam's bag（山姆的包）",
         "grammarNote": "受名词所有格 Sam's 修饰，作 checked 的宾语。"
       },
       "and": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "并、然后",
         "formStatus": "原形（并列连词）",
-        "collocation": "checked ... and asked",
+        "collocation": "checked ... and asked（检查……并问道）",
         "grammarNote": "连接“查看背包”与“发问”两个连续动作。"
       },
       "asked": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "问道",
         "formStatus": "ask 的过去式",
-        "collocation": "asked, \"...\"",
+        "collocation": "asked, \"...\"（问道）",
         "grammarNote": "引出林小川充满好奇的直接问句。"
       },
       "why": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "为什么、怎么",
         "formStatus": "疑问副词",
-        "collocation": "Why hide ...?",
+        "collocation": "Why hide ...?（干嘛藏起……？）",
         "grammarNote": "用于 Why + 动词原形 的省略疑问结构，表达不解或吐槽。"
       },
       "hide": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "藏、偷偷塞进",
         "formStatus": "动词原形",
-        "collocation": "Why hide a suit",
+        "collocation": "Why hide a suit（干嘛藏一套西装）",
         "grammarNote": "在 Why 省略句型中直接用动词原形，后接三项并列宾语。"
       },
       "a": {
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "一套 / 一条（视名词而定）",
         "formStatus": "不定冠词",
-        "collocation": "a suit, a red tie, and a belt",
+        "collocation": "a suit, a red tie, and a belt（一套西装、红领带和皮带）",
         "grammarNote": "分别修饰单数可数名词 suit、red tie 和 belt，表泛指。"
       },
       "suit": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "西装（一套）",
         "formStatus": "单数可数名词",
-        "collocation": "a suit",
+        "collocation": "a suit（一套西装）",
         "grammarNote": "并列宾语的第一项，指一套正式西服。"
       },
       "red": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "红色的",
         "formStatus": "原形（形容词）",
-        "collocation": "a red tie",
+        "collocation": "a red tie（一条红领带）",
         "grammarNote": "前置定语修饰 tie，突出领带醒目的配色。"
       },
       "tie": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "领带",
         "formStatus": "单数可数名词",
-        "collocation": "a red tie",
+        "collocation": "a red tie（一条红领带）",
         "grammarNote": "并列宾语的第二项，与西装搭配的正装配饰。"
       },
       "belt": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "皮带、腰带",
         "formStatus": "单数可数名词",
-        "collocation": "a belt",
+        "collocation": "a belt（一条皮带）",
         "grammarNote": "并列宾语的最后一项，前面由连词 and 连接。"
       }
     },
@@ -32177,105 +32177,105 @@
         "posInSentence": "数词 (num.)",
         "meaningInSentence": "一颗",
         "formStatus": "基数词",
-        "collocation": "One button",
+        "collocation": "One button（一颗纽扣）",
         "grammarNote": "修饰单数名词 button，强调有一颗纽扣掉了。"
       },
       "button": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "纽扣",
         "formStatus": "单数可数名词",
-        "collocation": "One button is in the pocket",
+        "collocation": "One button is in the pocket（有颗纽扣在口袋里）",
         "grammarNote": "作第一分句主语，单数形式配系动词 is。"
       },
       "is": {
         "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "在（某处）",
         "formStatus": "be 的第三人称单数现在时",
-        "collocation": "is in the pocket",
+        "collocation": "is in the pocket（在口袋里）",
         "grammarNote": "与介词短语 in the pocket 构成“主系表”结构说明位置。"
       },
       "in": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "在……里面",
         "formStatus": "原形（介词）",
-        "collocation": "in the pocket",
+        "collocation": "in the pocket（在口袋里）",
         "grammarNote": "表示空间位置“在口袋内部”。"
       },
       "the": {
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "那个、这个",
         "formStatus": "定冠词",
-        "collocation": "the pocket",
+        "collocation": "the pocket（那个口袋）",
         "grammarNote": "特指这件西装上的口袋。"
       },
       "pocket": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "口袋、衣兜",
         "formStatus": "单数可数名词",
-        "collocation": "in the pocket",
+        "collocation": "in the pocket（在口袋里）",
         "grammarNote": "作介词 in 的宾语。"
       },
       "and": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "而且、并且",
         "formStatus": "原形（并列连词）",
-        "collocation": "..., and this suit feels ...",
+        "collocation": "..., and this suit feels ...（而且这西装穿着感觉……）",
         "grammarNote": "连接两个并列分句，补充说明西装的第二个小状况。"
       },
       "this": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "这套",
         "formStatus": "指示限定词（单数）",
-        "collocation": "this suit",
+        "collocation": "this suit（这套西装）",
         "grammarNote": "近指两人此刻正在翻看讨论的这套西装。"
       },
       "suit": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "西装",
         "formStatus": "单数可数名词",
-        "collocation": "this suit feels a bit small",
+        "collocation": "this suit feels a bit small（这西装感觉有点小）",
         "grammarNote": "作第二分句主语，单数配合 feels。"
       },
       "feels": {
         "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "穿起来感觉、摸起来",
         "formStatus": "feel 的第三人称单数",
-        "collocation": "feels a bit small",
+        "collocation": "feels a bit small（感觉稍微有点小）",
         "grammarNote": "感官系动词，后接形容词 small 作表语描述上身感受。"
       },
       "a": {
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "一（构成短语）",
         "formStatus": "不定冠词",
-        "collocation": "a bit small",
+        "collocation": "a bit small（有点小）",
         "grammarNote": "固定程度短语 a bit 的组成部分，合起来表示“稍微、有点”。"
       },
       "bit": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "一点（用于短语）",
         "formStatus": "单数形式（固定短语中）",
-        "collocation": "a bit small",
+        "collocation": "a bit small（有点小）",
         "grammarNote": "与 a 构成副词性短语 a bit，委婉修饰形容词 small。"
       },
       "small": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "小的、偏紧的",
         "formStatus": "原形（形容词）",
-        "collocation": "a bit small",
+        "collocation": "a bit small（有点小）",
         "grammarNote": "作系动词 feels 的表语，指尺码略紧。"
       },
       "said": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "说、嘀咕",
         "formStatus": "say 的过去式",
-        "collocation": "Sam said softly",
+        "collocation": "Sam said softly（山姆小声说）",
         "grammarNote": "引语后的叙事动词，用一般过去时交代说话动作。"
       },
       "softly": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "轻声地、小声地",
         "formStatus": "soft 派生的副词",
-        "collocation": "said softly",
+        "collocation": "said softly（小声说）",
         "grammarNote": "修饰动词 said，刻画山姆略带不好意思的语气。"
       }
     },
@@ -32284,98 +32284,98 @@
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "突然、猛然",
         "formStatus": "sudden 派生的副词",
-        "collocation": "Suddenly Lin shouted",
+        "collocation": "Suddenly Lin shouted（林小川突然大喊）",
         "grammarNote": "置于句首修饰全句，制造节奏上的突然转折。"
       },
       "shouted": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "大喊、叫嚷",
         "formStatus": "shout 的过去式",
-        "collocation": "Lin shouted, \"...\"",
+        "collocation": "Lin shouted, \"...\"（林小川大喊道）",
         "grammarNote": "一般过去时谓语动词，烘托林小川找不到东西的慌张感。"
       },
       "help": {
         "posInSentence": "感叹词 (int.)",
         "meaningInSentence": "救命啊、帮帮忙",
         "formStatus": "感叹呼救用法",
-        "collocation": "Help!",
+        "collocation": "Help!（救命！）",
         "grammarNote": "独立成句的夸张口语呼救，突出情景剧里的喜剧慌乱。"
       },
       "one": {
         "posInSentence": "数词 (num.)",
         "meaningInSentence": "一只",
         "formStatus": "基数词",
-        "collocation": "One black sock",
+        "collocation": "One black sock（一只黑袜子）",
         "grammarNote": "强调是成双袜子里的其中一只不见了。"
       },
       "black": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "黑色的",
         "formStatus": "原形（形容词）",
-        "collocation": "black sock",
+        "collocation": "black sock（黑袜子）",
         "grammarNote": "修饰 sock，说明失踪袜子的颜色特征。"
       },
       "sock": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "袜子（单只）",
         "formStatus": "单数可数名词",
-        "collocation": "One black sock is gone",
+        "collocation": "One black sock is gone（一只黑袜子不见了）",
         "grammarNote": "这里指丢掉的那一只，因此用单数配系动词 is。"
       },
       "is": {
         "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "是、处于……状态",
         "formStatus": "be 的第三人称单数现在时",
-        "collocation": "is gone / is missing",
+        "collocation": "is gone / is missing（不见了 / 找不着了）",
         "grammarNote": "两次均接形容词性表语，说明袜子和鞋目前的状态。"
       },
       "gone": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "不见了、没了",
         "formStatus": "go 的过去分词作形容词用",
-        "collocation": "is gone",
+        "collocation": "is gone（不见了）",
         "grammarNote": "作表语，表达某物当前消失找不到的状态。"
       },
       "and": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "而且、还",
         "formStatus": "原形（并列连词）",
-        "collocation": "..., and my left shoe is missing too",
+        "collocation": "..., and my left shoe is missing too（而且我的左脚鞋也不见了）",
         "grammarNote": "并列两件同时发生的倒霉事。"
       },
       "my": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "我的",
         "formStatus": "形容词性物主代词",
-        "collocation": "my left shoe",
+        "collocation": "my left shoe（我的左脚鞋）",
         "grammarNote": "修饰 left shoe，表明是林小川自己的鞋。"
       },
       "left": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "左边的、左脚的",
         "formStatus": "原形（形容词）",
-        "collocation": "left shoe",
+        "collocation": "left shoe（左脚鞋）",
         "grammarNote": "区分于 s1 的“剩下的”，此处修饰 shoe 指左右方向的“左脚”。"
       },
       "shoe": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "鞋（单只）",
         "formStatus": "单数可数名词",
-        "collocation": "my left shoe",
+        "collocation": "my left shoe（我的左脚鞋）",
         "grammarNote": "特指丢掉的左脚那一只，用单数形式配 is。"
       },
       "missing": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "丢失的、不见踪影的",
         "formStatus": "原形（形容词）",
-        "collocation": "is missing",
+        "collocation": "is missing（找不着了）",
         "grammarNote": "作表语，与前面的 gone 近义，避免重复用词。"
       },
       "too": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "也",
         "formStatus": "原形（副词）",
-        "collocation": "missing too",
+        "collocation": "missing too（也不见了）",
         "grammarNote": "放在肯定句末表示“同样如此”，区别于 s1 中修饰数量词的 too。"
       }
     },
@@ -32384,91 +32384,91 @@
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "找到（了）",
         "formStatus": "find 的过去式（省略主语）",
-        "collocation": "Found a new pair!",
+        "collocation": "Found a new pair!（凑成新的一双啦！）",
         "grammarNote": "口语中常省略主语 I，直接用过去式 Found 报喜。"
       },
       "a": {
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "一（双）",
         "formStatus": "不定冠词",
-        "collocation": "a new pair",
+        "collocation": "a new pair（新的一双）",
         "grammarNote": "修饰单数名词 pair，指代凑成的一双鞋。"
       },
       "new": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "新的",
         "formStatus": "原形（形容词）",
-        "collocation": "a new pair",
+        "collocation": "a new pair（新的一双）",
         "grammarNote": "修饰 pair，开玩笑说混搭出“新的一双”。"
       },
       "pair": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "一双、一对",
         "formStatus": "单数可数名词",
-        "collocation": "a new pair",
+        "collocation": "a new pair（新的一双）",
         "grammarNote": "专指成双出现的鞋、袜等物品。"
       },
       "laughed": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "大笑着说",
         "formStatus": "laugh 的过去式",
-        "collocation": "Maya laughed, holding ...",
+        "collocation": "Maya laughed, holding ...（玛雅笑着手里拎着……）",
         "grammarNote": "作主句谓语，后接逗号和现在分词短语说明伴随动作。"
       },
       "holding": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "手里拿着、拎着",
         "formStatus": "hold 的现在分词",
-        "collocation": "holding one brown boot and one old white trainer",
+        "collocation": "holding one brown boot and one old white trainer（拎着一只棕靴子和旧白运动鞋）",
         "grammarNote": "现在分词短语作伴随状语，描绘玛雅一边笑一边高举两只鞋。"
       },
       "one": {
         "posInSentence": "数词 (num.)",
         "meaningInSentence": "一只",
         "formStatus": "基数词",
-        "collocation": "one brown boot / one old white trainer",
+        "collocation": "one brown boot / one old white trainer（一只棕靴子 / 一只旧白运动鞋）",
         "grammarNote": "两次出现形成工整对照，凸显两只鞋完全不是一双。"
       },
       "brown": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "棕色的",
         "formStatus": "原形（形容词）",
-        "collocation": "brown boot",
+        "collocation": "brown boot（棕靴子）",
         "grammarNote": "修饰名词 boot，说明靴子的颜色。"
       },
       "boot": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "靴子（单只）",
         "formStatus": "单数可数名词",
-        "collocation": "one brown boot",
+        "collocation": "one brown boot（一只棕靴子）",
         "grammarNote": "由 one 限定故用单数，与 trainer 形成滑稽混搭。"
       },
       "and": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "和、以及",
         "formStatus": "原形（并列连词）",
-        "collocation": "one brown boot and one old white trainer",
+        "collocation": "one brown boot and one old white trainer（一只棕靴子和一只旧白运动鞋）",
         "grammarNote": "连接 holding 的两个并列宾语。"
       },
       "old": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "旧的",
         "formStatus": "原形（形容词）",
-        "collocation": "old white trainer",
+        "collocation": "old white trainer（旧白运动鞋）",
         "grammarNote": "新旧程度形容词通常排在颜色形容词 white 之前。"
       },
       "white": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "白色的",
         "formStatus": "原形（形容词）",
-        "collocation": "old white trainer",
+        "collocation": "old white trainer（旧白运动鞋）",
         "grammarNote": "紧贴名词 trainer 前，符合“观感/新旧+颜色+名词”语序。"
       },
       "trainer": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "运动鞋（英式，单只）",
         "formStatus": "单数可数名词",
-        "collocation": "one old white trainer",
+        "collocation": "one old white trainer（一只旧白运动鞋）",
         "grammarNote": "常用复数 trainers 指一双运动鞋，这里只拎起一只所以用单数。"
       }
     },
@@ -32477,91 +32477,91 @@
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "举起、拎起",
         "formStatus": "hold 的过去式",
-        "collocation": "held up",
+        "collocation": "held up（拎起；举起）",
         "grammarNote": "与副词 up 组成短语动词 hold up，表示高高举起展示。"
       },
       "up": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "向上、起来",
         "formStatus": "原形（副词小品词）",
-        "collocation": "held up Sam's work uniform",
+        "collocation": "held up Sam's work uniform（拎起山姆的工作制服）",
         "grammarNote": "与 held 搭配构成及物短语动词，后接两项并列宾语。"
       },
       "work": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "工作（作定语）",
         "formStatus": "单数名词作定语",
-        "collocation": "work uniform",
+        "collocation": "work uniform（工作制服）",
         "grammarNote": "名词作定语修饰 uniform，指上班穿的制服。"
       },
       "uniform": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "制服、工作服",
         "formStatus": "单数可数名词",
-        "collocation": "Sam's work uniform",
+        "collocation": "Sam's work uniform（山姆的工作制服）",
         "grammarNote": "作 held up 的第一项宾语，指山姆的工作制服。"
       },
       "and": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "和、以及",
         "formStatus": "原形（并列连词）",
-        "collocation": "work uniform and a big blue hat",
+        "collocation": "work uniform and a big blue hat（工作制服和一顶大蓝帽子）",
         "grammarNote": "连接 held up 的两个宾语名词短语。"
       },
       "a": {
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "一顶",
         "formStatus": "不定冠词",
-        "collocation": "a big blue hat",
+        "collocation": "a big blue hat（一顶大蓝帽子）",
         "grammarNote": "泛指一顶放在最上面的大蓝帽子。"
       },
       "big": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "大的",
         "formStatus": "原形（形容词）",
-        "collocation": "big blue hat",
+        "collocation": "big blue hat（大蓝帽子）",
         "grammarNote": "大小形容词排在颜色形容词 blue 之前，修饰 hat。"
       },
       "blue": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "蓝色的",
         "formStatus": "原形（形容词）",
-        "collocation": "big blue hat",
+        "collocation": "big blue hat（大蓝帽子）",
         "grammarNote": "颜色形容词紧挨名词 hat，构成自然的名词短语。"
       },
       "hat": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "帽子",
         "formStatus": "单数可数名词",
-        "collocation": "a big blue hat sitting right on top",
+        "collocation": "a big blue hat sitting right on top（正好顶在最上面的大蓝帽子）",
         "grammarNote": "后接现在分词短语 sitting right on top 作后置定语。"
       },
       "sitting": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "放在、稳稳待在",
         "formStatus": "sit 的现在分词",
-        "collocation": "sitting right on top",
+        "collocation": "sitting right on top（正好放在最上面）",
         "grammarNote": "拟人化描述帽子待在最顶上的位置，作 hat 的后置定语。"
       },
       "right": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "正好、恰好",
         "formStatus": "原形（强调副词）",
-        "collocation": "right on top",
+        "collocation": "right on top（正好在最上面）",
         "grammarNote": "修饰介词短语 on top，强调帽子恰恰就顶在最上头。"
       },
       "on": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "在……上面",
         "formStatus": "原形（介词）",
-        "collocation": "on top",
+        "collocation": "on top（在最上面）",
         "grammarNote": "与名词 top 构成固定短语 on top，表示“在最顶层”。"
       },
       "top": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "顶部、最上面",
         "formStatus": "单数名词（固定短语中）",
-        "collocation": "on top",
+        "collocation": "on top（在最上面）",
         "grammarNote": "在固定介词短语 on top 中不加冠词。"
       }
     },
@@ -32570,98 +32570,98 @@
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "等等、先别急",
         "formStatus": "动词原形（祈使句）",
-        "collocation": "Wait!",
+        "collocation": "Wait!（等等！）",
         "grammarNote": "独立成句的祈使动词，打断当下节奏引起注意。"
       },
       "my": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "我的",
         "formStatus": "形容词性物主代词",
-        "collocation": "My grandma's ring / all my jewellery",
+        "collocation": "My grandma's ring / all my jewellery（我外婆的戒指 / 我的所有首饰）",
         "grammarNote": "在句中两次出现，标明外婆和首饰都与说话人有关。"
       },
       "grandma": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "外婆、奶奶",
         "formStatus": "单数名词（句中为所有格 grandma's）",
-        "collocation": "My grandma's ring",
+        "collocation": "My grandma's ring（我外婆的戒指）",
         "grammarNote": "原文用所有格 grandma's 修饰 ring，指外婆传下来的戒指。"
       },
       "ring": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "戒指",
         "formStatus": "单数可数名词",
-        "collocation": "grandma's ring",
+        "collocation": "grandma's ring（外婆的戒指）",
         "grammarNote": "与 jewellery 并列组成复数概念的主语，故谓语用 go。"
       },
       "and": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "和、还有",
         "formStatus": "原形（并列连词）",
-        "collocation": "My grandma's ring and all my jewellery",
+        "collocation": "My grandma's ring and all my jewellery（我外婆的戒指和所有首饰）",
         "grammarNote": "连接两个名词短语构成并列主语。"
       },
       "all": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "所有的、全部",
         "formStatus": "前位限定词",
-        "collocation": "all my jewellery",
+        "collocation": "all my jewellery（我的所有首饰）",
         "grammarNote": "放在物主代词 my 之前，修饰不可数名词 jewellery。"
       },
       "jewellery": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "首饰、珠宝（英式拼写）",
         "formStatus": "不可数名词",
-        "collocation": "all my jewellery",
+        "collocation": "all my jewellery（我的所有首饰）",
         "grammarNote": "英式拼写 jewellery 表示首饰统称，没有复数形式。"
       },
       "go": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "放进、归置到",
         "formStatus": "动词原形（复数并列主语一般现在时）",
-        "collocation": "go into that side bag",
+        "collocation": "go into that side bag（放进那个侧袋里）",
         "grammarNote": "此处 go into 意为物品“被放进某处”，主语是并列两项所以用原形。"
       },
       "into": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "进入、放到……里面",
         "formStatus": "原形（介词）",
-        "collocation": "go into that side bag",
+        "collocation": "go into that side bag（放进那个侧袋里）",
         "grammarNote": "强调从外到里的收纳去向。"
       },
       "that": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "那个",
         "formStatus": "指示限定词（单数）",
-        "collocation": "that side bag",
+        "collocation": "that side bag（那个侧袋）",
         "grammarNote": "远指或特指玛雅眼看的那一个侧袋。"
       },
       "side": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "侧面、侧边（作定语）",
         "formStatus": "单数名词作定语",
-        "collocation": "side bag",
+        "collocation": "side bag（侧袋）",
         "grammarNote": "名词作定语修饰 bag，表示装在包侧的小袋或随身侧袋。"
       },
       "bag": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "袋子、小包",
         "formStatus": "单数可数名词",
-        "collocation": "that side bag",
+        "collocation": "that side bag（那个侧袋）",
         "grammarNote": "作介词 into 的宾语。"
       },
       "next": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "接下来、下一步",
         "formStatus": "时间顺序副词",
-        "collocation": "go into ... next",
+        "collocation": "go into ... next（接下来放进……）",
         "grammarNote": "置于引语末尾交代收拾的先后顺序。"
       },
       "shouted": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "喊道",
         "formStatus": "shout 的过去式",
-        "collocation": "Maya shouted",
+        "collocation": "Maya shouted（玛雅喊道）",
         "grammarNote": "引语后用一般过去时交代玛雅生怕弄丢首饰的急切。"
       }
     },
@@ -32670,84 +32670,84 @@
         "posInSentence": "代词 (pron.)",
         "meaningInSentence": "我们",
         "formStatus": "人称代词主格（复数）",
-        "collocation": "We are not ready yet",
+        "collocation": "We are not ready yet（我们还没准备好）",
         "grammarNote": "作第一句主语，配复数系动词 are。"
       },
       "are": {
         "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "是、处于……状态",
         "formStatus": "be 的复数一般现在时",
-        "collocation": "We are not ready",
+        "collocation": "We are not ready（我们还没准备好）",
         "grammarNote": "与主语 we 保持一致，后接 not 构成否定。"
       },
       "not": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "不、还没",
         "formStatus": "否定副词",
-        "collocation": "are not ready yet",
+        "collocation": "are not ready yet（还没准备好）",
         "grammarNote": "置于系动词 are 之后，与句尾 yet 配合表“尚未”。"
       },
       "ready": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "准备好的",
         "formStatus": "原形（形容词）",
-        "collocation": "ready yet",
+        "collocation": "ready yet（已准备好）",
         "grammarNote": "作表语，说明大家离出门还差得远。"
       },
       "yet": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "还、尚未",
         "formStatus": "原形（时间副词）",
-        "collocation": "not ready yet",
+        "collocation": "not ready yet（还没准备好）",
         "grammarNote": "用于否定句句尾，强调“到目前为止仍未准备好”。"
       },
       "laughed": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "笑着说",
         "formStatus": "laugh 的过去式",
-        "collocation": "Auntie Rose laughed",
+        "collocation": "Auntie Rose laughed（萝丝阿姨笑着说）",
         "grammarNote": "插在两段引语中间，标明说话人是萝丝阿姨。"
       },
       "thirteen": {
         "posInSentence": "数词 (num.)",
         "meaningInSentence": "十三",
         "formStatus": "基数词",
-        "collocation": "Thirteen minutes gone",
+        "collocation": "Thirteen minutes gone（十三分钟过去了）",
         "grammarNote": "修饰复数名词 minutes，精准报时增加紧迫喜感。"
       },
       "minutes": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "分钟",
         "formStatus": "minute 的复数形式",
-        "collocation": "Thirteen minutes gone",
+        "collocation": "Thirteen minutes gone（十三分钟过去了）",
         "grammarNote": "与 gone 构成省略系动词的口语短句（完整为 Thirteen minutes are gone）。"
       },
       "gone": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "过去了、耗掉了",
         "formStatus": "go 的过去分词作形容词用",
-        "collocation": "minutes gone",
+        "collocation": "minutes gone（过去的分钟）",
         "grammarNote": "形容时间已经流逝，与后半句的 left 形成节奏工整的对照。"
       },
       "fourteen": {
         "posInSentence": "数词 (num.)",
         "meaningInSentence": "十四",
         "formStatus": "基数词",
-        "collocation": "fourteen bags left",
+        "collocation": "fourteen bags left（还剩十四个包）",
         "grammarNote": "与 thirteen 形成“13分钟/14个包”的夸张对比。"
       },
       "bags": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "包、行李袋",
         "formStatus": "bag 的复数形式",
-        "collocation": "fourteen bags left",
+        "collocation": "fourteen bags left（还剩十四个包）",
         "grammarNote": "受数词 fourteen 修饰用复数。"
       },
       "left": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "剩下的、待收拾的",
         "formStatus": "leave 的过去分词作形容词用",
-        "collocation": "fourteen bags left",
+        "collocation": "fourteen bags left（还剩十四个包）",
         "grammarNote": "置于名词 bags 之后作后置定语，省略了 there are。"
       }
     },
@@ -32756,105 +32756,105 @@
         "posInSentence": "代词 (pron.)",
         "meaningInSentence": "没有人、谁也别",
         "formStatus": "复合不定代词",
-        "collocation": "Nobody leaves yet",
+        "collocation": "Nobody leaves yet（先别急着走）",
         "grammarNote": "作主语时语法上视作第三人称单数，因此动词用 leaves。"
       },
       "leaves": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "离开、出发",
         "formStatus": "leave 的第三人称单数",
-        "collocation": "Nobody leaves yet",
+        "collocation": "Nobody leaves yet（先别急着走）",
         "grammarNote": "与单数概念主语 nobody 保持一致，用一般现在时表指令口吻。"
       },
       "yet": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "还、先别",
         "formStatus": "原形（时间副词）",
-        "collocation": "Nobody leaves yet",
+        "collocation": "Nobody leaves yet（先别急着走）",
         "grammarNote": "因主语 nobody 自带否定含义，故句尾自然搭配 yet。"
       },
       "cried": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "喊道、叫嚷",
         "formStatus": "cry 的过去式",
-        "collocation": "Maya cried",
+        "collocation": "Maya cried（玛雅喊道）",
         "grammarNote": "这里指“大声喊出”，而非哭泣，体现玛雅的执着。"
       },
       "our": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "我们的",
         "formStatus": "形容词性物主代词",
-        "collocation": "Our trip",
+        "collocation": "Our trip（我们的旅行）",
         "grammarNote": "修饰 trip，把这趟旅行当成大家的门面。"
       },
       "trip": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "旅行、出行",
         "formStatus": "单数可数名词",
-        "collocation": "Our trip needs ...",
+        "collocation": "Our trip needs ...（出门旅行得有……）",
         "grammarNote": "作主语，拟人化地说“旅行需要时尚感”。"
       },
       "needs": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "需要",
         "formStatus": "need 的第三人称单数",
-        "collocation": "needs good fashion, fresh style, and a clean appearance",
+        "collocation": "needs good fashion, fresh style, and a clean appearance（需要好时尚、新风格和清爽形象）",
         "grammarNote": "主语 our trip 为单数，谓语加 -s，后接三项并列宾语。"
       },
       "good": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "好的、像样的",
         "formStatus": "原形（形容词）",
-        "collocation": "good fashion",
+        "collocation": "good fashion（好时尚）",
         "grammarNote": "修饰不可数名词 fashion，泛指好品味。"
       },
       "fashion": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "时尚感、时尚穿搭",
         "formStatus": "不可数名词",
-        "collocation": "good fashion",
+        "collocation": "good fashion（好时尚）",
         "grammarNote": "抽象含义表“时尚品味”，前面不加不定冠词。"
       },
       "fresh": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "新鲜的、有新意的",
         "formStatus": "原形（形容词）",
-        "collocation": "fresh style",
+        "collocation": "fresh style（新风格）",
         "grammarNote": "修饰 style，强调造型别致亮眼。"
       },
       "style": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "风格、格调",
         "formStatus": "不可数名词（此处泛指）",
-        "collocation": "fresh style",
+        "collocation": "fresh style（新风格）",
         "grammarNote": "并列宾语第二项，指整体穿搭风格。"
       },
       "and": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "以及、和",
         "formStatus": "原形（并列连词）",
-        "collocation": "..., and a clean appearance",
+        "collocation": "..., and a clean appearance（还有清爽的形象）",
         "grammarNote": "连接三项并列宾语的最后一项。"
       },
       "a": {
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "一个（种）",
         "formStatus": "不定冠词",
-        "collocation": "a clean appearance",
+        "collocation": "a clean appearance（清爽的形象）",
         "grammarNote": "单数可数用法“a + 形容词 + appearance”，强调一种清爽的外表。"
       },
       "clean": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "整洁的、清爽的",
         "formStatus": "原形（形容词）",
-        "collocation": "a clean appearance",
+        "collocation": "a clean appearance（清爽的形象）",
         "grammarNote": "修饰 appearance，形容外表利落干净。"
       },
       "appearance": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "外表、形象",
         "formStatus": "单数可数名词",
-        "collocation": "a clean appearance",
+        "collocation": "a clean appearance（清爽的形象）",
         "grammarNote": "指人的整体仪容形象，受 a clean 修饰。"
       }
     },
@@ -32863,84 +32863,84 @@
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "让、拉着（某人做某事）",
         "formStatus": "make 的过去式",
-        "collocation": "made tall Sam walk",
+        "collocation": "made tall Sam walk（让高个子山姆走步）",
         "grammarNote": "使役动词结构 make sb. do sth.，后接省 to 不定式 walk。"
       },
       "tall": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "高个子的",
         "formStatus": "原形（形容词）",
-        "collocation": "tall Sam",
+        "collocation": "tall Sam（高个子山姆）",
         "grammarNote": "专名前直接加形容词修饰，顺便交代山姆身材高大像模特。"
       },
       "walk": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "走步、走秀",
         "formStatus": "动词原形（宾语补足语）",
-        "collocation": "made tall Sam walk like a model",
+        "collocation": "made tall Sam walk like a model（拉高个子山姆学模特走步）",
         "grammarNote": "受使役动词 made 支配，此处必须用不带 to 的动词原形。"
       },
       "like": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "像……一样",
         "formStatus": "原形（介词）",
-        "collocation": "like a model",
+        "collocation": "like a model（像模特一样）",
         "grammarNote": "作方式状语，比喻山姆走猫步的样子。"
       },
       "a": {
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "一位、一个",
         "formStatus": "不定冠词",
-        "collocation": "a model",
+        "collocation": "a model（一位模特）",
         "grammarNote": "泛指一名模特，后接单数可数名词 model。"
       },
       "model": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "模特",
         "formStatus": "单数可数名词",
-        "collocation": "like a model",
+        "collocation": "like a model（像模特一样）",
         "grammarNote": "作介词 like 的宾语，这里是时装模特的意思。"
       },
       "and": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "于是、就",
         "formStatus": "原形（并列连词）",
-        "collocation": "..., and he asked",
+        "collocation": "..., and he asked（于是他问）",
         "grammarNote": "连接两个主谓完整的分句，表达顺承反应。"
       },
       "he": {
         "posInSentence": "代词 (pron.)",
         "meaningInSentence": "他",
         "formStatus": "人称代词主格（单数）",
-        "collocation": "he asked",
+        "collocation": "he asked（他问）",
         "grammarNote": "回指前面提到的 Sam。"
       },
       "asked": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "问",
         "formStatus": "ask 的过去式",
-        "collocation": "he asked, \"...\"",
+        "collocation": "he asked, \"...\"（他问道）",
         "grammarNote": "引出山姆哭笑不得的反问。"
       },
       "are": {
         "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "是",
         "formStatus": "be 的一般现在时（提前构成疑问）",
-        "collocation": "Are you crazy?",
+        "collocation": "Are you crazy?（你疯了吗？）",
         "grammarNote": "系动词提前到主语 you 之前构成一般疑问句。"
       },
       "you": {
         "posInSentence": "代词 (pron.)",
         "meaningInSentence": "你",
         "formStatus": "人称代词主格（单数）",
-        "collocation": "Are you crazy?",
+        "collocation": "Are you crazy?（你疯了吗？）",
         "grammarNote": "指代正指挥他走猫步的玛雅。"
       },
       "crazy": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "疯了的、发神经的",
         "formStatus": "原形（形容词）",
-        "collocation": "Are you crazy?",
+        "collocation": "Are you crazy?（你疯了吗？）",
         "grammarNote": "作表语，口语中常用来轻松吐槽对方脑洞太夸张。"
       }
     },
@@ -32949,84 +32949,84 @@
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "那个",
         "formStatus": "指示限定词（单数）",
-        "collocation": "That pattern",
+        "collocation": "That pattern（那个图案）",
         "grammarNote": "指示眼前这件衣服上的花纹图案。"
       },
       "pattern": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "图案、花纹",
         "formStatus": "单数可数名词",
-        "collocation": "That pattern is fun",
+        "collocation": "That pattern is fun（那个图案挺好玩）",
         "grammarNote": "作第一分句主语，单数配系动词 is。"
       },
       "is": {
         "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "是",
         "formStatus": "be 的第三人称单数现在时",
-        "collocation": "is fun / is wrong",
+        "collocation": "is fun / is wrong（挺好玩 / 不对）",
         "grammarNote": "分别连接 pattern–fun 与 size–wrong 两组主表关系。"
       },
       "fun": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "有趣的、好玩的",
         "formStatus": "原形（形容词用法）",
-        "collocation": "pattern is fun",
+        "collocation": "pattern is fun（图案好玩）",
         "grammarNote": "口语中 fun 常用作表语形容词，表示令人开心好玩。"
       },
       "yet": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "可是、然而",
         "formStatus": "原形（转折连词）",
-        "collocation": "..., yet the material feels thin",
+        "collocation": "..., yet the material feels thin（但面料摸起来薄）",
         "grammarNote": "区别于 s13/s14 的副词“还”，此处置于分句间作转折连词，等价于 but。"
       },
       "the": {
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "这（块/个）",
         "formStatus": "定冠词",
-        "collocation": "the material / the size",
+        "collocation": "the material / the size（面料 / 尺码）",
         "grammarNote": "特指刚才讨论的这件衣服所对应的面料和尺码。"
       },
       "material": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "面料、布料",
         "formStatus": "不可数/单数名词",
-        "collocation": "the material feels thin",
+        "collocation": "the material feels thin（面料感觉太薄）",
         "grammarNote": "作转折分句的主语，指衣物的材质。"
       },
       "feels": {
         "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "摸起来、手感",
         "formStatus": "feel 的第三人称单数",
-        "collocation": "feels thin",
+        "collocation": "feels thin（摸起来薄）",
         "grammarNote": "感官系动词，后接形容词 thin 说明触感偏薄。"
       },
       "thin": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "薄的",
         "formStatus": "原形（形容词）",
-        "collocation": "feels thin",
+        "collocation": "feels thin（摸起来薄）",
         "grammarNote": "作表语，描述布料单薄。"
       },
       "and": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "而且、并且",
         "formStatus": "原形（并列连词）",
-        "collocation": "..., and the size is wrong",
+        "collocation": "..., and the size is wrong（而且尺码不对）",
         "grammarNote": "继续补充这件衣服的另一个缺点。"
       },
       "size": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "尺码、号型",
         "formStatus": "单数可数名词",
-        "collocation": "the size is wrong",
+        "collocation": "the size is wrong（尺码不对）",
         "grammarNote": "作最后一个分句的主语，单数配 is。"
       },
       "wrong": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "不对的、不合身的",
         "formStatus": "原形（形容词）",
-        "collocation": "the size is wrong",
+        "collocation": "the size is wrong（尺码不对）",
         "grammarNote": "作表语，说明尺码不合适。"
       }
     },
@@ -33035,98 +33035,98 @@
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "那个",
         "formStatus": "指示限定词（单数）",
-        "collocation": "That bag",
+        "collocation": "That bag（那个包）",
         "grammarNote": "指代玛雅正在打量的那只包。"
       },
       "bag": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "包、袋子",
         "formStatus": "单数可数名词",
-        "collocation": "That bag is a square",
+        "collocation": "That bag is a square（那个包是方的）",
         "grammarNote": "作引语主语，单数配系动词 is。"
       },
       "is": {
         "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "是",
         "formStatus": "be 的第三人称单数现在时",
-        "collocation": "is a square, not a circle",
+        "collocation": "is a square, not a circle（是方的不是圆的）",
         "grammarNote": "连接主语与表语名词，点明包的轮廓形状。"
       },
       "a": {
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "一个",
         "formStatus": "不定冠词",
-        "collocation": "a square / a circle",
+        "collocation": "a square / a circle（方形 / 圆形）",
         "grammarNote": "分别修饰单数可数名词 square 和 circle。"
       },
       "square": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "正方形、方形物",
         "formStatus": "单数可数名词",
-        "collocation": "is a square",
+        "collocation": "is a square（是方的）",
         "grammarNote": "此处作名词表语，而不是形容词“方的”。"
       },
       "not": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "不是",
         "formStatus": "否定副词",
-        "collocation": "not a circle",
+        "collocation": "not a circle（不是圆的）",
         "grammarNote": "引出对比否定项，突出形状特征。"
       },
       "circle": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "圆形、圆",
         "formStatus": "单数可数名词",
-        "collocation": "not a circle",
+        "collocation": "not a circle（不是圆的）",
         "grammarNote": "与 square 对比，强调包不是圆款的。"
       },
       "said": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "说",
         "formStatus": "say 的过去式",
-        "collocation": "Maya said, turning round ...",
+        "collocation": "Maya said, turning round ...（玛雅说着转过身……）",
         "grammarNote": "主句谓语动词，后接现在分词短语交代伴随动作。"
       },
       "turning": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "转过身",
         "formStatus": "turn 的现在分词",
-        "collocation": "turning round",
+        "collocation": "turning round（转过身）",
         "grammarNote": "现在分词作伴随状语，与 said 同时发生。"
       },
       "round": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "转身、掉转（英式常用）",
         "formStatus": "原形（副词）",
-        "collocation": "turning round",
+        "collocation": "turning round（转过身）",
         "grammarNote": "与 turning 搭配表示“转过身来”，英式英语多用 round。"
       },
       "to": {
-        "posInSentence": "介词 (prep.)",
+        "posInSentence": "不定式符号 (inf.)",
         "meaningInSentence": "（不定式标记，表目的）",
-        "formStatus": "不定式符号（借用介词类标注）",
-        "collocation": "to check its shape",
+        "formStatus": "不定式符号，接动词原形 check",
+        "collocation": "to check its shape（去检查它的形状）",
         "grammarNote": "此处实际用作动词不定式标记，引出 to check 作目的状语。"
       },
       "check": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "检查、查看",
         "formStatus": "动词原形（不定式结构中）",
-        "collocation": "to check its shape",
+        "collocation": "to check its shape（去检查它的形状）",
         "grammarNote": "与 to 构成不定式，说明转身的目的是查看包型。"
       },
       "its": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "它的",
         "formStatus": "形容词性物主代词",
-        "collocation": "its shape",
+        "collocation": "its shape（它的形状）",
         "grammarNote": "回指前面的 bag，注意不加撇号。"
       },
       "shape": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "形状、外形",
         "formStatus": "单数可数名词",
-        "collocation": "its shape",
+        "collocation": "its shape（它的形状）",
         "grammarNote": "作 check 的宾语，概括上文提到的 square 与 circle。"
       }
     },
@@ -33135,77 +33135,77 @@
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "试试、试戴",
         "formStatus": "动词原形（祈使句）",
-        "collocation": "Try a gold watch and a silver watch",
+        "collocation": "Try a gold watch and a silver watch（试试戴金表和银表）",
         "grammarNote": "祈使句开头用动词原形，体现玛雅兴冲冲地出主意。"
       },
       "a": {
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "一块",
         "formStatus": "不定冠词",
-        "collocation": "a gold watch / a silver watch",
+        "collocation": "a gold watch / a silver watch（一块金表 / 一块银表）",
         "grammarNote": "分别修饰单数可数名词 watch，泛指金表和银表各一块。"
       },
       "gold": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "金色的、金质的",
         "formStatus": "原形（名词也可作形容词用）",
-        "collocation": "a gold watch",
+        "collocation": "a gold watch（一块金表）",
         "grammarNote": "前置修饰 watch，说明手表材质与色泽。"
       },
       "watch": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "手表",
         "formStatus": "单数可数名词",
-        "collocation": "gold watch / silver watch",
+        "collocation": "gold watch / silver watch（金表 / 银表）",
         "grammarNote": "句中两次作为宾语中心词，指饰品手表。"
       },
       "and": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "和、配一块",
         "formStatus": "原形（并列连词）",
-        "collocation": "a gold watch and a silver watch",
+        "collocation": "a gold watch and a silver watch（一块金表和一块银表）",
         "grammarNote": "并列两块风格不同的手表供试戴。"
       },
       "silver": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "银色的、银质的",
         "formStatus": "原形（形容词用法）",
-        "collocation": "a silver watch",
+        "collocation": "a silver watch（一块银表）",
         "grammarNote": "与前面的 gold 对偶，修饰第二块手表。"
       },
       "oh": {
         "posInSentence": "感叹词 (int.)",
         "meaningInSentence": "哇、哦",
         "formStatus": "感叹词",
-        "collocation": "Oh, both look lovely",
+        "collocation": "Oh, both look lovely（哇，两块都好可爱）",
         "grammarNote": "独立置句首，表达看见试戴效果后的惊喜。"
       },
       "both": {
         "posInSentence": "代词 (pron.)",
         "meaningInSentence": "两块都",
         "formStatus": "不定代词",
-        "collocation": "both look lovely",
+        "collocation": "both look lovely（两块看起来都好看）",
         "grammarNote": "作复数主语，回指金表和银表，后接动词原形 look。"
       },
       "look": {
         "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "看起来",
         "formStatus": "动词原形（复数主语一般现在时）",
-        "collocation": "look lovely",
+        "collocation": "look lovely（看起来很可爱）",
         "grammarNote": "感官系动词，后接形容词 lovely 作表语。"
       },
       "lovely": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "可爱的、好看的",
         "formStatus": "以 -ly 结尾的形容词",
-        "collocation": "both look lovely",
+        "collocation": "both look lovely（两块看起来都好看）",
         "grammarNote": "虽以 -ly 结尾却是形容词，不能误判为副词。"
       },
       "smiled": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "笑着说",
         "formStatus": "smile 的过去式",
-        "collocation": "Maya smiled",
+        "collocation": "Maya smiled（玛雅笑着说）",
         "grammarNote": "引语结束后用一般过去时交代说话人及神态。"
       }
     },
@@ -33214,84 +33214,84 @@
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "想象一下",
         "formStatus": "动词原形（祈使句）",
-        "collocation": "Imagine if ...",
+        "collocation": "Imagine if ...（想象一下要是……）",
         "grammarNote": "祈使句开头，引导大家脑补一个搞笑场景。"
       },
       "if": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "如果、假如",
         "formStatus": "原形（连词）",
-        "collocation": "Imagine if Sam woke up ...",
+        "collocation": "Imagine if Sam woke up ...（想象山姆醒来要是……）",
         "grammarNote": "引导假设条件从句，后接过去式 woke 强化纯属想象的语气。"
       },
       "woke": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "醒来（假设语气）",
         "formStatus": "wake 的过去式（表虚拟假设）",
-        "collocation": "woke up with ...",
+        "collocation": "woke up with ...（一觉醒来长着……）",
         "grammarNote": "配合 Imagine if 用过去式表示不真实的搞笑设想。"
       },
       "up": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "醒来（固定小品词）",
         "formStatus": "原形（副词小品词）",
-        "collocation": "woke up",
+        "collocation": "woke up（醒来）",
         "grammarNote": "与 woke 组成固定短语动词 wake up，意为“睡醒”。"
       },
       "with": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "带着、长着",
         "formStatus": "原形（介词）",
-        "collocation": "with pretty blonde and curly hair",
+        "collocation": "with pretty blonde and curly hair（顶着漂亮的金色卷发）",
         "grammarNote": "引出伴随特征，描绘醒来后多出的一头卷发。"
       },
       "pretty": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "漂亮的",
         "formStatus": "原形（形容词）",
-        "collocation": "pretty blonde and curly hair",
+        "collocation": "pretty blonde and curly hair（漂亮的金色卷发）",
         "grammarNote": "主观评价词放最前，修饰后面的发型描写。"
       },
       "blonde": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "金色的（尤指头发）",
         "formStatus": "原形（形容词）",
-        "collocation": "blonde and curly hair",
+        "collocation": "blonde and curly hair（金色卷发）",
         "grammarNote": "与 curly 由 and 并列，共同修饰不可数名词 hair。"
       },
       "and": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "又、而且",
         "formStatus": "原形（并列连词）",
-        "collocation": "blonde and curly",
+        "collocation": "blonde and curly（金色又卷曲）",
         "grammarNote": "连接两个描述发色与发质的形容词。"
       },
       "curly": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "卷曲的",
         "formStatus": "原形（形容词）",
-        "collocation": "curly hair",
+        "collocation": "curly hair（卷发）",
         "grammarNote": "描述头发的形态，与 blonde 并列前置。"
       },
       "hair": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "头发",
         "formStatus": "不可数名词",
-        "collocation": "blonde and curly hair",
+        "collocation": "blonde and curly hair（金色卷发）",
         "grammarNote": "指一头头发时为不可数名词，前不加不定冠词 a。"
       },
       "laughed": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "大笑",
         "formStatus": "laugh 的过去式",
-        "collocation": "laughed loudly",
+        "collocation": "laughed loudly（大声笑了起来）",
         "grammarNote": "一般过去时叙事动词，交代玛雅被自己的脑洞逗乐。"
       },
       "loudly": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "大声地",
         "formStatus": "loud 派生的副词",
-        "collocation": "laughed loudly",
+        "collocation": "laughed loudly（大声笑了起来）",
         "grammarNote": "方式副词修饰动词 laughed，突出笑声爽朗。"
       }
     },
@@ -33300,91 +33300,91 @@
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "摆出、装出",
         "formStatus": "put 的过去式（与原形同形）",
-        "collocation": "put on a serious expression",
+        "collocation": "put on a serious expression（摆出认真的表情）",
         "grammarNote": "短语 put on 在此引申为“故意摆出某种表情”。"
       },
       "on": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "戴上、摆上（固定搭配）",
         "formStatus": "原形（副词小品词）",
-        "collocation": "put on",
+        "collocation": "put on（摆出；露出）",
         "grammarNote": "与 put 组成固定及物短语动词，后接宾语 a serious expression。"
       },
       "a": {
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "一副",
         "formStatus": "不定冠词",
-        "collocation": "a serious expression",
+        "collocation": "a serious expression（一副认真的表情）",
         "grammarNote": "修饰单数可数名词 expression，指他此刻装出的那副神态。"
       },
       "serious": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "严肃的、认真的",
         "formStatus": "原形（形容词）",
-        "collocation": "serious expression",
+        "collocation": "serious expression（认真的表情）",
         "grammarNote": "修饰 expression，与后面的反问形成一本正经的搞笑感。"
       },
       "expression": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "表情、神情",
         "formStatus": "单数可数名词",
-        "collocation": "a serious expression",
+        "collocation": "a serious expression（一副认真的表情）",
         "grammarNote": "作 put on 的宾语，指面部表情。"
       },
       "and": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "并、然后",
         "formStatus": "原形（并列连词）",
-        "collocation": "put on ... and asked",
+        "collocation": "put on ... and asked（摆出……并问）",
         "grammarNote": "连接“摆表情”和“发问”两个连续动作。"
       },
       "asked": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "问道",
         "formStatus": "ask 的过去式",
-        "collocation": "and asked, \"...\"",
+        "collocation": "and asked, \"...\"（并问道）",
         "grammarNote": "一般过去时动词，引出山姆配合演出的一问。"
       },
       "do": {
         "posInSentence": "助动词 (aux.)",
         "meaningInSentence": "（构成疑问句，无实义）",
         "formStatus": "一般现在时助动词",
-        "collocation": "Do I look ...?",
+        "collocation": "Do I look ...?（我看起来……吗？）",
         "grammarNote": "置于主语 I 前构成一般疑问句，配合系动词 look。"
       },
       "i": {
         "posInSentence": "代词 (pron.)",
         "meaningInSentence": "我",
         "formStatus": "人称代词主格（单数）",
-        "collocation": "Do I look",
+        "collocation": "Do I look（我看起来）",
         "grammarNote": "在英语中无论位于句中何处均需大写，指说话人山姆。"
       },
       "look": {
         "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "看起来",
         "formStatus": "动词原形",
-        "collocation": "look attractive and beautiful",
+        "collocation": "look attractive and beautiful（看起来迷人又漂亮）",
         "grammarNote": "感官系动词，受助动词 do 控制用原形，后接形容词表语。"
       },
       "attractive": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "迷人的、有吸引力的",
         "formStatus": "原形（形容词）",
-        "collocation": "attractive and beautiful",
+        "collocation": "attractive and beautiful（迷人又漂亮）",
         "grammarNote": "与 beautiful 并列作表语，刻意用夸张的赞美词自夸。"
       },
       "beautiful": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "漂亮的、美丽的",
         "formStatus": "原形（形容词）",
-        "collocation": "attractive and beautiful",
+        "collocation": "attractive and beautiful（迷人又漂亮）",
         "grammarNote": "并列形容词表语的第二项，与山姆的大个子形象制造反差。"
       },
       "now": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "现在、这会儿",
         "formStatus": "时间副词",
-        "collocation": "look ... now",
+        "collocation": "look ... now（现在看起来……）",
         "grammarNote": "置于句尾作时间状语，指刚才试造型之后。"
       }
     },
@@ -33393,91 +33393,91 @@
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "问道",
         "formStatus": "ask 的过去式",
-        "collocation": "Lin asked, \"...\"",
+        "collocation": "Lin asked, \"...\"（林小川问道）",
         "grammarNote": "一般过去时谓语动词，引出林小川的灵魂拷问。"
       },
       "is": {
         "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "是",
         "formStatus": "be 的第三人称单数现在时",
-        "collocation": "Is this trip formal or informal?",
+        "collocation": "Is this trip formal or informal?（这趟出行是正式还是休闲？）",
         "grammarNote": "提前置于主语 this trip 之前，构成选择疑问句。"
       },
       "this": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "这趟",
         "formStatus": "指示限定词（单数）",
-        "collocation": "this trip",
+        "collocation": "this trip（这趟出行）",
         "grammarNote": "近指即将开始的这一次旅行。"
       },
       "trip": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "旅行、出行",
         "formStatus": "单数可数名词",
-        "collocation": "this trip",
+        "collocation": "this trip（这趟出行）",
         "grammarNote": "作选择疑问句主语，单数配 is。"
       },
       "formal": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "正式的",
         "formStatus": "原形（形容词）",
-        "collocation": "formal or informal",
+        "collocation": "formal or informal（正式还是休闲）",
         "grammarNote": "表语形容词，与反义词 informal 形成二选一。"
       },
       "or": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "还是",
         "formStatus": "原形（选择连词）",
-        "collocation": "formal or informal",
+        "collocation": "formal or informal（正式还是休闲）",
         "grammarNote": "连接两个对立选项构成选择疑问句。"
       },
       "informal": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "非正式的、休闲的",
         "formStatus": "formal 加否定前缀 in-",
-        "collocation": "formal or informal",
+        "collocation": "formal or informal（正式还是休闲）",
         "grammarNote": "通过前缀 in- 构成反义形容词，表示随意休闲。"
       },
       "please": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "请、求求你们",
         "formStatus": "礼貌请求副词",
-        "collocation": "Please give me",
+        "collocation": "Please give me（请给我）",
         "grammarNote": "置于祈使句句首，柔化请求语气又带点无奈。"
       },
       "give": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "给",
         "formStatus": "动词原形（祈使句）",
-        "collocation": "give me one fair answer",
+        "collocation": "give me one fair answer（给我一个公道回答）",
         "grammarNote": "双宾语结构 give sb. sth.，先接人 me，再接物 one fair answer。"
       },
       "me": {
         "posInSentence": "代词 (pron.)",
         "meaningInSentence": "我",
         "formStatus": "人称代词宾格（单数）",
-        "collocation": "give me",
+        "collocation": "give me（给我）",
         "grammarNote": "作动词 give 的间接宾语。"
       },
       "one": {
         "posInSentence": "数词 (num.)",
         "meaningInSentence": "一个",
         "formStatus": "基数词",
-        "collocation": "one fair answer",
+        "collocation": "one fair answer（一个公道回答）",
         "grammarNote": "强调“只需给一个准话”。"
       },
       "fair": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "公道的、合理的",
         "formStatus": "原形（形容词）",
-        "collocation": "one fair answer",
+        "collocation": "one fair answer（一个公道回答）",
         "grammarNote": "修饰 answer，希望得到靠谱公允的答复。"
       },
       "answer": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "答案、答复",
         "formStatus": "单数可数名词",
-        "collocation": "one fair answer",
+        "collocation": "one fair answer（一个公道回答）",
         "grammarNote": "作 give 的直接宾语。"
       }
     },
@@ -33486,77 +33486,77 @@
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "一件",
         "formStatus": "不定冠词（元音音素前）",
-        "collocation": "An amazing jacket!",
+        "collocation": "An amazing jacket!（这夹克太绝了！）",
         "grammarNote": "因后面的 amazing 以元音音素开头，故用 an 而非 a。"
       },
       "amazing": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "太绝的、令人惊叹的",
         "formStatus": "原形（-ing 形容词）",
-        "collocation": "An amazing jacket",
+        "collocation": "An amazing jacket（一件绝妙的夹克）",
         "grammarNote": "描述物品令人惊艳，修饰名词 jacket。"
       },
       "jacket": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "夹克、短外套",
         "formStatus": "单数可数名词",
-        "collocation": "An amazing jacket!",
+        "collocation": "An amazing jacket!（这夹克太绝了！）",
         "grammarNote": "感叹名词短语，省略了 That is。"
       },
       "called": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "叫道、喊道",
         "formStatus": "call 的过去式",
-        "collocation": "Maya called",
+        "collocation": "Maya called（玛雅叫道）",
         "grammarNote": "一般过去时叙事动词，写出热闹接话的氛围。"
       },
       "brilliant": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "极好的、绝妙的（英式常用）",
         "formStatus": "原形（形容词）",
-        "collocation": "Brilliant plan!",
+        "collocation": "Brilliant plan!（主意太棒了！）",
         "grammarNote": "英式口语高频赞美词，修饰 plan。"
       },
       "plan": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "主意、计划",
         "formStatus": "单数可数名词",
-        "collocation": "Brilliant plan!",
+        "collocation": "Brilliant plan!（主意太棒了！）",
         "grammarNote": "感叹省略句，口语中常省去冠词和谓语 That's a。"
       },
       "added": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "补充道、附和道",
         "formStatus": "add 的过去式",
-        "collocation": "Sam added",
+        "collocation": "Sam added（山姆补充说）",
         "grammarNote": "接在别人发言后使用 add，表示顺势接话补充。"
       },
       "and": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "还有、而且",
         "formStatus": "原形（并列连词）",
-        "collocation": "And excellent coffee!",
+        "collocation": "And excellent coffee!（还有超赞的咖啡！）",
         "grammarNote": "放在句首承接前面两句夸赞，制造三人接龙的喜剧感。"
       },
       "excellent": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "极棒的、上佳的",
         "formStatus": "原形（形容词）",
-        "collocation": "excellent coffee",
+        "collocation": "excellent coffee（香极了的咖啡）",
         "grammarNote": "形容品质极佳，修饰不可数名词 coffee。"
       },
       "coffee": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "咖啡",
         "formStatus": "不可数名词",
-        "collocation": "excellent coffee",
+        "collocation": "excellent coffee（香极了的咖啡）",
         "grammarNote": "表示饮品咖啡，一般为不可数名词，前不加冠词。"
       },
       "smiled": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "笑着接话",
         "formStatus": "smile 的过去式",
-        "collocation": "smiled Auntie Rose",
+        "collocation": "smiled Auntie Rose（萝丝阿姨笑着说）",
         "grammarNote": "在直接引语后构成动词在前的倒装语序（smiled Auntie Rose），常见于叙事写作。"
       }
     },
@@ -33565,77 +33565,77 @@
         "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "是",
         "formStatus": "be 的第三人称单数现在时",
-        "collocation": "Maya is creative",
+        "collocation": "Maya is creative（玛雅很有创意）",
         "grammarNote": "与单数主语 Maya 一致，后接形容词 creative。"
       },
       "creative": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "有创意的",
         "formStatus": "原形（形容词）",
-        "collocation": "is creative",
+        "collocation": "is creative（有创意）",
         "grammarNote": "作表语，夸玛雅穿搭点子多。"
       },
       "and": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "而且、并且",
         "formStatus": "原形（并列连词）",
-        "collocation": "Maya is creative and you are clever",
+        "collocation": "Maya is creative and you are clever（玛雅有创意而你很聪明）",
         "grammarNote": "连接两个并列夸赞分句。"
       },
       "you": {
         "posInSentence": "代词 (pron.)",
         "meaningInSentence": "您、你",
         "formStatus": "人称代词主格",
-        "collocation": "you are clever, Auntie Rose",
+        "collocation": "you are clever, Auntie Rose（萝丝阿姨你很聪明）",
         "grammarNote": "指代紧跟其后呼语里的萝丝阿姨，动词固定配 are。"
       },
       "are": {
         "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "是",
         "formStatus": "be 的一般现在时（搭配 you）",
-        "collocation": "you are clever",
+        "collocation": "you are clever（你很聪明）",
         "grammarNote": "与主语 you 配套使用的系动词。"
       },
       "clever": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "聪明的、机灵的",
         "formStatus": "原形（形容词）",
-        "collocation": "are clever",
+        "collocation": "are clever（很聪明）",
         "grammarNote": "作表语，与前面的 creative 呼应。"
       },
       "so": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "所以、那",
         "formStatus": "原形（并列连词）",
-        "collocation": "..., so let's be careful packing",
+        "collocation": "..., so let's be careful packing（所以咱们打包时小心点）",
         "grammarNote": "引出结论建议，顺理成章转入提醒大家小心打包。"
       },
       "let's": {
         "posInSentence": "动词短语 (v.)",
         "meaningInSentence": "咱们……吧",
         "formStatus": "let us 的缩写形式",
-        "collocation": "let's be careful",
+        "collocation": "let's be careful（咱们小心点）",
         "grammarNote": "用于提出共同行动建议，后面必须接动词原形 be。"
       },
       "be": {
         "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "保持、变得",
         "formStatus": "动词原形",
-        "collocation": "be careful",
+        "collocation": "be careful（小心；仔细）",
         "grammarNote": "位于 let's 后用原形，与形容词 careful 构成系表结构。"
       },
       "careful": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "仔细的、小心的",
         "formStatus": "原形（形容词）",
-        "collocation": "be careful packing",
+        "collocation": "be careful packing（打包时仔细点）",
         "grammarNote": "be careful (when) doing sth. 结构，提示在某件事上加倍留意。"
       },
       "packing": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "打包（的时候）",
         "formStatus": "pack 的现在分词/动名词",
-        "collocation": "be careful packing",
+        "collocation": "be careful packing（打包时仔细点）",
         "grammarNote": "省略了介词/连词，直接跟在 careful 后表示“打包时”。"
       }
     },
@@ -33644,98 +33644,98 @@
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "打包、装好",
         "formStatus": "动词原形（祈使句）",
-        "collocation": "Pack it carefully",
+        "collocation": "Pack it carefully（仔细装好它）",
         "grammarNote": "祈使句用原形，直接对山姆发出叮嘱。"
       },
       "it": {
         "posInSentence": "代词 (pron.)",
         "meaningInSentence": "它",
         "formStatus": "人称代词宾格（单数）",
-        "collocation": "Pack it carefully",
+        "collocation": "Pack it carefully（仔细装好它）",
         "grammarNote": "作动词 pack 的宾语，代指眼前那件待装的衣服或包。"
       },
       "carefully": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "仔细地、小心地",
         "formStatus": "careful 派生的副词",
-        "collocation": "Pack it carefully",
+        "collocation": "Pack it carefully（仔细装好它）",
         "grammarNote": "对比 s23 的形容词 careful，这里修饰动作动词 pack 必须用副词。"
       },
       "be": {
         "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "要、保持",
         "formStatus": "动词原形（祈使句）",
-        "collocation": "Be polite to my nice clothes",
+        "collocation": "Be polite to my nice clothes（对我漂亮衣服客气点）",
         "grammarNote": "形容词作祈使句中心词时，句首须加 Be。"
       },
       "polite": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "客气的、温柔有礼的",
         "formStatus": "原形（形容词）",
-        "collocation": "Be polite to ...",
+        "collocation": "Be polite to ...（对……客气礼貌）",
         "grammarNote": "固定搭配 be polite to sb./sth.，此处拟人化地把衣服当人来呵护。"
       },
       "to": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "对、朝向",
         "formStatus": "原形（介词）",
-        "collocation": "polite to my nice clothes",
+        "collocation": "polite to my nice clothes（对我漂亮衣服客气）",
         "grammarNote": "与形容词 polite 固定搭配，引出礼貌对待的对象。"
       },
       "my": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "我的",
         "formStatus": "形容词性物主代词",
-        "collocation": "my nice clothes",
+        "collocation": "my nice clothes（我的漂亮衣服）",
         "grammarNote": "修饰 nice clothes，表达说话人对衣服的宝贝程度。"
       },
       "nice": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "漂亮的、好好的",
         "formStatus": "原形（形容词）",
-        "collocation": "nice clothes",
+        "collocation": "nice clothes（漂亮衣服）",
         "grammarNote": "作定语修饰复数名词 clothes。"
       },
       "clothes": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "衣服",
         "formStatus": "常用复数名词",
-        "collocation": "my nice clothes",
+        "collocation": "my nice clothes（我的漂亮衣服）",
         "grammarNote": "作介词 to 的宾语。"
       },
       "and": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "并且、别再",
         "formStatus": "原形（并列连词）",
-        "collocation": "Be polite ..., and stop being so rude",
+        "collocation": "Be polite ..., and stop being so rude（客气点……别这么粗鲁）",
         "grammarNote": "连接前后两个祈使分句，一正一反提出要求。"
       },
       "stop": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "停止、别再",
         "formStatus": "动词原形（祈使句）",
-        "collocation": "stop being so rude",
+        "collocation": "stop being so rude（别这么粗鲁）",
         "grammarNote": "stop doing sth. 表示“停止正在做的行为”，故后接动名词 being。"
       },
       "being": {
         "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "变得、表现得",
         "formStatus": "be 的动名词形式",
-        "collocation": "stop being so rude",
+        "collocation": "stop being so rude（别这么粗鲁）",
         "grammarNote": "作 stop 的宾语，表示此刻正持续的“粗鲁态度”，后接形容词 rude。"
       },
       "so": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "这么、那么",
         "formStatus": "程度副词",
-        "collocation": "so rude",
+        "collocation": "so rude（这么粗鲁）",
         "grammarNote": "不同于 s23 的连词“所以”，此处修饰形容词 rude 强化程度。"
       },
       "rude": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "粗鲁的、没礼貌的",
         "formStatus": "原形（形容词）",
-        "collocation": "being so rude",
+        "collocation": "being so rude（表现得这么粗鲁）",
         "grammarNote": "与前文 polite 反义呼应，幽默形容山姆下手没轻重。"
       }
     },
@@ -33744,91 +33744,91 @@
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "笑着说",
         "formStatus": "smile 的过去式",
-        "collocation": "Sam smiled, \"...\"",
+        "collocation": "Sam smiled, \"...\"（山姆笑着说）",
         "grammarNote": "一般过去时叙事动词，表现山姆好脾气地自辩。"
       },
       "i": {
         "posInSentence": "代词 (pron.)",
         "meaningInSentence": "我",
         "formStatus": "人称代词主格（单数）",
-        "collocation": "I am / I just need",
+        "collocation": "I am / I just need（我是 / 我只需要）",
         "grammarNote": "两句均由第一人称 I 作主语，始终大写。"
       },
       "am": {
         "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "是",
         "formStatus": "be 的第一人称单数现在时",
-        "collocation": "I am not lazy or stupid",
+        "collocation": "I am not lazy or stupid（我既不懒也不笨）",
         "grammarNote": "专属搭配主语 I 的系动词，后接 not 构成否定。"
       },
       "not": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "不、既不",
         "formStatus": "否定副词",
-        "collocation": "not lazy or stupid",
+        "collocation": "not lazy or stupid（不懒也不笨）",
         "grammarNote": "否定其后由 or 连接的两项形容词，译作“既不……也不……”。"
       },
       "lazy": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "懒惰的",
         "formStatus": "原形（形容词）",
-        "collocation": "not lazy or stupid",
+        "collocation": "not lazy or stupid（不懒也不笨）",
         "grammarNote": "与 stupid 并列作表语，构成否定列举。"
       },
       "or": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "也不、或者",
         "formStatus": "原形（并列连词）",
-        "collocation": "not lazy or stupid",
+        "collocation": "not lazy or stupid（不懒也不笨）",
         "grammarNote": "在否定句中连接并列成分须用 or 而非 and，表示“两者都不”。"
       },
       "stupid": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "笨的、傻的",
         "formStatus": "原形（形容词）",
-        "collocation": "not lazy or stupid",
+        "collocation": "not lazy or stupid（不懒也不笨）",
         "grammarNote": "表语形容词第二项，与 lazy 呼应山姆的轻松自嘲。"
       },
       "just": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "只是、仅仅",
         "formStatus": "原形（范围副词）",
-        "collocation": "just need some good luck",
+        "collocation": "just need some good luck（只需要一点好运气）",
         "grammarNote": "置于实义动词 need 之前，缓和并突出“我只是差了点运气”。"
       },
       "need": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "需要",
         "formStatus": "动词原形（一般现在时）",
-        "collocation": "need some good luck",
+        "collocation": "need some good luck（需要点好运气）",
         "grammarNote": "主语为第一人称 I，故用原形，后接不可数名词短语。"
       },
       "some": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "一点、一些",
         "formStatus": "数量限定词",
-        "collocation": "some good luck",
+        "collocation": "some good luck（一点好运气）",
         "grammarNote": "用于肯定句修饰不可数名词 luck。"
       },
       "good": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "好的",
         "formStatus": "原形（形容词）",
-        "collocation": "good luck",
+        "collocation": "good luck（好运气）",
         "grammarNote": "固定搭配 good luck，表示“好运气”。"
       },
       "luck": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "运气",
         "formStatus": "不可数名词",
-        "collocation": "some good luck",
+        "collocation": "some good luck（一点好运气）",
         "grammarNote": "英语中 luck 不可数，不可加 a 或变复数。"
       },
       "today": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "今天",
         "formStatus": "时间副词",
-        "collocation": "good luck today",
+        "collocation": "good luck today（今天的好运气）",
         "grammarNote": "置于句尾作时间状语，轻松收束这段对话。"
       }
     },
@@ -33837,112 +33837,112 @@
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "拿取、带上",
         "formStatus": "动词原形 (祈使句)",
-        "collocation": "take a few apples",
+        "collocation": "take a few apples（拿几个苹果）",
         "grammarNote": "动词原形直接置句首构成祈使句，表示热情催促大家快拿苹果。"
       },
       "a": {
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "与 few 连用表肯定数量",
         "formStatus": "不定冠词 (固定搭配)",
-        "collocation": "a few apples",
+        "collocation": "a few apples（几个苹果）",
         "grammarNote": "在 a few 中与 few 绑定，整体表示“几个”，语气是肯定而非否定。"
       },
       "few": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "几个、少数",
         "formStatus": "原级限定词",
-        "collocation": "a few apples",
+        "collocation": "a few apples（几个苹果）",
         "grammarNote": "修饰可数名词复数 apples；与后半句修饰不可数名词 time 的 little 形成对照。"
       },
       "apples": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "苹果",
         "formStatus": "名词复数 (apple -> apples)",
-        "collocation": "a few apples",
+        "collocation": "a few apples（几个苹果）",
         "grammarNote": "可数名词复数形式，作 take 的直接宾语。"
       },
       "my": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "我的",
         "formStatus": "形容词性物主限定词",
-        "collocation": "my lucky kids",
+        "collocation": "my lucky kids（我的幸运小家伙们）",
         "grammarNote": "放在名词短语前表亲切称呼，修饰核心名词 kids。"
       },
       "lucky": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "幸运的",
         "formStatus": "形容词原级",
-        "collocation": "my lucky kids",
+        "collocation": "my lucky kids（我的幸运小家伙们）",
         "grammarNote": "作前置定语修饰 kids，带一点长辈打趣的口吻。"
       },
       "kids": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "孩子们、小家伙们",
         "formStatus": "名词复数 (kid -> kids)",
-        "collocation": "my lucky kids",
+        "collocation": "my lucky kids（我的幸运小家伙们）",
         "grammarNote": "在双逗号之间作呼语，点明祈使句说话的对象。"
       },
       "because": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "因为",
         "formStatus": "从属连词",
-        "collocation": "because we have very little time",
+        "collocation": "because we have very little time（因为我们时间不多了）",
         "grammarNote": "引导原因状语从句，解释为什么要赶紧拿上苹果出发。"
       },
       "we": {
         "posInSentence": "代词 (pron.)",
         "meaningInSentence": "我们",
         "formStatus": "人称代词主格 (复数)",
-        "collocation": "we have",
+        "collocation": "we have（我们有）",
         "grammarNote": "在原因状语从句中作主语。"
       },
       "have": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "有、还剩",
         "formStatus": "一般现在时 (复数谓语)",
-        "collocation": "have very little time",
+        "collocation": "have very little time（时间非常少）",
         "grammarNote": "此处作实义动词，表示目前所剩下的时间。"
       },
       "very": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "非常、很",
         "formStatus": "程度副词",
-        "collocation": "very little time",
+        "collocation": "very little time（很少的时间）",
         "grammarNote": "修饰限定词 little，进一步强化“时间所剩无几”的紧迫感。"
       },
       "little": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "几乎没有、很少",
         "formStatus": "原级限定词",
-        "collocation": "very little time",
+        "collocation": "very little time（很少的时间）",
         "grammarNote": "修饰不可数名词 time，不含 a 表示否定倾向的“没多少了”。"
       },
       "time": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "时间",
         "formStatus": "不可数名词",
-        "collocation": "little time for the train",
+        "collocation": "little time for the train（赶火车没多少时间）",
         "grammarNote": "此处指抽象的“时间”，不可数，故搭配 little 而非 few。"
       },
       "for": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "为了（赶上）",
         "formStatus": "目的介词",
-        "collocation": "time for the train",
+        "collocation": "time for the train（赶火车的时间）",
         "grammarNote": "介词短语 for the train 后置修饰 time，说明时间用来干什么。"
       },
       "the": {
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "这趟（特指）",
         "formStatus": "定冠词",
-        "collocation": "the train",
+        "collocation": "the train（那趟火车）",
         "grammarNote": "特指大家打算去赶的那一班火车。"
       },
       "train": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "火车",
         "formStatus": "名词单数",
-        "collocation": "for the train",
+        "collocation": "for the train（为了赶火车）",
         "grammarNote": "作介词 for 的宾语。"
       }
     },
@@ -33951,84 +33951,84 @@
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "来、快过来",
         "formStatus": "动词原形 (祈使句)",
-        "collocation": "come quickly",
+        "collocation": "come quickly（快点过来）",
         "grammarNote": "句首动词原形构成祈使句，招呼大家赶紧跟上。"
       },
       "quickly": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "快点、迅速地",
         "formStatus": "方式副词 (quick + -ly)",
-        "collocation": "come quickly",
+        "collocation": "come quickly（快点过来）",
         "grammarNote": "修饰动词 come，说明动作要快。"
       },
       "everyone": {
         "posInSentence": "代词 (pron.)",
         "meaningInSentence": "大家、每个人",
         "formStatus": "复合不定代词",
-        "collocation": "Come quickly, everyone",
+        "collocation": "Come quickly, everyone（大家快点过来）",
         "grammarNote": "放在逗号后作呼语，提醒同行所有人都加快脚步。"
       },
       "because": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "因为",
         "formStatus": "从属连词",
-        "collocation": "because city transport never waits",
+        "collocation": "because city transport never waits（因为城市交通从不等）",
         "grammarNote": "引导原因状语从句，给出催促的理由。"
       },
       "city": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "城市的",
         "formStatus": "名词作定语 (单数)",
-        "collocation": "city transport",
+        "collocation": "city transport（城市公共交通）",
         "grammarNote": "名词 city 直接放在 transport 前作定语，指城市范围内的交通。"
       },
       "transport": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "公共交通、交通工具",
         "formStatus": "不可数名词",
-        "collocation": "city transport",
+        "collocation": "city transport（城市公共交通）",
         "grammarNote": "泛指公共交通系统，作不可数名词，谓语 waits 用第三人称单数。"
       },
       "never": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "从不、可不会",
         "formStatus": "频度否定副词",
-        "collocation": "never waits for",
+        "collocation": "never waits for（从不等待）",
         "grammarNote": "放在实义动词 waits 前，用肯定词形表达强烈的否定语气。"
       },
       "waits": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "等待",
         "formStatus": "第三人称单数 (wait -> waits)",
-        "collocation": "waits for our travel plans",
+        "collocation": "waits for our travel plans（等咱们的旅行计划）",
         "grammarNote": "主语 city transport 为不可数名词，一般现在时动词加 -s。"
       },
       "for": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "（等候）某人或某事",
         "formStatus": "固定搭配介词",
-        "collocation": "wait for",
+        "collocation": "wait for（等待）",
         "grammarNote": "wait 为不及物动词，接宾语时必须搭配介词 for。"
       },
       "our": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "我们的",
         "formStatus": "形容词性物主限定词",
-        "collocation": "our travel plans",
+        "collocation": "our travel plans（我们的旅行计划）",
         "grammarNote": "修饰名词短语 travel plans，指我们大家的行程。"
       },
       "travel": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "旅行、出行",
         "formStatus": "名词作定语",
-        "collocation": "travel plans",
+        "collocation": "travel plans（旅行计划）",
         "grammarNote": "名词 travel 修饰 plans，构成常见复合表达“旅行计划”。"
       },
       "plans": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "计划、安排",
         "formStatus": "名词复数 (plan -> plans)",
-        "collocation": "our travel plans",
+        "collocation": "our travel plans（我们的旅行计划）",
         "grammarNote": "作 wait for 的宾语，用复数指各项出行安排。"
       }
     },
@@ -34037,91 +34037,91 @@
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "看、瞧",
         "formStatus": "动词原形 (祈使句)",
-        "collocation": "look at that crazy traffic",
+        "collocation": "look at that crazy traffic（看那堵疯了的车流）",
         "grammarNote": "感叹性祈使句开头，与介词 at 搭配引出观察对象。"
       },
       "at": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "朝向、对着",
         "formStatus": "固定搭配介词",
-        "collocation": "look at",
+        "collocation": "look at（看）",
         "grammarNote": "不及物动词 look 接宾语时须加 at。"
       },
       "that": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "那、那种",
         "formStatus": "指示限定词 (单数)",
-        "collocation": "that crazy traffic",
+        "collocation": "that crazy traffic（那糟糕的堵车）",
         "grammarNote": "修饰不可数名词 traffic，带出眼前景象的夸张感。"
       },
       "crazy": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "疯狂的、堵得离谱的",
         "formStatus": "形容词原级",
-        "collocation": "crazy traffic",
+        "collocation": "crazy traffic（疯狂堵车）",
         "grammarNote": "口语中用来形容交通状况糟透了、拥堵得不像话。"
       },
       "traffic": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "交通、车流",
         "formStatus": "不可数名词",
-        "collocation": "crazy traffic",
+        "collocation": "crazy traffic（疯狂堵车）",
         "grammarNote": "表示路上来往的车辆与拥堵情况，没有复数形式。"
       },
       "says": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "说",
         "formStatus": "第三人称单数 (say -> says)",
-        "collocation": "says Maya",
+        "collocation": "says Maya（玛雅说）",
         "grammarNote": "直接引语后的报道动词，主谓倒装为 says Maya。"
       },
       "driving": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "开、驾驶",
         "formStatus": "动名词 (drive -> driving)",
-        "collocation": "driving a taxi",
+        "collocation": "driving a taxi（开出租车）",
         "grammarNote": "动名词短语 Driving a taxi right now 整体作主语，谓语用单数 is。"
       },
       "a": {
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "一辆",
         "formStatus": "不定冠词",
-        "collocation": "a taxi",
+        "collocation": "a taxi（一辆出租车）",
         "grammarNote": "泛指任何一辆出租车，置于单数可数名词 taxi 前。"
       },
       "taxi": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "出租车",
         "formStatus": "名词单数",
-        "collocation": "driving a taxi",
+        "collocation": "driving a taxi（开出租车）",
         "grammarNote": "作动名词 driving 的宾语。"
       },
       "right": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "就、正是",
         "formStatus": "强调副词",
-        "collocation": "right now",
+        "collocation": "right now（现在；此刻）",
         "grammarNote": "修饰时间副词 now，加强“眼下这一刻”的即时感。"
       },
       "now": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "现在、眼下",
         "formStatus": "时间副词",
-        "collocation": "right now",
+        "collocation": "right now（现在；此刻）",
         "grammarNote": "与 right 组成 right now，限定开车慢的时间范围。"
       },
       "is": {
         "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "是",
         "formStatus": "一般现在时单数",
-        "collocation": "is slow",
+        "collocation": "is slow（很慢）",
         "grammarNote": "主语是单个动名词短语 Driving a taxi right now，故用单数系动词 is。"
       },
       "slow": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "慢的",
         "formStatus": "形容词原级",
-        "collocation": "is slow",
+        "collocation": "is slow（很慢）",
         "grammarNote": "位于系动词 is 之后作表语，描述眼下坐出租车挪得慢。"
       }
     },
@@ -34130,77 +34130,77 @@
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "这位（特指）",
         "formStatus": "定冠词",
-        "collocation": "the driver",
+        "collocation": "the driver（司机）",
         "grammarNote": "特指刚才提到的那辆出租车的司机。"
       },
       "driver": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "司机、驾驶员",
         "formStatus": "名词单数 (drive + -er)",
-        "collocation": "the driver laughs",
+        "collocation": "the driver laughs（司机笑着说）",
         "grammarNote": "作主句主语，由动词 drive 加后缀 -er 构成指人名词。"
       },
       "laughs": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "笑着说、发笑",
         "formStatus": "第三人称单数 (laugh -> laughs)",
-        "collocation": "the driver laughs",
+        "collocation": "the driver laughs（司机笑着说）",
         "grammarNote": "用一般现在时生动呈现情景剧般的即时动作。"
       },
       "i": {
         "posInSentence": "代词 (pron.)",
         "meaningInSentence": "我",
         "formStatus": "人称代词主格 (单数)",
-        "collocation": "I can drive / I need",
+        "collocation": "I can drive / I need（我能开 / 我需要）",
         "grammarNote": "在引号内并列分句中两次作主语，指说话人司机。"
       },
       "can": {
         "posInSentence": "情态动词 (modal v.)",
         "meaningInSentence": "能、可以",
         "formStatus": "情态动词原形",
-        "collocation": "can drive fast",
+        "collocation": "can drive fast（能开得快）",
         "grammarNote": "表示具备的能力，后面直接接动词原形 drive。"
       },
       "drive": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "开车、驾驶",
         "formStatus": "动词原形",
-        "collocation": "drive fast",
+        "collocation": "drive fast（开快车）",
         "grammarNote": "跟在情态动词 can 后用原形，此处为不及物用法。"
       },
       "fast": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "快地、快速地",
         "formStatus": "方式副词 (同形)",
-        "collocation": "drive fast",
+        "collocation": "drive fast（开快车）",
         "grammarNote": "修饰动词 drive；注意 fast 本身即可作副词，没有 fastly。"
       },
       "but": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "可是、但是",
         "formStatus": "并列转折连词",
-        "collocation": "I can drive fast, ..., but I need petrol",
+        "collocation": "I can drive fast, ..., but I need petrol（我能开快但得先加油）",
         "grammarNote": "连接两个独立分句，转折说明眼前开不快的现实原因。"
       },
       "need": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "需要",
         "formStatus": "一般现在时 (第一人称)",
-        "collocation": "need petrol",
+        "collocation": "need petrol（需要汽油）",
         "grammarNote": "此处为实义动词，直接接名词宾语 petrol。"
       },
       "petrol": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "汽油",
         "formStatus": "不可数名词",
-        "collocation": "need petrol first",
+        "collocation": "need petrol first（得先加点汽油）",
         "grammarNote": "英式常用词，表示汽车燃料，不可数，前面不加 a。"
       },
       "first": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "首先、先",
         "formStatus": "顺序副词",
-        "collocation": "need petrol first",
+        "collocation": "need petrol first（得先加点汽油）",
         "grammarNote": "放在句尾修饰整个动作，说明加油要排在开快车之前。"
       }
     },
@@ -34209,91 +34209,91 @@
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "接着、然后",
         "formStatus": "顺序副词",
-        "collocation": "Next, a slow white van stops",
+        "collocation": "Next, a slow white van stops（接着一辆慢白面包车停下）",
         "grammarNote": "位于句首用逗号隔开，衔接上一句推进剧情时间线。"
       },
       "a": {
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "一辆",
         "formStatus": "不定冠词",
-        "collocation": "a slow white van",
+        "collocation": "a slow white van（一辆慢悠悠的白面包车）",
         "grammarNote": "首次提到这辆面包车，用不定冠词 a 表示泛指。"
       },
       "slow": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "慢悠悠的、缓慢的",
         "formStatus": "形容词原级",
-        "collocation": "a slow white van",
+        "collocation": "a slow white van（一辆慢悠悠的白面包车）",
         "grammarNote": "与 white 并列作前置定语修饰 van，评价性形容词通常排在颜色词前。"
       },
       "white": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "白色的",
         "formStatus": "形容词原级",
-        "collocation": "white van",
+        "collocation": "white van（白面包车）",
         "grammarNote": "颜色形容词紧贴中心名词 van，符合英语多形容词排序习惯。"
       },
       "van": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "面包车、厢式货车",
         "formStatus": "名词单数",
-        "collocation": "a slow white van",
+        "collocation": "a slow white van（一辆慢悠悠的白面包车）",
         "grammarNote": "作全句主语，谓语动词 stops 随之使用第三人称单数。"
       },
       "stops": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "停下、停靠",
         "formStatus": "第三人称单数 (stop -> stops)",
-        "collocation": "stops near our vehicle",
+        "collocation": "stops near our vehicle（停在咱们车旁边）",
         "grammarNote": "此处为不及物动词，表示车辆停止行进。"
       },
       "near": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "在……附近、靠近",
         "formStatus": "方位介词",
-        "collocation": "near our vehicle",
+        "collocation": "near our vehicle（在咱们的车附近）",
         "grammarNote": "介词短语作地点状语，说明面包车停下的位置。"
       },
       "our": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "咱们的、我们的",
         "formStatus": "形容词性物主限定词",
-        "collocation": "our vehicle",
+        "collocation": "our vehicle（咱们的车）",
         "grammarNote": "修饰名词 vehicle，指主角一行人所乘的车。"
       },
       "vehicle": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "车辆、代步工具",
         "formStatus": "名词单数",
-        "collocation": "near our vehicle",
+        "collocation": "near our vehicle（在咱们的车附近）",
         "grammarNote": "作介词 near 的宾语，语气略正式，泛指各类机动车。"
       },
       "with": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "带着、长着、有一个",
         "formStatus": "伴随/特征介词",
-        "collocation": "with one bad wheel",
+        "collocation": "with one bad wheel（带一个坏掉的车轮）",
         "grammarNote": "with 短语后置修饰主语 van，交代这辆面包车坏了个车轮。"
       },
       "one": {
         "posInSentence": "数词 (num.)",
         "meaningInSentence": "一个",
         "formStatus": "基数词",
-        "collocation": "one bad wheel",
+        "collocation": "one bad wheel（一个坏车轮）",
         "grammarNote": "强调是其中“一个”车轮出了问题。"
       },
       "bad": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "坏了的、出毛病的",
         "formStatus": "形容词原级",
-        "collocation": "one bad wheel",
+        "collocation": "one bad wheel（一个坏车轮）",
         "grammarNote": "口语中修饰部件时常指“损坏、不好使”。"
       },
       "wheel": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "车轮",
         "formStatus": "名词单数",
-        "collocation": "one bad wheel",
+        "collocation": "one bad wheel（一个坏车轮）",
         "grammarNote": "受数词 one 限定，使用单数形式。"
       }
     },
@@ -34302,84 +34302,84 @@
         "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "是",
         "formStatus": "一般现在时单数",
-        "collocation": "Is that a truck or a lorry?",
+        "collocation": "Is that a truck or a lorry?（那是卡车还是货车？）",
         "grammarNote": "一般疑问句中系动词 is 提到主语 that 之前。"
       },
       "that": {
         "posInSentence": "代词 (pron.)",
         "meaningInSentence": "那、那辆车",
         "formStatus": "指示代词 (单数)",
-        "collocation": "Is that ...",
+        "collocation": "Is that ...（那是……吗？）",
         "grammarNote": "单独作疑问句主语，回指上一句出现的那辆车。"
       },
       "a": {
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "一辆",
         "formStatus": "不定冠词",
-        "collocation": "a truck or a lorry",
+        "collocation": "a truck or a lorry（卡车还是货车）",
         "grammarNote": "分别放在两个并列单数可数名词前，构成选择疑问结构。"
       },
       "truck": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "卡车（偏美式）",
         "formStatus": "名词单数",
-        "collocation": "a truck or a lorry",
+        "collocation": "a truck or a lorry（卡车还是货车）",
         "grammarNote": "与 lorry 构成选择表语，日常英语里两词常用来指同类重型货车。"
       },
       "or": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "还是",
         "formStatus": "选择连词",
-        "collocation": "a truck or a lorry",
+        "collocation": "a truck or a lorry（卡车还是货车）",
         "grammarNote": "在疑问句中引导选择疑问句，译作“还是”。"
       },
       "lorry": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "货车（偏英式）",
         "formStatus": "名词单数",
-        "collocation": "a truck or a lorry",
+        "collocation": "a truck or a lorry（卡车还是货车）",
         "grammarNote": "英式英语常用的“大货车”，与美式 truck 呼应制造笑点。"
       },
       "asks": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "问、问道",
         "formStatus": "第三人称单数 (ask -> asks)",
-        "collocation": "asks Lin",
+        "collocation": "asks Lin（林小川问）",
         "grammarNote": "引语后的谓语动词，采用主谓倒装 asks Lin。"
       },
       "laughing": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "笑着、发笑",
         "formStatus": "现在分词 (laugh -> laughing)",
-        "collocation": "laughing at its slow speed",
+        "collocation": "laughing at its slow speed（笑它开得太慢）",
         "grammarNote": "现在分词短语作伴随状语，说明 Lin 提问时正对着车笑。"
       },
       "at": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "对着、因为",
         "formStatus": "固定搭配介词",
-        "collocation": "laugh at",
+        "collocation": "laugh at（嘲笑；觉得好笑）",
         "grammarNote": "laugh at 表示看着某人或某事忍不住笑起来，引出笑点对象。"
       },
       "its": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "它的",
         "formStatus": "形容词性物主限定词",
-        "collocation": "its slow speed",
+        "collocation": "its slow speed（它慢吞吞的速度）",
         "grammarNote": "指代那辆货车的；注意拼写没有撇号，区别于缩略式 it's。"
       },
       "slow": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "慢吞吞的、缓慢的",
         "formStatus": "形容词原级",
-        "collocation": "slow speed",
+        "collocation": "slow speed（慢速度）",
         "grammarNote": "作前置定语修饰名词 speed。"
       },
       "speed": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "速度",
         "formStatus": "名词单数 (此处作可数/单数)",
-        "collocation": "its slow speed",
+        "collocation": "its slow speed（它慢吞吞的速度）",
         "grammarNote": "作介词 at 的宾语，指这辆车当前缓慢的行驶速度。"
       }
     },
@@ -34388,91 +34388,91 @@
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "骑、拿去用",
         "formStatus": "动词原形 (祈使句)",
-        "collocation": "take my bicycle",
+        "collocation": "take my bicycle（骑我的自行车）",
         "grammarNote": "搭配交通工具时表示“搭乘/骑用”，此处在祈使句中表玩笑式提议。"
       },
       "my": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "我的",
         "formStatus": "形容词性物主限定词",
-        "collocation": "my bicycle",
+        "collocation": "my bicycle（我的自行车）",
         "grammarNote": "修饰名词 bicycle。"
       },
       "bicycle": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "自行车",
         "formStatus": "名词单数",
-        "collocation": "take my bicycle",
+        "collocation": "take my bicycle（骑我的自行车）",
         "grammarNote": "完整拼写形式，与后句口语缩写 bike 及动词 cycle 形成词族呼应。"
       },
       "jokes": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "开玩笑、打趣道",
         "formStatus": "第三人称单数 (joke -> jokes)",
-        "collocation": "jokes Sam",
+        "collocation": "jokes Sam（山姆打趣说）",
         "grammarNote": "直接引语后主谓倒装，生动交代说话语气。"
       },
       "even": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "甚至、就算",
         "formStatus": "焦点副词",
-        "collocation": "even an old bike",
+        "collocation": "even an old bike（就算一辆老单车）",
         "grammarNote": "放在名词短语 an old bike 前起强调作用，突出夸张对比。"
       },
       "an": {
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "一辆",
         "formStatus": "不定冠词 (元音音素前)",
-        "collocation": "an old bike",
+        "collocation": "an old bike（一辆旧单车）",
         "grammarNote": "因后面的 old 以元音音素开头，不定冠词用 an 而非 a。"
       },
       "old": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "老旧的、旧的",
         "formStatus": "形容词原级",
-        "collocation": "an old bike",
+        "collocation": "an old bike（一辆旧单车）",
         "grammarNote": "作前置定语修饰 bike，烘托连旧车都比堵在路上的汽车快。"
       },
       "bike": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "单车、自行车",
         "formStatus": "名词单数",
-        "collocation": "an old bike",
+        "collocation": "an old bike（一辆旧单车）",
         "grammarNote": "bicycle 的常用口语简称，作后半句主语。"
       },
       "is": {
         "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "是、更显得",
         "formStatus": "一般现在时单数",
-        "collocation": "is faster",
+        "collocation": "is faster（更快）",
         "grammarNote": "连接主语 an old bike 与比较级表语 faster。"
       },
       "faster": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "更快的",
         "formStatus": "形容词比较级 (fast -> faster)",
-        "collocation": "is faster",
+        "collocation": "is faster（更快）",
         "grammarNote": "省略了比较对象 than the traffic，语境已交代清楚。"
       },
       "when": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "当……的时候",
         "formStatus": "从属连词",
-        "collocation": "when you cycle",
+        "collocation": "when you cycle（当你骑车时）",
         "grammarNote": "引导时间状语从句，说明“骑起来时”的状态。"
       },
       "you": {
         "posInSentence": "代词 (pron.)",
         "meaningInSentence": "你、人们",
         "formStatus": "人称代词主格 (泛指)",
-        "collocation": "when you cycle",
+        "collocation": "when you cycle（当你骑车时）",
         "grammarNote": "口语中常用来泛指任何人，作从句主语。"
       },
       "cycle": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "骑自行车、蹬车",
         "formStatus": "一般现在时 (动词原形)",
-        "collocation": "when you cycle",
+        "collocation": "when you cycle（当你骑车时）",
         "grammarNote": "此处作不及物动词，表示骑行这一动作，与前面两个名词形成呼应。"
       }
     },
@@ -34481,91 +34481,91 @@
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "这时、随后",
         "formStatus": "时间副词",
-        "collocation": "Then a loud motorcycle passes",
+        "collocation": "Then a loud motorcycle passes（接着一辆轰鸣摩托驶过）",
         "grammarNote": "置句首推动画面切换，承接前面的堵车场景。"
       },
       "a": {
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "一辆",
         "formStatus": "不定冠词",
-        "collocation": "a loud motorcycle",
+        "collocation": "a loud motorcycle（一辆轰鸣的摩托车）",
         "grammarNote": "引入新出现的可数名词单数 motorcycle。"
       },
       "loud": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "声音响亮的、轰鸣的",
         "formStatus": "形容词原级",
-        "collocation": "a loud motorcycle",
+        "collocation": "a loud motorcycle（一辆轰鸣的摩托车）",
         "grammarNote": "修饰 motorcycle，形象传达发动机声浪很大的听觉画面。"
       },
       "motorcycle": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "摩托车",
         "formStatus": "名词单数",
-        "collocation": "a loud motorcycle",
+        "collocation": "a loud motorcycle（一辆轰鸣的摩托车）",
         "grammarNote": "作前一分句的主语，由 motor 和 cycle 组合而成。"
       },
       "passes": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "超过、从旁边驶过",
         "formStatus": "第三人称单数 (pass -> passes)",
-        "collocation": "passes us",
+        "collocation": "passes us（从咱们旁边驶过）",
         "grammarNote": "及物动词用法，以 -s 结尾加 -es 构成三单形式。"
       },
       "us": {
         "posInSentence": "代词 (pron.)",
         "meaningInSentence": "我们",
         "formStatus": "人称代词宾格 (复数)",
-        "collocation": "passes us",
+        "collocation": "passes us（从咱们旁边驶过）",
         "grammarNote": "作及物动词 passes 的宾语，故使用宾格 us。"
       },
       "and": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "于是、并且",
         "formStatus": "并列连词",
-        "collocation": "... passes us, and Sam shouts",
+        "collocation": "... passes us, and Sam shouts（从旁驶过，山姆大喊）",
         "grammarNote": "连接前后两个紧密衔接的动作分句。"
       },
       "shouts": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "大喊、高声说",
         "formStatus": "第三人称单数 (shout -> shouts)",
-        "collocation": "Sam shouts",
+        "collocation": "Sam shouts（山姆大喊）",
         "grammarNote": "与前文 passes 保持一般现在时一致，引出直接引语。"
       },
       "now": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "这下、瞧这",
         "formStatus": "话语/强调副词",
-        "collocation": "Now that is a quick ride!",
+        "collocation": "Now that is a quick ride!（那才叫痛快的快车！）",
         "grammarNote": "口语中常置于句首引出感叹评价，并非严格指“现在这一秒”。"
       },
       "that": {
         "posInSentence": "代词 (pron.)",
         "meaningInSentence": "那（样）、那才",
         "formStatus": "指示代词 (单数)",
-        "collocation": "that is a quick ride",
+        "collocation": "that is a quick ride（那趟可真够快的）",
         "grammarNote": "作主语回指刚才呼啸而过的摩托车骑行，常重读以表赞叹。"
       },
       "is": {
         "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "是、才叫",
         "formStatus": "一般现在时单数",
-        "collocation": "that is a quick ride",
+        "collocation": "that is a quick ride（那趟可真够快的）",
         "grammarNote": "在感叹语境中相当于中文的“那才叫……”。"
       },
       "quick": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "迅速的、痛快的",
         "formStatus": "形容词原级",
-        "collocation": "a quick ride",
+        "collocation": "a quick ride（极速骑行）",
         "grammarNote": "修饰单数名词 ride，强调又快又干脆。"
       },
       "ride": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "骑行、行程",
         "formStatus": "名词单数",
-        "collocation": "a quick ride",
+        "collocation": "a quick ride（极速骑行）",
         "grammarNote": "由动词转化作名词，指一次骑乘出行过程。"
       }
     },
@@ -34574,98 +34574,98 @@
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "是时候、该……了",
         "formStatus": "不可数名词 (省略句)",
-        "collocation": "Time to pass the cars!",
+        "collocation": "Time to pass the cars!（该超过这些车了！）",
         "grammarNote": "口语省去了句首 It is，完整结构为 It is time to pass the cars。"
       },
       "to": {
         "posInSentence": "不定式符号 (inf.)",
         "meaningInSentence": "（构成不定式）去",
         "formStatus": "不定式标记",
-        "collocation": "time to pass",
+        "collocation": "time to pass（该超过去了）",
         "grammarNote": "此处实际用作动词不定式符号，与原形 pass 构成 to pass 修饰 time；统一归入 prep. 标签下以便浏览。"
       },
       "pass": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "超过、超越",
         "formStatus": "动词原形 (不定式中)",
-        "collocation": "pass the cars",
+        "collocation": "pass the cars（超过这些汽车）",
         "grammarNote": "与前面 to 组成不定式，指徒步跑过塞满道路的汽车。"
       },
       "the": {
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "这些（特指）",
         "formStatus": "定冠词",
-        "collocation": "the cars",
+        "collocation": "the cars（那些汽车）",
         "grammarNote": "特指堵在路上的那排汽车。"
       },
       "cars": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "汽车",
         "formStatus": "名词复数 (car -> cars)",
-        "collocation": "pass the cars",
+        "collocation": "pass the cars（超过这些汽车）",
         "grammarNote": "复数名词作及物动词 pass 的宾语。"
       },
       "laughs": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "笑着说",
         "formStatus": "第三人称单数 (laugh -> laughs)",
-        "collocation": "laughs Maya",
+        "collocation": "laughs Maya（玛雅笑着说）",
         "grammarNote": "直接引语后主谓倒装，衔接后面的伴随动作。"
       },
       "turning": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "把……变成",
         "formStatus": "现在分词 (turn -> turning)",
-        "collocation": "turning ... into ...",
+        "collocation": "turning ... into ...（把……变成……）",
         "grammarNote": "现在分词短语作伴随或结果状语，逻辑主语是 Maya。"
       },
       "our": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "我们的",
         "formStatus": "形容词性物主限定词",
-        "collocation": "our late trip",
+        "collocation": "our late trip（咱们这场迟到之旅）",
         "grammarNote": "修饰名词短语 late trip。"
       },
       "late": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "晚点的、迟到的",
         "formStatus": "形容词原级",
-        "collocation": "late trip",
+        "collocation": "late trip（迟到之旅）",
         "grammarNote": "作前置定语修饰 trip，呼应开头赶火车时间紧迫。"
       },
       "trip": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "出行、旅程",
         "formStatus": "名词单数",
-        "collocation": "turning our late trip into",
+        "collocation": "turning our late trip into（把迟到之旅变成）",
         "grammarNote": "作动词 turning 的宾语，是 turn A into B 中的 A。"
       },
       "into": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "变成、成为",
         "formStatus": "状态变化介词",
-        "collocation": "turn ... into ...",
+        "collocation": "turn ... into ...（把……变成……）",
         "grammarNote": "固定句型 turn A into B，引出转变后的结果 B。"
       },
       "a": {
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "一场",
         "formStatus": "不定冠词",
-        "collocation": "a running race",
+        "collocation": "a running race（一场奔跑竞赛）",
         "grammarNote": "泛指一场跑步比赛。"
       },
       "running": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "跑步、赛跑",
         "formStatus": "动名词作定语 (run -> running)",
-        "collocation": "a running race",
+        "collocation": "a running race（一场奔跑竞赛）",
         "grammarNote": "动名词修饰 race 说明比赛类别，指的是“跑步项目的竞赛”。"
       },
       "race": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "比赛、竞赛",
         "formStatus": "名词单数",
-        "collocation": "a running race",
+        "collocation": "a running race（一场奔跑竞赛）",
         "grammarNote": "作介词 into 的宾语。"
       }
     },
@@ -34674,91 +34674,91 @@
         "posInSentence": "代词 (pron.)",
         "meaningInSentence": "他们",
         "formStatus": "人称代词主格 (复数)",
-        "collocation": "they leave ... and run ...",
+        "collocation": "they leave ... and run ...（他们离开……又跑向……）",
         "grammarNote": "作全句主语，指主角几人，统一管辖两个并列谓语 leave 和 run。"
       },
       "leave": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "离开",
         "formStatus": "一般现在时 (复数谓语)",
-        "collocation": "leave the road for ...",
+        "collocation": "leave the road for ...（离开马路改去……）",
         "grammarNote": "与介词 for 搭配构成 leave A for B，意思是离开 A 赶往 B。"
       },
       "the": {
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "这条、这个（特指）",
         "formStatus": "定冠词",
-        "collocation": "the road / the underground railway / the right track",
+        "collocation": "the road / the underground railway / the right track（马路 / 地下铁路 / 正确的轨道）",
         "grammarNote": "先后特指他们所在的马路、当地地铁线路以及该站台对应的那条轨道。"
       },
       "road": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "马路、公路",
         "formStatus": "名词单数",
-        "collocation": "leave the road",
+        "collocation": "leave the road（离开马路）",
         "grammarNote": "作及物动词 leave 的宾语。"
       },
       "for": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "前往、奔向",
         "formStatus": "方向/目的介词",
-        "collocation": "leave A for B",
+        "collocation": "leave A for B（离开A去往B）",
         "grammarNote": "引出离开马路后的下一个目的地“地下铁路”。"
       },
       "underground": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "地下的",
         "formStatus": "形容词原级",
-        "collocation": "underground railway",
+        "collocation": "underground railway（地下铁路；地铁）",
         "grammarNote": "作前置定语修饰 railway，合指地下铁路系统。"
       },
       "railway": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "铁路、铁道",
         "formStatus": "名词单数",
-        "collocation": "the underground railway",
+        "collocation": "the underground railway（那条地下铁路）",
         "grammarNote": "作介词 for 的宾语，偏英式用词。"
       },
       "and": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "并且、然后",
         "formStatus": "并列连词",
-        "collocation": "leave ... and run ...",
+        "collocation": "leave ... and run ...（离开……并跑去……）",
         "grammarNote": "连接两个顺承的谓语动词短语。"
       },
       "run": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "跑、飞奔",
         "formStatus": "一般现在时 (复数谓语)",
-        "collocation": "run down to the right track",
+        "collocation": "run down to the right track（急匆匆跑向对的轨道）",
         "grammarNote": "与 leave 并列作谓语，保持一般现在时一致。"
       },
       "down": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "向下、顺着往前",
         "formStatus": "方向副词",
-        "collocation": "run down to",
+        "collocation": "run down to（跑下去到）",
         "grammarNote": "紧跟 run 描述往地下站台冲下去的方向感。"
       },
       "to": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "到、通向",
         "formStatus": "方向介词",
-        "collocation": "down to the right track",
+        "collocation": "down to the right track（向下前往对的轨道）",
         "grammarNote": "引出奔跑的终点位置 the right track。"
       },
       "right": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "正确的",
         "formStatus": "形容词原级",
-        "collocation": "the right track",
+        "collocation": "the right track（正确的轨道）",
         "grammarNote": "此处不是“右边的”，结合上下文指没走错、能赶上目标列车的那条轨道。"
       },
       "track": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "轨道、站台轨",
         "formStatus": "名词单数",
-        "collocation": "the right track",
+        "collocation": "the right track（正确的轨道）",
         "grammarNote": "作介词 to 的宾语，指列车停靠的轨道。"
       }
     },
@@ -34767,84 +34767,84 @@
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "跳、跃上",
         "formStatus": "第三人称单数 (jump -> jumps)",
-        "collocation": "jumps onto the train",
+        "collocation": "jumps onto the train（跳上列车）",
         "grammarNote": "与后面的 takes 构成并列谓语，主语均为单数 Lin。"
       },
       "onto": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "到……之上、跃进",
         "formStatus": "动态方向介词",
-        "collocation": "jumps onto the train",
+        "collocation": "jumps onto the train（跳上列车）",
         "grammarNote": "强调从站台跳进车厢这一动态位移，比静态介词 on 更有画面感。"
       },
       "the": {
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "这趟、这个（特指）",
         "formStatus": "定冠词",
-        "collocation": "the train / the last seat",
+        "collocation": "the train / the last seat（列车 / 最后一个座位）",
         "grammarNote": "分别特指他们赶上的列车和仅剩的最后一个空位。"
       },
       "train": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "列车、火车",
         "formStatus": "名词单数",
-        "collocation": "onto the train",
+        "collocation": "onto the train（跳上列车）",
         "grammarNote": "作介词 onto 的宾语。"
       },
       "and": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "并、接着",
         "formStatus": "并列连词",
-        "collocation": "jumps ... and takes ...",
+        "collocation": "jumps ... and takes ...（跳上……并占下……）",
         "grammarNote": "连接两个连续发生的动作。"
       },
       "takes": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "占下、坐上",
         "formStatus": "第三人称单数 (take -> takes)",
-        "collocation": "takes the last seat",
+        "collocation": "takes the last seat（占下最后一个座位）",
         "grammarNote": "搭配 seat 时意为“落座、占座位”。"
       },
       "last": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "最后一个的",
         "formStatus": "形容词原级",
-        "collocation": "the last seat",
+        "collocation": "the last seat（最后一个座位）",
         "grammarNote": "常与定冠词 the 连用，修饰可数名词单数 seat。"
       },
       "seat": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "座位",
         "formStatus": "名词单数",
-        "collocation": "the last seat",
+        "collocation": "the last seat（最后一个座位）",
         "grammarNote": "作及物动词 takes 的宾语。"
       },
       "next to": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "紧挨着、在……旁边",
         "formStatus": "固定短语介词",
-        "collocation": "next to a quiet passenger",
+        "collocation": "next to a quiet passenger（在一位安静乘客旁边）",
         "grammarNote": "两词组合当作短语介词使用，引出介词短语后置修饰 seat。"
       },
       "a": {
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "一位",
         "formStatus": "不定冠词",
-        "collocation": "a quiet passenger",
+        "collocation": "a quiet passenger（一位安静的乘客）",
         "grammarNote": "首次提及这位陌生乘客，用不定冠词 a。"
       },
       "quiet": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "安静的",
         "formStatus": "形容词原级",
-        "collocation": "a quiet passenger",
+        "collocation": "a quiet passenger（一位安静的乘客）",
         "grammarNote": "修饰 passenger，与前面一路闹腾奔跑的主角形成反差。"
       },
       "passenger": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "乘客、旅客",
         "formStatus": "名词单数",
-        "collocation": "a quiet passenger",
+        "collocation": "a quiet passenger（一位安静的乘客）",
         "grammarNote": "作短语介词 next to 的宾语。"
       }
     },
@@ -34853,98 +34853,98 @@
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "下次的、下一个的",
         "formStatus": "形容词原级",
-        "collocation": "next time",
+        "collocation": "next time（下次）",
         "grammarNote": "修饰 time 构成时间状语短语 next time，前面无需再加介词 on 或 at。"
       },
       "time": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "次、回",
         "formStatus": "可数名词单数",
-        "collocation": "next time",
+        "collocation": "next time（下次）",
         "grammarNote": "表示次数时可数；此处名词短语 next time 整体作时间状语。"
       },
       "jokes": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "开玩笑说",
         "formStatus": "第三人称单数 (joke -> jokes)",
-        "collocation": "jokes Sam",
+        "collocation": "jokes Sam（山姆开玩笑说）",
         "grammarNote": "插入语性质的引语动词，主谓倒装为 jokes Sam。"
       },
       "let's": {
         "posInSentence": "动词短语 (v.)",
         "meaningInSentence": "咱们……吧",
         "formStatus": "缩略祈使结构 (let us)",
-        "collocation": "let's ask",
+        "collocation": "let's ask（咱们去问）",
         "grammarNote": "由 let us 缩写而来，后面直接接动词原形 ask 表达共同提议。"
       },
       "ask": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "向……请求、找……要",
         "formStatus": "动词原形",
-        "collocation": "ask an airline pilot for a plane",
+        "collocation": "ask an airline pilot for a plane（向飞行员要架飞机）",
         "grammarNote": "跟在 let's 后用原形，构成 ask sb for sth 搭配。"
       },
       "an": {
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "一位",
         "formStatus": "不定冠词 (元音音素前)",
-        "collocation": "an airline pilot",
+        "collocation": "an airline pilot（一位航空公司飞行员）",
         "grammarNote": "后面的 airline 以元音音素开头，故不定冠词选用 an。"
       },
       "airline": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "航空公司的",
         "formStatus": "名词作定语 (单数)",
-        "collocation": "an airline pilot",
+        "collocation": "an airline pilot（一位航空公司飞行员）",
         "grammarNote": "名词 airline 修饰 pilot，表示受雇于航空公司的飞行员。"
       },
       "pilot": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "飞行员",
         "formStatus": "名词单数",
-        "collocation": "an airline pilot",
+        "collocation": "an airline pilot（一位航空公司飞行员）",
         "grammarNote": "作动词 ask 的直接宾语。"
       },
       "for": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "（要）……",
         "formStatus": "固定搭配介词",
-        "collocation": "ask ... for ...",
+        "collocation": "ask ... for ...（向……要……）",
         "grammarNote": "与 ask 配合使用，引出想要请求的东西 a plane and easy flight。"
       },
       "a": {
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "一架",
         "formStatus": "不定冠词",
-        "collocation": "a plane and easy flight",
+        "collocation": "a plane and easy flight（一架飞机和轻松航程）",
         "grammarNote": "泛指一架飞机，此处同时统领并列的 easy flight。"
       },
       "plane": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "飞机",
         "formStatus": "名词单数",
-        "collocation": "a plane",
+        "collocation": "a plane（一架飞机）",
         "grammarNote": "airplane 的常用简写，作介词 for 的并列宾语之一。"
       },
       "and": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "以及、和",
         "formStatus": "并列连词",
-        "collocation": "a plane and easy flight",
+        "collocation": "a plane and easy flight（一架飞机和轻松航程）",
         "grammarNote": "连接 plane 与 easy flight 两个并列名词成分。"
       },
       "easy": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "轻松的、惬意的",
         "formStatus": "形容词原级",
-        "collocation": "easy flight",
+        "collocation": "easy flight（轻松的飞行）",
         "grammarNote": "修饰 flight，与刚经历的狂奔赶火车形成幽默反差。"
       },
       "flight": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "航程、飞行旅程",
         "formStatus": "名词单数",
-        "collocation": "easy flight",
+        "collocation": "easy flight（轻松的飞行）",
         "grammarNote": "与 plane 共享不定冠词 a，指一段轻松的空中航程。"
       }
     },
@@ -34953,91 +34953,91 @@
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "笑道、笑起来",
         "formStatus": "第三人称单数 (laugh -> laughs)",
-        "collocation": "Maya laughs",
+        "collocation": "Maya laughs（玛雅笑道）",
         "grammarNote": "直接引语前的谓语动词，用一般现在时增加现场感。"
       },
       "no": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "不要、绝不",
         "formStatus": "否定限定词",
-        "collocation": "No flying for me!",
+        "collocation": "No flying for me!（我可不坐飞机！）",
         "grammarNote": "放在动名词 flying 前构成“No + V-ing”省略感叹，表坚决拒绝。"
       },
       "flying": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "坐飞机、乘机飞行",
         "formStatus": "动名词 (fly -> flying)",
-        "collocation": "No flying for me!",
+        "collocation": "No flying for me!（我可不坐飞机！）",
         "grammarNote": "动名词充当中心名词，泛指乘飞机出行这件事。"
       },
       "for": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "对我来说",
         "formStatus": "对象介词",
-        "collocation": "for me",
+        "collocation": "for me（对我来说；我这边）",
         "grammarNote": "说明拒绝坐飞机的适用对象是说话人自己。"
       },
       "me": {
         "posInSentence": "代词 (pron.)",
         "meaningInSentence": "我",
         "formStatus": "人称代词宾格 (单数)",
-        "collocation": "for me",
+        "collocation": "for me（对我来说；我这边）",
         "grammarNote": "介词 for 之后必须使用宾格代词 me。"
       },
       "next": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "下次的、下一趟的",
         "formStatus": "形容词原级",
-        "collocation": "next trip",
+        "collocation": "next trip（下次出行）",
         "grammarNote": "修饰名词 trip，组成名词短语直接作时间状语。"
       },
       "trip": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "旅行、出行",
         "formStatus": "名词单数",
-        "collocation": "Next trip",
+        "collocation": "Next trip（下次出行）",
         "grammarNote": "前接 next 直接作时间状语，类似 next time。"
       },
       "let's": {
         "posInSentence": "动词短语 (v.)",
         "meaningInSentence": "咱们……吧",
         "formStatus": "缩略祈使结构 (let us)",
-        "collocation": "let's take a boat",
+        "collocation": "let's take a boat（咱们坐小船吧）",
         "grammarNote": "引导提议句，后面紧接动词原形 take。"
       },
       "take": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "乘坐、搭乘",
         "formStatus": "动词原形",
-        "collocation": "take a boat or a ship",
+        "collocation": "take a boat or a ship（坐小船或大轮船）",
         "grammarNote": "搭配船只、公交、火车等交通工具时常用 take。"
       },
       "a": {
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "一艘",
         "formStatus": "不定冠词",
-        "collocation": "a boat or a ship",
+        "collocation": "a boat or a ship（小船或大轮船）",
         "grammarNote": "泛指任一小船或大轮船，单数可数名词前需带冠词。"
       },
       "boat": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "小船",
         "formStatus": "名词单数",
-        "collocation": "take a boat",
+        "collocation": "take a boat（坐小船）",
         "grammarNote": "一般指体型相对较小的船，与后面的 ship 形成大小对比。"
       },
       "or": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "或者",
         "formStatus": "选择连词",
-        "collocation": "a boat or a ship",
+        "collocation": "a boat or a ship（小船或大轮船）",
         "grammarNote": "连接两个备选交通工具名词短语。"
       },
       "ship": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "大轮船、舰船",
         "formStatus": "名词单数",
-        "collocation": "a ship",
+        "collocation": "a ship（一艘大轮船）",
         "grammarNote": "通常指比 boat 大得多、能远航的大型船只。"
       }
     },
@@ -35046,91 +35046,91 @@
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "以、按照",
         "formStatus": "固定搭配介词",
-        "collocation": "at this rate",
+        "collocation": "at this rate（照这个速度）",
         "grammarNote": "表达速度或比率时习惯用介词 at，构成常用口语短语 at this rate。"
       },
       "this": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "这个、如此",
         "formStatus": "指示限定词 (单数)",
-        "collocation": "at this rate",
+        "collocation": "at this rate（照这个速度）",
         "grammarNote": "修饰单数名词 rate，指眼下这种行进速度。"
       },
       "rate": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "速度、速率",
         "formStatus": "名词单数",
-        "collocation": "at this rate",
+        "collocation": "at this rate（照这个速度）",
         "grammarNote": "在短语 at this rate 中译为“照这个速度 / 照这样下去”。"
       },
       "smiles": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "笑着说、微笑",
         "formStatus": "第三人称单数 (smile -> smiles)",
-        "collocation": "smiles Lin",
+        "collocation": "smiles Lin（林小川笑着说）",
         "grammarNote": "直接引语间的插入动词，主谓倒装为 smiles Lin。"
       },
       "that": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "那段",
         "formStatus": "指示限定词 (单数)",
-        "collocation": "that short distance",
+        "collocation": "that short distance（那段短距离）",
         "grammarNote": "修饰名词短语 short distance，指地图上或眼前的那段路程。"
       },
       "short": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "短的、不远的",
         "formStatus": "形容词原级",
-        "collocation": "short distance",
+        "collocation": "short distance（短距离）",
         "grammarNote": "修饰 distance，表示距离本来并不算长。"
       },
       "distance": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "距离、路程",
         "formStatus": "名词单数",
-        "collocation": "that short distance",
+        "collocation": "that short distance（那段短距离）",
         "grammarNote": "作引号内后半句主语，谓语 takes 使用第三人称单数。"
       },
       "takes": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "花费（时间）、需要",
         "formStatus": "第三人称单数 (take -> takes)",
-        "collocation": "takes sixteen minutes",
+        "collocation": "takes sixteen minutes（要花十六分钟）",
         "grammarNote": "事或距离作主语、后接时间段时，take 表示“耗时”。"
       },
       "sixteen": {
         "posInSentence": "数词 (num.)",
         "meaningInSentence": "十六",
         "formStatus": "基数词",
-        "collocation": "sixteen minutes",
+        "collocation": "sixteen minutes（十六分钟）",
         "grammarNote": "修饰复数名词 minutes，说明预计花费的分钟数。"
       },
       "minutes": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "分钟",
         "formStatus": "名词复数 (minute -> minutes)",
-        "collocation": "sixteen minutes",
+        "collocation": "sixteen minutes（十六分钟）",
         "grammarNote": "受大于一的数词 sixteen 限定，使用复数形式。"
       },
       "or": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "或者、顶多",
         "formStatus": "选择连词",
-        "collocation": "or maybe seventeen",
+        "collocation": "or maybe seventeen（或者顶多十七分钟）",
         "grammarNote": "引出补充估算，语气随口轻松。"
       },
       "maybe": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "也许、说不定",
         "formStatus": "语气副词",
-        "collocation": "maybe seventeen",
+        "collocation": "maybe seventeen（也许十七分钟）",
         "grammarNote": "表达不确定的推测，修饰省略了名词的 seventeen。"
       },
       "seventeen": {
         "posInSentence": "数词 (num.)",
         "meaningInSentence": "十七（分钟）",
         "formStatus": "基数词",
-        "collocation": "maybe seventeen",
+        "collocation": "maybe seventeen（也许十七分钟）",
         "grammarNote": "承前省略重复的复数名词 minutes，语义完整自然。"
       }
     },
@@ -35139,91 +35139,91 @@
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "放轻松、别紧张",
         "formStatus": "动词原形 (祈使句)",
-        "collocation": "Relax!",
+        "collocation": "Relax!（放轻松！）",
         "grammarNote": "单个动词原形独立成句，是口语安抚别人常用的祈使句。"
       },
       "says": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "说",
         "formStatus": "第三人称单数 (say -> says)",
-        "collocation": "says Sam",
+        "collocation": "says Sam（山姆说）",
         "grammarNote": "直接引语后主谓倒装，引出说话人 Sam。"
       },
       "with": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "拿着、带着",
         "formStatus": "伴随介词",
-        "collocation": "with Auntie Rose's big paper map",
+        "collocation": "with Auntie Rose's big paper map（拿着萝丝阿姨的大纸地图）",
         "grammarNote": "说明 Sam 说话时手里正拿着那张大地图。"
       },
       "big": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "大的",
         "formStatus": "形容词原级",
-        "collocation": "big paper map",
+        "collocation": "big paper map（大纸地图）",
         "grammarNote": "尺寸形容词位于材质名词定语 paper 之前。"
       },
       "paper": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "纸质的、纸",
         "formStatus": "名词作定语",
-        "collocation": "paper map",
+        "collocation": "paper map（纸质地图）",
         "grammarNote": "名词 paper 修饰 map，指传统的纸质地图，与手机电子地图区分。"
       },
       "map": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "地图",
         "formStatus": "名词单数",
-        "collocation": "big paper map",
+        "collocation": "big paper map（大纸地图）",
         "grammarNote": "作介词 with 的宾语。"
       },
       "i": {
         "posInSentence": "代词 (pron.)",
         "meaningInSentence": "我",
         "formStatus": "人称代词主格 (单数)",
-        "collocation": "I know the way",
+        "collocation": "I know the way（我认识路）",
         "grammarNote": "引号内新句主语，指自信满满的 Sam。"
       },
       "know": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "知道、熟悉",
         "formStatus": "一般现在时 (第一人称)",
-        "collocation": "know the way",
+        "collocation": "know the way（认路；知道怎么走）",
         "grammarNote": "know the way 为常见表达，意为“认得路、知道怎么走”。"
       },
       "the": {
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "这条（特指）",
         "formStatus": "定冠词",
-        "collocation": "the way down this road",
+        "collocation": "the way down this road（顺着这条路怎么走）",
         "grammarNote": "特指去目的地的那条路线。"
       },
       "way": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "路线、走法",
         "formStatus": "名词单数",
-        "collocation": "know the way",
+        "collocation": "know the way（认路；知道怎么走）",
         "grammarNote": "作动词 know 的宾语，后面接 down this road 限定具体方向。"
       },
       "down": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "沿着、顺着",
         "formStatus": "方向介词",
-        "collocation": "down this road",
+        "collocation": "down this road（顺着这条路）",
         "grammarNote": "在英语指路表达里，down 常不强调下坡，只表示“顺着这条路走”。"
       },
       "this": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "这条",
         "formStatus": "指示限定词 (单数)",
-        "collocation": "this road",
+        "collocation": "this road（这条路）",
         "grammarNote": "修饰单数名词 road，指眼下或地图上指着的那条路。"
       },
       "road": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "路、道路",
         "formStatus": "名词单数",
-        "collocation": "down this road",
+        "collocation": "down this road（顺着这条路）",
         "grammarNote": "作介词 down 的宾语。"
       }
     },
@@ -35232,98 +35232,98 @@
         "posInSentence": "代词 (pron.)",
         "meaningInSentence": "他",
         "formStatus": "人称代词主格 (单数)",
-        "collocation": "he turns it ... and laughs",
+        "collocation": "he turns it ... and laughs（他转动地图并笑道）",
         "grammarNote": "作主句主语，回指上一句拿地图的 Sam。"
       },
       "turns": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "转动、翻转",
         "formStatus": "第三人称单数 (turn -> turns)",
-        "collocation": "turns it twice",
+        "collocation": "turns it twice（把地图转了两遍）",
         "grammarNote": "及物动词用法，指把纸地图来回旋转调整方向。"
       },
       "it": {
         "posInSentence": "代词 (pron.)",
         "meaningInSentence": "它",
         "formStatus": "人称代词宾格 (单数)",
-        "collocation": "turns it",
+        "collocation": "turns it（转动它）",
         "grammarNote": "指代前句那张大纸地图 big paper map，作 turns 的宾语。"
       },
       "twice": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "两次、两遍",
         "formStatus": "次数副词",
-        "collocation": "turns it twice",
+        "collocation": "turns it twice（把地图转了两遍）",
         "grammarNote": "英语表示“两次”直接用 twice，通常不说 two times。"
       },
       "and": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "然后、并且",
         "formStatus": "并列连词",
-        "collocation": "turns ... and laughs",
+        "collocation": "turns ... and laughs（转着……并笑）",
         "grammarNote": "连接两个顺承发生的谓语动作。"
       },
       "laughs": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "笑道、笑出声",
         "formStatus": "第三人称单数 (laugh -> laughs)",
-        "collocation": "and laughs",
+        "collocation": "and laughs（并笑道）",
         "grammarNote": "与 turns 保持主谓和时态一致。"
       },
       "great": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "太棒了（反语）",
         "formStatus": "形容词原级 (独立感叹)",
-        "collocation": "Great, now ...",
+        "collocation": "Great, now ...（太好了，现在……）",
         "grammarNote": "口语省略了 That's，此处明显带自嘲调侃的“真行啊”意味。"
       },
       "now": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "现在、这下",
         "formStatus": "时间副词",
-        "collocation": "now north and south point",
+        "collocation": "now north and south point（现在北和南指着）",
         "grammarNote": "置于分句开头，引出转动两遍地图后的搞笑结果。"
       },
       "north": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "北边、北方",
         "formStatus": "方位名词 (单数)",
-        "collocation": "north and south",
+        "collocation": "north and south（北边和南边）",
         "grammarNote": "与 south 并列构成复数主语，故谓语 point 用原形。"
       },
       "south": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "南边、南方",
         "formStatus": "方位名词 (单数)",
-        "collocation": "north and south",
+        "collocation": "north and south（北边和南边）",
         "grammarNote": "与 north 共同作并列主语。"
       },
       "point": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "指向",
         "formStatus": "一般现在时 (复数谓语)",
-        "collocation": "point the same direction",
+        "collocation": "point the same direction（指向同一个方向）",
         "grammarNote": "此处在轻松口语里直接带方向宾语 the same direction（书面语常加介词 in）。"
       },
       "the": {
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "（与 same 连用）",
         "formStatus": "定冠词",
-        "collocation": "the same direction",
+        "collocation": "the same direction（同一个方向）",
         "grammarNote": "形容词 same 前面通常必须搭配定冠词 the。"
       },
       "same": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "相同的、同一个的",
         "formStatus": "形容词原级",
-        "collocation": "the same direction",
+        "collocation": "the same direction（同一个方向）",
         "grammarNote": "作前置定语修饰 direction。"
       },
       "direction": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "方向",
         "formStatus": "名词单数",
-        "collocation": "the same direction",
+        "collocation": "the same direction（同一个方向）",
         "grammarNote": "单数名词受 the same 修饰，作动词 point 的宾语。"
       }
     },
@@ -35332,91 +35332,91 @@
         "posInSentence": "代词 (pron.)",
         "meaningInSentence": "你",
         "formStatus": "人称代词主格 (单数)",
-        "collocation": "you are holding",
+        "collocation": "you are holding（你正拿着）",
         "grammarNote": "指对面拿着地图的 Sam，作引号内第一句主语。"
       },
       "are": {
         "posInSentence": "助动词 (aux.)",
         "meaningInSentence": "正在（构成进行时）",
         "formStatus": "be 助动词 (第二人称现在时)",
-        "collocation": "are holding",
+        "collocation": "are holding（正拿着）",
         "grammarNote": "与现在分词 holding 构成现在进行时，强调此时此刻拿地图的动作。"
       },
       "holding": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "拿着、握着",
         "formStatus": "现在分词 (hold -> holding)",
-        "collocation": "holding it wrong",
+        "collocation": "holding it wrong（拿反了；拿错了）",
         "grammarNote": "与助动词 are 配合表示正在进行的状态。"
       },
       "it": {
         "posInSentence": "代词 (pron.)",
         "meaningInSentence": "它",
         "formStatus": "人称代词宾格 (单数)",
-        "collocation": "holding it",
+        "collocation": "holding it（拿着它）",
         "grammarNote": "回指那张纸地图，作 holding 的宾语。"
       },
       "wrong": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "反了、弄错地",
         "formStatus": "方式副词 (口语用法)",
-        "collocation": "holding it wrong",
+        "collocation": "holding it wrong（拿反了；拿错了）",
         "grammarNote": "口语中常直接放在动词宾语后作副词，等同于 wrongly 或 the wrong way。"
       },
       "laughs": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "笑着说",
         "formStatus": "第三人称单数 (laugh -> laughs)",
-        "collocation": "laughs Maya",
+        "collocation": "laughs Maya（玛雅笑道）",
         "grammarNote": "直接引语后倒装动词，引出 Maya 的吐槽。"
       },
       "we": {
         "posInSentence": "代词 (pron.)",
         "meaningInSentence": "咱们、我们",
         "formStatus": "人称代词主格 (复数)",
-        "collocation": "we want east",
+        "collocation": "we want east（咱们要去东边）",
         "grammarNote": "作后一句主语，涵盖同行三人。"
       },
       "want": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "想要（前往）",
         "formStatus": "一般现在时 (复数谓语)",
-        "collocation": "want east",
+        "collocation": "want east（想去东边）",
         "grammarNote": "口语简洁用法，省去了 go，直接说“咱们要去东边”。"
       },
       "east": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "东边、东方",
         "formStatus": "方位名词 (单数)",
-        "collocation": "want east",
+        "collocation": "want east（想去东边）",
         "grammarNote": "作及物动词 want 的宾语，表示目标方向。"
       },
       "not": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "而不是",
         "formStatus": "否定副词",
-        "collocation": "east, not its opposite, west",
+        "collocation": "east, not its opposite, west（东边而非相反的西边）",
         "grammarNote": "用于否定对比项，突出“是要东边，不是西边”。"
       },
       "its": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "它的",
         "formStatus": "形容词性物主限定词",
-        "collocation": "its opposite",
+        "collocation": "its opposite（它的反方向）",
         "grammarNote": "回指前面的 east，意为“东边的反方向”。"
       },
       "opposite": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "反方向、对立面",
         "formStatus": "名词单数",
-        "collocation": "its opposite",
+        "collocation": "its opposite（它的反方向）",
         "grammarNote": "此处词性为名词而非形容词，被限定词 its 修饰。"
       },
       "west": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "西边、西方",
         "formStatus": "方位名词 (单数)",
-        "collocation": "its opposite, west",
+        "collocation": "its opposite, west（它相反的西边）",
         "grammarNote": "放在逗号后作 its opposite 的同位语，具体点明反方向就是西边。"
       }
     },
@@ -35425,91 +35425,91 @@
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "站、站立",
         "formStatus": "第三人称单数 (stand -> stands)",
-        "collocation": "Lin stands between them",
+        "collocation": "Lin stands between them（林小川站在两人中间）",
         "grammarNote": "主语 Lin 为单数，描述他此刻所站的位置。"
       },
       "between": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "在……中间（两者之间）",
         "formStatus": "方位介词",
-        "collocation": "between them",
+        "collocation": "between them（在他们中间）",
         "grammarNote": "通常用于两者之间，此处特指在 Sam 和 Maya 两个人中间。"
       },
       "them": {
         "posInSentence": "代词 (pron.)",
         "meaningInSentence": "他们（两人）",
         "formStatus": "人称代词宾格 (复数)",
-        "collocation": "between them",
+        "collocation": "between them（在他们中间）",
         "grammarNote": "介词 between 后面必须用宾格代词 them。"
       },
       "pointing": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "指着、指向",
         "formStatus": "现在分词 (point -> pointing)",
-        "collocation": "pointing at the big park",
+        "collocation": "pointing at the big park（指着那个大公园）",
         "grammarNote": "现在分词短语作伴随状语，与 stands 同时发生。"
       },
       "at": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "朝向、对着",
         "formStatus": "固定搭配介词",
-        "collocation": "point at",
+        "collocation": "point at（指着）",
         "grammarNote": "point at 用于明确指向具体的物体或地点。"
       },
       "the": {
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "这个（特指）",
         "formStatus": "定冠词",
-        "collocation": "the big park / the cafe",
+        "collocation": "the big park / the cafe（大公园 / 咖啡馆）",
         "grammarNote": "分别特指眼前可见的公园和咖啡馆。"
       },
       "big": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "大的",
         "formStatus": "形容词原级",
-        "collocation": "the big park",
+        "collocation": "the big park（那个大公园）",
         "grammarNote": "作前置定语修饰 park。"
       },
       "park": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "公园",
         "formStatus": "名词单数",
-        "collocation": "the big park in front",
+        "collocation": "the big park in front（前面的大公园）",
         "grammarNote": "与后面的 the cafe 并列作介词 at 的宾语。"
       },
       "in": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "在……（构成方位短语）",
         "formStatus": "固定搭配介词",
-        "collocation": "in front",
+        "collocation": "in front（在前面）",
         "grammarNote": "与名词 front 组成固定方位短语 in front，表“在前面”。"
       },
       "front": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "前面、前方",
         "formStatus": "方位名词",
-        "collocation": "in front",
+        "collocation": "in front（在前面）",
         "grammarNote": "短语 in front 整体作后置定语修饰 the big park，注意未加 of 时无需接宾语。"
       },
       "and": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "和、以及",
         "formStatus": "并列连词",
-        "collocation": "the big park in front and the cafe behind",
+        "collocation": "the big park in front and the cafe behind（前方的公园和后方的咖啡馆）",
         "grammarNote": "连接 Lin 同时指出的两个参照地标。"
       },
       "cafe": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "咖啡馆",
         "formStatus": "名词单数",
-        "collocation": "the cafe behind",
+        "collocation": "the cafe behind（后面的咖啡馆）",
         "grammarNote": "与 park 并列作指向对象，被后面的 behind 限定位置。"
       },
       "behind": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "在后面的、在背后",
         "formStatus": "方位副词 (后置修饰)",
-        "collocation": "the cafe behind",
+        "collocation": "the cafe behind（后面的咖啡馆）",
         "grammarNote": "此处后无宾语，作副词后置修饰 the cafe，相当于 the cafe behind them。"
       }
     },
@@ -35518,77 +35518,77 @@
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "这条、这个（特指）",
         "formStatus": "定冠词",
-        "collocation": "the river / the station",
+        "collocation": "the river / the station（那条河 / 车站）",
         "grammarNote": "特指地图上那条河和那座车站。"
       },
       "river": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "河、河流",
         "formStatus": "名词单数",
-        "collocation": "the river sits above",
+        "collocation": "the river sits above（河位于上方）",
         "grammarNote": "作引号内主句的主语。"
       },
       "sits": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "位于、画在",
         "formStatus": "第三人称单数 (sit -> sits)",
-        "collocation": "sits above the station",
+        "collocation": "sits above the station（位于车站上方）",
         "grammarNote": "形容建筑或河流位置时常用 sits，带有生动直观的画面感。"
       },
       "above": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "在……上方",
         "formStatus": "方位介词",
-        "collocation": "above the station",
+        "collocation": "above the station（在车站上方）",
         "grammarNote": "指地图版面或平面方位上位于更高一处，不要求垂直正上方。"
       },
       "station": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "车站",
         "formStatus": "名词单数",
-        "collocation": "the station",
+        "collocation": "the station（车站）",
         "grammarNote": "作介词 above 的宾语，指刚才提到的火车站。"
       },
       "not": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "而不是",
         "formStatus": "否定副词",
-        "collocation": "not below on your side",
+        "collocation": "not below on your side（不在你这边下方）",
         "grammarNote": "引出与前文 above 相反的错误理解加以纠正。"
       },
       "below": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "在下方、在下面",
         "formStatus": "方位副词",
-        "collocation": "not below on your side",
+        "collocation": "not below on your side（不在你这边下方）",
         "grammarNote": "此处后面没有接名词宾语，故词性为副词，与介词 above 遥相呼应。"
       },
       "on": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "在……（那一侧）",
         "formStatus": "方位介词",
-        "collocation": "on your side",
+        "collocation": "on your side（在你那一侧）",
         "grammarNote": "搭配 side 固定使用介词 on，表示“在某人那一边”。"
       },
       "your": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "你的",
         "formStatus": "形容词性物主限定词",
-        "collocation": "on your side",
+        "collocation": "on your side（在你那一侧）",
         "grammarNote": "修饰名词 side，指 Sam 拿反地图朝向自己的那一面。"
       },
       "side": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "一边、一侧",
         "formStatus": "名词单数",
-        "collocation": "on your side",
+        "collocation": "on your side（在你那一侧）",
         "grammarNote": "作介词 on 的宾语。"
       },
       "laughs": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "笑道",
         "formStatus": "第三人称单数 (laugh -> laughs)",
-        "collocation": "laughs Lin",
+        "collocation": "laughs Lin（林小川笑道）",
         "grammarNote": "直接引语后的倒装报道动词。"
       }
     },
@@ -35597,98 +35597,98 @@
         "posInSentence": "代词 (pron.)",
         "meaningInSentence": "他们",
         "formStatus": "人称代词主格 (复数)",
-        "collocation": "they cross ..., walk ..., and look ...",
+        "collocation": "they cross ..., walk ..., and look ...（穿过……走过……又望向……）",
         "grammarNote": "主语统领三个并列谓语动词，串联起连续的步行画面。"
       },
       "cross": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "穿过、横穿",
         "formStatus": "一般现在时 (复数谓语)",
-        "collocation": "cross the quiet square",
+        "collocation": "cross the quiet square（穿过安静的广场）",
         "grammarNote": "直接作及物动词使用，不需要再加介词 across。"
       },
       "the": {
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "这个、这条（特指）",
         "formStatus": "定冠词",
-        "collocation": "the quiet square / the street",
+        "collocation": "the quiet square / the street（安静的广场 / 马路）",
         "grammarNote": "特指他们路过的广场和眼前准备望过去的街道。"
       },
       "quiet": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "安静的",
         "formStatus": "形容词原级",
-        "collocation": "the quiet square",
+        "collocation": "the quiet square（安静的广场）",
         "grammarNote": "作前置定语修饰 square。"
       },
       "square": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "广场",
         "formStatus": "名词单数",
-        "collocation": "cross the quiet square",
+        "collocation": "cross the quiet square（穿过安静的广场）",
         "grammarNote": "作动词 cross 的宾语。"
       },
       "walk": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "步行、走过",
         "formStatus": "一般现在时 (复数谓语)",
-        "collocation": "walk through a warm park",
+        "collocation": "walk through a warm park（走过暖融融的公园）",
         "grammarNote": "第二个并列谓语动词，与介词 through 搭配说明穿过空间。"
       },
       "through": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "从内部穿过",
         "formStatus": "立体空间介词",
-        "collocation": "through a warm park",
+        "collocation": "through a warm park（穿过暖融融的公园）",
         "grammarNote": "park 有树木花草等立体环境，故用 through 强调“走入并穿行其中”。"
       },
       "a": {
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "一个、一座",
         "formStatus": "不定冠词",
-        "collocation": "a warm park",
+        "collocation": "a warm park（暖融融的公园）",
         "grammarNote": "泛指沿途经过的一座公园。"
       },
       "warm": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "暖融融的、温暖的",
         "formStatus": "形容词原级",
-        "collocation": "a warm park",
+        "collocation": "a warm park（暖融融的公园）",
         "grammarNote": "修饰 park，烘托舒适惬意的街头氛围。"
       },
       "park": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "公园",
         "formStatus": "名词单数",
-        "collocation": "walk through a warm park",
+        "collocation": "walk through a warm park（走过暖融融的公园）",
         "grammarNote": "作介词 through 的宾语。"
       },
       "and": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "又、并且",
         "formStatus": "并列连词",
-        "collocation": "cross ..., walk ..., and look ...",
+        "collocation": "cross ..., walk ..., and look ...（穿过……走过……望向……）",
         "grammarNote": "用于三项并列动作的最后一项前，连接全句节奏。"
       },
       "look": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "望、看",
         "formStatus": "一般现在时 (复数谓语)",
-        "collocation": "look across the street",
+        "collocation": "look across the street（望向马路对面）",
         "grammarNote": "第三个并列谓语，搭配 across 表示视线越过街道。"
       },
       "across": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "横跨、越过（向对面）",
         "formStatus": "平面方向介词",
-        "collocation": "across the street",
+        "collocation": "across the street（在马路对面）",
         "grammarNote": "street 为平面道路，用 across 表示从一侧望向对面一侧。"
       },
       "street": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "街道、马路",
         "formStatus": "名词单数",
-        "collocation": "across the street",
+        "collocation": "across the street（在马路对面）",
         "grammarNote": "作介词 across 的宾语。"
       }
     },
@@ -35697,91 +35697,91 @@
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "走、前行",
         "formStatus": "动词原形 (祈使句)",
-        "collocation": "go straight on",
+        "collocation": "go straight on（一直往前走）",
         "grammarNote": "指路祈使句最经典的开头动词，直接用原形。"
       },
       "straight": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "笔直地",
         "formStatus": "方式副词",
-        "collocation": "go straight on",
+        "collocation": "go straight on（一直往前走）",
         "grammarNote": "修饰动词 go，表示不要拐弯、直直往前。"
       },
       "on": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "继续往前",
         "formStatus": "方向副词",
-        "collocation": "go straight on",
+        "collocation": "go straight on（一直往前走）",
         "grammarNote": "英式指路常用 go straight on，on 作副词加强“继续前行”之意。"
       },
       "says": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "说、指挥道",
         "formStatus": "第三人称单数 (say -> says)",
-        "collocation": "Sam says",
+        "collocation": "Sam says（山姆说）",
         "grammarNote": "插入在两段引语中间，保持正常主谓语序 Sam says。"
       },
       "then": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "然后、接着",
         "formStatus": "顺序副词",
-        "collocation": "then walk along ...",
+        "collocation": "then walk along ...（然后沿着……走）",
         "grammarNote": "衔接上一步“直走”，引出下一步转弯路线。"
       },
       "walk": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "走、步行",
         "formStatus": "动词原形 (祈使句)",
-        "collocation": "walk along this river",
+        "collocation": "walk along this river（沿着这条河走）",
         "grammarNote": "与前句 go 同属祈使指令，继续使用动词原形。"
       },
       "along": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "沿着",
         "formStatus": "路线介词",
-        "collocation": "along this river",
+        "collocation": "along this river（沿着这条河）",
         "grammarNote": "表示顺着河流的岸边一路向前。"
       },
       "this": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "这条",
         "formStatus": "指示限定词 (单数)",
-        "collocation": "this river",
+        "collocation": "this river（这条河）",
         "grammarNote": "修饰靠近说话人或地图上正在指着的那条河。"
       },
       "river": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "河",
         "formStatus": "名词单数",
-        "collocation": "along this river",
+        "collocation": "along this river（沿着这条河）",
         "grammarNote": "作介词 along 的宾语。"
       },
       "and": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "然后、再",
         "formStatus": "并列连词",
-        "collocation": "along this river and around that corner",
+        "collocation": "along this river and around that corner（沿着河拐过那个街角）",
         "grammarNote": "连接两段共享动词 walk 的介词短语。"
       },
       "around": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "拐过、绕过",
         "formStatus": "方向介词",
-        "collocation": "around that corner",
+        "collocation": "around that corner（拐过那个街角）",
         "grammarNote": "搭配 corner 指顺着转角绕到另一边去。"
       },
       "that": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "那个",
         "formStatus": "指示限定词 (单数)",
-        "collocation": "that corner",
+        "collocation": "that corner（那个街角）",
         "grammarNote": "修饰前方略远处的转角 corner。"
       },
       "corner": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "街角、拐角",
         "formStatus": "名词单数",
-        "collocation": "around that corner",
+        "collocation": "around that corner（拐过那个街角）",
         "grammarNote": "作介词 around 的宾语。"
       }
     },
@@ -35790,84 +35790,84 @@
         "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "（位于）……吗",
         "formStatus": "一般现在时 (复数)",
-        "collocation": "Are we near / we are far into",
+        "collocation": "Are we near / we are far into（咱们离……近了吗 / 咱们还远在……深处）",
         "grammarNote": "问句中提前与 we 倒装，答句中回到正常主谓位置，引出地点表语。"
       },
       "we": {
         "posInSentence": "代词 (pron.)",
         "meaningInSentence": "咱们、我们",
         "formStatus": "人称代词主格 (复数)",
-        "collocation": "are we / we are",
+        "collocation": "are we / we are（我们……吗 / 我们正）",
         "grammarNote": "分别在疑问句和回答句中作主语。"
       },
       "near": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "在……附近、离……近",
         "formStatus": "方位介词",
-        "collocation": "near the hotel",
+        "collocation": "near the hotel（在酒店附近）",
         "grammarNote": "介词短语作表语，说明人相对于酒店的距离。"
       },
       "the": {
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "这家、这个（特指）",
         "formStatus": "定冠词",
-        "collocation": "the hotel / the middle of town",
+        "collocation": "the hotel / the middle of town（酒店 / 城中心）",
         "grammarNote": "分别特指他们预订的那家酒店以及城镇的正中心区域。"
       },
       "hotel": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "酒店、旅馆",
         "formStatus": "名词单数",
-        "collocation": "near the hotel",
+        "collocation": "near the hotel（在酒店附近）",
         "grammarNote": "作介词 near 的宾语。"
       },
       "asks": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "问、问道",
         "formStatus": "第三人称单数 (ask -> asks)",
-        "collocation": "asks Maya",
+        "collocation": "asks Maya（玛雅问）",
         "grammarNote": "引语后主谓倒装为 asks Maya。"
       },
       "no": {
         "posInSentence": "感叹词 (int.)",
         "meaningInSentence": "没有、不是的",
         "formStatus": "否定应答词",
-        "collocation": "No, we are far ...",
+        "collocation": "No, we are far ...（不，咱们还远……）",
         "grammarNote": "直接否定回应前面的一般疑问句，后用逗号与完整答句隔开。"
       },
       "far": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "远远地、很深地",
         "formStatus": "程度副词",
-        "collocation": "far into the middle of town",
+        "collocation": "far into the middle of town（远在城中心深处）",
         "grammarNote": "修饰介词短语 into the middle of town，突出离边远目标或出口还很深入。"
       },
       "into": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "深入到……里",
         "formStatus": "空间介词",
-        "collocation": "far into the middle",
+        "collocation": "far into the middle（远在正当中）",
         "grammarNote": "表达已经一路扎进城中心腹地的位置感。"
       },
       "middle": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "中心、当中",
         "formStatus": "名词单数",
-        "collocation": "the middle of town",
+        "collocation": "the middle of town（城中心）",
         "grammarNote": "常构成固定短语 the middle of...，表示某个区域或时段的正中间。"
       },
       "of": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "……的",
         "formStatus": "所属关系介词",
-        "collocation": "the middle of town",
+        "collocation": "the middle of town（城中心）",
         "grammarNote": "连接 middle 和 town，构成“城中心”。"
       },
       "town": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "镇子、城镇",
         "formStatus": "名词单数 (泛指无冠词)",
-        "collocation": "of town",
+        "collocation": "of town（城里的）",
         "grammarNote": "指当地城镇本身时常省去冠词，如 in town 或 the middle of town。"
       }
     },
@@ -35876,84 +35876,84 @@
         "posInSentence": "代词 (pron.)",
         "meaningInSentence": "咱们、我们",
         "formStatus": "人称代词主格 (复数)",
-        "collocation": "we checked ... and found ...",
+        "collocation": "we checked ... and found ...（我们找了……结果发现……）",
         "grammarNote": "作前半句主语，统一管辖两个一般过去时动作 checked 和 found。"
       },
       "checked": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "查看、查找了",
         "formStatus": "一般过去时 (check -> checked)",
-        "collocation": "checked everywhere",
+        "collocation": "checked everywhere（到处都找遍了）",
         "grammarNote": "规则动词加 -ed，回顾刚才已经完成的一圈搜寻。"
       },
       "everywhere": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "到处、处处",
         "formStatus": "地点副词",
-        "collocation": "checked everywhere",
+        "collocation": "checked everywhere（到处都找遍了）",
         "grammarNote": "与后文的 nowhere、anywhere 构成一组完整的地点副词对比。"
       },
       "and": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "可是、并且",
         "formStatus": "并列连词",
-        "collocation": "checked everywhere and found it nowhere",
+        "collocation": "checked everywhere and found it nowhere（到处找遍也没找着）",
         "grammarNote": "连接动作与结果两个并列谓语短语。"
       },
       "found": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "找到、发现",
         "formStatus": "不规则过去式 (find -> found)",
-        "collocation": "found it nowhere",
+        "collocation": "found it nowhere（哪儿也没找着）",
         "grammarNote": "与 checked 保持一般过去时一致。"
       },
       "it": {
         "posInSentence": "代词 (pron.)",
         "meaningInSentence": "它",
         "formStatus": "人称代词宾格/主格 (单数)",
-        "collocation": "found it / it is not",
+        "collocation": "found it / it is not（找着它 / 它不在）",
         "grammarNote": "两次均指代前面苦寻未果的那家酒店 the hotel。"
       },
       "nowhere": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "哪里也没、无处",
         "formStatus": "否定地点副词",
-        "collocation": "found it nowhere",
+        "collocation": "found it nowhere（哪儿也没找着）",
         "grammarNote": "本身含否定意味，相当于 did not find it anywhere，注意不能再叠加 not。"
       },
       "is": {
         "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "在、存在",
         "formStatus": "一般现在时单数",
-        "collocation": "it is not anywhere here",
+        "collocation": "it is not anywhere here（这儿哪儿都没有它）",
         "grammarNote": "切回一般现在时，陈述酒店此刻不在这附近的状态。"
       },
       "not": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "不、没有",
         "formStatus": "否定副词",
-        "collocation": "is not anywhere",
+        "collocation": "is not anywhere（哪儿都没有）",
         "grammarNote": "放在系动词 is 之后构成否定，与 anywhere 配合避开双重否定。"
       },
       "anywhere": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "在任何地方",
         "formStatus": "不定地点副词",
-        "collocation": "not anywhere here",
+        "collocation": "not anywhere here（这儿哪儿也没有）",
         "grammarNote": "否定句里用 not ... anywhere 来表达与肯定句里 nowhere 同等的意思。"
       },
       "here": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "这里、这儿",
         "formStatus": "地点副词",
-        "collocation": "anywhere here",
+        "collocation": "anywhere here（这儿任何地方）",
         "grammarNote": "进一步限定搜索范围为当前站着的这片街区。"
       },
       "laughs": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "笑着说",
         "formStatus": "第三人称单数 (laugh -> laughs)",
-        "collocation": "laughs Maya",
+        "collocation": "laughs Maya（玛雅笑道）",
         "grammarNote": "直接引语后的倒装动词，用轻松自嘲化解迷路尴尬。"
       }
     },
@@ -35962,91 +35962,91 @@
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "不管怎么说、反正",
         "formStatus": "话语连接副词",
-        "collocation": "Anyway, our hotel is ...",
+        "collocation": "Anyway, our hotel is ...（不管怎样，咱酒店在……）",
         "grammarNote": "置句首加逗号，用来拉回话题或强行圆场。"
       },
       "our": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "咱们的、我们的",
         "formStatus": "形容词性物主限定词",
-        "collocation": "our hotel",
+        "collocation": "our hotel（咱们的酒店）",
         "grammarNote": "修饰单数名词 hotel。"
       },
       "hotel": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "酒店",
         "formStatus": "名词单数",
-        "collocation": "our hotel is somewhere close",
+        "collocation": "our hotel is somewhere close（咱酒店就在附近某处）",
         "grammarNote": "作引言第一分句的主语。"
       },
       "is": {
         "posInSentence": "系动词 (link v.)",
         "meaningInSentence": "肯定就在、位于",
         "formStatus": "一般现在时单数",
-        "collocation": "is somewhere close",
+        "collocation": "is somewhere close（就在附近某处）",
         "grammarNote": "连接主语 our hotel 与地点表达 somewhere close。"
       },
       "somewhere": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "在某处",
         "formStatus": "不定地点副词",
-        "collocation": "somewhere close",
+        "collocation": "somewhere close（附近某处）",
         "grammarNote": "用于肯定句表不确定的某个地方，形容词 close 须后置修饰它。"
       },
       "close": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "近的、附近的",
         "formStatus": "形容词原级 (后置修饰)",
-        "collocation": "somewhere close",
+        "collocation": "somewhere close（附近某处）",
         "grammarNote": "后置修饰 somewhere；此处表示距离近，注意读音区别于动词“关闭”。"
       },
       "says": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "说",
         "formStatus": "第三人称单数 (say -> says)",
-        "collocation": "says Sam",
+        "collocation": "says Sam（山姆说）",
         "grammarNote": "直接引语间倒装引出说话人 Sam。"
       },
       "just": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "就、只管",
         "formStatus": "语气副词",
-        "collocation": "just follow me",
+        "collocation": "just follow me（就跟着我吧）",
         "grammarNote": "放在祈使句动词原形前，带出轻松恳求或鼓励的口气。"
       },
       "follow": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "跟着、跟随",
         "formStatus": "动词原形 (祈使句)",
-        "collocation": "follow me",
+        "collocation": "follow me（跟着我）",
         "grammarNote": "祈使句谓语，后面直接接宾格代词 me。"
       },
       "me": {
         "posInSentence": "代词 (pron.)",
         "meaningInSentence": "我",
         "formStatus": "人称代词宾格 (单数)",
-        "collocation": "follow me",
+        "collocation": "follow me（跟着我）",
         "grammarNote": "作及物动词 follow 的宾语。"
       },
       "one": {
         "posInSentence": "数词 (num.)",
         "meaningInSentence": "一（次）",
         "formStatus": "基数词",
-        "collocation": "one more time",
+        "collocation": "one more time（再一次）",
         "grammarNote": "与 more time 构成高频固定搭配“再一次”。"
       },
       "more": {
         "posInSentence": "限定词 (det.)",
         "meaningInSentence": "再、额外的",
         "formStatus": "比较级限定词",
-        "collocation": "one more time",
+        "collocation": "one more time（再一次）",
         "grammarNote": "置于数词 one 之后、名词 time 之前，表达“在原有基础上再来一次”。"
       },
       "time": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "次、回",
         "formStatus": "可数名词单数",
-        "collocation": "one more time",
+        "collocation": "one more time（再一次）",
         "grammarNote": "意为“次数”时可数，此处搭配 one more 用单数。"
       }
     },
@@ -36055,84 +36055,84 @@
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "迈出（一步）",
         "formStatus": "第三人称单数 (take -> takes)",
-        "collocation": "takes one quick step",
+        "collocation": "takes one quick step（快迈了一步）",
         "grammarNote": "构成常见搭配 take a step / take one step，与后面的 sees 并列作谓语。"
       },
       "one": {
         "posInSentence": "数词 (num.)",
         "meaningInSentence": "一（步）",
         "formStatus": "基数词",
-        "collocation": "one quick step",
+        "collocation": "one quick step（快速一步）",
         "grammarNote": "强调只是轻轻迈了“一步”就看见招牌，凸显戏剧巧合。"
       },
       "quick": {
         "posInSentence": "形容词 (adj.)",
         "meaningInSentence": "快速的、利落的",
         "formStatus": "形容词原级",
-        "collocation": "one quick step",
+        "collocation": "one quick step（快速一步）",
         "grammarNote": "作前置定语修饰 step。"
       },
       "step": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "步、脚步",
         "formStatus": "名词单数",
-        "collocation": "takes one quick step forward",
+        "collocation": "takes one quick step forward（往前快迈了一步）",
         "grammarNote": "作动词 takes 的宾语，受到数词 one 限定用单数。"
       },
       "forward": {
         "posInSentence": "副词 (adv.)",
         "meaningInSentence": "向前",
         "formStatus": "方向副词",
-        "collocation": "step forward",
+        "collocation": "step forward（向前迈步）",
         "grammarNote": "修饰迈步动作的方向，放在宾语 step 之后。"
       },
       "towards": {
         "posInSentence": "介词 (prep.)",
         "meaningInSentence": "朝向、往",
         "formStatus": "方向介词",
-        "collocation": "towards the corner",
+        "collocation": "towards the corner（朝那个街角）",
         "grammarNote": "强调朝某个方向移动，而不强调必须抵达终点。"
       },
       "the": {
         "posInSentence": "冠词 (art.)",
         "meaningInSentence": "这个（特指）",
         "formStatus": "定冠词",
-        "collocation": "the corner / the hotel sign",
+        "collocation": "the corner / the hotel sign（街角 / 酒店招牌）",
         "grammarNote": "分别特指前面的街角和他们一直寻找的那家酒店的招牌。"
       },
       "corner": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "街角、转角",
         "formStatus": "名词单数",
-        "collocation": "towards the corner",
+        "collocation": "towards the corner（朝那个街角）",
         "grammarNote": "作介词 towards 的宾语。"
       },
       "and": {
         "posInSentence": "连词 (conj.)",
         "meaningInSentence": "结果、并",
         "formStatus": "并列连词",
-        "collocation": "takes ... and sees ...",
+        "collocation": "takes ... and sees ...（迈了……并看见……）",
         "grammarNote": "连接两个紧凑相连的动作，带出惊喜发现的结果。"
       },
       "sees": {
         "posInSentence": "动词 (v.)",
         "meaningInSentence": "看见、瞧见",
         "formStatus": "第三人称单数 (see -> sees)",
-        "collocation": "sees the hotel sign",
+        "collocation": "sees the hotel sign（看见酒店招牌）",
         "grammarNote": "与 takes 保持第三人称单数一般现在时一致，强调自然映入眼帘的结果。"
       },
       "hotel": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "酒店的",
         "formStatus": "名词作定语 (单数)",
-        "collocation": "hotel sign",
+        "collocation": "hotel sign（酒店招牌）",
         "grammarNote": "名词 hotel 直接修饰 sign，指酒店门口的招牌。"
       },
       "sign": {
         "posInSentence": "名词 (n.)",
         "meaningInSentence": "招牌、标识牌",
         "formStatus": "名词单数",
-        "collocation": "the hotel sign",
+        "collocation": "the hotel sign（那块酒店招牌）",
         "grammarNote": "作及物动词 sees 的宾语，点明大家终于找对地方。"
       }
     },

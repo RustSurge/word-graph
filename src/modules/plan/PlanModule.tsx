@@ -883,7 +883,8 @@ export function PlanModule({
                       )}
 
                       <p className={`text-[11px] leading-relaxed ${tCfg.mutedTextClass}`}>
-                        提示：基础很弱推荐 <strong>CET4 基础 01 · 30 天（~12–14 词/天）</strong> 或{' '}
+                        提示：基础很弱推荐 <strong>情景剧 A-01 · 30 天（~12 词/天）</strong>、
+                        <strong>CET4 基础 01 · 30 天（~12–14 词/天）</strong> 或{' '}
                         <strong>Oxford A1 · 45 天（~20 词/天）</strong>。
                       </p>
                     </>

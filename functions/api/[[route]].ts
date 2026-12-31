@@ -717,7 +717,7 @@ app.get('/plan', async (c) => {
   } catch (err) {
     if (isMissingPlanTableError(err)) {
       return c.json(
-        { error: '云端学习计划表尚未迁移，请先执行 0002_study_plan.sql（bun run cf:migrate:remote）' },
+        { error: '云端学习计划表尚未初始化，请先执行数据库迁移（bun run cf:migrate:remote）' },
         503
       )
     }
@@ -747,7 +747,7 @@ app.put('/plan', async (c) => {
   } catch (err) {
     if (isMissingPlanTableError(err)) {
       return c.json(
-        { error: '云端学习计划表尚未迁移，请先执行 0002_study_plan.sql（bun run cf:migrate:remote）' },
+        { error: '云端学习计划表尚未初始化，请先执行数据库迁移（bun run cf:migrate:remote）' },
         503
       )
     }
@@ -824,7 +824,7 @@ app.post('/plan/merge', async (c) => {
   } catch (err) {
     if (isMissingPlanTableError(err)) {
       return c.json(
-        { error: '云端学习计划表尚未迁移，请先执行 0002_study_plan.sql（bun run cf:migrate:remote）' },
+        { error: '云端学习计划表尚未初始化，请先执行数据库迁移（bun run cf:migrate:remote）' },
         503
       )
     }
@@ -870,7 +870,7 @@ app.delete('/plan/:deckId', async (c) => {
   } catch (err) {
     if (isMissingPlanTableError(err)) {
       return c.json(
-        { error: '云端学习计划表尚未迁移，请先执行 0002_study_plan.sql（bun run cf:migrate:remote）' },
+        { error: '云端学习计划表尚未初始化，请先执行数据库迁移（bun run cf:migrate:remote）' },
         503
       )
     }

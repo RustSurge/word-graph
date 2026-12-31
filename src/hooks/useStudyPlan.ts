@@ -31,6 +31,21 @@ export function useStudyPlan(user: AuthUser | null) {
   const dirtyRef = useRef(false)
   const storeRef = useRef<StudyPlanStore | null>(store)
   storeRef.current = store
+  const activeUserIdRef = useRef<number | null>(user?.id ?? null)
+  activeUserIdRef.current = user?.id ?? null
+  const inFlightCountRef = useRef(0)
+
+  const beginSync = useCallback(() => {
+    inFlightCountRef.current += 1
+    setSyncing(true)
+  }, [])
+
+  const endSync = useCallback(() => {
+    inFlightCountRef.current = Math.max(0, inFlightCountRef.current - 1)
+    if (inFlightCountRef.current === 0) {
+      setSyncing(false)
+    }
+  }, [])
 
   const persistLocal = useCallback(
     (next: StudyPlanStore | null, activeUser: AuthUser | null) => {
@@ -61,6 +76,8 @@ export function useStudyPlan(user: AuthUser | null) {
   // Load/merge plan when switching between guest and authenticated account
   useEffect(() => {
     if (!user) {
+      inFlightCountRef.current = 0
+      setSyncing(false)
       dirtyRef.current = false
       setSyncNotice(null)
       setStore(loadGuestStudyPlan())
@@ -68,13 +85,15 @@ export function useStudyPlan(user: AuthUser | null) {
     }
 
     let active = true
-    setSyncing(true)
+    const reqUserId = user.id
+    inFlightCountRef.current = 0
+    beginSync()
     setSyncNotice(null)
 
     const guestStore = loadGuestStudyPlan()
-    const cachedUserStore = loadCachedUserStudyPlan(user.id)
-    const hasPendingOffline = loadUserPlanDirty(user.id)
-    const hasPendingDeletes = loadPendingDeletedPlanDecks(user.id).length > 0
+    const cachedUserStore = loadCachedUserStudyPlan(reqUserId)
+    const hasPendingOffline = loadUserPlanDirty(reqUserId)
+    const hasPendingDeletes = loadPendingDeletedPlanDecks(reqUserId).length > 0
     const displayStore = mergeStudyPlanStoresLocal(cachedUserStore, guestStore)
 
     if (displayStore) {
@@ -84,7 +103,7 @@ export function useStudyPlan(user: AuthUser | null) {
     const localToUpload = hasPendingOffline ? displayStore : guestStore
     const syncPromise = (async () => {
       if (hasPendingDeletes) {
-        await flushPendingDeletedDecks(user.id)
+        await flushPendingDeletedDecks(reqUserId)
       }
       return localToUpload
         ? mergeServerStudyPlan(localToUpload)
@@ -93,17 +112,17 @@ export function useStudyPlan(user: AuthUser | null) {
 
     syncPromise
       .then((serverStore) => {
-        if (!active) return
+        if (!active || activeUserIdRef.current !== reqUserId) return
         dirtyRef.current = false
-        saveUserPlanDirty(user.id, false)
-        const remainingDeletes = loadPendingDeletedPlanDecks(user.id).length > 0
+        saveUserPlanDirty(reqUserId, false)
+        const remainingDeletes = loadPendingDeletedPlanDecks(reqUserId).length > 0
         setSyncNotice(remainingDeletes ? '部分云端计划删除暂未完成，稍后自动重试' : null)
         setStore(serverStore)
-        saveCachedUserStudyPlan(user.id, serverStore)
+        saveCachedUserStudyPlan(reqUserId, serverStore)
         if (guestStore) clearGuestStudyPlan()
       })
       .catch((err) => {
-        if (!active) return
+        if (!active || activeUserIdRef.current !== reqUserId) return
         if (err instanceof ApiHttpError && err.status === 503) {
           setSyncNotice('云端计划表尚未迁移，当前已先保存在本地浏览器')
         } else if (err instanceof ApiHttpError && err.status === 401) {
@@ -111,54 +130,59 @@ export function useStudyPlan(user: AuthUser | null) {
         } else {
           if (localToUpload) {
             dirtyRef.current = true
-            saveUserPlanDirty(user.id, true)
+            saveUserPlanDirty(reqUserId, true)
           }
-          if (localToUpload || loadPendingDeletedPlanDecks(user.id).length > 0) {
+          if (localToUpload || loadPendingDeletedPlanDecks(reqUserId).length > 0) {
             setSyncNotice('网络暂不可用，计划改动已先缓存在本地')
           }
         }
       })
       .finally(() => {
-        if (active) setSyncing(false)
+        if (!active || activeUserIdRef.current !== reqUserId) return
+        endSync()
       })
 
     return () => {
       active = false
     }
-  }, [user?.id, flushPendingDeletedDecks])
+  }, [user?.id, flushPendingDeletedDecks, beginSync, endSync])
 
   // Auto-retry pending deletions and merges on reconnect
   useEffect(() => {
     if (!user) return
     let active = true
+    const reqUserId = user.id
     const handleOnline = () => {
-      const hasPendingDeletes = loadPendingDeletedPlanDecks(user.id).length > 0
+      if (activeUserIdRef.current !== reqUserId) return
+      const hasPendingDeletes = loadPendingDeletedPlanDecks(reqUserId).length > 0
       const hasPendingMerge = dirtyRef.current && Boolean(storeRef.current)
       if (!hasPendingDeletes && !hasPendingMerge) return
-      setSyncing(true)
+      beginSync()
       void (async () => {
         try {
           const allDeletesCleared = hasPendingDeletes
-            ? await flushPendingDeletedDecks(user.id)
+            ? await flushPendingDeletedDecks(reqUserId)
             : true
-          if (!active) return
+          if (!active || activeUserIdRef.current !== reqUserId) return
           if (dirtyRef.current && storeRef.current) {
             const serverStore = await mergeServerStudyPlan(storeRef.current)
-            if (!active) return
+            if (!active || activeUserIdRef.current !== reqUserId) return
             dirtyRef.current = false
-            saveUserPlanDirty(user.id, false)
+            saveUserPlanDirty(reqUserId, false)
             setStore(serverStore)
-            saveCachedUserStudyPlan(user.id, serverStore)
+            saveCachedUserStudyPlan(reqUserId, serverStore)
           }
-          if (!active) return
-          const remainingDeletes = loadPendingDeletedPlanDecks(user.id).length > 0
+          if (!active || activeUserIdRef.current !== reqUserId) return
+          const remainingDeletes = loadPendingDeletedPlanDecks(reqUserId).length > 0
           if (allDeletesCleared && !dirtyRef.current && !remainingDeletes) {
             setSyncNotice(null)
           }
         } catch {
           // Keep dirty/deleted flags for next attempt
         } finally {
-          if (active) setSyncing(false)
+          if (active && activeUserIdRef.current === reqUserId) {
+            endSync()
+          }
         }
       })()
     }
@@ -167,33 +191,54 @@ export function useStudyPlan(user: AuthUser | null) {
       active = false
       window.removeEventListener('online', handleOnline)
     }
-  }, [user, flushPendingDeletedDecks])
+  }, [user, flushPendingDeletedDecks, beginSync, endSync])
 
   const syncSinglePlan = useCallback(
     (plan: StudyPlanConfig, setActive: boolean) => {
       if (!user) return
-      setSyncing(true)
-      void saveServerStudyPlan(plan, setActive)
+      const reqUserId = user.id
+      const snapshotStore = storeRef.current
+      const shouldMergeAll = dirtyRef.current && Boolean(snapshotStore)
+      beginSync()
+      void (async () => {
+        if (loadPendingDeletedPlanDecks(reqUserId).length > 0) {
+          await flushPendingDeletedDecks(reqUserId)
+        }
+        return shouldMergeAll && snapshotStore
+          ? mergeServerStudyPlan(snapshotStore)
+          : saveServerStudyPlan(plan, setActive)
+      })()
         .then((serverStore) => {
-          if (!dirtyRef.current || Object.keys(storeRef.current?.plans ?? {}).length <= 1) {
+          if (activeUserIdRef.current !== reqUserId) return
+          if (
+            (shouldMergeAll || !dirtyRef.current) &&
+            (!snapshotStore || storeRef.current?.updatedAt === snapshotStore.updatedAt)
+          ) {
             dirtyRef.current = false
-            saveUserPlanDirty(user.id, false)
+            saveUserPlanDirty(reqUserId, false)
           }
-          if (loadPendingDeletedPlanDecks(user.id).length === 0) {
+          if (!dirtyRef.current && loadPendingDeletedPlanDecks(reqUserId).length === 0) {
             setSyncNotice(null)
           }
           if (serverStore) {
             setStore((prev) => {
               // Avoid clobbering even newer optimistic updates
               if (prev && prev.updatedAt > serverStore.updatedAt) return prev
-              saveCachedUserStudyPlan(user.id, serverStore)
+              if (dirtyRef.current && prev) {
+                const merged = mergeStudyPlanStoresLocal(serverStore, prev) ?? serverStore
+                saveCachedUserStudyPlan(reqUserId, merged)
+                return merged
+              }
+              saveCachedUserStudyPlan(reqUserId, serverStore)
               return serverStore
             })
           }
         })
         .catch((err) => {
+          if (activeUserIdRef.current !== reqUserId) return
+          if (err instanceof ApiHttpError && err.status === 401) return
           dirtyRef.current = true
-          saveUserPlanDirty(user.id, true)
+          saveUserPlanDirty(reqUserId, true)
           if (err instanceof ApiHttpError && err.status === 503) {
             setSyncNotice('云端计划表尚未迁移，当前已先保存在本地浏览器')
           } else {
@@ -201,10 +246,12 @@ export function useStudyPlan(user: AuthUser | null) {
           }
         })
         .finally(() => {
-          setSyncing(false)
+          if (activeUserIdRef.current === reqUserId) {
+            endSync()
+          }
         })
     },
-    [user]
+    [user, flushPendingDeletedDecks, beginSync, endSync]
   )
 
   const upsertPlan = useCallback(
@@ -324,27 +371,34 @@ export function useStudyPlan(user: AuthUser | null) {
       setStore(nextStore)
       persistLocal(nextStore, user)
       if (user) {
-        setSyncing(true)
+        const reqUserId = user.id
+        beginSync()
         void deleteServerStudyPlan(deckId)
           .then(() => {
-            clearPendingDeletedPlanDeck(user.id, deckId)
+            if (activeUserIdRef.current !== reqUserId) return
+            clearPendingDeletedPlanDeck(reqUserId, deckId)
             if (!storeRef.current) {
               dirtyRef.current = false
-              saveUserPlanDirty(user.id, false)
+              saveUserPlanDirty(reqUserId, false)
             }
-            if (!dirtyRef.current && loadPendingDeletedPlanDecks(user.id).length === 0) {
+            if (!dirtyRef.current && loadPendingDeletedPlanDecks(reqUserId).length === 0) {
               setSyncNotice(null)
             }
           })
           .catch((err) => {
+            if (activeUserIdRef.current !== reqUserId) return
             if (err instanceof ApiHttpError && err.status === 401) return
-            recordPendingDeletedPlanDeck(user.id, deckId)
+            recordPendingDeletedPlanDeck(reqUserId, deckId)
             setSyncNotice('已重置本地计划，云端删除稍后重试')
           })
-          .finally(() => setSyncing(false))
+          .finally(() => {
+            if (activeUserIdRef.current === reqUserId) {
+              endSync()
+            }
+          })
       }
     },
-    [user, persistLocal]
+    [user, persistLocal, beginSync, endSync]
   )
 
   return {

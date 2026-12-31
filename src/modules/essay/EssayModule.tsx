@@ -364,6 +364,7 @@ export function EssayModule({
     }
 
     setInitialized(true)
+    setClozeActive(false)
     setOnlyNewSentences(false)
     if (matchedParaId) {
       programmaticTargetTopRef.current = null

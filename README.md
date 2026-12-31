@@ -52,8 +52,7 @@
 │   ├── api/[[route]].ts            # Hono 云端 API（认证、修改密码、进度同步与合并）
 │   └── lib/crypto.ts               # Web Crypto PBKDF2 密码哈希与会话摘要工具
 ├── migrations/
-│   ├── 0001_init.sql               # Cloudflare D1 建表迁移（users / sessions / user_word_progress）
-│   └── 0002_study_plan.sql         # Cloudflare D1 学习计划表迁移（user_study_plans / user_plan_checkins）
+│   └── 01_init.sql                 # Cloudflare D1 全量建表初始化脚本（用户 / 会话 / 进度 / 学习计划 / 打卡 / 注释）
 ├── public/
 │   ├── _headers                    # Cloudflare Pages 缓存与安全头配置
 │   └── data/                       # 19 套词库图谱与语境短文静态 JSON（words-*.json / essay-*.json）

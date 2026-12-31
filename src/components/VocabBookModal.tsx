@@ -96,23 +96,29 @@ export function VocabBookModal({
   const [againInRound, setAgainInRound] = useState(0)
 
   const fileInputRef = useRef<HTMLInputElement | null>(null)
+  const prevOpenRef = useRef(false)
   const initializedSessionRef = useRef<PlanVocabSession | null>(null)
   const activeSpeechKey = useActiveSpeechKey()
   const tCfg = getThemeConfig(theme)
 
   useEffect(() => {
     if (!open) {
+      prevOpenRef.current = false
       initializedSessionRef.current = null
       stopSpeaking()
       return
     }
-    setStatusFilter(initialFilter)
-    setDeckFilter('all')
-    if (!scopedSession) {
-      setTab('list')
+    const justOpened = !prevOpenRef.current
+    prevOpenRef.current = true
+    if (justOpened) {
+      setStatusFilter(initialFilter)
+      setDeckFilter('all')
+      if (!scopedSession) {
+        setTab('list')
+      }
+      setIoNotice(null)
+      setRevealedListKeys(new Set())
     }
-    setIoNotice(null)
-    setRevealedListKeys(new Set())
   }, [open, initialFilter, scopedSession])
 
   useEffect(() => {
@@ -609,6 +615,11 @@ export function VocabBookModal({
             />
           ) : tab === 'quiz' && allEntries ? (
             <VocabQuizTab
+              key={
+                scopedSession
+                  ? `scoped:${scopedSession.deckId ?? ''}:${scopedSession.title}:${scopedSession.initialQuizKind ?? 'choice'}:${scopedSession.wordKeys.length}`
+                  : 'global'
+              }
               sourceItems={effectiveItems}
               entries={allEntries}
               theme={theme}

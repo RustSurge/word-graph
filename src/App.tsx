@@ -26,6 +26,9 @@ const VocabBookModal = lazy(() =>
 const AuthModal = lazy(() =>
   import('./components/AuthModal').then((m) => ({ default: m.AuthModal }))
 )
+const AboutModal = lazy(() =>
+  import('./components/AboutModal').then((m) => ({ default: m.AboutModal }))
+)
 
 const THEME_STORAGE_KEY = 'word-graph-theme'
 const DECK_STORAGE_KEY = 'word-graph-deck'
@@ -92,6 +95,8 @@ export function App() {
   const [authModalMounted, setAuthModalMounted] = useState(false)
   const [authModalOpen, setAuthModalOpen] = useState(false)
   const [authModalMode, setAuthModalMode] = useState<AuthModalMode>('login')
+  const [aboutModalMounted, setAboutModalMounted] = useState(false)
+  const [aboutModalOpen, setAboutModalOpen] = useState(false)
   const [vocabBookMounted, setVocabBookMounted] = useState(false)
   const [vocabBookOpen, setVocabBookOpen] = useState(false)
   const [vocabBookFilter, setVocabBookFilter] = useState<WordLearningStatus | 'all'>('new')
@@ -187,6 +192,11 @@ export function App() {
     setAuthModalOpen(true)
   }, [])
 
+  const handleOpenAbout = useCallback(() => {
+    setAboutModalMounted(true)
+    setAboutModalOpen(true)
+  }, [])
+
   const handleOpenVocabBook = useCallback((filter: WordLearningStatus | 'all' = 'new') => {
     stopSpeaking()
     setPlanVocabSession(null)
@@ -253,6 +263,7 @@ export function App() {
       onOpenAuth: handleOpenAuth,
       onOpenChangePassword: handleOpenChangePassword,
       onOpenVocabBook: handleOpenVocabBook,
+      onOpenAbout: handleOpenAbout,
       onExportProgress: handleExportProgress,
       onImportProgress: authProgress.importProgress,
       onLogout: authProgress.logout,
@@ -266,6 +277,7 @@ export function App() {
       handleOpenAuth,
       handleOpenChangePassword,
       handleOpenVocabBook,
+      handleOpenAbout,
       handleExportProgress,
     ]
   )
@@ -408,6 +420,16 @@ export function App() {
             onLogin={authProgress.login}
             onRegister={authProgress.register}
             onChangePassword={authProgress.changePassword}
+          />
+        </Suspense>
+      )}
+
+      {aboutModalMounted && (
+        <Suspense fallback={null}>
+          <AboutModal
+            open={aboutModalOpen}
+            theme={theme}
+            onClose={() => setAboutModalOpen(false)}
           />
         </Suspense>
       )}

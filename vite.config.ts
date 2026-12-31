@@ -1,3 +1,4 @@
+import { execSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
 import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join, resolve } from 'node:path'
@@ -74,13 +75,63 @@ function stampDistSw(dataVersion: string): Plugin {
   }
 }
 
+function computeAppVersion(): string {
+  const bj = new Date(Date.now() + 8 * 60 * 60 * 1000)
+  const y = bj.getUTCFullYear()
+  const m = String(bj.getUTCMonth() + 1).padStart(2, '0')
+  const d = String(bj.getUTCDate()).padStart(2, '0')
+  const hh = String(bj.getUTCHours()).padStart(2, '0')
+  const mm = String(bj.getUTCMinutes()).padStart(2, '0')
+  return `${y}${m}${d}_${hh}${mm}`
+}
+
+function computeAppCommit(): string {
+  const envSha = process.env.CF_PAGES_COMMIT_SHA?.trim()
+  if (envSha) return envSha.slice(0, 7)
+  try {
+    return execSync('git rev-parse --short=7 HEAD', {
+      cwd: __dirname,
+      stdio: ['ignore', 'pipe', 'ignore'],
+    })
+      .toString()
+      .trim()
+      .slice(0, 7)
+  } catch {
+    return ''
+  }
+}
+
+function emitDistVersionJson(version: string, commit: string): Plugin {
+  return {
+    name: 'emit-dist-version-json',
+    apply: 'build',
+    closeBundle() {
+      const distDir = resolve(__dirname, 'dist')
+      if (!existsSync(distDir)) return
+      const payload = JSON.stringify({ version, commit })
+      writeFileSync(join(distDir, 'version.json'), payload, 'utf-8')
+      console.log(`[emit-version] wrote dist/version.json (version=${version}, commit=${commit || 'none'})`)
+    },
+  }
+}
+
 const dataVersion = computeDataVersion()
+const appVersion = computeAppVersion()
+const appCommit = computeAppCommit()
 
 export default defineConfig({
   define: {
     __DATA_VERSION__: JSON.stringify(dataVersion),
+    __APP_VERSION__: JSON.stringify(appVersion),
+    __APP_COMMIT__: JSON.stringify(appCommit),
   },
-  plugins: [react(), tailwindcss(), minifyDistDataJson(), stampDistSw(dataVersion)],
+  plugins: [
+    react(),
+    tailwindcss(),
+    minifyDistDataJson(),
+    stampDistSw(dataVersion),
+    emitDistVersionJson(appVersion, appCommit),
+  ],
   build: {
     rollupOptions: {
       output: {

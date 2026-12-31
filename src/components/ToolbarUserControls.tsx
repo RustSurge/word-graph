@@ -1,4 +1,4 @@
-import { BookMarked, Smartphone } from 'lucide-react'
+import { BookMarked, Info, Smartphone } from 'lucide-react'
 import { getThemeConfig } from '../constants/themes'
 import { usePwaInstall } from '../hooks/usePwaInstall'
 import type { AuthUser, WordLearningStatus, WordProgressMap } from '../types/progress'
@@ -13,6 +13,7 @@ export interface UserToolbarBundle {
   onOpenAuth: () => void
   onOpenChangePassword: () => void
   onOpenVocabBook: (filter?: WordLearningStatus | 'all') => void
+  onOpenAbout: () => void
   onExportProgress: () => void
   onImportProgress: (items: WordProgressMap) => Promise<{ importedCount: number }>
   onLogout: () => Promise<void>
@@ -93,6 +94,17 @@ export function ToolbarUserControls({
         onImportProgress={userToolbar.onImportProgress}
         onLogout={userToolbar.onLogout}
       />
+
+      <button
+        type="button"
+        onClick={userToolbar.onOpenAbout}
+        className={`flex items-center gap-1.5 px-2 sm:px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap shrink-0 transition cursor-pointer ${tCfg.mutedTextClass} ${tCfg.hoverBgClass}`}
+        title="关于与检查更新"
+        aria-label="关于与检查更新"
+      >
+        <Info className="w-3.5 h-3.5 shrink-0" />
+        <span className="hidden xl:inline">关于</span>
+      </button>
     </>
   )
 }

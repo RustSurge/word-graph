@@ -101,6 +101,7 @@ self.addEventListener('fetch', (event) => {
   if (url.origin !== self.location.origin) return
   if (url.pathname.startsWith('/api/')) return
   if (url.pathname === '/sw.js') return
+  if (url.pathname === '/version.json') return
 
   if (request.mode === 'navigate') {
     event.respondWith(networkFirstNavigate(request))

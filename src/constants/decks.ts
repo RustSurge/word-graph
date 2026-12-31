@@ -254,6 +254,19 @@ export const VOCAB_DECKS: VocabDeck[] = [
     vocabUrl: `${BASE}data/words-story-b4.json${DATA_QUERY}`,
     essayUrl: `${BASE}data/essay-story-b4.json${DATA_QUERY}`,
   },
+  {
+    id: 'story-b5',
+    series: '情景剧 B 阶 · 职场进阶',
+    shortSeries: '职场剧',
+    index: 5,
+    badgeText: 'B-05',
+    subtitle: '远方时代 · 生态突破',
+    wordCount: 410,
+    groupCount: 8,
+    sentenceCount: 120,
+    vocabUrl: `${BASE}data/words-story-b5.json${DATA_QUERY}`,
+    essayUrl: `${BASE}data/essay-story-b5.json${DATA_QUERY}`,
+  },
 ]
 
 export const DEFAULT_DECK_ID = VOCAB_DECKS[0].id

@@ -64,13 +64,13 @@ export function GlobalSearchResults({
       {loading ? (
         <div className={`px-3.5 py-3 flex items-center justify-center gap-2 text-xs ${tCfg.mutedTextClass}`}>
           <Loader2 className="w-3.5 h-3.5 animate-spin" />
-          <span>正在检索全系列（A1–C1 + CET4）...</span>
+          <span>正在检索全系列 {VOCAB_DECKS.length} 套词库...</span>
         </div>
       ) : error ? (
         <div className="px-3.5 py-3 text-xs text-center text-rose-400">{error}</div>
       ) : matches.length === 0 ? (
         <div className={`px-3.5 py-3.5 text-xs text-center ${tCfg.mutedTextClass}`}>
-          全系列词库（A1–C1 + CET4）中均未找到匹配 “{query}” 的单词
+          全系列 {VOCAB_DECKS.length} 套词库中均未找到匹配 “{query}” 的单词
         </div>
       ) : (
         matches.map((match, i) => {
